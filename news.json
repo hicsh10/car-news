@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T20:38:17.997626+09:00",
+ "updated": "2026-11-28T21:43:36.599813+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차의 대반격…中시장에 ‘신차 24종’ 쏟아낸다",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MaFY0cWVMb25KczUzVFJHZFRscG5fbDN3b2lFTV9McEd0amQ0U2x0NUItMGFLcDQyY1hDREtETFQwcFZXaHZKYXRJMXRsNG52R1dBMVJ4RnBZbFloeUpKdA?oc=5",
+    "source": "시사1",
+    "published": "2026-11-28T20:53:36+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "\"배터리 교환형 모델 출시\"...현대차 '머큐리 콘셉트' 광저우 모터쇼서 세계 최초 공개… : 네이버 블로그",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHV3TWtQWVdHZzNJdWlMRUxVb2VKRk53d21EbVoyTHprb1ptSnFhZjMxc0FyU2dxYjltM2tFQzNRdUtuZmtBRlpqaWxXS0RHWG00alRDUFg0QmgwbjZKWkcxZWpxZWlPeFAwTUhHTFhUVGpBM0ExQ3RoQUU5ZTBwa3ZXZFM0VFl6aWJSX2RFSWxOZ0dxRU1HTA?oc=5",
@@ -67,14 +75,6 @@
     "lang": "ko"
    },
    {
-    "title": "현대차그룹, 슬로바키아에 1조 4526억 투자 논의…EU 원산지 규제 공동 대응",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXFhRmp3YldOQ3R0OTY5cUprQUpPbnVKS0ljcmE3TDJuZF9JS2dGOUtSQVhPVkZjdV9PMU96QTJZS2lDRUpQTmdHZ0c5S3kwS1pHS2w0cldpOW0wSXJaYXkyZzhRU3lNN2JnZ281d1hkTmFUME54bnd0bWdBUF9YcmNuUF9ISm9V?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-11-28T09:18:19+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "오픈 3개월, 자동차 업계 베테랑들이 이끄는 Hyundai of Downtown Los Angeles",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGN3ltNmIwQ3pNY1ZLYjBnaHBDUThXVmppSDd6RUxFU1NSV0NZTk1LcXdpUGVNVldubi1fSFZNdnBpYmlXOGxpUTZacTA3WEp2TFdNOEVxR3cwUQ?oc=5",
     "source": "Radio Seoul",
@@ -135,6 +135,16 @@
     "translated": true
    },
    {
+    "title": "Geely confirms plans to build EVs on new electrified architecture at Ford Spain plant",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHltVjYtM2Z4SF9fN2poWURPOFZxLUNwMTh2QUE4TUw2REVpZHV5bWtxUVNPbkhJaG9Ud1RUTFgwQkxxMkRzbmxYX25nRWxCSlE0U3dOMk0tZ2pWREhLRjhMbHZPZ3BTVG5LWWVuVWo4dXg0ZHFNMlNvRldHMFJMLUstcWplVzBNZ0tZ?oc=5",
+    "source": "Automotive News",
+    "published": "2026-11-27T18:51:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Geely는 Ford Spain 공장의 새로운 전기 아키텍처를 기반으로 EV를 구축할 계획을 확인했습니다.",
+    "translated": true
+   },
+   {
     "title": "Stellantis to pause more Europe plants as Chinese rivals advance",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU40UVhBWTVMMkdCRVgzcXZwX3lUUGUyeFpiWF9EQXNYT08xanlzaklHbnFmT05ISlFGS2xQMmRzQUh3Vkl4U0t5QWhpeXBpZThwQ0MyMC0wZTFpUXBXYXRUWUlnRWx1eHg1LV9IRFBXWmIxYUxWYVdfSnhJNG5CM0ZMR1hMOVBmeUpKOXlfVXcxZTMwMG9n?oc=5",
     "source": "Automotive News",
@@ -162,16 +172,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "미국 무역 전쟁의 여파로 캐나다 자동차 시장에서 멕시코와 아시아의 점유율이 상승",
-    "translated": true
-   },
-   {
-    "title": "Stellantis pledges €5 billion for Italy R&D while warning on costs",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2pxd2RJa3dCY19PenhqMVZQMHZTWDFHc05NWHdMS21xMmlGRGVVREJIdkZfOS0xY2N4c2lZSWdNMWlUWUo5MFBvdVFjai1tSWRoZ2dCZVNtZFR4STh1ZS04R2djVDk4bXZYRFRleFo5UE5WU1Fqa0w1UlVmZldiUTRYYw?oc=5",
-    "source": "Automotive News",
-    "published": "2026-11-26T23:20:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Stellantis는 비용에 대해 경고하면서 이탈리아 R&D에 50억 유로를 약속했습니다.",
     "translated": true
    },
    {
