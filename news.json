@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T22:53:58.465010+09:00",
+ "updated": "2026-11-28T23:36:32.667333+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "걸음 느려지고, 만사 피곤하면 ‘노쇠’…몸 ‘비상 배터리’ 방전 신호 [건강한겨레]",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03TTlxV1ExNUhrS1k5VWZBMmV1dXMyRzVGYUV6ME1TVHN3VTN1Z0NPdGgyMzQzaVRqaGNna0s2M1kteWgzaEVXTFVRRjJYa1loLTh1dXZmUFJQVVFiZmwxbENfOW5BaWttNmo4dFAyTQ?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-28T21:55:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "현대차의 대반격…中시장에 ‘신차 24종’ 쏟아낸다",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MaFY0cWVMb25KczUzVFJHZFRscG5fbDN3b2lFTV9McEd0amQ0U2x0NUItMGFLcDQyY1hDREtETFQwcFZXaHZKYXRJMXRsNG52R1dBMVJ4RnBZbFloeUpKdA?oc=5",
@@ -39,14 +47,6 @@
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fQjg3UmFnYTE2MzhFLW9hR0xsY3RuSzdtemhMX3BPSGZMbHJLdGVyV18wcmVTQ3NySEkzX2liMDdBM2pvYzdMTUd4dS1rYzZBQXBtYV9sSXVPNkF5Q2prdA?oc=5",
     "source": "아시아경제",
     "published": "2026-11-28T17:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "걸음 느려지고, 만사 피곤하면 ‘노쇠’…몸 ‘비상 배터리’ 방전 신호 [건강한겨레]",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03TTlxV1ExNUhrS1k5VWZBMmV1dXMyRzVGYUV6ME1TVHN3VTN1Z0NPdGgyMzQzaVRqaGNna0s2M1kteWgzaEVXTFVRRjJYa1loLTh1dXZmUFJQVVFiZmwxbENfOW5BaWttNmo4dFAyTQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-28T16:58:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -155,6 +155,16 @@
     "translated": true
    },
    {
+    "title": "Mercedes-Benz plans new China JV for local auto part supplies",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMERGcVA5cHpNLW4wZ3lvOEJLVFlBX1RVNHdlaVFFbUp2cHNqeFNoVkhseUlJTVZtWGJVSnVjMEoyNy1ZZ0NDb2lBZ3M5WDVwMDZNRjAwOERIUzREcHBtNTVuS0ZaWWR3ZGF5Y1VsYWFYTVF1U1ZFOTYtN2FkV3dKLUtlLXJmdU1qMVJ1bDVjZWIzUEcyTUF3Ny01ak1pM0taUl9kY3ZPOVU?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T11:21:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스-벤츠, 현지 자동차 부품 공급을 위한 새로운 중국 JV 계획",
+    "translated": true
+   },
+   {
     "title": "Mexico and Asia Gain Auto Share in Canada as US Trade War Takes a Toll",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFNvdEg3TThhSTFYaVZVZGh1aHJ5Tkg5SnQwRkFXV2NaS1lTNmY4RHlJM0NwVWo5bUc3U0dFT1JrazNDTTVQNkpxMl9WZ09JOTI5SWJmNUEyNG1IdjU0OFFKNGg0WFVBeEQtT3ZnaE1RaGlXQWlWendzTEIxOUVfajE0LVFRYmQtd2ttQy1oaWRYSHVNZnpQUmlFTC01c215aG10RGVMVnpXZkhvQkx2ZHkzaXJJQ3ht?oc=5",
     "source": "Bloomberg.com",
@@ -172,16 +182,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "Audi는 Teams 지원 AI 에이전트를 통해 자동차를 모바일 사무실로 전환합니다.",
-    "translated": true
-   },
-   {
-    "title": "Stellantis says keeping production in Italy a 'daily challenge' amid rising costs",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkxzSkFGMTNsNWZ3U2xYNEpheEMyYmNNNldISTl5SW1lMWdUWTFEZEdUOGpDWlN4OEtBZl93RDQ4S084dHJ5MTNMZmtqOGd5OFVLZ1hXckRsRjJyNDRfX3gwVk5oYmhiRXQ2U3lGeDIta3pqSW9tcHhPNFRNUDkzcmxFUXExUGo2MTFjN203U1JfcXdyS2JYV050cDBGWVd1elV6UVJWTDdGaVhEWjRoYUFPTnB5cm9sR3M1dk9kS0s5QVlMMFB1SzdTVm1IYU51QVBaZjNfUQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-11-26T23:09:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 비용 상승 속 이탈리아 내 생산 유지 '매일의 과제'라고 밝혀",
     "translated": true
    }
   ]
