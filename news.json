@@ -1,20 +1,28 @@
 {
- "updated": "2026-11-29T04:41:26.550100+09:00",
+ "updated": "2026-11-29T05:36:10.174791+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "기아, 인니서 카렌스·쏘넷 ‘모션 플러스’ 출시…2100만원부터",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVWt3eWFFbWV3a3ljcDhvek03ajY1UUtZaUllSFpBbG9XaTh5MlNUME01OVZZQTJmamdiTUtmdjVqeVNTdFVOUUtjbjhvTVhQVHlxdzhyM1RKTngybEkwaVlWMA?oc=5",
+    "source": "더구루",
+    "published": "2026-11-29T05:25:51+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "日 자동차 부품, 전기차 지체로 1위 獨에 내줘… 韓·中 약진에 입지 축소",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTZ3aDExaHZIbVpOX0tkZU00UUZ3Wm9wUl9GRHFqYzZSYU5ka1M1aVpQcWNhTzgtby05TUhYemdiU0VPeWs4RlI4RFdFRHdGZmptSWZrbFVfemFRWVJZY3ViSUc4TTUzT29kOHdYWDc0QW0xYkduYUR4X09HOEZSdUdNZlN3UmV4?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-11-29T05:25:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "현대차 70만원에 팔고도 웃지 못한 김구라…“이익 본 게 별로 없다”",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94OXJ5WklyMUJBRldTVmoySTJRU3lITnRjSWJqTmV6VXVvWG0yUTNLRUtKOVdHajM4aFI2TzFvWEZsZlBVUUJaT3IzaGdCVDl3VmVxam16Yzk4RlU4ZUxLeXk4SERVaTk4dEt3?oc=5",
     "source": "주간조선",
     "published": "2026-11-29T00:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "걸음 느려지고, 만사 피곤하면 ‘노쇠’…몸 ‘비상 배터리’ 방전 신호 [건강한겨레]",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03TTlxV1ExNUhrS1k5VWZBMmV1dXMyRzVGYUV6ME1TVHN3VTN1Z0NPdGgyMzQzaVRqaGNna0s2M1kteWgzaEVXTFVRRjJYa1loLTh1dXZmUFJQVVFiZmwxbENfOW5BaWttNmo4dFAyTQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-28T21:55:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -73,14 +81,6 @@
     "published": "2026-11-28T06:14:53+09:00",
     "category": "domestic",
     "lang": "ko"
-   },
-   {
-    "title": "현대차 '성추행' 신고하자‥\"비밀 유지 각서부터\"",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNXFnYVNQbk9zalZuYkRVMjJJbVdnNkhsNFNobGQ0dmN6Y1FBOHRyYmFUQWZzeExEU2tOMUpHTkVmaDFUNndOOTlzQ1kwS0VSR2YxLTZLTzZxMUFJUDBYYkI2MmFSSTgwdzFGQkZmakhqN0lEWDBBbUxB0gF6QVVfeXFMT01laEVOeHBRSHlaZmpZQkc4b19sV3pzYmx5Z25JMHJpNE05RVd4VlE2VHI5elVHNGN0T2NNaDI0ZUZpTXJhRHNITHdDNUZseTR0Y2ptcXpodnNYeTQtVG95MFhUNW9KZU9HS050UW5IUWpJRjlqQ1I5eVE?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-11-27T07:18:54+09:00",
-    "category": "domestic",
-    "lang": "ko"
    }
   ],
   "global": [
@@ -91,8 +91,8 @@
     "published": "2026-11-28T23:42:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
-    "translated": false
+    "title_ko": "Stellantis vs. Tesla: 2027년에는 어느 자동차 제조업체의 거대 주식이 더 나은 매수인가요?",
+    "translated": true
    },
    {
     "title": "What’s driving Chinese carmaker BYD’s plan to buy a factory in France?",
@@ -101,8 +101,8 @@
     "published": "2026-11-28T17:00:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "What’s driving Chinese carmaker BYD’s plan to buy a factory in France?",
-    "translated": false
+    "title_ko": "중국 자동차 제조업체 BYD가 프랑스에 공장을 매입하려는 계획을 추진하는 이유는 무엇입니까?",
+    "translated": true
    },
    {
     "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
@@ -111,8 +111,8 @@
     "published": "2026-11-28T17:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
-    "translated": false
+    "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
+    "translated": true
    },
    {
     "title": "BYD’s flagship electric minivan debuts with a new style and 559 miles of range",
@@ -151,8 +151,8 @@
     "published": "2026-11-27T18:51:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Geely confirms plans to build EVs on new electrified architecture at Ford Spain plant",
-    "translated": false
+    "title_ko": "Geely는 Ford Spain 공장의 새로운 전기 아키텍처를 기반으로 EV를 구축할 계획을 확인했습니다.",
+    "translated": true
    },
    {
     "title": "Stellantis to pause more Europe plants as Chinese rivals advance",
@@ -161,8 +161,8 @@
     "published": "2026-11-27T16:51:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis to pause more Europe plants as Chinese rivals advance",
-    "translated": false
+    "title_ko": "스텔란티스, 중국 경쟁사 진출로 유럽 공장 추가 중단",
+    "translated": true
    },
    {
     "title": "Toyota Car Sales Fall for Ninth Month as China Slump Worsens",
@@ -171,8 +171,8 @@
     "published": "2026-11-27T15:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Toyota Car Sales Fall for Ninth Month as China Slump Worsens",
-    "translated": false
+    "title_ko": "중국 부진 악화로 도요타 자동차 판매 9개월 연속 감소",
+    "translated": true
    },
    {
     "title": "Mercedes-Benz plans new China JV for local auto part supplies",
@@ -186,14 +186,7 @@
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
