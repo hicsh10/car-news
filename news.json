@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:33:00.907567+09:00",
+ "updated": "2026-11-29T03:31:22.109119+09:00",
  "categories": {
   "domestic": [
    {
@@ -27,6 +27,14 @@
     "lang": "ko"
    },
    {
+    "title": "완성차 투톱 유임… 안정 속 쇄신 택했다",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CTVhIVExSVTlUNFhza0Exb1FTSjh1T1FmWWZfRF9BSXRuajZYeE1vTmF2a0hERS1MVlBteTNNQXlyYWtzV3pXaklMX3pCRGR6LXJiVnZWQ2hNMC0zV1czTHVPcjQ5NTgwSS15eNIBckFVX3lxTE5CM2QzNU44UUVpZm9QVEl2eV9qX1VUU2JpdXVxamtXYkpyaU1ZM3hfTURzQXVLbE1FY1lRSC1OTnFvbmN4ZXhXNVRLLTRLWlNOSzBNSW8tZ3U2Z2xOQklueHZWVlVFWmxVQ1o4LWxIV0dCdw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-11-28T18:31:53+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
     "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WbHVFSUFZSUtzTDN5NDdmOVg2eEIxd3lMSVE2WlR5WjFCVElqTlpqeHRWdjM1bUxqdk00VFNPUWstT0dFZENNUXRvTDVOUzM0aUt3aDZKbkpoUkRlMktpZ2d4cXJxMGwxc1E?oc=5",
     "source": "AI타임스",
@@ -47,14 +55,6 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYWt3N05ETjNZT1NqZ2xpdV9yWnRkRFoxbXB0RENuNnlDYk5BVWtST1ExaEFnOTFVMVcyUHlyMFZMMnN4ZmEtQ1RkdnZ2UWlhdjFXa2FJdmRZUQ?oc=5",
     "source": "경북매일",
     "published": "2026-11-28T17:10:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "로보택시 시장 개화 눈앞…수혜 입는 국내 완성차는?[주末머니]",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fQjg3UmFnYTE2MzhFLW9hR0xsY3RuSzdtemhMX3BPSGZMbHJLdGVyV18wcmVTQ3NySEkzX2liMDdBM2pvYzdMTUd4dS1rYzZBQXBtYV9sSXVPNkF5Q2prdA?oc=5",
-    "source": "아시아경제",
-    "published": "2026-11-28T17:00:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -85,43 +85,23 @@
   ],
   "global": [
    {
-    "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkVIdUN5dGw2dDNuckw1ekNZQmVRWE54MldNQTZFV0lGWU5hOHJFVnVDZGV0azFuQmt2Q1QwWVh0Z29SODludGd3OUlxWTlZV2JEcnJuWExQNW9FUm9jbkVmd2JYeDVIUGxwSDAxc25NMmdRVjl0YzRXVGFfN0ZUdWI3ajRWbGdvYnhJU2ZuTWtMbEQ3ZUlxbEliN2JXNVZkYzVDUktaSkl5MHM2WXp1VXViaVFOT0dmaGFNdm92Qy1WZ1E?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-11-28T23:42:02+09:00",
+    "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSzQtTlc4QVJ2WUUyYXR5OHhsMVQyWDdfWGhaaHdac3E0dnRJNXhVV0JqR0VsRHdJTEZTYmp0OXNGbUY3NW9mWGZ5akJoSU9QTG1Yc25YTTFGOVR5UUdwWjRZZk1rV2NhZl9iTXhIVFZKZFQ4Ym15QUlnUUR4eDE1MDRMVElzeG5CNFQwMHJZSHktRUpLUlZCUHhTYnltVzg?oc=5",
+    "source": "Electrek",
+    "published": "2026-11-28T21:58:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis vs. Tesla: 2027년에는 어느 자동차 제조업체의 거대 주식이 더 나은 매수인가요?",
+    "title_ko": "볼보, Elbil 출시 50주년을 맞아 전기차 50주년을 기념합니다.",
     "translated": true
    },
    {
-    "title": "Meet Ford's New Le Mans Fighter: The GT41",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-28T18:05:29+09:00",
+    "title": "I Drove Volvo’s Long-Range Plug-In Hybrid XC60. It’s A Great Stepping Stone To An EV.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUdrN0lka1VOTUNNSWw2a0s3TGlNaHRtRmJUQWVKUUhMaEdiMmo0dnNvQkZseExiMnJWUE9BdlYwWkplaHdsZmlkYW5MQlhwZHREaVluQ3lCNGgtTjNMSzJWQU1BMnVfLUFQdnB2cEpIMldVd3hhdkdEZk9qZEk0OQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-28T16:35:59+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
-    "translated": true
-   },
-   {
-    "title": "What’s driving Chinese carmaker BYD’s plan to buy a factory in France?",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1RSRkVTZl9Qb2t3SnVoSlFBdnYwOTNtMGM2ZzNFWXJEb2RxUGhsSU1qOU9XRVJuUFlqbG9JRjl3Z1RJeGhWVzFaLU5OeklJRUdGMHVoQVBHR1E1VEI5WWlFVENMZlNJaGxUYzd4bEIxa3JTYzZ4UGFkeGlwS2I1OVdZNXB6dC1HN3JJelpvUlZEejVueWhBQml0NDlsOUxIMWlTN2JCdmptWnBhY1VadzBtb0lERnZKcjVKZWVKNFNoWThaR2RSb0FxMFAzNEE4Rjlmb1FHdWd2bEnSAdsBQVVfeXFMTVV5TGZlVWZiaEFVZmxUcXRBZGVfQ3p5b0FQVElHQTJGdDdBQjY2MVBybjV1TUtWQnNiOXQ3TzBBZVBxWVYxNkxqSjVSS1dLY1JpLTNnY3g2eHo0ZUZKeFZQZ3RCQmtLX1BOVGpHdDJTYUx0SVVxLWpsNTUwRlRrT3pwVWVJOEo4eVU1bi0zOU9Xdzl6VzRuU2VCaU02OHNkQ3JCNjdJY1JKVFZCT21jbmpOYXhEWHktM21uTkR6TDhXUXJfRG5jTkJ4ZjY3eDV2SDBoQmxSenhOQmtN?oc=5",
-    "source": "South China Morning Post",
-    "published": "2026-11-28T17:00:11+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 제조업체 비야디(BYD)가 프랑스 공장 매수를 계획하는 이유는 무엇인가?",
-    "translated": true
-   },
-   {
-    "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-11-28T17:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "유럽 기업의 중국 관련 피해가 자동차 및 명품 부문을 넘어 확산",
+    "title_ko": "저는 볼보의 장거리 플러그인 하이브리드 XC60을 운전했습니다. 전기차로 가는 훌륭한 디딤돌입니다.",
     "translated": true
    },
    {
@@ -145,6 +125,16 @@
     "translated": true
    },
    {
+    "title": "Indian court allows Tata Sons board meeting on listing to proceed",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWm9rMEFlTHoyWWxNNjBObmZCRVl6VVFzaWt0NGpfM052ejNpSDJidzdlSmd5dDVmSzRRM1JlcVptSDE5N09ReXJ4UEFmQ1YtWXJrYXZWMTZTWjRzZVBvN0lZNmlPZmxhS2RQTVdwQmpia18yeU40M1lCQWdWZHBRSkNYQzlrdmNndlB4YmhfVENVRFpRWUhFN0NPRXhxQXd4SEhMQzNXVS1YUXVQY0xmMW5WQU5PNS0tTHVjRTFROVhHcmJPMXI0d091R1g?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T23:16:58+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "인도 법원, 타타선스 이사회 회의의 상장 논의 진행 허용",
+    "translated": true
+   },
+   {
     "title": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
     "source": "Reuters",
@@ -155,23 +145,33 @@
     "translated": true
    },
    {
-    "title": "Stellantis to pause more Europe plants as Chinese rivals advance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU40UVhBWTVMMkdCRVgzcXZwX3lUUGUyeFpiWF9EQXNYT08xanlzaklHbnFmT05ISlFGS2xQMmRzQUh3Vkl4U0t5QWhpeXBpZThwQ0MyMC0wZTFpUXBXYXRUWUlnRWx1eHg1LV9IRFBXWmIxYUxWYVdfSnhJNG5CM0ZMR1hMOVBmeUpKOXlfVXcxZTMwMG9n?oc=5",
-    "source": "Automotive News",
-    "published": "2026-11-27T16:51:00+09:00",
+    "title": "Tesla plans to acquire German manufacturing systems group EMAG",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T19:13:51+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스, 중국 경쟁사들의 약진에 따라 유럽 내 더 많은 공장 가동 중단 예정",
+    "title_ko": "테슬라, 독일 제조 시스템 그룹 EMAG 인수 계획",
     "translated": true
    },
    {
-    "title": "Toyota Car Sales Fall for Ninth Month as China Slump Worsens",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUZFN2dnV3lnSXh1cEtuZVJOcXk4VEYtZ0FqMlphTzd4clE1VUUzMG0zY2c4ejNuTk5VczRxWmFMdHJnVXZnZGJoc2V1Y3N1YWw4NEN3U3VjU3BSV1NtX2h5eGRyWlRZSS1NTW9URHNQXzBSNE4zSDAtMVN4eWprTElTS2xaVWlfUlRXMUdKczBEeTRSaEhsQnZsZnZNLU5PSG5NWkM1Z1BfUVREdHcwMQ?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-11-27T15:00:00+09:00",
+    "title": "Review: Volvo’s 2028 XC60/90 PHEVs get 80 miles of EV range, changing the game",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1g2aHlZTzJyU2NuQU80X0FEa2FtUXg2T190Um1Tbk80UFJ3MzF2bGZWMkhhMzBDOExGX0IzZ0ZkSUVJVE1oS3NTUmlWNzJqdnBTTTlZZ01MTF9RcFFnT2R6Z0VISWhKdTk3cWh3bm9YcExoZ0FBVVVBV1dlaUNnRFkwTnhIWE5BZlNNUDhJSHlpZzAwVnhQVUhjVzVHR0JhLXd6Y2Zxa1ZYQm8?oc=5",
+    "source": "Electrek",
+    "published": "2026-11-27T18:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 시장 침체 심화로 도요타 자동차 판매량 9개월 연속 하락",
+    "title_ko": "리뷰: 볼보의 2028년형 XC60/90 PHEV, 80마일의 전기차 주행 가능 거리를 확보하며 판도를 바꿉니다.",
+    "translated": true
+   },
+   {
+    "title": "India markets regulator examining Tata Steel-APL Apollo deal, sources say",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWU4cDNsZUk1eHhIcnNRY2VOeHd3ZU5Rc1JrSGlzRzBjZ1hqWW42eThiYU0zbVgtZWZGZnAxOHgtNWtzQnI4eHVZcEJLV0s3TzFwOE1ON3F3Mk5ob2xYeE9TODA1SDRVUkE1c0hobmlacHdwNmRESUFKdElnekxQQ05EYlgybXV1QVJuMGVPTy0wUkxXdGJCNURFYTZtSFIwcXktTVVrX2l2LXZKbWtHRjBUTVdoNkZhU0laRl93Umo3cG8?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T18:43:44+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "인도 시장 규제 당국, 타타 스틸-APL 아폴로 거래 조사 중이라고 소식통 전해",
     "translated": true
    },
    {
@@ -187,7 +187,9 @@
   ]
  },
  "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker: HTTP Error 429: Too Many Requests",
   "번역(google): HTTPError HTTP Error 429: Too Many Requests",
   "번역(google): HTTPError HTTP Error 429: Too Many Requests",
   "번역(google): HTTPError HTTP Error 429: Too Many Requests"
