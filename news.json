@@ -1,20 +1,28 @@
 {
- "updated": "2026-11-29T11:51:18.742518+09:00",
+ "updated": "2026-11-29T12:47:10.628101+09:00",
  "categories": {
   "domestic": [
    {
     "title": "광주 자율주행 실증도시, '1호 차량' 실제 도로 달린다",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MZzhKenRmLVVMS2xPR3FQNkw0bmItaVZIblNKdlk1WDNiOWZSRGExSGlKcV9MWjNaS2N3TmxQRzhKV0I4SHFub3h1eFYtVW9lYi1uRWtUOG5waWFOTlNtNGN5S0NGNllDZEx2cXJLUzc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zaXVULTh5YnNaZUVmcUM5QUw2dlBFZG5RSWFFUDBEU0tpNXNIQVZ2b2ZXSG10Q0g1Z2JGeGRqWlpxNFpmV3JFeFRvRk9zN2MtT1BYYjRxRm8zU2s5SU9xenlubHVNWkVVUzUtRlIweXNwOFJk?oc=5",
     "source": "연합인포맥스",
-    "published": "2026-11-29T11:00:19+09:00",
+    "published": "2026-11-29T11:10:18+09:00",
     "category": "domestic",
     "lang": "ko"
    },
    {
-    "title": "광주 자율주행 실증 첫발…연말 120대·내년 3000대 규모 확대",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vUUcwRVlqODJfZHhhdEF0SlVPU1I0NVdjYVNyay01OGRqN18zV2FEWG1TZXIwaWxXcUN0WVkwdEhLNTNnNkVLRmFPM1ZHZw?oc=5",
-    "source": "전자신문",
+    "title": "전남 광주서 자율주행 1호 차량 달린다…시험운전자 탑승해 실증",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54YzlfTGMyX1QyOU9vSHlvOWE3Q3NsMWdnampWOE5TdjlzVlU1cjFZb09DUWNYbjdHbEJpTUtMWGloVU1qZ3N1cDlYNld0azdWWmcyTjJfWGdPVV93MW0wLdIBYEFVX3lxTE54YzlfTGMyX1QyOU9vSHlvOWE3Q3NsMWdnampWOE5TdjlzVlU1cjFZb09DUWNYbjdHbEJpTUtMWGloVU1qZ3N1cDlYNld0azdWWmcyTjJfWGdPVV93MW0wLQ?oc=5",
+    "source": "연합뉴스",
     "published": "2026-11-29T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "현대차그룹, 美 사막서 지구 883바퀴 달리며 품질 검증",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXhXZ2hhOFFYNUVjeEtMY21ZXzR4NEpvSk9ZYi1UNk9VRmYwX1ptcHJnRTlDRnFPeThGUkhjUU5oYkhQX1ZvSF9paU02bVhUWXl4RFRucTVpeU9yemo2aHhhc29abmxTODJzeVJBc29XdFBEZkw5WThIUDloaVllcHZvaEzSAZgBQVVfeXFMTmEzeTZPRkxWNzNwb1k5bDBEVUp3ZDRsS1hvZWYtR200S285WlpxSmlIQkFBV1g2SW9LZ1pWN1pZVjROZTNMQW5acGQwdjV2dFpWQldFUnNoTmlzX2lkcko2RWoyTWpSZDZIX0RLbHJUMDQwdkRfUy1QNzFrSzlhZnh3c2FLUWJzSGM0OS1TU05md0NvZzViME8?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-11-29T10:58:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -27,10 +35,26 @@
     "lang": "ko"
    },
    {
+    "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUi1xWGxJVHlyX2o0alRsUUNaejRMUjZJUDFHdEpEY2hTQm1wUU5DWm1jTzJpMFRHcHNEVVRUM181RVlkTnEtV01Ibl9VbnJya1c4YlhxNU1pdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-29T10:30:01+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
     "title": "현대차 美 시험장 3540만㎞ 돌파…신차 4000바퀴 돈다",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOVFXcDQxR0pkcEpaaG02RGM3UjRRSHNZZUhDZmxuaHhoTUVvaUp6bzZQU2xvSVdFaXJwY3RpVTNFd0pNS19tVzJDWjNwczVTN1BkOVE3M0ZTbXdsVjVGQndnOGRWWUk?oc=5",
     "source": "자본시장뉴스",
     "published": "2026-11-29T10:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "현대차그룹, 미국 모하비 사막서 지구 883바퀴 달리며 테스트",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaNIBYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaA?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-11-29T10:00:28+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -43,31 +67,7 @@
     "lang": "ko"
    },
    {
-    "title": "관세 대신 '반값 전기차'…정부, 현대차 방어전 총력",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WaGVJZ2pzNXVDdE5LNlVYdjZRYXA1WXlPN21YR1RzaW5YUFBxZ3pRY0o1UXRBQldTRTlENDkxUUk4QXo0NkhUeFAydWk4M3Y3TkN0R24xMFVGS0VyZkpCOHFvanhKT1ZXU3RPaFdtOXLSAXRBVV95cUxPNWkyb0VlVVBHUWd2UGZSUl90U2pocmNuYUtISXBSU1BfT3c2NHcydktPWDl6bDJVWmlYellMd3NoME1LYWRGQ3FSQlpDSXc5WnUxZ2h1OUgyZVlwTjB6VHdIaXNCYnlOa2p4SFhUMjMtLUt4VQ?oc=5",
-    "source": "IT조선",
-    "published": "2026-11-29T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "“中과 원가 격차 30% 줄인다”…현대차, 中에 신차 24종 투입",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUbWRiNV9WTzh2STdYSklIWXJTRlhnTm9XUnh0aFQ1dXY0bDItb3JnYlRUVnNKNm5BWndGZ2Q0Y1c1S1JYM3Q5R0VLS2d6OU1ZMmfSAVNBVV95cUxOU2lmTTY2RzAzbWZZc2p1Tk52bmh3VUduVDYyblIwR05fTkRsb2dMTzJHcDBCd2lqS2NaeGhLQUo0bV9PQ2RlbE1YSUY2MTFsSmlNMA?oc=5",
-    "source": "서울경제",
-    "published": "2026-11-29T07:32:20+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "中 싼이중공업, 자율주행 광산트럭·AI 에이전트 공개… 해외 매출 60% 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbmlqamtqNWp3VHFnOWQ2OVJTX3FVVXB1aUZDWVhNenBIVG1MUTFCb1c2bGRucGhoVkpWWVBnZWdlLVBXMTNuWjEtcTdQOE1iWmZQZUFlaWVWWWlZU0hvN09GNGRMN1VxOGprLUExVFVHdjM5OGlPbS1tYVlNbGxUVlU1Nk50LUFP?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-11-29T06:15:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "中 자동차 수출 50% 급증 1,100만 대 돌파 전망… ‘첨단기술’로 유럽 정조준",
+    "title": "中, 자동차 수출 50% 급증 1100만 대 돌파 전망… ‘첨단기술’로 유럽 정조준",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOW1ueEdmR21TZ3A3UzJLWDc5ZmlES1BvWVdDUlc3c1RLWHkwTXdJVkhUZDB2N21lYW5IVVJhVHM1WW9qZDF6N0xIRGlIc0tWcm16TWktOVA4T3RsbXg2NmVySU1pNXU2cW1JVTJYU0V0aHdBUmxMS3ZMRUI5dXFkQWtDVGlYdw?oc=5",
     "source": "글로벌이코노믹",
     "published": "2026-11-29T05:35:00+09:00",
@@ -85,6 +85,16 @@
   ],
   "global": [
    {
+    "title": "Stellantis Expects First Annual Loss In Company History",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16TTNUaFc0Y0prcFBkeUdiVTlIakQzTHJkTWw5N3VFSERVdDBweDBSR0l2Z0JSSk5ZSEdsakd5NWt3Z085ZURWMkZ3OHdUYTJmWXNCNFNYOXpETG1uUS1zZVVMUWpHdWh4a0MweHJDVUZNajRueWc?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-29T10:26:14+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스, 회사 역사상 첫 연간 손실 예상",
+    "translated": true
+   },
+   {
     "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDY2bXpDdDNxUk9JTklRVjVpNEtqeVctUlF0aE8tdnVDT2dZakRheUlfaEtHV1JodDhHdDJSVVF6YWZVQVl3Sm8tcHVvV0JKbFF6UEFBX2V2QXRsQTUyc2xKZUdwMWExeXdZcjFUVk5mMGc4aWItZ0MycUFvLVhPV3h4SHpueXpjdWY0V0sybERmek1QQ2JzNTA5YkEwVEhua25SRWFDTnZ0VWtNOWkwY09MTVg?oc=5",
     "source": "WSJ",
@@ -95,13 +105,13 @@
     "translated": true
    },
    {
-    "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkVIdUN5dGw2dDNuckw1ekNZQmVRWE54MldNQTZFV0lGWU5hOHJFVnVDZGV0azFuQmt2Q1QwWVh0Z29SODludGd3OUlxWTlZV2JEcnJuWExQNW9FUm9jbkVmd2JYeDVIUGxwSDAxc25NMmdRVjl0YzRXVGFfN0ZUdWI3ajRWbGdvYnhJU2ZuTWtMbEQ3ZUlxbEliN2JXNVZkYzVDUktaSkl5MHM2WXp1VXViaVFOT0dmaGFNdm92Qy1WZ1E?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-11-28T23:42:02+09:00",
+    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWN1MW01amFqczZmd3dsLVkzTExZUDdmdndLcU5kR1VnRVd0aUtZMmQtN2dMcGdBOHFPQUNHUWdXTDJXZkp6NldjU01aLW1DVjN5b1FuYmRLY3QxRFdpZWE4RHZJRm4tSFQ0R3pOZnZjS1FSUEZNc3NRbDd2clptX0hHRzVhQkFtcVFPWjZtOU5ZVjFjc2I3Vlpib09wNmR6czZpTQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-11-29T00:41:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis vs. Tesla: 2027년에는 어느 자동차 제조업체의 거대 주식이 더 나은 매수인가요?",
+    "title_ko": "허리케인을 겪은 조지아주 운전자가 전하는 메시지: 모든 생존주의자는 전기차를 소유해야 합니다",
     "translated": true
    },
    {
@@ -112,16 +122,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
-    "translated": true
-   },
-   {
-    "title": "Volkswagen’s new ID. Buzz Beach electric camper goes on sale, starting at over $70,000",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRENDTzE2S2RCajlUZUd2bmRjUE5KcVkzTm5nWmJuSjh3SGhWU1A5RGhOTzlvQU0xSjNCMFFGQkc3RURxLXBBRHEzdWZKUlQ0akRBYUxFOFVqNzVra1JaamRCak83UkdhdEtfUkpVSDZrWC0yeUU4T0pQNWppd3B1Q0hRY190MU9DdnJweWpxMmd5bzZiRkE?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-28T05:28:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐의 새로운 ID. 버즈 비치(Buzz Beach) 전기 캠핑카, 7만 달러부터 판매 시작",
     "translated": true
    },
    {
@@ -187,7 +187,8 @@
   ]
  },
  "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
