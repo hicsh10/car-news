@@ -1,20 +1,28 @@
 {
- "updated": "2026-11-30T05:38:42.196080+09:00",
+ "updated": "2026-11-30T06:36:02.152904+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "리콜했더니 GPS 말썽…'먹통 내비' 달고 출고된 BYD 신차",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ldkNrcHlLRmJ5dVBESk9faTkwZGJlTVg4clF1RjFBLTlvRTZjQm1Xc3FQOVNpNm1vTDNveTZxWUxVZWpWVm9vRHhlTGlKZ2g1SFE?oc=5",
-    "source": "노컷뉴스",
-    "published": "2026-11-30T04:45:00+09:00",
+    "title": "EQ 떼고 '본명' 단 벤츠 전기차…\"하브보다 싸다\" 가격도 '파격' [신차털기]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQl9TeEstS0hRRkg1STFsUUlIbEsxTjBLTEtLNUdkOEZCU2RGSWhsdDRnU2xhM1IzSmFISE4wb3RWVmJrSVJsN1NHX2FtTHNvUjUzM3l4VkFlQQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-30T06:00:05+09:00",
     "category": "domestic",
     "lang": "ko"
    },
    {
-    "title": "기아 쏘렌토 첫 달 10.4% 점유로 토요타·스즈키 양강 구도 균열",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9TWnVDV2djc0RPNmdFZVVaZXJmLUZjVjF3MGxrNkRtZjZXQWx0cUIxWTJka0RLUmNUNkZnV0FDanY0N2doTUpuZ0NwZGhzRktZVDh4dWVoMHdUSzdXZkRxVGROT2NOT0lPdDZsRWp3VDVXelFHWV9tazlEU1F5STg1a0tBMG01?oc=5",
+    "title": "기아 프랑스 법인의 신차 주문 70%가 순수 전기차로 쏠리며 유럽 전동화 전환 선도",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3YxeWp0YWJaemhmMzR4Skw3ZlNwZnhSOGpmTzNlR0dfUG84ZUtYeXVuRmFyemV4RjRnbU5VY2hOekdRZlZDNWZhZXNLdXRZVm9sWmlKNVo1WkQ4QjlpZkRFb2JfY1VMUUc1V3pQWWUxeVBUa2g4TXhGU0cxZnpHOHNRbE1CR0U1?oc=5",
     "source": "글로벌이코노믹",
-    "published": "2026-11-30T03:30:00+09:00",
+    "published": "2026-11-30T05:53:28+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "반년 만에 64% 폭락한 현대차…김구라 \"70만원일 때 왜 못 팔았나\" 후회",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2ZWZVdlNOaHZzTmhqVkhsajVQeEpzZ3k0MFR0OGYzdDZXYnZtZXVVODV2TDFjaWY3WE9ldC1tZnUxRzRCcHkxdmV0Ty1IaWhCbzRPSmMxOG1wZS1RSzYxak1R?oc=5",
+    "source": "뉴스1",
+    "published": "2026-11-30T04:50:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -43,18 +51,18 @@
     "lang": "ko"
    },
    {
-    "title": "[김동호의 일본 읽기] 떨고 있는 일본 자동차",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00OE1zZWZwQ05UODhhX1Q5eFA4NUdwcHBCeWhZM3FsUW9iTUlYUDYwR0M3alVJbThUc0lZdzRSMy13RWJadktrRnhMM0liTnVTd29Fbjd1dTdLTU0yMzcwSTh3?oc=5",
-    "source": "미주중앙일보",
-    "published": "2026-11-30T00:03:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "버려진 전기차 배터리의 '재발견'…새로운 자원이 되다",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOFp4LWRrTWt0blhGTGZ1eUZ1SVZZZnlJNDByN1p2VmtrQTJyTERWSnR1YTJTUXZyVmg3Y29CSWFXMXE1LTNOVExJXzdXRkFBcmNETkZHTllBYURxOXV6UzRJWEtaajhTMlYtbw?oc=5",
     "source": "제주일보",
     "published": "2026-11-29T23:19:03+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "중국산에 잠식 전기차 시장…세액 공제 꺼내나?",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JRmVvcWh3TkNEWXVBR0syWEpWdnBieVROSEkyWG5wYUNYOUtlZkF2eWs1UUFZc0c0UGl4VFlnaWNTWDFtaEcwanllcHRLMFhQVTdLTC0yQVg5NTc0dlBfWTRVUGsyUQ?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-11-29T22:22:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -73,14 +81,6 @@
     "published": "2026-11-29T18:42:53+09:00",
     "category": "domestic",
     "lang": "ko"
-   },
-   {
-    "title": "마세라티, 신차 '뉴 그란투리스모'·'뉴 그란카브리오' 국내 첫 공개",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VSlA1dVRrVThnWGRQek5WSnRjTWEwZWpXWFN6bXREZ1BmYlNsV0dkUDJJX3UzM2FibVF5ZzBNaUpzS3ZCRmdmXzE5UDY3ZWZONFl2ZkthSWF0d0pfOXZtVjlJLXZ5a2FYUDg4?oc=5",
-    "source": "파이낸셜신문",
-    "published": "2026-11-29T14:17:06+09:00",
-    "category": "domestic",
-    "lang": "ko"
    }
   ],
   "global": [
@@ -92,6 +92,16 @@
     "category": "global",
     "lang": "en",
     "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
+    "translated": true
+   },
+   {
+    "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5",
+    "source": "AzerNews",
+    "published": "2026-11-30T02:07:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "독일 자동차 제조사 메르세데스-벤츠, 자발적인 인력 감축 계획",
     "translated": true
    },
    {
@@ -135,16 +145,6 @@
     "translated": true
    },
    {
-    "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDY2bXpDdDNxUk9JTklRVjVpNEtqeVctUlF0aE8tdnVDT2dZakRheUlfaEtHV1JodDhHdDJSVVF6YWZVQVl3Sm8tcHVvV0JKbFF6UEFBX2V2QXRsQTUyc2xKZUdwMWExeXdZcjFUVk5mMGc4aWItZ0MycUFvLVhPV3h4SHpueXpjdWY0V0sybERmek1QQ2JzNTA5YkEwVEhua25SRWFDTnZ0VWtNOWkwY09MTVg?oc=5",
-    "source": "WSJ",
-    "published": "2026-11-29T10:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "자동차 제조사들은 EV에 수십억 달러를 쏟아 부었습니다. 이제 그들은 하이브리드를 만들기 위해 경주하고 있습니다.",
-    "translated": true
-   },
-   {
     "title": "For Volkswagen of America, a Full-Size Pickup Truck and SUV Are Crucial",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWMtemM5bkJPOENZaFlteUR3bWtrVWZfcnVpTHBaRmVhZnVJY1A1OU9JcFRFMzAwSlB3NHdHamJ3UWYxTUlRSGpYOU1hM09iOHdOT1J0ODk3OFlyZkNOYW4zMEg5ZkJuNjBuQ0NIbVNpZzZ1b2I2OUZsSFZOTUVfeExWN1BwREFfTG1wWERR?oc=5",
     "source": "Car and Driver",
@@ -177,7 +177,7 @@
    {
     "title": "Piero Ferrari",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fc3YwdUtXREF4N0pxY0ZFaTVacmJBR3h0R0V2ME1ZZnYxal8zbnVScTVQRlFNbWozeWI0TnNUT3BvUVZSS0JqNk5KT0o3OXpybDRBbzdIX0dpaElNV2JRaWhxa0VicGhEWWxMWEdQSQ?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-11-28T07:02:48+09:00",
     "category": "global",
     "lang": "en",
