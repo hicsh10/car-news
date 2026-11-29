@@ -1,28 +1,44 @@
 {
- "updated": "2026-11-29T12:47:10.628101+09:00",
+ "updated": "2026-11-29T13:54:35.921351+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "GV60 마그마·아이오닉 N이 거친 ‘사막 시험장’…현대차그룹, 누적 3540만㎞ 달렸다",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVzJIMjd4aDlTLUg3T0tteWNXazA3MnBlWC1pVWlDYTliVkt3RjkwQkFXOUN3VzJCV0VkQWluS2ZsZTh0SXZBeDBta1kxcG95ZjBLbUlzRXI3Y1NsMTZRN2dZS1BReHZ6ZF9DUWZFQmxpTEE2Yk5rOEFfS3NUMlE?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-29T12:18:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "국민성장펀드, 현대차 새만금 등 5건 4.3조 지원",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MmRQczFERnlYODQyRzROcGN6dFVVZDhWUkcteU9mQnJFYUJyUTg3OEpPWHE2ZTdGcks2Umd5eE5pX0NORy0xcUxIdDhod3RyMFR5Ym52aEJraHBxcE5idWVxMWxHeEhhZzR2Q3M2d1lYU21o0gF0QVVfeXFMUHUyZFBzMURGeVg4NDJHNE5wY3p0VVVkOFZSRy15T2ZCckVhQnJRODc4Sk9YcTZlN0ZySzZSZ3l4TmlfQ05HLTFxTEh0OGh3dHIwVHlibnZoQmtocHFwTmJ1ZXExbEd4SGFnNHZDczZ3WVhTbWg?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-11-29T12:08:26+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0xxcUlvOHhqak40VGtDT2RJOVBwa2JTdEx5Qmw4R2V0ZE9SZFAyUEpPWVM2Y29vSUttbjVFWFZXRDBQOVFTY1dBME9HYnoxUzRhTjVzTjE3VTJBUUl5TWF0TmZJaGc?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-29T12:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "송정·평동·첨단 달린다…광주 자율주행 실증도시 30일 시동",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsSEFMWlhmenprdnoyRXBybWhacUFFbXJhRlM1Nm1JSW1wVnlIUnFFYlhERGt6SG5vRDRocXViXzhGRHJUeExoMVZaeVowOU44YWM2VzZwNjVIbFZEaTRwTQ?oc=5",
+    "source": "KBC광주방송",
+    "published": "2026-11-29T11:21:38+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "광주 자율주행 실증도시, '1호 차량' 실제 도로 달린다",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zaXVULTh5YnNaZUVmcUM5QUw2dlBFZG5RSWFFUDBEU0tpNXNIQVZ2b2ZXSG10Q0g1Z2JGeGRqWlpxNFpmV3JFeFRvRk9zN2MtT1BYYjRxRm8zU2s5SU9xenlubHVNWkVVUzUtRlIweXNwOFJk?oc=5",
     "source": "연합인포맥스",
     "published": "2026-11-29T11:10:18+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "전남 광주서 자율주행 1호 차량 달린다…시험운전자 탑승해 실증",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54YzlfTGMyX1QyOU9vSHlvOWE3Q3NsMWdnampWOE5TdjlzVlU1cjFZb09DUWNYbjdHbEJpTUtMWGloVU1qZ3N1cDlYNld0azdWWmcyTjJfWGdPVV93MW0wLdIBYEFVX3lxTE54YzlfTGMyX1QyOU9vSHlvOWE3Q3NsMWdnampWOE5TdjlzVlU1cjFZb09DUWNYbjdHbEJpTUtMWGloVU1qZ3N1cDlYNld0azdWWmcyTjJfWGdPVV93MW0wLQ?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-11-29T11:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "현대차그룹, 美 사막서 지구 883바퀴 달리며 품질 검증",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXhXZ2hhOFFYNUVjeEtMY21ZXzR4NEpvSk9ZYi1UNk9VRmYwX1ptcHJnRTlDRnFPeThGUkhjUU5oYkhQX1ZvSF9paU02bVhUWXl4RFRucTVpeU9yemo2aHhhc29abmxTODJzeVJBc29XdFBEZkw5WThIUDloaVllcHZvaEzSAZgBQVVfeXFMTmEzeTZPRkxWNzNwb1k5bDBEVUp3ZDRsS1hvZWYtR200S285WlpxSmlIQkFBV1g2SW9LZ1pWN1pZVjROZTNMQW5acGQwdjV2dFpWQldFUnNoTmlzX2lkcko2RWoyTWpSZDZIX0RLbHJUMDQwdkRfUy1QNzFrSzlhZnh3c2FLUWJzSGM0OS1TU05md0NvZzViME8?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-11-29T10:58:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -35,26 +51,10 @@
     "lang": "ko"
    },
    {
-    "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUi1xWGxJVHlyX2o0alRsUUNaejRMUjZJUDFHdEpEY2hTQm1wUU5DWm1jTzJpMFRHcHNEVVRUM181RVlkTnEtV01Ibl9VbnJya1c4YlhxNU1pdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-11-29T10:30:01+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "현대차 美 시험장 3540만㎞ 돌파…신차 4000바퀴 돈다",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOVFXcDQxR0pkcEpaaG02RGM3UjRRSHNZZUhDZmxuaHhoTUVvaUp6bzZQU2xvSVdFaXJwY3RpVTNFd0pNS19tVzJDWjNwczVTN1BkOVE3M0ZTbXdsVjVGQndnOGRWWUk?oc=5",
     "source": "자본시장뉴스",
     "published": "2026-11-29T10:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "현대차그룹, 미국 모하비 사막서 지구 883바퀴 달리며 테스트",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaNIBYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-11-29T10:00:28+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -85,13 +85,13 @@
   ],
   "global": [
    {
-    "title": "Stellantis Expects First Annual Loss In Company History",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16TTNUaFc0Y0prcFBkeUdiVTlIakQzTHJkTWw5N3VFSERVdDBweDBSR0l2Z0JSSk5ZSEdsakd5NWt3Z085ZURWMkZ3OHdUYTJmWXNCNFNYOXpETG1uUS1zZVVMUWpHdWh4a0MweHJDVUZNajRueWc?oc=5",
+    "title": "A Forgotten Italian Automaker Is Back With A New Sports Car",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taGFJcEVKaWNsbDNYS0dUYnBVZDBZVU9IdThneGQ2Qk9YSkxmMUdjVjU4Wms5eDN1c2tiWGtEM3pPNjVRWmhycWRfTzhjZjAzWU51MjFOaUw2WnVJd0Y5MGowQjNRanBjNlE?oc=5",
     "source": "Motor1.com",
-    "published": "2026-11-29T10:26:14+09:00",
+    "published": "2026-11-29T12:03:23+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스, 회사 역사상 첫 연간 손실 예상",
+    "title_ko": "잊혀진 이탈리아 자동차 제조업체가 새로운 스포츠카로 돌아왔습니다.",
     "translated": true
    },
    {
@@ -125,6 +125,16 @@
     "translated": true
    },
    {
+    "title": "VW on the hook for Tiguan that strands driver in the U.S.",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tWTQ1TDZObEFlUy1XTzM3a1poQlNMWU5uNzZJNG5wV2RoeU9CWE03TjVqdG9rMkx2M2VmVms0a2RTMnAwQUdsNk9jWGhrYXN5RExGUkdXNTdkRFlMRTI4MXBSVFBNOUxZTGZFU1lRMng0bzR2Smc?oc=5",
+    "source": "Automotive News",
+    "published": "2026-11-28T04:16:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국에서 운전자를 발이 묶인 티구안을 위협하는 폭스바겐",
+    "translated": true
+   },
+   {
     "title": "Hyundai’s new Mercury EV Concept will launch as the IONIQ M in 2027 [Images]",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUJyYkZ5ay15TFRHUjE2QzBxQVRoOUxwNTRuX0c3YnZmdnJXWjRTM1hpa3dkLXJXMXc5Nk9GY1RTV3g1di0wbVBfX1c2Q2dKMm1aeXRsU3ZGajE1a2NPUXJzX09ZUkNnSG0yTW5kY2FyWFNSVEFQRWNUQUdrU0Y5d2ZfOENBdGkwRXQzTmlMUFRnUlFLSGNSWGZ0MA?oc=5",
     "source": "Electrek",
@@ -155,16 +165,6 @@
     "translated": true
    },
    {
-    "title": "Geely confirms plans to build EVs on new electrified architecture at Ford Spain plant",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHltVjYtM2Z4SF9fN2poWURPOFZxLUNwMTh2QUE4TUw2REVpZHV5bWtxUVNPbkhJaG9Ud1RUTFgwQkxxMkRzbmxYX25nRWxCSlE0U3dOMk0tZ2pWREhLRjhMbHZPZ3BTVG5LWWVuVWo4dXg0ZHFNMlNvRldHMFJMLUstcWplVzBNZ0tZ?oc=5",
-    "source": "Automotive News",
-    "published": "2026-11-27T18:51:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Geely는 Ford Spain 공장의 새로운 전기 아키텍처를 기반으로 EV를 구축할 계획을 확인했습니다.",
-    "translated": true
-   },
-   {
     "title": "Stellantis to pause more Europe plants as Chinese rivals advance",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU40UVhBWTVMMkdCRVgzcXZwX3lUUGUyeFpiWF9EQXNYT08xanlzaklHbnFmT05ISlFGS2xQMmRzQUh3Vkl4U0t5QWhpeXBpZThwQ0MyMC0wZTFpUXBXYXRUWUlnRWx1eHg1LV9IRFBXWmIxYUxWYVdfSnhJNG5CM0ZMR1hMOVBmeUpKOXlfVXcxZTMwMG9n?oc=5",
     "source": "Automotive News",
@@ -186,10 +186,7 @@
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
