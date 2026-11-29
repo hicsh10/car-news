@@ -1,12 +1,20 @@
 {
- "updated": "2026-11-30T08:29:08.853286+09:00",
+ "updated": "2026-11-30T08:33:05.145084+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "신차 10대 중 6대는 전동화 차량…등록대수 신기록 ‘눈앞’ [biz-플러스]",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sTzFqNVFlN0hXaDc5ZDRvNjBRYW9mZVNhR2dINzRRSnpIeEdJWjdpc1RzUjloVURiVmNOV1dkY0Rza01nZFBfT0xNbjFIS1BTWWfSAVNBVV95cUxNMWxfX2ZGSVVocHFBNWRrUU1yM3BNQVNpOFRkVW92dTRDY211UEtXTDdraFFzYTkzc2ZIeXVqV0xmX3YxdXE5NFBsdXBKUUQ2dWJVbw?oc=5",
-    "source": "서울경제",
-    "published": "2026-11-30T06:50:00+09:00",
+    "title": "지구 883바퀴 달렸다…현대차그룹 '모하비 지옥' 3540만km",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DcHB3bkpJUnFKdGRxemV1bFc5ZXBiSXdVS0l2RVpnT3FWSjlCU3hzS1o5R25MbnpwSEgzRjlteEtPS192WkJVWVZDWER6cDdJYlRCVFVSa0txeEFGdDdFUHByOVRjLURC?oc=5",
+    "source": "아세안익스프레스",
+    "published": "2026-11-30T07:11:04+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "\"中 BYD, 글로벌 완성차 첫 4위…현대차그룹 바짝 추격\"",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pY1pLMXdmZlY3aEkycmd1LTQwcXVCQmwwLUs0SGN2UmVrajV1aFRDM3JjMjBialNLWFhxNnl6Z0hKMjdhM0pkandMbzlXaWxNRk82SEVwa002MGhqS2ZpMmgxdFZkaVpjemc?oc=5",
+    "source": "뉴스버스",
+    "published": "2026-11-30T06:46:34+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -27,26 +35,18 @@
     "lang": "ko"
    },
    {
+    "title": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점”",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHNkQjdCcUp5V2NGTUFfSWRfV1RaMlREVXJ4THJRMUNBZWJSX2c0UmdZVDE5bjZ2Mk5DbXRPalJyWDVvRDZuaEw2ZmxKNDhXNDExZ0ViTUJoaEhyYW1IU0J3?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-30T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
     "title": "기아 프랑스 법인의 신차 주문 70%가 순수 전기차로 쏠리며 유럽 전동화 전환 선도",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3YxeWp0YWJaemhmMzR4Skw3ZlNwZnhSOGpmTzNlR0dfUG84ZUtYeXVuRmFyemV4RjRnbU5VY2hOekdRZlZDNWZhZXNLdXRZVm9sWmlKNVo1WkQ4QjlpZkRFb2JfY1VMUUc1V3pQWWUxeVBUa2g4TXhGU0cxZnpHOHNRbE1CR0U1?oc=5",
     "source": "글로벌이코노믹",
     "published": "2026-11-30T05:53:28+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "테슬라가 불붙인 가격전쟁의 사각지대[기자수첩]",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNlhmVlRwYms4Z2RGa3RwUWR1eFpvbDJsSncwVnR4STNPOExVZzhvRV9mOWFId05ISWdzYUZ0MXMzeWI2YmdJZ0YtMDNNeTdrczBQaDhUX1lUYjdFTDcxT2Y2Tk4wek1ucXlKN2NkVTPSAXBBVV95cUxPRjZYZlZUcGJrOGdkRmt0cFFkdXhab2wybEp3MFZ0eEkzTzhMVWc4b0VfZjlhSHdOSElnc2FGdDFzM3liNmJnSWdGLTAzTXk3a3MwUGg4VF9ZVGI3RUw3MU9mNk5OMHpNbnF5SjdjZFUz?oc=5",
-    "source": "머니투데이",
-    "published": "2026-11-30T05:50:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRmR0bXhjeFJFR3ctZGRZX1M0NzZheEZLa0lnVmMzazgta01hb2Vsb003ZEZySXoyUDFpUGFtS2l4bHNSaUFDcy1kS3A4TmhfVmxqNzN0MWNkNEJVcjA2UTFn?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-30T00:46:00+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -118,7 +118,7 @@
     "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
     "source": "InsideEVs",
-    "published": "2026-11-29T22:26:58+09:00",
+    "published": "2026-11-29T22:31:21+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "Tesla는 이미 캐나다의 중국 EV 수입 할당량의 90%를 차지했습니다.",
