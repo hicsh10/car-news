@@ -1,12 +1,28 @@
 {
- "updated": "2026-11-30T00:32:07.356165+09:00",
+ "updated": "2026-11-30T01:34:14.800372+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRmR0bXhjeFJFR3ctZGRZX1M0NzZheEZLa0lnVmMzazgta01hb2Vsb003ZEZySXoyUDFpUGFtS2l4bHNSaUFDcy1kS3A4TmhfVmxqNzN0MWNkNEJVcjA2UTFn?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-30T00:46:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "[김동호의 일본 읽기] 떨고 있는 일본 자동차",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00OE1zZWZwQ05UODhhX1Q5eFA4NUdwcHBCeWhZM3FsUW9iTUlYUDYwR0M3alVJbThUc0lZdzRSMy13RWJadktrRnhMM0liTnVTd29Fbjd1dTdLTU0yMzcwSTh3?oc=5",
     "source": "미주중앙일보",
     "published": "2026-11-30T00:03:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "버려진 전기차 배터리의 '재발견'…새로운 자원이 되다",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOFp4LWRrTWt0blhGTGZ1eUZ1SVZZZnlJNDByN1p2VmtrQTJyTERWSnR1YTJTUXZyVmg3Y29CSWFXMXE1LTNOVExJXzdXRkFBcmNETkZHTllBYURxOXV6UzRJWEtaajhTMlYtbw?oc=5",
+    "source": "제주일보",
+    "published": "2026-11-29T23:19:03+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -19,10 +35,10 @@
     "lang": "ko"
    },
    {
-    "title": "EU, 하이브리드차 규제 완화…자동차업계 환영·환경단체 반발",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBUXFwRllRZlRURlRXcTd5elV6RGtpWDl3Z25OTXU4dkVRZTN5UEVYZ0VZZ3MwbGU1RDJndC01eWlnUmRJbjNTNFNoTFo5VXN6NEkxREJ3?oc=5",
-    "source": "헤럴드경제",
-    "published": "2026-11-29T21:20:08+09:00",
+    "title": "광주 송정·평동·첨단에 자율주행차 현장 실증 실시",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pd0lKMVBVdXVBZkJuWWsweGpkZVhreFlNeG41UGN6bWpNeG1XR3lMYnpYZjhzQmFNQXlnMXItbmhoYUs2bVNtaUlEbXJEV3h1VEZyYldUNlVfSkNRYVpUUw?oc=5",
+    "source": "KBC광주방송",
+    "published": "2026-11-29T21:11:51+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -35,10 +51,18 @@
     "lang": "ko"
    },
    {
-    "title": "현대글로비스, 파나마운하 대체 물류망 구축 속도…멕시코 횡단철도 3차 시험운송",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjYVNNVEtiWV94V0dreHYtblp4UzJhOGhnTEVuX2xDeHdDc2xXMXNBTURXR1hMR25WeV9GQ2tZOGFNZVBlSmQ3TlRLQ01TVnNEQ3FZRkI1Sll0Um9obUJxc2ZZbG93NjB4NzNN?oc=5",
-    "source": "해사신문",
-    "published": "2026-11-29T17:00:00+09:00",
+    "title": "국민성장펀드, 4.3조원 추가 지원… 현대차 AI 사업에 2.2조원 투입",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWduMVNHYVZ3WWNwV1BTZUhUVS1ZNkUxNUprR3JTZ3ZZcDZtVGVRVEo3WWdPbGxZUUZYVEF1aXlvbFdlc3Z0SFhuQk9hdS1UZ0kyOWsxa0ZzdUNkLXAyVXBMaGhIaHExWnh5eExieS1ydHVHTkpBUEx0cmZxNUU3cg?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-11-29T17:46:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "현대차 AI·대한항공 무인기 등···국민성장펀드 4.3조 투입",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhSlZlVXFGQmdMNVB3WjJsZkRqa19YNGxKN2xSbzM2VGNGX1dBSExHSFJoeEpjdThHeG1helVuSmxSWmhUNHdNUHZxbGpMSzJHdnFPNlEyTnFRbTJLZy0tREdNeTl3ek45b3l5aHRiUVN2LV84VUHSAXZBVV95cUxQYUpWZVVxRkJnTDVQd1oybGZEamtfWDRsSjdsUm8zNlRjRl9XQUhMR0hSaHhKY3U4R3htYXpVbkpsUlpoVDR3TVB2cWxqTEsyR3ZxTzZRMk5xUW0yS2ctLURHTXk5d3pOOW95eWh0YlFTdi1fOFVB?oc=5",
+    "source": "시사저널e",
+    "published": "2026-11-29T17:40:04+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -51,34 +75,10 @@
     "lang": "ko"
    },
    {
-    "title": "\"신차 10대 중 6대는 전동화\"...1~10월 신규 등록 80만대 넘어 역대 최다 눈앞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uV2M3ODNZUGhyOTB3Wmk3UE5lTERIclNFMmJlQlJRWVVoVHZHcWludkxqbUduaGJ5VVlpU1hfVGxjaERXVVVEQjZLbXBldDBKVFhwZ1F5TXFNN1AyMGNfV0FaRlhuWlRXMnhvaQ?oc=5",
-    "source": "생생비즈플러스",
-    "published": "2026-11-29T14:10:22+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "현대글로비스, 세계 최대 PCTC 띄웠다…완성차 해상운송 공략 속도",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PaW9LMlFQbVFCanIzQTRjUF80Q3Y0ZlJrbWc1STZPZUFvUUhDdGRCQTdQU3huY2EzZ3JGUkxlM0dLTFM5SFVudGV4SXB4YmlBeVZPb3FuRXQ0bWFuRTF4WjNMTnB3RmFlaW9oMmNNSdIBc0FVX3lxTE1rejM5MkQ2MVFraXJuOWJmZkt0T0ZrWGtMOExiYjJDdkVRS3J1dWl4aHNRejdtWGpZNUhjS0VKX1lwN0NQYzIxcXpJNkJHOXJmTWVkdkdneE5UNXhWZ2RRVW1GbWxPcFdOWG9ocWltYlZlTmc?oc=5",
-    "source": "뉴스웍스",
-    "published": "2026-11-29T12:26:36+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "해양금융으로 PCTC 잇따라 투입, 국내 완성차 업계 `단비`",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVnZEMVNQT1pqSXlQTktmTTc5MUJxYzFvNDRnMG9QRGZYcTl2eTNpdkg4MHNOczh3MFA4enFpN1Bnd19ZREI3Y2hqTFNiUGFZSDU5WFBTWUdHdEZFUGY0bTg1M183YU1vWVRGNlNDbTg2MmFkcXByN3JkM2h6SW92UmhkVVhWWjZHYkV3NVl3?oc=5",
     "source": "국제신문",
     "published": "2026-11-29T10:58:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htM9IBYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htMw?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-11-29T05:31:31+09:00",
     "category": "domestic",
     "lang": "ko"
    }
@@ -115,6 +115,16 @@
     "translated": true
    },
    {
+    "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-29T12:14:34+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Tesla는 이미 캐나다의 중국 EV 수입 할당량의 90%를 차지했습니다.",
+    "translated": true
+   },
+   {
     "title": "Meet Ford's New Le Mans Fighter: The GT41",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
     "source": "Motor1.com",
@@ -122,16 +132,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
-    "translated": true
-   },
-   {
-    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWN1MW01amFqczZmd3dsLVkzTExZUDdmdndLcU5kR1VnRVd0aUtZMmQtN2dMcGdBOHFPQUNHUWdXTDJXZkp6NldjU01aLW1DVjN5b1FuYmRLY3QxRFdpZWE4RHZJRm4tSFQ0R3pOZnZjS1FSUEZNc3NRbDd2clptX0hHRzVhQkFtcVFPWjZtOU5ZVjFjc2I3Vlpib09wNmR6czZpTQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-29T00:41:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "허리케인 피해를 입은 조지아 운전자는 우리에게 모든 준비자는 EV를 소유해야 한다고 상기시킵니다.",
     "translated": true
    },
    {
@@ -186,10 +186,7 @@
    }
   ]
  },
- "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests",
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
