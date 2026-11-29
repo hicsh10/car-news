@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T19:43:52.929323+09:00",
+ "updated": "2026-11-29T20:41:18.046051+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[르포] 1만대 차량 싣는 세계 최대 운반선…글로비스, 중국차 수출 시장 잡는다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wOHVGby1CamQ2QlN1bXFQM2tPU1VXcDNVQ1djdC0xWEI5d2FPaTkzaU5oajkyRFRpSDFhZXpRZEZoMG55dWp6UVdpME5DMzcwdmpnU1BPcXhJOFV6bHh6WXY5YXlNN2p2bnc?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-29T18:58:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
@@ -39,14 +47,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VSlA1dVRrVThnWGRQek5WSnRjTWEwZWpXWFN6bXREZ1BmYlNsV0dkUDJJX3UzM2FibVF5ZzBNaUpzS3ZCRmdmXzE5UDY3ZWZONFl2ZkthSWF0d0pfOXZtVjlJLXZ5a2FYUDg4?oc=5",
     "source": "파이낸셜신문",
     "published": "2026-11-29T14:17:06+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMNVgzNkFYLWFGSFEwN2JqN1JsWmVSeG9QVFBRSldJRE1odGplQk5FQ01TdTJwWUtBMjdocThuZHVzRFdpYk5CcXdTQ2JLRGVFblRiRG5R?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-11-29T13:48:54+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -105,6 +105,16 @@
     "translated": true
    },
    {
+    "title": "Meet Ford's New Le Mans Fighter: The GT41",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-29T10:05:29+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
+    "translated": true
+   },
+   {
     "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDY2bXpDdDNxUk9JTklRVjVpNEtqeVctUlF0aE8tdnVDT2dZakRheUlfaEtHV1JodDhHdDJSVVF6YWZVQVl3Sm8tcHVvV0JKbFF6UEFBX2V2QXRsQTUyc2xKZUdwMWExeXdZcjFUVk5mMGc4aWItZ0MycUFvLVhPV3h4SHpueXpjdWY0V0sybERmek1QQ2JzNTA5YkEwVEhua25SRWFDTnZ0VWtNOWkwY09MTVg?oc=5",
     "source": "WSJ",
@@ -115,16 +125,6 @@
     "translated": true
    },
    {
-    "title": "For Volkswagen of America, a Full-Size Pickup Truck and SUV Are Crucial",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWMtemM5bkJPOENZaFlteUR3bWtrVWZfcnVpTHBaRmVhZnVJY1A1OU9JcFRFMzAwSlB3NHdHamJ3UWYxTUlRSGpYOU1hM09iOHdOT1J0ODk3OFlyZkNOYW4zMEg5ZkJuNjBuQ0NIbVNpZzZ1b2I2OUZsSFZOTUVfeExWN1BwREFfTG1wWERR?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-11-28T23:02:38+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 폭스바겐에게 풀사이즈 픽업트럭과 SUV는 매우 중요하다",
-    "translated": true
-   },
-   {
     "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
     "source": "Bloomberg.com",
@@ -132,6 +132,16 @@
     "category": "global",
     "lang": "en",
     "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
+    "translated": true
+   },
+   {
+    "title": "Piero Ferrari",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fc3YwdUtXREF4N0pxY0ZFaTVacmJBR3h0R0V2ME1ZZnYxal8zbnVScTVQRlFNbWozeWI0TnNUT3BvUVZSS0JqNk5KT0o3OXpybDRBbzdIX0dpaElNV2JRaWhxa0VicGhEWWxMWEdQSQ?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-11-28T07:02:48+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "피에로 페라리",
     "translated": true
    },
    {
@@ -172,16 +182,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "독점: 폭스바겐, 경쟁사인 메르세데스, BMW와 12억 달러 규모의 인도 세금 싸움에 참여",
-    "translated": true
-   },
-   {
-    "title": "Here's Why Germany's Auto Crisis Could End the 35-Hour Week",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFGWDVvWmwyS2xHc3dDa2ZfZ2JISnAzWF9wMHk3TmRJUzVVbHhFbVRGcDBfa3ZxRXdXcWZHSW9wazdvOGJsaWNxcWJUWEg3bE8ySVJNQXBGUGRINEtQLVhGcXcyWFl3d3BaOENTMnBVQUlwTzlXQUFwNk8tbHdIZVA5dmFESVNESDltNDBHTTNmM1dqV0owcGpZRGR0eTl3NjRrTEtRdVpObnV0ZEE?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-11-27T20:15:29+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "독일의 자동차 위기로 인해 주 35시간 근무가 종료될 수 있었던 이유는 다음과 같습니다.",
     "translated": true
    }
   ]
