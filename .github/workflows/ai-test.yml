@@ -20,12 +20,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p llm && cd llm
-          gh release download -R ggml-org/llama.cpp --pattern "*bin-ubuntu-x64.zip" --clobber
-          unzip -q -o *.zip
+          mkdir -p llm diag && cd llm
+          gh release view -R ggml-org/llama.cpp --json tagName,assets -q '.tagName, (.assets[].name)' > ../diag/llama_assets.txt 2>&1 || true
+          ASSET=$(grep -E 'bin-ubuntu-x64\.(zip|tar\.gz)$' ../diag/llama_assets.txt | head -1)
+          [ -z "$ASSET" ] && ASSET=$(grep -iE 'ubuntu.*x64.*\.(zip|tar\.gz)$' ../diag/llama_assets.txt | grep -viE 'vulkan|cuda|rocm|sycl|kleidi|s390' | head -1)
+          echo "선택: $ASSET" | tee -a ../diag/llama_assets.txt
+          gh release download -R ggml-org/llama.cpp --pattern "$ASSET" --clobber 2>&1 | tee -a ../diag/llama_assets.txt
+          case "$ASSET" in *.zip) unzip -q -o "$ASSET" ;; *) tar xzf "$ASSET" ;; esac
           SERVER=$(find "$PWD" -name llama-server -type f | head -1); chmod +x "$SERVER"
+          echo "server: $SERVER" | tee -a ../diag/llama_assets.txt
+          "$SERVER" --version 2>&1 | tail -2 | tee -a ../diag/llama_assets.txt
           echo "SERVER=$SERVER" >> $GITHUB_ENV
-          ls *.zip
+          echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> $GITHUB_ENV
       - name: 시험 요약 (작은 모델 1.7B, 비교용 4B)
         run: |
           mkdir -p diag
