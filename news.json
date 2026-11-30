@@ -1,21 +1,52 @@
 {
- "updated": "2026-12-01T00:51:22.901887+09:00",
+ "updated": "2026-12-01T01:51:25.364450+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中에 ‘수소 사업’ 전진 기지… 현대차의 승부수",
-    "link": "https://www.chosun.com/economy/industry-company/2026/12/01/5FWKHXIW5RA35EURZXR263OLIE/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdwZzN2RFluemlGUnZEVUoybGY1SGF1M0tQdUFOZXBKaXZzUkxzSGlYWUpOQXJ1M2RlQnFqbjdwTEFyb0lWZFA2NzRZLS1BdHRZOUdSU3lkMzlNWC1pS2pPLWNLckZ6d0tuNUJoM2ZhY0FvaGJQZndnRW53b1oyNWRncklET2lpcTRkelVWVQ?oc=5",
+    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
     "source": "조선일보",
-    "published": "2026-12-01T00:33:00+09:00",
+    "published": "2026-12-01T01:05:33+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "전기차·배터리",
+    "topic": "생산·공장",
     "domain": "chosun.com",
     "coverage": 1
+   },
+   {
+    "title": "공정 90% 자동화…中 뚫은 현대차그룹 '수소 전진기지'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-01T01:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
+    "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncVdralFFcDY1XzlSMUZPZWVDTHBKWU51dnowYmxxWmJQa3lSZGpHSlUwS3A3cUM1dExaZ19PU00yVlVoVkxTSEQ1Y2VoNEh2UzZoQTk2RS1ZQ0pFMnFGT04xdGwzMTRPYTJ0eEpSWl9VZjBwZnfSAWZBVV95cUxQVmtJa0xPTnV5N3RGMmJjc09rcjBTVVhKSEpYeTlpRDV1MTNEVjFESHhpZGxCc0w4alRpOXRtejc5US1pZjE5S2NsRVNpUll0WDNiSzhLMmw5YXFaWWJDYVZhU1c4Q1E?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-01T00:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "donga.com",
+    "coverage": 8
    },
    {
     "title": "광주 도심 누비는 자율주행차 120대…전국 첫 ‘도시 전체’ 실증",
@@ -27,37 +58,6 @@
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[사진] 방폐물 순찰…현대차·기아 ‘모베드’ 취업",
-    "link": "https://www.koreadaily.com/article/20261130070251201",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44R1J1bk5qbDdUMzNITzAtcEVGVm5BOHJJaEJQZ01wWldsWUFvTHFaa3V6R0x2eE54MXlSbjJ6aDJ3RHZkY25rbllraThMeGkxemVFVFZ5MFBCazdpQ2FHbHFR?oc=5",
-    "source": "미주중앙일보",
-    "published": "2026-12-01T00:02:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "koreadaily.com",
-    "coverage": 5
-   },
-   {
-    "title": "중국의 ‘수소차 심장부’…그곳엔 현대차 ‘수소 심장’이 뛴다",
-    "link": "https://www.joongang.co.kr/article/25483343",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZUVSYkZxZjY4SVV6MFBwTVNWSFZmNENkTXE4MkVWM0RCdTRpMjVXQlZWNjlBRnJJc2pOVnB6T1BCU3Zwb3lGa0RNWnFkSVMyREZtMkln?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-01T00:01:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
     "domain": "joongang.co.kr",
     "coverage": 1
    },
@@ -156,14 +156,14 @@
     "title_ko": "Avtovaz, Lada Azimut 크로스오버 판매 시작",
     "translated": true,
     "summary_ko": "러시아 최대 자동차 제조업체인 Avtovaz는 월요일 자사 최초의 완전 자체 개발 모델 출시를 기념하여 신형 Lada Azimut 크로스오버의 판매를 12월 1일부터 시작할 것이라고 밝혔습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "tradersunion.com",
-    "coverage": 1,
     "points": [
      "Avtovaz가 12월 1일부터 Lada Azimut 크로스오버를 판매 시작한다.",
      "Lada Azimut는 Avtovaz 최초의 완전 자체 개발 모델이다."
-    ]
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "tradersunion.com",
+    "coverage": 1
    },
    {
     "title": "Nissan NX7 Debuts In China With 1,035 Miles Of Range And A Low Price",
@@ -190,6 +190,38 @@
     "coverage": 1
    },
    {
+    "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
+    "link": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82TjdaN042b1IwR3FSUXRMN0xGd0hZcXZmZkhoUkNmTkZxVkpkMGlISFhwVUFJcUo3Zmhqc1poYWRNekxuVGliTzI5YjN0UVhuTFEzZ1dvNFFVLWpPd2I4MGVpM0JmR2xPcjltZUxTLWFXbWlvM0FB?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-30T19:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "유럽의 새로운 배출 규정은 EV 배터리에 관해 시사하는 바가 있습니다.",
+    "translated": true,
+    "summary_ko": "EU의 유로 7 배기가스 배출 표준은 EV 배터리 성능 저하에 대한 제한을 설정하고 중고차 구매자에게 팩의 용량이 얼마나 남아 있는지 확인할 수 있는 방법을 제공합니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "EU Hybrid Quotas Threaten Korean Carmakers' Growth in Europe",
+    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282534",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRGprNDdmVG53VGZHMnE2WGNLT2E0VERhRVZUY2pyT2ZuczNrcFRhY29OWGpOVi1GMGQ2WVBQVlRqSXVTTkx4SjYyUGJHU05FMURMaE5tdHJjVWczMXltQndXN2hqLWpyN28tMHJfdFhMcXc4?oc=5",
+    "source": "Businesskorea",
+    "published": "2026-11-30T19:08:20+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EU 하이브리드 쿼터, 한국 자동차 제조사의 유럽 성장 위협",
+    "translated": true,
+    "summary_ko": "한국산 하이브리드차가 중국산 하이브리드차를 막으려는 유럽연합(EU)의 수입장벽에 걸렸다. 즉각적인 영향은 alloca로 제한됩니다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "businesskorea.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
     "link": "https://carnewschina.com/2026/11/30/xiaomis-5c-charging-pile-spotted/",
     "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cV9ENDR0RXc3dW92YTY0YUNyQXBzREk2cDNVQzcxeHJBNTdOMHpxYXMybnBTVUJITlpBMllWLTE3VDdOSU9ESE8tVEl1YnpjczBhMDlJcEtMNGZyVVFJTHNEdHA4NkJlTWRobjVFdXpqMUJhSkoxZg?oc=5",
@@ -210,28 +242,6 @@
     "topic": "전기차·배터리",
     "domain": "carnewschina.com",
     "coverage": 2
-   },
-   {
-    "title": "JLR Confirms Range Rover GT Arrives Electric In 2027, Leaving Hybrid Buyers Waiting",
-    "link": "https://www.motor1.com/news/816835/range-rover-gt-electric-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-30T14:56:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "JLR, Range Rover GT 2027년 전기차 출시 발표",
-    "translated": true,
-    "summary_ko": "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리를 목표로 하며, 2027년 배송을 고려하는 구매자를 위한 전기 전용 선택으로 출시됩니다.",
-    "points": [
-     "JLR이 Range Rover GT를 2027년 전기차로 출시할 것이라고 확인했다.",
-     "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리 차종이다."
-    ],
-    "companies": [
-     "재규어랜드로버"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "motor1.com",
-    "coverage": 1
    },
    {
     "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
@@ -298,28 +308,6 @@
     "coverage": 1
    },
    {
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5",
-    "source": "TechCrunch",
-    "published": "2026-11-30T02:35:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "캐딜락 비스티크, 고급스러운 인상과 편의성 갖춰",
-    "translated": true,
-    "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다.",
-    "points": [
-     "캐딜락 비스티크는 고급스러운 인테리어와 대형 디스플레이를 갖춘 3열 전기차이다.",
-     "비스티크는 자동으로 작동하는 시트 히터와 다양한 마사지 기능을 제공하며 10만 달러 이상의 가격대에 속한다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "실적·판매",
-    "domain": "techcrunch.com",
-    "coverage": 1
-   },
-   {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
     "link": "https://www.azernews.az/region/268321.html",
     "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5",
@@ -339,7 +327,7 @@
     ],
     "topic": "인사·경영",
     "domain": "azernews.az",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
