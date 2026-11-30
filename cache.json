@@ -44,7 +44,16 @@
 "summary_en": "We visited the 800-square-foot workshop where Ford assembles the V8 for its new GT41 hypercar.",
 "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
 "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다.",
-"url": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/"
+"url": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
+"ai": {
+"title": "포드, 르망 파이터 GT41 V8 조립 시작",
+"points": [
+"포드가 GT41의 V8 엔진을 조립한다",
+"800평방피트 작업장에서 조립을 진행한다",
+"GT41은 르망 경주를 위한 하이퍼카다"
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk0WWpRdXFSOUVUU09sWlRWdklDMDBNWXQtMjRWbVRXWXVMMXdPdEQyRUFvNzVuQ21zNVNBWjhCcEpaYl9MOVlsd2N4dVNxYWk5V2Yya3dRSlN4eEV2a25YQm5jUVAyWHhNczZZRVV4R3FrejdObGt2aFpPZw?oc=5": {
 "t": "2026-11-30T16:22:33.022288+09:00",
@@ -52,7 +61,8 @@
 "summary_en": null,
 "title_ko": "Stellantis는 픽업 시장의 변화에 ​​따라 브라질에서 제작한 Ram Rampage를 유럽에 선보입니다.",
 "summary_ko": null,
-"url": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/"
+"url": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5": {
 "t": "2026-11-30T16:21:31.003256+09:00",
@@ -116,7 +126,16 @@
 "summary_en": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and 4.3 kWh lead-acid battery pack, the Volvo Elbil made was a far cry from the company’s cutting-edge EX60 – …",
 "title_ko": "볼보는 엘빌의 50주년을 맞아 전기차 반세기를 기념했습니다.",
 "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다.",
-"url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/"
+"url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+"ai": {
+"title": "볼보, 엘빌 50주년을 기념",
+"points": [
+"1976년 볼보가 엘빌을 출시했다",
+"엘빌은 전기차 실용성과 디자인을 선보였다",
+"2017년부터 볼보는 전기차만 생산한다"
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5": {
 "t": "2026-11-30T16:21:14.446513+09:00",
@@ -124,7 +143,16 @@
 "summary_en": "EU delays stricter PHEV utility factors until 2030, giving automakers greater planning certainty amid rising Chinese competition and industry restructuring.",
 "title_ko": "EU, 더욱 강화된 PHEV 규정을 중단하고 자동차 제조사 계획을 완화",
 "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다.",
-"url": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/"
+"url": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
+"ai": {
+"title": "EU, PHEV 규제 연기하고 제조업체 계획 완화",
+"points": [
+"유럽연합은 PHEV 유틸리티 요소를 2030년 1월 1일까지 연기했다.",
+"플러그인 하이브리드 제조사의 계획에 일시적인 유연성을 제공했다.",
+"중국산 하이브리드 수입에 대한 잠정적 제한을 12월부터 도입했다."
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWlSTTRFOGw4cHdXWHEtS0RaOGNnQ2Yzd2RDS2cxYXYyaEowN0hKSFFsT2xqVTlOOWJSaFlMWlZGN2JUdDlxd1NxcHVBbU03YlFlNk9uREtDR0Y5MUloV09Kazd6SUsxazdDZmtXcWQ5SndGUVVYM3ZDajVHTnNxcW5VdmlzM1ZYUGtTbWZ4WE1LZGs0eF9KbjFlUC1jdGdQSXdRVUlR?oc=5": {
 "t": "2026-11-30T16:21:12.733864+09:00",
@@ -132,7 +160,16 @@
 "summary_en": "High fuel prices and the success of Nissan’s latest, EV-first plug-in hybrid Rogue are driving the automaker to a …",
 "title_ko": "유출된 차체 온 프레임 4×4 PHEV가 다음 Nissan Xterra를 미리 볼 수 있을까요?",
 "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
-"url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+"url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
+"ai": {
+"title": "유출된 닛산 Xterra PHEV 모델 공개",
+"points": [
+"닛산이 4×4 프레임온차체 PHEV를 유출했다",
+"2.0리터 터보 엔진과 전기 모터로 268hp를 생성한다",
+"길이 200.7인치로 제이프 그랜드 체라키와 동일하다"
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5": {
 "t": "2026-11-30T16:21:10.427595+09:00",
@@ -140,7 +177,16 @@
 "summary_en": "A joint venture between Vietnam's Geleximco Group and Chinese automaker Chery Automobile has launched a new automobile plant and broken ground on semiconductor and robotics …",
 "title_ko": "베트남-중국 합작회사, 자동차 공장 설립, 칩, 로봇 공장 건설 시작",
 "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다.",
-"url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/"
+"url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+"ai": {
+"title": "베트남-중국 합작사 자동차 공장 가동",
+"points": [
+"베트남-중국 합작사가 자동차 공장을 가동했다",
+"반도체 및 로봇 공장 건설을 시작했다",
+"Chery Automobile와 Geleximco가 합작을 진행했다"
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5": {
 "t": "2026-11-30T16:21:08.627101+09:00",
@@ -148,7 +194,15 @@
 "summary_en": "German automaker Mercedes-Benz is planning to introduce a voluntary redundancy programme as part of a broader strategy to reduce operating costs and streamline its workforce.",
 "title_ko": "독일 자동차 제조사 메르세데스-벤츠, 자발적인 인력 감축 계획",
 "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다.",
-"url": "https://www.azernews.az/region/268321.html"
+"url": "https://www.azernews.az/region/268321.html",
+"ai": {
+"title": "메르세데스-벤츠, 자발적 인력 감축 계획 발표",
+"points": [
+"제조에 관여하지 않는 관리 직원을 대상으로 정리해고를 추진한다.",
+"퇴사 선택자에게 최대 422,000유로의 보상이 제공된다."
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUdrN0lka1VOTUNNSWw2a0s3TGlNaHRtRmJUQWVKUUhMaEdiMmo0dnNvQkZseExiMnJWUE9BdlYwWkplaHdsZmlkYW5MQlhwZHREaVluQ3lCNGgtTjNMSzJWQU1BMnVfLUFQdnB2cEpIMldVd3hhdkdEZk9qZEk0OQ?oc=5": {
 "t": "2026-11-30T16:21:06.074278+09:00",
@@ -180,7 +234,8 @@
 "summary_en": null,
 "title_ko": "Tesla는 이미 캐나다의 중국 EV 수입 할당량의 90%를 차지했습니다.",
 "summary_ko": null,
-"url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/"
+"url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5": {
 "t": "2026-11-30T16:21:00.275624+09:00",
@@ -188,7 +243,8 @@
 "summary_en": null,
 "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
 "summary_ko": null,
-"url": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors"
+"url": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5": {
 "t": "2026-11-30T16:20:57.338046+09:00",
@@ -196,7 +252,16 @@
 "summary_en": "India says Volkswagen has made \"misleading\" claims about the practices of rivals including Mercedes-Benz to argue they also pay lower …",
 "title_ko": "인도는 폭스바겐의 경쟁자들이 자동차 부품을 같은 방식으로 수입한다는 주장은 '오해의 소지가 있다'고 말했습니다.",
 "summary_ko": "인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 했다고 밝혔습니다.",
-"url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/"
+"url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
+"ai": {
+"title": "인도, 폭스바겐 주장 오해의 소지라고 밝힘",
+"points": [
+"인도는 폭스바겐의 주장이 오해의 소지가 있다고 밝혔다.",
+"폭스바겐이 경쟁사들이 동일한 방식으로 부품을 수입한다고 주장했다.",
+"인도는 이 주장이 사실이 아니라고 지적했다."
+],
+"v": 1
+}
 },
 "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWEtrSjVzVkNOeEdjTHp1aTFlMDdrRnpzSGJiVTJxbkk1VXB0dm5ZUGE0RnBhbFdxb0tTa0M5SU5EUXdwWU1jLWoxS1NNN3lmUkZheGMxWXpXVExnYVVkTkI5VHJkMVZsa3c?oc=5": {
 "t": "2026-11-30T16:20:54.782723+09:00",

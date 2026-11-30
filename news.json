@@ -102,9 +102,14 @@
     "published": "2026-11-30T15:51:51+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
+    "title_ko": "포드, 르망 파이터 GT41 V8 조립 시작",
     "translated": true,
-    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다."
+    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다.",
+    "points": [
+     "포드가 GT41의 V8 엔진을 조립한다",
+     "800평방피트 작업장에서 조립을 진행한다",
+     "GT41은 르망 경주를 위한 하이퍼카다"
+    ]
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -114,9 +119,14 @@
     "published": "2026-11-30T11:07:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "베트남-중국 합작회사, 자동차 공장 설립, 칩, 로봇 공장 건설 시작",
+    "title_ko": "베트남-중국 합작사 자동차 공장 가동",
     "translated": true,
-    "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다."
+    "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다.",
+    "points": [
+     "베트남-중국 합작사가 자동차 공장을 가동했다",
+     "반도체 및 로봇 공장 건설을 시작했다",
+     "Chery Automobile와 Geleximco가 합작을 진행했다"
+    ]
    },
    {
     "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
@@ -126,9 +136,14 @@
     "published": "2026-11-30T07:04:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "유출된 차체 온 프레임 4×4 PHEV가 다음 Nissan Xterra를 미리 볼 수 있을까요?",
+    "title_ko": "유출된 닛산 Xterra PHEV 모델 공개",
     "translated": true,
-    "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…"
+    "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
+    "points": [
+     "닛산이 4×4 프레임온차체 PHEV를 유출했다",
+     "2.0리터 터보 엔진과 전기 모터로 268hp를 생성한다",
+     "길이 200.7인치로 제이프 그랜드 체라키와 동일하다"
+    ]
    },
    {
     "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
@@ -149,9 +164,13 @@
     "published": "2026-11-30T02:07:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독일 자동차 제조사 메르세데스-벤츠, 자발적인 인력 감축 계획",
+    "title_ko": "메르세데스-벤츠, 자발적 인력 감축 계획 발표",
     "translated": true,
-    "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다."
+    "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다.",
+    "points": [
+     "제조에 관여하지 않는 관리 직원을 대상으로 정리해고를 추진한다.",
+     "퇴사 선택자에게 최대 422,000유로의 보상이 제공된다."
+    ]
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
@@ -161,9 +180,14 @@
     "published": "2026-11-29T23:15:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EU, 더욱 강화된 PHEV 규정을 중단하고 자동차 제조사 계획을 완화",
+    "title_ko": "EU, PHEV 규제 연기하고 제조업체 계획 완화",
     "translated": true,
-    "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다."
+    "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다.",
+    "points": [
+     "유럽연합은 PHEV 유틸리티 요소를 2030년 1월 1일까지 연기했다.",
+     "플러그인 하이브리드 제조사의 계획에 일시적인 유연성을 제공했다.",
+     "중국산 하이브리드 수입에 대한 잠정적 제한을 12월부터 도입했다."
+    ]
    },
    {
     "title": "Stellantis brings Brazil-built Ram Rampage to Europe as pickup market shifts",
@@ -184,9 +208,14 @@
     "published": "2026-11-29T16:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "인도는 폭스바겐의 경쟁자들이 자동차 부품을 같은 방식으로 수입한다는 주장은 '오해의 소지가 있다'고 말했습니다.",
+    "title_ko": "인도, 폭스바겐 주장 오해의 소지라고 밝힘",
     "translated": true,
-    "summary_ko": "인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 했다고 밝혔습니다."
+    "summary_ko": "인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 했다고 밝혔습니다.",
+    "points": [
+     "인도는 폭스바겐의 주장이 오해의 소지가 있다고 밝혔다.",
+     "폭스바겐이 경쟁사들이 동일한 방식으로 부품을 수입한다고 주장했다.",
+     "인도는 이 주장이 사실이 아니라고 지적했다."
+    ]
    },
    {
     "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
@@ -196,9 +225,14 @@
     "published": "2026-11-28T21:58:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보는 엘빌의 50주년을 맞아 전기차 반세기를 기념했습니다.",
+    "title_ko": "볼보, 엘빌 50주년을 기념",
     "translated": true,
-    "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다."
+    "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다.",
+    "points": [
+     "1976년 볼보가 엘빌을 출시했다",
+     "엘빌은 전기차 실용성과 디자인을 선보였다",
+     "2017년부터 볼보는 전기차만 생산한다"
+    ]
    },
    {
     "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
