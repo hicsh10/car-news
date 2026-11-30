@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:51:25.364450+09:00",
+ "updated": "2026-12-01T02:53:35.270030+09:00",
  "categories": {
   "domestic": [
    {
@@ -18,21 +18,6 @@
     "coverage": 1
    },
    {
-    "title": "공정 90% 자동화…中 뚫은 현대차그룹 '수소 전진기지'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-01T01:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
     "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
     "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncVdralFFcDY1XzlSMUZPZWVDTHBKWU51dnowYmxxWmJQa3lSZGpHSlUwS3A3cUM1dExaZ19PU00yVlVoVkxTSEQ1Y2VoNEh2UzZoQTk2RS1ZQ0pFMnFGT04xdGwzMTRPYTJ0eEpSWl9VZjBwZnfSAWZBVV95cUxQVmtJa0xPTnV5N3RGMmJjc09rcjBTVVhKSEpYeTlpRDV1MTNEVjFESHhpZGxCc0w4alRpOXRtejc5US1pZjE5S2NsRVNpUll0WDNiSzhLMmw5YXFaWWJDYVZhU1c4Q1E?oc=5",
@@ -46,7 +31,7 @@
     ],
     "topic": "로봇·모빌리티",
     "domain": "donga.com",
-    "coverage": 8
+    "coverage": 7
    },
    {
     "title": "광주 도심 누비는 자율주행차 120대…전국 첫 ‘도시 전체’ 실증",
@@ -59,6 +44,21 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "joongang.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中 ‘수소 굴기’ 추진에…현대차그룹 광저우 R&D·생산기지 ‘날개’",
+    "link": "https://www.sedaily.com/article/20120899",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ucWF6aWEyenlSR3VkQkZYeGhxblBsRFNrNzBRektaSi1idlJLQmJGVEdDSk9GUFpEM3U0cGJlWkxLV09maXNlUzZDRnpmT3B4Z1HSAVNBVV95cUxNWE50ZTZiOEl3M2gyc1JUbXN5NHJpeDRzUkh4VTZhX3JJcHd1eUQxYkYtamN4aHhnQlVhWWJfbERTRERfdGdoLU5PSGV4MkxRc3lrdw?oc=5",
+    "source": "서울경제",
+    "published": "2026-11-30T23:41:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "sedaily.com",
     "coverage": 1
    },
    {
@@ -85,7 +85,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "etnews.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -146,6 +146,24 @@
   ],
   "global": [
    {
+    "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
+    "link": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMldNSUJhd1l1d1BXdXFoSXhkdXl2Mkl3N2stVXdEWmpXTGJVU1N5OWJPRnhVTkdUSUNPcjZROUZDUms3Q3lTelQ4SW1ieXo0T0E1WkdTcHpaTXkzekE5UDg5Z1F0bDRYUGFWWnlWVGRjbkJjMmNDWTQ1NFNWUnAtTm02bzg?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T00:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐의 ID. 버즈(Buzz)가 미국에서 컴백하고 ID.4를 대체할 예정입니다.",
+    "translated": true,
+    "summary_ko": "미국에서 폭스바겐 오브 아메리카(Volkswagen of America)의 판매량은 2026년 3분기에 78,179대로 10.9% 더 감소했습니다. ID.4를 중단하고 ID반환을 연기한 후. 버즈, 폭스바겐의 미국 전기차 라인업은…",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": null,
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
     "link": "https://tradersunion.com/news/companies/show/4472936-avtovaz-launches-lada-azimut-crossover/",
     "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmo5VWFheGlUWVBXS3BlNl9KQ0dLTTM3RS1tZ3hrZWxyd2NTRmNxOHhBbjBwWWV6WXlqdEx5blV2bU0zT08yd2EzZjV0YXdwa1RRVGtiNWxwY21WRHVKc3lfQ3k5T0ZvYllzWHYyRGNVSGhiV0dqRTJjR0pQaW1INC1qenZLRVJ5dWd5UXIyWDc4VkhkRWF3?oc=5",
@@ -166,27 +184,40 @@
     "coverage": 1
    },
    {
-    "title": "Nissan NX7 Debuts In China With 1,035 Miles Of Range And A Low Price",
-    "link": "https://www.motor1.com/news/816957/dongfeng-nissan-nx7-suv-china/",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uX0RhdU1XQ1RxWDJhY3JMYUppLVlCbnhaT3p2LU8tV0VMVUZoWjdUcWFXYk1Fakc3TlF6cktPZHBxQkF4WUphUlQtU0UyVDZ4d0tuYnd0VTJnSHRsYkRNeWFycnRLMmJ0QXY4anpHZFlIaFk?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-30T21:00:57+09:00",
+    "title": "Nissan, Mercedes-Benz to sell Mexico plant to VinFast for $370 million, report says",
+    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-01T00:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Nissan NX7, 중국서 320km 주행 거리로 데뷔",
+    "title_ko": "닛산, 메르세데스-벤츠, 멕시코 공장을 빈패스트에 3억7천만 달러에 매각",
     "translated": true,
-    "summary_ko": "Dongfeng Nissan의 NX7은 40.9kWh CATL 팩과 CLTC 등급 320km EV 범위를 3가지 트림, LiDAR 지원 및 중국에서만 사용할 수 있는 기능과 결합합니다.",
-    "points": [
-     "Dongfeng Nissan NX7은 40.9kWh CATL 배터리와 320km 주행 거리를 갖췄다.",
-     "NX7은 3가지 트림과 LiDAR 지원 기능을 제공한다."
-    ],
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
     "companies": [
      "닛산",
-     "둥펑",
-     "CATL"
+     "벤츠"
     ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 1
+   },
+   {
+    "title": "How BYD became China's first carmaker to cut deal for a European plant",
+    "link": "https://www.detroitnews.com/story/business/autos/foreign/2026/11/30/how-chinas-byd-laid-groundwork-for-first-european-car-plant-deal/93015702007/",
+    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQWJ5NDRvTkN3cDk1T29CeWQ5NmpyVWhwQ2RnV2FxTnJ4WER0MEY0ZGJhYXltaDdDbkJfNmMtelhDRVNGTzV5NHZKOXVEY085Qnhic3JpNC1VXzR1Wmo0cDEtQ0FKNUROa0h6bXk4bDFXNExCWFRfdk1yNlJJYjhkNTBTMEt0Sm54YUtrWFNQUlR2dW5lRUdpdUlHdEdGNmk1ajRxVDFkdE9xUUt1ck82VzgxeW5jRTJrV0dVdFNZQi11MEpld3BHRnRPX2o2WjM3WnRYcjE4MENJb3pXb3c?oc=5",
+    "source": "The Detroit News",
+    "published": "2026-11-30T23:01:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD는 어떻게 유럽 공장과 계약을 체결한 중국 최초의 자동차 제조업체가 되었는가",
+    "translated": true,
+    "summary_ko": "밀라노/파리/런던 - 유럽이 올해 초 현지 자동차 생산에 대한 규정을 강화하고 중국으로부터의 수입을 제한함에 따라 중국 전기 자동차 제조업체 BYD Co.는 신속하게 기반을 마련했습니다.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "실적·판매",
+    "domain": "detroitnews.com",
     "coverage": 1
    },
    {
@@ -200,34 +231,14 @@
     "title_ko": "유럽 배출 규제, EV 배터리 성능 제한 강화",
     "translated": true,
     "summary_ko": "EU의 유로 7 배기가스 배출 표준은 EV 배터리 성능 저하에 대한 제한을 설정하고 중고차 구매자에게 팩의 용량이 얼마나 남아 있는지 확인할 수 있는 방법을 제공합니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
     "points": [
      "유럽 유로 7 배출 규제가 EV 배터리 성능 저하를 제한한다.",
      "중고차 구매자에게 배터리 잔량 확인 방법을 제공한다."
-    ]
-   },
-   {
-    "title": "EU Hybrid Quotas Threaten Korean Carmakers' Growth in Europe",
-    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282534",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRGprNDdmVG53VGZHMnE2WGNLT2E0VERhRVZUY2pyT2ZuczNrcFRhY29OWGpOVi1GMGQ2WVBQVlRqSXVTTkx4SjYyUGJHU05FMURMaE5tdHJjVWczMXltQndXN2hqLWpyN28tMHJfdFhMcXc4?oc=5",
-    "source": "Businesskorea",
-    "published": "2026-11-30T19:08:20+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "EU 하이브리드 쿼터, 한국 자동차 수출에 영향",
-    "translated": true,
-    "summary_ko": "한국산 하이브리드차가 중국산 하이브리드차를 막으려는 유럽연합(EU)의 수입장벽에 걸렸다. 즉각적인 영향은 alloca로 제한됩니다.",
+    ],
     "companies": [],
     "topic": "정책·규제",
-    "domain": "businesskorea.co.kr",
-    "coverage": 1,
-    "points": [
-     "EU가 중국산 하이브리드차 수입 증가에 대응해 잠정 세이프가드 조치를 시행한다.",
-     "한국 하이브리드차 수출량은 EU 쿼터 할당량을 초과해 수출 제한 위험에 처했다."
-    ]
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
@@ -313,28 +324,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
-    "link": "https://www.azernews.az/region/268321.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5",
-    "source": "AzerNews",
-    "published": "2026-11-30T02:07:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스-벤츠, 자발적 인력 감축 계획 발표",
-    "translated": true,
-    "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다.",
-    "points": [
-     "메르세데스-벤츠는 운영 비용 절감을 위해 자발적 정리해고 프로그램을 도입한다.",
-     "2026년 12월부터 2027년 9월까지 30,000명 이상의 직원 대상 인력 감축을 계획한다."
-    ],
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "인사·경영",
-    "domain": "azernews.az",
     "coverage": 1
    },
    {
