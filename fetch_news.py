@@ -473,7 +473,7 @@ def select(queues, seen, cutoff, limit, owners=None):
 # ---------------------------------------------------------------- 회사·주제 태그
 COMPANIES = [
     ("현대차", r"현대차(?!그룹)|현대자동차|\bHyundai\b"), ("현대차그룹", r"현대차그룹|현대자동차그룹"),
-    ("기아", r"(?<![가-힣])기아(?![가-힣]{2})|\bKia\b"), ("제네시스", r"제네시스|\bGenesis\b"),
+    ("기아", r"기아자동차|기아차|(?<![가-힣])기아(?![가-힣]{2})|\bKia\b"), ("제네시스", r"제네시스|\bGenesis\b"),
     ("현대모비스", r"현대모비스|모비스|Mobis"), ("테슬라", r"테슬라|\bTesla\b"), ("BYD", r"\bBYD\b|비야디"),
     ("도요타", r"도요타|토요타|렉서스|\bToyota\b|\bLexus\b"), ("혼다", r"혼다|\bHonda\b"),
     ("닛산", r"닛산|\bNissan\b"), ("폭스바겐", r"폭스바겐|\bVolkswagen\b|\bVW\b"),
@@ -492,7 +492,15 @@ COMPANIES = [
     ("CATL", r"\bCATL\b"), ("LG엔솔", r"LG엔솔|LG에너지솔루션|LG Energy"), ("삼성SDI", r"삼성SDI|Samsung SDI"),
     ("SK온", r"SK온|SK On\b"), ("엔비디아", r"엔비디아|\bNvidia\b"),
 ]
-COMPANY_RE = [(name, re.compile(pat, re.I if "Hyundai" not in pat else 0)) for name, pat in COMPANIES]
+# 영문 단어 경계: 'GAC가', 'BYD는'처럼 한국어 조사가 바로 붙어도 찾도록 영문·숫자만 경계로 봄
+_ASCII_B = r"(?:(?<![A-Za-z0-9])(?=[A-Za-z0-9])|(?<=[A-Za-z0-9])(?![A-Za-z0-9]))"
+
+
+def _rx(pat, flags=re.I):
+    return re.compile(pat.replace(r"\b", _ASCII_B), flags)
+
+
+COMPANY_RE = [(name, _rx(pat, re.I if "Hyundai" not in pat else 0)) for name, pat in COMPANIES]
 
 TOPICS = [
     ("정책·규제", r"관세|규제|보조금|세액공제|세이프가드|정부|법안|국회|의회|무역|쿼터|\btariffs?\b|regulat|\bpolicy\b|subsid|\bban\b|\bEU\b|유럽연합|\bquotas?\b|\bimports?\b|수입 제한"),
@@ -504,7 +512,7 @@ TOPICS = [
     ("신차·제품", r"신차|출시|공개|선보|디자인|부분변경|완전변경|launch|unveil|debut|reveal|\bnew\b"),
     ("로봇·모빌리티", r"로봇|robot|모빌리티|\bUAM\b"),
 ]
-TOPIC_RE = [(name, re.compile(pat, re.I)) for name, pat in TOPICS]
+TOPIC_RE = [(name, _rx(pat)) for name, pat in TOPICS]
 
 
 def tag(item):
