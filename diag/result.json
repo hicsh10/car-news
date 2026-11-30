@@ -3,65 +3,167 @@
   {
    "source": "Reuters",
    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd",
-   "ok": false,
-   "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
+   "ok": true,
+   "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "BigGo Finance",
    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibWlmRWZ3TXdNX0FGSjk3cWZNb3N",
-   "ok": false,
-   "url": "https://finance.biggo.com/news/b5f09fb0-e0e6-4c04-90ec-150aceba06fb"
+   "ok": true,
+   "url": "https://finance.biggo.com/news/b5f09fb0-e0e6-4c04-90ec-150aceba06fb",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Motor1.com",
    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taGFJcEVKaWNsbDNYS0dUYnBVZDB",
-   "ok": false,
-   "url": "https://www.motor1.com/news/798458/new-italian-sports-car/"
+   "ok": true,
+   "url": "https://www.motor1.com/news/798458/new-italian-sports-car/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "InsideEVs",
    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFF",
-   "ok": false,
-   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/"
+   "ok": true,
+   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Reuters",
    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMURJMlpXTkpaTWppVXZWTmF4X1V",
-   "ok": false,
-   "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/"
+   "ok": true,
+   "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Motor1.com",
    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzBnbG1BeVU0OGY1czZtOXJjVlh",
-   "ok": false,
-   "url": "https://www.motor1.com/features/816977/why-front-and-rear-tires-need-different-pressure/"
+   "ok": true,
+   "url": "https://www.motor1.com/features/816977/why-front-and-rear-tires-need-different-pressure/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Automotive News",
    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk",
-   "ok": false,
-   "url": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/"
+   "ok": true,
+   "url": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Reuters",
    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlB",
-   "ok": false,
-   "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/"
+   "ok": true,
+   "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Electrek",
    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWN1MW01amFqczZmd3dsLVkzTEx",
-   "ok": false,
-   "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
+   "ok": true,
+   "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   },
   {
    "source": "Bloomberg",
    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1",
-   "ok": false,
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors"
+   "ok": true,
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
+   "raw_keys": [
+    "success",
+    "decoded_url"
+   ]
   }
  ],
- "og": [],
+ "og": [
+  {
+   "source": "Reuters",
+   "status": "<HTTPError 401: 'HTTP Forbidden'>"
+  },
+  {
+   "source": "BigGo Finance",
+   "status": "ok",
+   "len": 150,
+   "desc": "GAC Toyota will launch the Highlander 9X in the first quarter of 2027, making it the first Toyota model worldwide to use a range-extended powertrain.…",
+   "p": [
+    "Ask AINewsMarketsEarnings CallsCalendarWatchlistPodcastsInfluencersEarnings CallsCalendarWatchlistPodcastsInfluencersMoreAsk AINewsWatchlistHoldingsMarketsEarnings CallsCalendarPodcastsInfluencers{\"@c",
+    "GAC Toyota, the venture that builds Toyota vehicles for the Chinese market, said the fifth-generation Highlander will make its global debut in the first quarter of next year. The model is one of two r"
+   ]
+  },
+  {
+   "source": "Motor1.com",
+   "status": "ok",
+   "len": 0,
+   "desc": "",
+   "p": []
+  },
+  {
+   "source": "InsideEVs",
+   "status": "ok",
+   "len": 0,
+   "desc": "",
+   "p": []
+  },
+  {
+   "source": "Reuters",
+   "status": "<HTTPError 401: 'HTTP Forbidden'>"
+  },
+  {
+   "source": "Motor1.com",
+   "status": "ok",
+   "len": 0,
+   "desc": "",
+   "p": []
+  },
+  {
+   "source": "Automotive News",
+   "status": "<HTTPError 403: 'Forbidden'>"
+  },
+  {
+   "source": "Reuters",
+   "status": "<HTTPError 401: 'HTTP Forbidden'>"
+  },
+  {
+   "source": "Electrek",
+   "status": "ok",
+   "len": 129,
+   "desc": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either....",
+   "p": [
+    "Go to the Electrek home page Switch site 9to5Mac Logo9to5Mac 9to5Google Logo9to5Google 9to5Toys Drone DJ LogoDroneDJ Space Explored About Privacy Toggle social menu Toggle dark mode Search for: Submit",
+    "“Do you have an ‘end-of-the-world’ charging plan?” wrote Redditor AshesT0Aces, asking a question that many would-be electric vehicle drivers have probably asked themselves. “Serious question for EV ow"
+   ]
+  },
+  {
+   "source": "Bloomberg",
+   "status": "<HTTPError 403: 'Forbidden'>"
+  }
+ ],
  "feeds": [
   {
    "name": "CNBC Autos",
@@ -127,9 +229,9 @@
   },
   {
    "name": "Reuters (google proxy)",
-   "items": 89,
-   "desc_len": 434,
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjVsMkV1WGhCc3BLVnRDb3B4TXluZ0JIT2JJOGxlZnhlY0xDbURXVDJuWVdQc3JKb2tJMmxlWWhwOFUyQ21vb21JTDVnZ2FSN2ZIOHN4WmpGSlI5akUzWHhBNF9YREw2OW92dUw4UE"
+   "items": 100,
+   "desc_len": 385,
+   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjhVd0d5RXllWXU0eVIyWEpPOURjZjlFTmRxVlJDRjIxZk9qY1Jzbkh2VVNJd3NOb1puR3dhdDNZMFVSVEJBa1lsWTFOQ085ZXZhZ25hRk95dkE2WTJwU3BfajlIZzd6TjV5T0lBdF"
   }
  ],
  "translate": {
@@ -148,6 +250,10 @@
   "mymemory": {
    "ok": false,
    "sample": "{\"responseData\":{\"translatedText\":\"\\ub3c4\\uc694\\ud0c0\\ub294 \\uc804\\ub3d9\\ud654 \\ucc28\\ub7c9\\uc5d0 \\ub300\\ud55c \\uc218\\uc694\\uac00 \\uc99d\\uac00\\ud568\\uc5d0 \\ub530\\ub77c \\ub0b4\\ub144\\uc5d0 \\uc720\\ub7fd\\"
+  },
+  "clients5_batch": {
+   "ok": true,
+   "sample": "[\"토요타는 전기차 수요가 증가함에 따라 내년 유럽에서 새로운 하이브리드 SUV를 출시할 계획이다.\",\"Stellantis는 유럽에서 Ram Rampage를 보여줍니다.\"]"
   }
  }
 }
