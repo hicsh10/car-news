@@ -177,13 +177,17 @@
     "published": "2026-12-01T02:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Electrify America는 800kW EV 충전을 준비하고 있습니다.",
+    "title_ko": "Electrify America, 800kW 충전기 시험 준비",
     "translated": true,
     "summary_ko": "Electrify America는 향후 10년을 준비하면서 800kW EV 충전기, 더 큰 충전소, 더 많은 NACS 플러그를 계획하고 있습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "Electrify America는 2027년까지 800kW DC 고속 충전기를 시험 운영할 계획이다.",
+     "2027년까지 매년 140개 신규 충전소와 700개 충전기를 추가할 예정이다."
+    ]
    },
    {
     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
