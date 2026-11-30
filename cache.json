@@ -21,7 +21,15 @@
 "summary_en": "Dongfeng Nissan’s NX7 pairs a 40.9-kWh CATL pack and CLTC-rated 320-kilometer EV range with three trims, LiDAR assistance, and China-only availability.",
 "title_ko": "Nissan NX7은 1,035마일의 주행 거리와 저렴한 가격으로 중국에서 데뷔합니다.",
 "summary_ko": "Dongfeng Nissan의 NX7은 40.9kWh CATL 팩과 CLTC 등급 320km EV 범위를 3가지 트림, LiDAR 지원 및 중국에서만 사용할 수 있는 기능과 결합합니다.",
-"url": "https://www.motor1.com/news/816957/dongfeng-nissan-nx7-suv-china/"
+"url": "https://www.motor1.com/news/816957/dongfeng-nissan-nx7-suv-china/",
+"ai": {
+"title": "Nissan NX7, 중국서 320km 주행 거리로 데뷔",
+"points": [
+"Dongfeng Nissan NX7은 40.9kWh CATL 배터리와 320km 주행 거리를 갖췄다.",
+"NX7은 3가지 트림과 LiDAR 지원 기능을 제공한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Wbjh4SE9SZHVmck9zejM2N3RzSUhNWmZEd1RzWFFWSFcycGhhVENqWnR1UW5wZTAzTHNuWXRQWnhTVkVKSzA1NW5yeXp3YmhseTRyLXBlNFd4b3hZSDRmVUlXWmxIUmhsNWR2T2ZPMDRPYWxNeVlHQg?oc=5": {
 "t": "2026-11-30T23:19:09.061374+09:00",
@@ -263,7 +271,15 @@
 "summary_en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
 "title_ko": "TechCrunch Mobility: Uber와 Nuro가 Waymo의 영역에 진입",
 "summary_ko": "미래 교통의 허브이자 그 어느 때보다 AI가 그 안에서 수행하는 역할인 TechCrunch Mobility에 다시 오신 것을 환영합니다.",
-"url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+"url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+"ai": {
+"title": "Uber와 Nuro, Waymo 영역에 무인 차량 테스트 시작",
+"points": [
+"Uber와 Nuro가 공공 도로에서 무인 Lucid Gravity SUV 테스트를 시작했다.",
+"Waymo는 폭풍 중 좌초된 로봇택시 문제 해결을 위해 서비스 중단 후 재개를 준비 중이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5": {
 "t": "2026-11-30T17:13:42.776646+09:00",

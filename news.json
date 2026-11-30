@@ -153,7 +153,7 @@
     "published": "2026-11-30T21:00:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Nissan NX7은 1,035마일의 주행 거리와 저렴한 가격으로 중국에서 데뷔합니다.",
+    "title_ko": "Nissan NX7, 중국서 320km 주행 거리로 데뷔",
     "translated": true,
     "summary_ko": "Dongfeng Nissan의 NX7은 40.9kWh CATL 팩과 CLTC 등급 320km EV 범위를 3가지 트림, LiDAR 지원 및 중국에서만 사용할 수 있는 기능과 결합합니다.",
     "companies": [
@@ -161,7 +161,11 @@
     ],
     "topic": "실적·판매",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Dongfeng Nissan NX7은 40.9kWh CATL 배터리와 320km 주행 거리를 갖췄다.",
+     "NX7은 3가지 트림과 LiDAR 지원 기능을 제공한다."
+    ]
    },
    {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
@@ -301,7 +305,7 @@
     "published": "2026-11-30T02:06:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "TechCrunch Mobility: Uber와 Nuro가 Waymo의 영역에 진입",
+    "title_ko": "Uber와 Nuro, Waymo 영역에 무인 차량 테스트 시작",
     "translated": true,
     "summary_ko": "미래 교통의 허브이자 그 어느 때보다 AI가 그 안에서 수행하는 역할인 TechCrunch Mobility에 다시 오신 것을 환영합니다.",
     "companies": [
@@ -309,7 +313,11 @@
     ],
     "topic": null,
     "domain": "techcrunch.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Uber와 Nuro가 공공 도로에서 무인 Lucid Gravity SUV 테스트를 시작했다.",
+     "Waymo는 폭풍 중 좌초된 로봇택시 문제 해결을 위해 서비스 중단 후 재개를 준비 중이다."
+    ]
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
