@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-01T05:38:27.659046+09:00",
+ "updated": "2026-12-01T06:44:15.295993+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "스즈키, 희소금속 뺀 ‘日 LFP 배터리’ 자체 양산 선언… 2029년 10월 가동",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/11/2026113022011571010c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdzBoV1lXRFRGYU5wT2I2MTZlRE04STVaOHRrTG1nSXJmQjVzNnlTd0lLS2dxM2paSGRqLURZZ25JV2k5VDRkMW04Q1JHQ0dLREZ1SkVvdHRTTW55M3dqV1lYMXhSRGQ5aEpUZVRFYlJFUXhEdW9ockhJMWlvQmRGcWFTb2ZQdFJP?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-01T06:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "스즈키"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아 ‘모베드’ 산업현장 첫 투입",
+    "link": "https://www.segye.com/newsView/20261130516045",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54S1RwRzJ4clpXRng4NkhleGR5OGxoVnZFdk9tc2V6bTY1OEJKenY5TG9XOHV6Z3JjMS1TU1NiNkVUV1A0Z2Z6a2RqTTljV3ZtTS0wVnRmRXbSAVRBVV95cUxNVUZIZ0E3NDM5OGNUdEJycXBsR0JLc3dITk1zUGROSEJMNmNCdzl6MzlsVUlSVW5NRWpMS3hHM0l4UEdXdVBWUm4wV0V6a1FBc2N1dXc?oc=5",
+    "source": "세계일보",
+    "published": "2026-12-01T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "segye.com",
+    "coverage": 5
+   },
+   {
+    "title": "“2029년 자율주행 완전 무인화 계획, 운영 사업 역량과 함께해야 가능”",
+    "link": "https://www.khan.co.kr/article/202612010600021",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iM3pYU2ZrakhNbnRnTUNlM2lpbTV0T0lwUmhPalB1VmtKc0hGNHY3a0VmR3VEM05wSkV3OGZiaGtqSzhyblQtVUREdG5TcGF2YkZZdFVhaDZhQdIBX0FVX3lxTE5RZDBWUDdGMnZDSXlDM2FPRVQ3a1RzZnRxSGVMOVk5MDVOM1hvcElxMmdkZlRBTjV2YXNOaWdfX3VmTk1hNkVoNC14eno4X2F5U3k4Q3I5Z1A5NERGQkJ3?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-01T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "美 긴급제동 시험서 완성차 90% 탈락...현대차·기아, 2.5배 기술 격차 좁혀야",
+    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733475",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oYnJDMlRHNGxJUjFBcy1GS01SMUV0UXc5TE9aTG9yRl9La1NJOWVReGl2bXd0cTFDd1dGYWR4SS03TWRTSlRkaUtpb25aOEV4Tk1GSTJPVTllTkJMYlpVdkd3YmE1Mk1y?oc=5",
+    "source": "www.ebn.co.kr",
+    "published": "2026-12-01T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "ebn.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 전북대병원과 협력 ‘피지컬 AI’ 실증",
+    "link": "https://dailymedi.com/news/news_view.php?wr_id=943156",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CS2JmbGV2OUJnNnBzZGZ5c3B2bnJJci1LdGxjNkx2TDZZd05XYXRpRjhZdU95dzdYMEdzM3NqSVQ5dnFhYWNReDcyVXE1YkJDYXNlWWYwcFE0eDBZakJ6bEMtVQ?oc=5",
+    "source": "데일리메디",
+    "published": "2026-12-01T05:46:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "dailymedi.com",
+    "coverage": 8
+   },
    {
     "title": "비야디, EU 규제 뚫으려 프랑스 완성차 공장 직접 매입 추진",
     "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120104312257912bd56fbc3c_1",
@@ -46,63 +121,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차-기아 로봇 ‘모베드’, 첫 직장은 방사성폐기물 관리 시설",
-    "link": "https://www.donga.com/news/Economy/article/all/20261130/135117797/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncVdralFFcDY1XzlSMUZPZWVDTHBKWU51dnowYmxxWmJQa3lSZGpHSlUwS3A3cUM1dExaZ19PU00yVlVoVkxTSEQ1Y2VoNEh2UzZoQTk2RS1ZQ0pFMnFGT04xdGwzMTRPYTJ0eEpSWl9VZjBwZnfSAWZBVV95cUxQVmtJa0xPTnV5N3RGMmJjc09rcjBTVVhKSEpYeTlpRDV1MTNEVjFESHhpZGxCc0w4alRpOXRtejc5US1pZjE5S2NsRVNpUll0WDNiSzhLMmw5YXFaWWJDYVZhU1c4Q1E?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-01T00:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "donga.com",
-    "coverage": 7
-   },
-   {
-    "title": "광주 도심 누비는 자율주행차 120대…전국 첫 ‘도시 전체’ 실증",
-    "link": "https://www.joongang.co.kr/article/25483383",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiY3FTUThNNFoyYl9WUGltMlUtRFpnbFdTbzVqN1gxaVJxdy1tOE9pNndLQ2Q5TmJTNmtYQjg5aGxpN0Vkd1FiSGlmSm0xUVQ0cUdsT2t3?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-01T00:17:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "중국의 ‘수소차 심장부’…그곳엔 현대차 ‘수소 심장’이 뛴다",
-    "link": "https://www.joongang.co.kr/article/25483343",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZUVSYkZxZjY4SVV6MFBwTVNWSFZmNENkTXE4MkVWM0RCdTRpMjVXQlZWNjlBRnJJc2pOVnB6T1BCU3Zwb3lGa0RNWnFkSVMyREZtMkln?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-01T00:01:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "국토부, 광주 자율주행 실증도시 ‘1호 차량’ 투입",
-    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVWFhQVJpQ2JlNnlGN0ZWa2FPNG52RjdVZTlacHZVYlZLd1pVd1ZxT0xHcGsyVGUwV21GaDlzN2RZQlRiT2V4NENGU3ZnanV4LW16YnFSa3daNHUwN2Jib3ZGMHQyWHh5TWpF?oc=5",
-    "source": "물류신문",
-    "published": "2026-11-30T22:34:42+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "klnews.co.kr",
-    "coverage": 4
-   },
-   {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
     "link": "https://www.hankyung.com/article/202611309673i",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TllJUnNUSnozcmZkYzRvSUY3RzNub0xYWWtBZEpKWGlZUnJ4TlNkSzZYOWlRcmZWSHNRY1hoUVVDWmJHWUdMLVNRbTFQY1lsckctRE5ERUZ3QQ?oc=5",
@@ -116,33 +134,16 @@
     "coverage": 1
    },
    {
-    "title": "[현대차 인사②] 완성차 지키고 계열사 바꿨다…4곳 CEO 물갈이",
-    "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30151",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rb0l4VnFxaFlzc1BPWW5FSWZyd2dESER4MWFYX25Zc3pWS1otQ21BZTFzTlFHaGxiMS02QlVySjlZc0kwdmVJQkVDZUtyd0RTMkQ1Qkt4OHpCN1NFdlp2NXNSM3JSdDY2UjA4?oc=5",
-    "source": "대한데일리",
-    "published": "2026-11-30T16:32:57+09:00",
+    "title": "EU, 플러그인 하이브리드차 배출량 규제 3년 연기…자동차 업계 요구 수용",
+    "link": "https://biz.chosun.com/international/international_general/2026/11/29/URKVVSX73REGBJ7WGXOPEOC5XY/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmdEZktxcDdvY3ZzaHdBLUJ3eTZMa2RNVmhHMmV4QzVqT2paRWVmUlZOdHZFdzZoYWRrTHN6OHNUNC1lUGlfdlBNUUN1VGZUbDYzLTh4Yl9ZUFJxQWw0V0lyTXJpMWh5XzJvazdiWHotWG9YUkNNN2xjcUhKOTNCUnctVXdUZFowMGhHWU5yM2RQS0VNV21CN3FreWotZ9IBsgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-11-29T21:36:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "dhdaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
-    "link": "https://www.newsverse.kr/news/articleView.html?idxno=12080",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENWFzWTFDRzBpVlUwYWNnZmg0aUpOZ19vYzRTUWJVX2dPZGxKRTBmRXlmalA0Uy1Uanc3SDFqZ1hPX3FaemdCRUk0OWdjQTZVQU50ejI1NzlJb2RPYUlyLXVUTjU5d3c1Q2c?oc=5",
-    "source": "뉴스버스",
-    "published": "2026-11-30T09:36:46+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "newsverse.kr",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "biz.chosun.com",
     "coverage": 1
    }
   ],
@@ -170,26 +171,6 @@
     "coverage": 2
    },
    {
-    "title": "Electrify America is gearing up for 800 kW EV charging",
-    "link": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHJlTWoyZVoyOWxZTklYeFlfTnBpT2FXOFZoOU5ncllvQVUtMDJQeEg4ZURVQXRvTHNGQnNMQkpNUnE2aFJzRmRLYnIxWkFXUmRHbE5iYTZZdlFJYmpRSmZ6eEpOVXNUWURiNzl6dF8tSGFaU080aVh4amd2SFhTdUZyeDhWQkd6a0VGbmYzNA?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-01T02:56:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Electrify America, 800kW 충전기 시험 준비",
-    "translated": true,
-    "summary_ko": "Electrify America는 향후 10년을 준비하면서 800kW EV 충전기, 더 큰 충전소, 더 많은 NACS 플러그를 계획하고 있습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "Electrify America는 2027년까지 800kW DC 고속 충전기를 시험 운영할 계획이다.",
-     "2027년까지 매년 140개 신규 충전소와 700개 충전기를 추가할 예정이다."
-    ]
-   },
-   {
     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
     "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
     "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3o2Ty1ieG5CTG5ieHJySGNlb210U0RPUkVZZkhUbTUwRUV2R3JtOEdCUGNrS0Q2ZHBEblB1OEJRdHMzeDB1ajNIVGNuN0s1Z0pPanR4YWJVa2h4bEUxakp6bkNCdDNzTThJMGNvNTdJZ1NMZ2J4TEdFLS1FT0hSc0JaVlF4SkFIWFRaaDdxLWUxNGlFYnIxWUt4blJONThsTmlQRU5tRQ?oc=5",
@@ -209,6 +190,24 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+    "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-01T02:25:11+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Tesla Model Y 유지보수 가이드: 서비스가 필요한 것과 그렇지 않은 것",
+    "translated": true,
+    "summary_ko": "세계에서 가장 많이 팔리는 전기 크로스오버는 동급 휘발유 자동차에 비해 유지 관리가 훨씬 덜 필요합니다. 하지만 아직은 좀 주의가 필요합니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "insideevs.com",
     "coverage": 1
    },
    {
@@ -232,7 +231,7 @@
     "coverage": 1
    },
    {
-    "title": "Nissan, Mercedes-Benz to sell Mexico plant to VinFast for $370 million, report says",
+    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
     "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
     "source": "Automotive News",
@@ -255,28 +254,6 @@
     "coverage": 1
    },
    {
-    "title": "How BYD became China's first carmaker to cut deal for a European plant",
-    "link": "https://www.detroitnews.com/story/business/autos/foreign/2026/11/30/how-chinas-byd-laid-groundwork-for-first-european-car-plant-deal/93015702007/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQWJ5NDRvTkN3cDk1T29CeWQ5NmpyVWhwQ2RnV2FxTnJ4WER0MEY0ZGJhYXltaDdDbkJfNmMtelhDRVNGTzV5NHZKOXVEY085Qnhic3JpNC1VXzR1Wmo0cDEtQ0FKNUROa0h6bXk4bDFXNExCWFRfdk1yNlJJYjhkNTBTMEt0Sm54YUtrWFNQUlR2dW5lRUdpdUlHdEdGNmk1ajRxVDFkdE9xUUt1ck82VzgxeW5jRTJrV0dVdFNZQi11MEpld3BHRnRPX2o2WjM3WnRYcjE4MENJb3pXb3c?oc=5",
-    "source": "The Detroit News",
-    "published": "2026-11-30T23:01:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 유럽 공장 계약 체결로 중국 최초 기록",
-    "translated": true,
-    "summary_ko": "밀라노/파리/런던 - 유럽이 올해 초 현지 자동차 생산에 대한 규정을 강화하고 중국으로부터의 수입을 제한함에 따라 중국 전기 자동차 제조업체 BYD Co.는 신속하게 기반을 마련했습니다.",
-    "points": [
-     "BYD는 유럽 자동차 규제 강화에 따라 신속히 유럽 공장 설립 계약을 체결했다.",
-     "유럽 현지 생산 확대를 통해 중국 자동차 제조사 중 첫 유럽 공장 확보를 이뤘다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "실적·판매",
-    "domain": "detroitnews.com",
-    "coverage": 1
-   },
-   {
     "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
     "link": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
     "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82TjdaN042b1IwR3FSUXRMN0xGd0hZcXZmZkhoUkNmTkZxVkpkMGlISFhwVUFJcUo3Zmhqc1poYWRNekxuVGliTzI5YjN0UVhuTFEzZ1dvNFFVLWpPd2I4MGVpM0JmR2xPcjltZUxTLWFXbWlvM0FB?oc=5",
@@ -295,6 +272,28 @@
     "topic": "정책·규제",
     "domain": "insideevs.com",
     "coverage": 1
+   },
+   {
+    "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
+    "link": "https://carnewschina.com/2026/11/30/xiaomis-5c-charging-pile-spotted/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cV9ENDR0RXc3dW92YTY0YUNyQXBzREk2cDNVQzcxeHJBNTdOMHpxYXMybnBTVUJITlpBMllWLTE3VDdOSU9ESE8tVEl1YnpjczBhMDlJcEtMNGZyVVFJTHNEdHA4NkJlTWRobjVFdXpqMUJhSkoxZg?oc=5",
+    "source": "CarNewsChina.com",
+    "published": "2026-11-30T15:57:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "샤오미, 자체 5C 충전 파일 개발하며 슈퍼차징 네트워크 구축",
+    "translated": true,
+    "summary_ko": "Xiaomi는 새로운 5C 충전 파일로 고속 충전 경쟁에 합류했습니다.",
+    "points": [
+     "샤오미가 자체 개발한 5C 충전 파일을 통해 슈퍼차징 네트워크 강화에 나섰다.",
+     "2024년 3월부터 주요 도시에 초고속 충전소를 구축할 계획을 발표했다."
+    ],
+    "companies": [
+     "샤오미"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "carnewschina.com",
+    "coverage": 2
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
