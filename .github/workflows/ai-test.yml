@@ -21,11 +21,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p llm diag && cd llm
-          gh release view -R ggml-org/llama.cpp --json tagName,assets -q '.tagName, (.assets[].name)' > ../diag/llama_assets.txt 2>&1 || true
-          ASSET=$(grep -E 'bin-ubuntu-x64\.(zip|tar\.gz)$' ../diag/llama_assets.txt | head -1)
-          [ -z "$ASSET" ] && ASSET=$(grep -iE 'ubuntu.*x64.*\.(zip|tar\.gz)$' ../diag/llama_assets.txt | grep -viE 'vulkan|cuda|rocm|sycl|kleidi|s390' | head -1)
-          echo "선택: $ASSET" | tee -a ../diag/llama_assets.txt
-          gh release download -R ggml-org/llama.cpp --pattern "$ASSET" --clobber 2>&1 | tee -a ../diag/llama_assets.txt
+          # 최근 릴리스 중 리눅스(x64, CPU) 빌드가 있는 것을 찾음
+          : > ../diag/llama_assets.txt
+          for TAG in $(gh release list -R ggml-org/llama.cpp -L 25 --json tagName -q '.[].tagName'); do
+            NAMES=$(gh release view "$TAG" -R ggml-org/llama.cpp --json assets -q '.assets[].name')
+            ASSET=$(echo "$NAMES" | grep -E 'bin-ubuntu-x64\.(zip|tar\.gz)$' | head -1)
+            [ -z "$ASSET" ] && ASSET=$(echo "$NAMES" | grep -iE 'ubuntu.*x64.*\.(zip|tar\.gz)$' | grep -viE 'vulkan|cuda|rocm|sycl|kleidi|s390|arm' | head -1)
+            echo "$TAG: ${ASSET:-없음}" >> ../diag/llama_assets.txt
+            [ -n "$ASSET" ] && break
+          done
+          echo "선택: $TAG $ASSET" | tee -a ../diag/llama_assets.txt
+          gh release download "$TAG" -R ggml-org/llama.cpp --pattern "$ASSET" --clobber 2>&1 | tee -a ../diag/llama_assets.txt
           case "$ASSET" in *.zip) unzip -q -o "$ASSET" ;; *) tar xzf "$ASSET" ;; esac
           SERVER=$(find "$PWD" -name llama-server -type f | head -1); chmod +x "$SERVER"
           echo "server: $SERVER" | tee -a ../diag/llama_assets.txt
