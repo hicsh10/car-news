@@ -26,6 +26,9 @@ MAX_AGE_HOURS = 48
 PER_CATEGORY = 10
 GLOBAL_CANDIDATES = 18      # 요약이 있는 해외 기사를 우선 고르기 위해 더 많이 살펴봄
 CACHE_SIZE = 400
+CACHE_VERSION = 2
+# 구매 가이드·리뷰·특집 같은 상시 정보성 기사 주소
+SKIP_URL = re.compile(r"/(features?|reviews?|deals?|shopping|buyers?-guide|gear|gallery|photos?|videos?)/", re.I)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
@@ -54,7 +57,8 @@ FEEDS = {
 EXCLUDE = re.compile(
     r"할인|프로모션|이벤트|특가|쿠폰|혜택|\[포토\]|\[광고\]|\[인사\]|\[부고\]|\[게시판\]"
     r"|lease deal|best deals|coupon|who owns|every major|^\d+ (best|cheapest|most)|news roundup|weekly"
-    r"|^why |here's why|reasons why|things to know|tips for|prepper|horoscope",
+    r"|^why |here's why|reasons why|things to know|tips for|prepper|horoscope"
+    r"|powerwall|shopping|buyer'?s guide|gift guide|deals? on|for sale\b|giveaway",
     re.I)
 
 # 품질이 낮은 집계 사이트
@@ -189,6 +193,23 @@ def clean_text(s, limit=420):
     return s
 
 
+DATELINE = re.compile(
+    r"^.{0,160}?\((?:Reuters|AP|AFP|Bloomberg|Xinhua)\)\s*[-–—]+\s*"          # MILAN, Nov 30 (Reuters) -
+    r"|^By [A-Z][^.]{0,120}?(?=[A-Z][A-Z]+)"                                     # By 기자 이름
+    r"|^[A-Z][A-Z .'/-]{2,40},\s*[A-Z][a-z]{2,8}\.?\s+\d{1,2}\s*[-–—:]\s*"   # DETROIT, Nov. 30 -
+)
+
+
+def clean_summary(s):
+    if not s:
+        return s
+    prev = None
+    while prev != s:
+        prev = s
+        s = DATELINE.sub("", s, count=1).strip()
+    return s if len(s) >= 40 else None
+
+
 def similarity(a, b):
     x, y = bigrams(a), bigrams(b)
     return len(x & y) / len(x | y) if x and y else 0.0
@@ -198,7 +219,9 @@ def bing_summary(title, getter=http_get):
     """Bing 뉴스에서 같은 기사를 찾아 요약문과 원문 주소를 돌려줌."""
     url = ("https://www.bing.com/news/search?format=rss&cc=US&setlang=en-US&mkt=en-US&q="
            + urllib.parse.quote(title))
-    root = ET.fromstring(getter(url))
+    raw = getter(url).decode("utf-8", "ignore")
+    raw = re.sub(r"&(?!(amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", raw)  # 깨진 & 고치기
+    root = ET.fromstring(raw)
     best, best_sim = None, 0.0
     for it in root.iter("item"):
         sim = similarity(title, it.findtext("title") or "")
@@ -322,7 +345,7 @@ def enrich(item, cache, getter, errors, decode=decode_link):
     key = item["gnews"]
     c = cache.get(key)
     if c is None:
-        c = {"t": datetime.now(KST).isoformat()}
+        c = {"t": datetime.now(KST).isoformat(), "v": CACHE_VERSION}
         real = decode(key)
         if item["lang"] == "en":
             summary = None
@@ -337,6 +360,7 @@ def enrich(item, cache, getter, errors, decode=decode_link):
                     summary = page_summary(real, getter)
                 except Exception:
                     pass
+            summary = clean_summary(summary)
             c["summary_en"] = summary
             c["title_ko"] = translate_ko(item["title"], getter, errors)
             c["summary_ko"] = translate_ko(summary, getter, errors) if summary else None
@@ -398,6 +422,7 @@ def collect(getter=http_get, cache=None, decode=decode_link):
             cands = select(queues, seen, cutoff, GLOBAL_CANDIDATES)
             for it in cands:
                 enrich(it, cache, getter, errors, decode)
+            cands = [x for x in cands if not SKIP_URL.search(x["link"])]
             # 한국어 요약이 있는 기사를 우선, 그다음 요약 없는 기사로 채움 (중요도 순서 유지)
             with_sum = [x for x in cands if x.get("summary_ko")]
             without = [x for x in cands if not x.get("summary_ko")]
@@ -430,7 +455,7 @@ def trim_cache(cache):
 
 
 def main(out="news.json", cache_path="cache.json"):
-    cache = load_json(cache_path, {})
+    cache = {k: v for k, v in load_json(cache_path, {}).items() if v.get("v") == CACHE_VERSION}
     data = collect(cache=cache)
     data["holidays"] = load_holidays()
     total = sum(len(v) for v in data["categories"].values())

@@ -108,7 +108,14 @@
   .title { font-size: calc(16px * var(--fs)); line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere; }
   .read .title, .read .num { color: var(--muted); font-weight: 500; }
   .meta { margin-top: 6px; font-size: calc(12.5px * var(--fs)); color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .orig { margin-top: 4px; font-size: calc(13px * var(--fs)); line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+  .orig { margin-top: 6px; font-size: calc(12.5px * var(--fs)); line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+  .summary {
+    margin-top: 8px; padding: 9px 11px; border-radius: 10px; background: var(--pill);
+    font-size: calc(14.5px * var(--fs)); line-height: 1.6; color: var(--ink); font-weight: 400;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  .summary b { font-size: calc(12px * var(--fs)); color: var(--glo); font-weight: 700; margin-right: 6px; }
+  .read .summary { color: var(--muted); }
   .badge { font-size: 11px; font-weight: 600; color: var(--glo); border: 1px solid currentColor; border-radius: 5px; padding: 0 5px; line-height: 17px; }
   h2 { font-size: calc(15px * var(--fs)); margin: 18px 4px 10px; display: flex; align-items: center; gap: 8px; }
   h2:first-child { margin-top: 2px; }
@@ -170,8 +177,8 @@
   </div>
   <nav role="tablist" id="tabs">
     <button role="tab" data-tab="all" aria-selected="true">전체</button>
-    <button role="tab" data-tab="domestic" aria-selected="false">국내 10</button>
-    <button role="tab" data-tab="global" aria-selected="false">해외 10</button>
+    <button role="tab" data-tab="domestic" aria-selected="false" id="domTab">국내</button>
+    <button role="tab" data-tab="global" aria-selected="false" id="gloTab">해외</button>
     <button role="tab" data-tab="saved" aria-selected="false" id="savedTab">보관함</button>
   </nav>
 </header>
@@ -181,7 +188,7 @@
   <div class="banner" id="apk"><span>📲 안드로이드 앱을 받으면 평일 아침 8시에 알림이 와요.</span><a class="btn" href="https://github.com/hicsh10/car-news/releases/latest/download/car-news.apk">앱 받기</a></div>
   <div class="banner warn" id="blocked"><span>🔕 휴대폰 설정에서 알림이 꺼져 있어 아침 알림이 오지 않아요.</span><button class="btn" data-act="sysSettings">설정 열기</button></div>
   <div id="list"></div>
-  <div class="state" id="state" hidden></div>
+  <div class="state" id="state">뉴스를 불러오는 중…</div>
   <div class="foot" id="foot"></div>
 </main>
 
@@ -261,7 +268,7 @@ function toggleSave(n) {
     saved = saved.filter(s => s.link !== n.link);
     toast("보관함에서 뺐어요");
   } else {
-    saved.unshift({ title: n.title, title_ko: n.title_ko, translated: n.translated, link: n.link,
+    saved.unshift({ title: n.title, title_ko: n.title_ko, translated: n.translated, summary_ko: n.summary_ko, link: n.link,
       source: n.source, published: n.published, lang: n.lang, category: n.category, savedAt: new Date().toISOString() });
     saved = saved.slice(0, 500);
     toast("보관함에 저장했어요");
@@ -272,12 +279,13 @@ function toggleSave(n) {
 // ---- 공유 ----
 async function share(n) {
   const title = n.lang === "en" ? (n.title_ko || n.title) : n.title;
-  if (has("share")) { Android.share(title, n.link); return; }
+  const body = n.summary_ko ? title + "\n\n요약: " + n.summary_ko : title;
+  if (has("share")) { Android.share(body, n.link); return; }
   if (navigator.share) {
-    try { await navigator.share({ title, text: "[승용본부 자동차 뉴스] " + title, url: n.link }); } catch (e) {}
+    try { await navigator.share({ title, text: "[승용본부 자동차 뉴스] " + body, url: n.link }); } catch (e) {}
     return;
   }
-  const text = "[승용본부 자동차 뉴스]\n" + title + "\n" + n.link;
+  const text = "[승용본부 자동차 뉴스]\n" + body + "\n" + n.link;
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
     const t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0";
@@ -308,6 +316,7 @@ function applyTheme() {
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   document.getElementById("themeColor").content = dark ? "#0b0f15" : "#f4f5f7";
   document.documentElement.dataset.fs = store.get("fontSize", "1");
+  if (has("setBarTheme")) { try { Android.setBarTheme(dark); } catch (e) {} }
 }
 try { matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme); } catch (e) {}
 
@@ -330,7 +339,8 @@ function card(n, i, savedView) {
   const idx = shown.push(n) - 1;
   const foreign = n.lang === "en";
   const title = foreign ? (n.title_ko || n.title) : n.title;
-  const orig = foreign && n.translated ? `<div class="orig">${esc(n.title)}</div>` : "";
+  const sum = foreign && n.summary_ko ? `<div class="summary"><b>요약</b>${esc(n.summary_ko)}</div>` : "";
+  const orig = foreign && n.translated ? `<div class="orig">원문 제목: ${esc(n.title)}</div>` : "";
   const read = store.get("dimRead", "1") === "1" && readSet.has(n.link) ? " read" : "";
   const on = isSaved(n.link);
   const when = savedView
@@ -339,7 +349,7 @@ function card(n, i, savedView) {
   return `<li class="card${read}">
     <span class="num">${i + 1}</span>
     <div class="body">
-      <a class="item" href="${esc(n.link)}" target="_blank" rel="noopener"><div class="title">${esc(title)}</div>${orig}</a>
+      <a class="item" href="${esc(n.link)}" target="_blank" rel="noopener"><div class="title">${esc(title)}</div>${sum}${orig}</a>
       <div class="foot-row">
         <div class="meta">${foreign ? `<span class="badge">원문 영어</span>` : ""}<span>${esc(n.source || "")}</span>·${when}</div>
         <button class="act" data-share="${idx}" aria-label="공유">${ICON_SHARE}</button>
@@ -388,10 +398,13 @@ async function load() {
     const r = await fetch("news.json?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     data = await r.json();
+    const cc = data.categories || {};
+    document.getElementById("domTab").textContent = "국내 " + (cc.domestic || []).length;
+    document.getElementById("gloTab").textContent = "해외 " + (cc.global || []).length;
     dateEl.textContent = data.updated
       ? fmtDate(new Date()) + " · " + fmtTime(new Date(data.updated)) + " 업데이트"
       : fmtDate(new Date());
-    document.getElementById("foot").textContent = "뉴스는 매시 정각에 자동으로 갱신됩니다 · 출처: Google 뉴스";
+    document.getElementById("foot").textContent = "뉴스는 약 1시간마다 자동으로 갱신됩니다 · 해외 기사 요약은 자동 번역입니다 · 출처: Google 뉴스, Bing 뉴스";
     render();
   } catch (e) {
     dateEl.textContent = "연결 확인 필요";
@@ -530,6 +543,11 @@ document.addEventListener("click", e => {
   });
 })();
 document.addEventListener("keydown", e => { if (e.key === "Escape") document.body.classList.remove("open"); });
+// 휴대폰 뒤로가기: 설정 화면이 열려 있으면 닫기만 함
+window.handleBack = () => {
+  if (document.body.classList.contains("open")) { document.body.classList.remove("open"); return true; }
+  return false;
+};
 
 document.getElementById("tabs").addEventListener("click", e => {
   const b = e.target.closest("button[data-tab]");

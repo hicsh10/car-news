@@ -30,9 +30,13 @@ public final class Notifier {
     private Notifier() {}
 
     static String httpGet(String url) throws Exception {
+        return httpGet(url, 15000);
+    }
+
+    static String httpGet(String url, int timeoutMs) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
-        c.setConnectTimeout(15000);
-        c.setReadTimeout(15000);
+        c.setConnectTimeout(timeoutMs);
+        c.setReadTimeout(timeoutMs);
         c.setRequestProperty("Cache-Control", "no-cache");
         try (InputStream in = c.getInputStream()) {
             ByteArrayOutputStream out = new ByteArrayOutputStream();
