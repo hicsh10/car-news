@@ -2,12 +2,16 @@
 """자동차 뉴스 수집기.
 
 Google 뉴스 RSS에서 국내 10개, 해외 10개 자동차 뉴스를 모아 news.json으로 저장합니다.
-해외 기사 제목은 한국어로 번역해 함께 저장합니다(번역 실패 시 원문 제목 사용).
-외부 라이브러리 없이 파이썬 기본 기능만 사용하며, GitHub Actions가 매시간 실행합니다.
+- 구글 뉴스 링크를 언론사 원문 주소로 바꿔 저장합니다(공유할 때도 원문 주소).
+- 해외 기사는 제목과 요약을 한국어로 번역해 저장합니다.
+  요약은 Bing 뉴스에 실린 기사 요약문, 없으면 기사 페이지의 요약문(og:description)을 씁니다.
+- 한 번 처리한 기사는 cache.json에 저장해 다음 실행 때 다시 처리하지 않습니다.
+GitHub Actions가 매시간 실행합니다.
 """
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -20,6 +24,10 @@ from html import unescape
 KST = timezone(timedelta(hours=9))
 MAX_AGE_HOURS = 48
 PER_CATEGORY = 10
+GLOBAL_CANDIDATES = 18      # 요약이 있는 해외 기사를 우선 고르기 위해 더 많이 살펴봄
+CACHE_SIZE = 400
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 KO = {"hl": "ko", "gl": "KR", "ceid": "KR:ko", "lang": "ko"}
 EN = {"hl": "en-US", "gl": "US", "ceid": "US:en", "lang": "en"}
@@ -44,10 +52,13 @@ FEEDS = {
 
 # 할인·광고성·상시 정보성 기사 제외
 EXCLUDE = re.compile(
-    r"할인|프로모션|이벤트|특가|쿠폰|혜택|\[포토\]|\[광고\]"
-    r"|lease deal|best deals|coupon|who owns|every major|^\d+ (best|cheapest|most)|news roundup|weekly",
+    r"할인|프로모션|이벤트|특가|쿠폰|혜택|\[포토\]|\[광고\]|\[인사\]|\[부고\]|\[게시판\]"
+    r"|lease deal|best deals|coupon|who owns|every major|^\d+ (best|cheapest|most)|news roundup|weekly"
+    r"|^why |here's why|reasons why|things to know|tips for|prepper|horoscope",
     re.I)
 
+# 품질이 낮은 집계 사이트
+BLOCK_SOURCES = {"biggo finance", "biggo"}
 
 # 해외 기사는 제목에 자동차 관련 단어가 있어야 채택
 AUTO_EN = re.compile(
@@ -56,8 +67,20 @@ AUTO_EN = re.compile(
     r"|charging|chargers?|UAW|Tesla|Toyota|Lexus|Honda|Nissan|Mazda|Subaru|Suzuki|Mitsubishi"
     r"|Hyundai|Kia|Genesis|Volkswagen|VW|Audi|Porsche|BMW|Mercedes|Daimler|Volvo|Polestar|Stellantis|Jeep|Ram|Fiat"
     r"|Peugeot|Renault|Ford|GM|General Motors|Chevrolet|Cadillac|GMC|Rivian|Lucid|Scout|BYD|Geely|Nio|XPeng|Li Auto"
-    r"|Xiaomi|Zeekr|Leapmotor|Waymo|Zoox|Ferrari|Lamborghini|Maserati|Bentley|Jaguar|Land Rover|Tata|Mahindra"
+    r"|Xiaomi EV|Zeekr|Leapmotor|Waymo|Zoox|Ferrari|Lamborghini|Maserati|Bentley|Jaguar|Land Rover|Tata Motors|Mahindra"
     r"|Formula 1|F1|NASCAR)\b", re.I)
+
+# 같은 기사 판별에서 제외할 흔한 단어 (회사명·업계 용어)
+COMMON_TOKENS = set("""
+현대차 현대자동차 기아 제네시스 현대차그룹 자동차 전기차 완성차 수입차 신차 하이브리드 자율주행 배터리 판매 출시 공개
+국내 해외 글로벌 미국 중국 유럽 일본 독일 인도 정부 업계 시장 기업 그룹 테슬라 토요타 도요타 혼다 BMW 벤츠 폭스바겐
+BYD 포드 GM 르노 KGM 쉐보레 차량 모델 브랜드 올해 내년 지난달 이번 역대 최대 최초 판매량 실적 투자 공장 생산 수출
+자동차업계 자동차산업 부품업계 완성차업계 배터리업계 하이브리드차 플러그인 친환경차 중국산 중국차 일본차 한국산 미국산
+유럽산 점유율 승부수 오토쇼 la오토쇼 인프라 충전소 충전기 재생에너지 catl lg엔솔 삼성sdi sk온 lg에너지솔루션 현대모비스
+ceo 대표 사장 사장단 인사 위기 위기의 프리미엄 가속화 본격 전망 시장 정책 규제 관세 보조금 세액공제 점검 분석 단독
+르포 사설 칼럼 이슈 동향 종합 영상 포토 현대차가 현대차는 현대차의 기아가 정부가 업계가 차차차 시대 가동률 수요
+suv sdv mpv 수익성 맞춤형 아이오닉 한국 현대글로비스 현대위아 현대로템 현대제철 현대오토에버 기아차 테슬라발 전동화
+""".split()) | {"la오토쇼", "catl", "lg엔솔", "삼성sdi", "sk온", "ceo"}
 
 
 def feed_url(query, p):
@@ -65,13 +88,23 @@ def feed_url(query, p):
     return f"https://news.google.com/rss/search?q={q}&hl={p['hl']}&gl={p['gl']}&ceid={p['ceid']}"
 
 
-def http_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (car-news-app)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+def http_get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9,ko;q=0.8"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def _google(text, getter):
+# ---------------------------------------------------------------- 번역
+def _clients5(text, getter):
+    url = ("https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=ko&q="
+           + urllib.parse.quote(text))
+    data = json.loads(getter(url))
+    while isinstance(data, list) and data and isinstance(data[0], list):
+        data = data[0]
+    return (data[0] if isinstance(data, list) else str(data)).strip()
+
+
+def _gtx(text, getter):
     url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ko&dt=t&q="
            + urllib.parse.quote(text))
     data = json.loads(getter(url))
@@ -79,7 +112,7 @@ def _google(text, getter):
 
 
 def _mymemory(text, getter):
-    url = ("https://api.mymemory.translated.net/get?langpair=en|ko&q=" + urllib.parse.quote(text))
+    url = ("https://api.mymemory.translated.net/get?langpair=en|ko&q=" + urllib.parse.quote(text[:480]))
     email = os.environ.get("MYMEMORY_EMAIL", "").strip()  # 설정하면 하루 번역 한도 증가
     if email:
         url += "&de=" + urllib.parse.quote(email)
@@ -89,31 +122,113 @@ def _mymemory(text, getter):
     return unescape(data["responseData"]["translatedText"]).strip()
 
 
+TRANSLATORS = (("google", _clients5), ("mymemory", _mymemory), ("google-gtx", _gtx))
+
+
 def translate_ko(text, getter=http_get, errors=None):
-    """영어 제목을 한국어로 번역. 구글 번역 → MyMemory 순서로 시도하고, 모두 실패하면 None."""
-    for name, fn in (("google", _google), ("mymemory", _mymemory)):
+    """영어를 한국어로 번역. 여러 번역기를 차례로 시도하고, 모두 실패하면 None."""
+    if not text:
+        return None
+    for name, fn in TRANSLATORS:
         try:
-            out = fn(text, getter)
+            out = unescape(fn(text, getter) or "")
             if out and re.search(r"[가-힣]", out):
                 return out
             raise RuntimeError("한국어 결과 없음")
         except Exception as e:
-            if errors is not None and len(errors) < 6:
+            if errors is not None and len(errors) < 8:
                 errors.append(f"번역({name}): {type(e).__name__} {e}"[:200])
     return None
 
 
-def load_cache(path):
-    """이전에 번역해 둔 제목을 재사용해 번역 요청 수를 줄임."""
+# ---------------------------------------------------------------- 원문 주소·요약
+_decoder = None
+
+
+def _load_decoder():
+    """구글 뉴스 링크 → 원문 주소 변환기(googlenewsdecoder). 없으면 설치를 시도."""
+    global _decoder
+    if _decoder is not None:
+        return _decoder
     try:
-        with open(path, encoding="utf-8") as f:
-            old = json.load(f)
-        return {x["title"]: x["title_ko"]
-                for x in old.get("categories", {}).get("global", []) if x.get("translated")}
+        from googlenewsdecoder import gnewsdecoder
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "googlenewsdecoder"],
+                       check=False, capture_output=True)
+        try:
+            from googlenewsdecoder import gnewsdecoder
+        except ImportError:
+            gnewsdecoder = False
+    _decoder = gnewsdecoder
+    return _decoder
+
+
+def decode_link(link):
+    """구글 뉴스 링크면 원문 주소로 바꿈. 실패하면 None."""
+    if "news.google.com" not in link:
+        return link
+    dec = _load_decoder()
+    if not dec:
+        return None
+    try:
+        r = dec(link, interval=1)
+        url = r.get("decoded_url") or ""
+        if url.startswith("http") and "news.google.com" not in url:
+            return url
     except Exception:
-        return {}
+        pass
+    return None
 
 
+def clean_text(s, limit=420):
+    s = re.sub(r"<[^>]+>", " ", unescape(unescape(s or "")))
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0] + " …"
+    s = re.sub(r"\s*(\.\.\.|…)$", " …", s)
+    return s
+
+
+def similarity(a, b):
+    x, y = bigrams(a), bigrams(b)
+    return len(x & y) / len(x | y) if x and y else 0.0
+
+
+def bing_summary(title, getter=http_get):
+    """Bing 뉴스에서 같은 기사를 찾아 요약문과 원문 주소를 돌려줌."""
+    url = ("https://www.bing.com/news/search?format=rss&cc=US&setlang=en-US&mkt=en-US&q="
+           + urllib.parse.quote(title))
+    root = ET.fromstring(getter(url))
+    best, best_sim = None, 0.0
+    for it in root.iter("item"):
+        sim = similarity(title, it.findtext("title") or "")
+        if sim > best_sim:
+            best, best_sim = it, sim
+    if best is None or best_sim < 0.5:
+        return None, None
+    link = best.findtext("link") or ""
+    real = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [None])[0]
+    desc = clean_text(best.findtext("description"))
+    return (desc if len(desc) >= 40 else None), real
+
+
+def page_summary(url, getter=http_get):
+    """기사 페이지의 요약문(og:description 등)."""
+    html = getter(url).decode("utf-8", "ignore")[:400000]
+    metas = {}
+    for tag in re.findall(r"<meta\b[^>]*>", html, re.I):
+        attrs = dict((k.lower(), v) for k, _, v in re.findall(r'([\w:-]+)\s*=\s*(["\'])(.*?)\2', tag, re.S))
+        key = (attrs.get("property") or attrs.get("name") or "").lower()
+        if key and "content" in attrs:
+            metas.setdefault(key, attrs["content"])
+    for key in ("og:description", "twitter:description", "description"):
+        d = clean_text(metas.get(key, ""))
+        if len(d) >= 40:
+            return d
+    return None
+
+
+# ---------------------------------------------------------------- 제목 정리·중복 판별
 def clean_title(title, source):
     title = unescape(title or "").strip()
     src = (source or "").strip().lower()
@@ -124,6 +239,11 @@ def clean_title(title, source):
             title = title[: m.start()].strip()
         else:
             break
+    # "제목 | 뉴스 | 회사명" 처럼 사이트 이름이 붙은 경우
+    if " | " in title:
+        head = title.split(" | ")[0].strip()
+        if len(head) >= 15:
+            title = head
     return title
 
 
@@ -132,13 +252,37 @@ def bigrams(title):
     return {s[i:i + 2] for i in range(len(s) - 1)}
 
 
+JOSA = ("으로", "에서", "까지", "부터", "에게", "로", "와", "과", "의", "도", "가", "이", "는", "은", "을", "를", "에", "서")
+
+
+def key_tokens(title):
+    """같은 사건을 가리키는 고유 단어(모델명·고유명사 등). 흔한 업계 용어·연도·월은 제외."""
+    out = set()
+    for t in re.findall(r"[가-힣A-Za-z0-9]+", title):
+        t = t.lower()
+        for j in JOSA:  # 조사 떼기 (전기차로 → 전기차)
+            if len(t) - len(j) >= 2 and t.endswith(j) and t[: -len(j)] in COMMON_TOKENS:
+                t = t[: -len(j)]
+                break
+        if (len(t) < 3 or t in COMMON_TOKENS or t.isdigit()
+                or re.fullmatch(r"\d+(년|월|분기|q|년까지|년엔|년에|월엔)", t)):
+            continue
+        out.add(t)
+    return out
+
+
 def is_dup(title, seen):
-    """제목 글자 조합이 60% 이상 겹치면 같은 기사로 판단."""
+    """제목 글자가 60% 이상 겹치거나, 흔치 않은 고유 단어를 함께 쓰면 같은 기사로 판단."""
     b = bigrams(title)
     if not b:
         return True
-    for other in seen:
-        if len(b & other) / len(b | other) >= 0.6:
+    hangul = bool(re.search(r"[가-힣]", title))
+    toks = key_tokens(title)
+    for ob, otoks in seen:
+        if len(b & ob) / len(b | ob) >= 0.6:
+            return True
+        # 한국어 제목끼리만: 고유 단어(모델명 등)를 같이 쓰고 글자도 어느 정도 겹치면 같은 사건
+        if hangul and otoks is not None and toks & otoks and len(b & ob) / len(b | ob) >= 0.1:
             return True
     return False
 
@@ -163,6 +307,7 @@ def parse_feed(xml_bytes, category, lang):
         items.append({
             "title": title,
             "link": link,
+            "gnews": link,
             "source": source,
             "published": dt.astimezone(KST).isoformat(),
             "category": category,
@@ -171,60 +316,122 @@ def parse_feed(xml_bytes, category, lang):
     return items
 
 
-def collect(getter=http_get, cache=None):
-    cache = cache or {}
+# ---------------------------------------------------------------- 기사 보강
+def enrich(item, cache, getter, errors, decode=decode_link):
+    """원문 주소, (해외) 한국어 제목·요약을 채움. 처리 결과는 cache에 저장."""
+    key = item["gnews"]
+    c = cache.get(key)
+    if c is None:
+        c = {"t": datetime.now(KST).isoformat()}
+        real = decode(key)
+        if item["lang"] == "en":
+            summary = None
+            try:
+                summary, bing_url = bing_summary(item["title"], getter)
+                real = real or bing_url
+            except Exception as e:
+                if len(errors) < 8:
+                    errors.append(f"요약(bing): {type(e).__name__} {e}"[:200])
+            if not summary and real:
+                try:
+                    summary = page_summary(real, getter)
+                except Exception:
+                    pass
+            c["summary_en"] = summary
+            c["title_ko"] = translate_ko(item["title"], getter, errors)
+            c["summary_ko"] = translate_ko(summary, getter, errors) if summary else None
+            time.sleep(0.3)
+        c["url"] = real
+        cache[key] = c
+    else:
+        # 지난번 번역이 실패했으면 다시 시도
+        if item["lang"] == "en" and not c.get("title_ko"):
+            c["title_ko"] = translate_ko(item["title"], getter, errors)
+        if item["lang"] == "en" and c.get("summary_en") and not c.get("summary_ko"):
+            c["summary_ko"] = translate_ko(c["summary_en"], getter, errors)
+    if c.get("url"):
+        item["link"] = c["url"]
+    if item["lang"] == "en":
+        item["title_ko"] = c.get("title_ko") or item["title"]
+        item["translated"] = bool(c.get("title_ko"))
+        if c.get("summary_ko"):
+            item["summary_ko"] = c["summary_ko"]
+    return item
+
+
+def select(queues, seen, cutoff, limit):
+    """각 검색어 결과(구글 뉴스 중요도 순)를 번갈아 가며 뽑음."""
+    picked = []
+    while len(picked) < limit and any(queues):
+        for q in queues:
+            while q:
+                item = q.pop(0)
+                if (EXCLUDE.search(item["title"]) or is_dup(item["title"], seen)
+                        or item["source"].strip().lower() in BLOCK_SOURCES
+                        or (item["lang"] == "en" and not AUTO_EN.search(item["title"]))
+                        or datetime.fromisoformat(item["published"]) < cutoff):
+                    continue
+                kt = key_tokens(item["title"]) if re.search(r"[가-힣]", item["title"]) else None
+                seen.append((bigrams(item["title"]), kt))
+                picked.append(item)
+                break
+            if len(picked) >= limit:
+                break
+    return picked
+
+
+def collect(getter=http_get, cache=None, decode=decode_link):
+    cache = {} if cache is None else cache
     now = datetime.now(KST)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     seen = []
     result = {}
     errors = []
     for category, feeds in FEEDS.items():
-        # 각 검색어 결과(구글 뉴스 중요도 순)를 번갈아 가며 뽑음
         queues = []
         for query, p in feeds:
             try:
                 queues.append(parse_feed(getter(feed_url(query, p)), category, p["lang"]))
             except Exception as e:  # 한 피드가 실패해도 나머지는 계속
-                errors.append(f"{query}: {e}")
-        picked = []
-        while len(picked) < PER_CATEGORY and any(queues):
-            for q in queues:
-                while q:
-                    item = q.pop(0)
-                    if (EXCLUDE.search(item["title"]) or is_dup(item["title"], seen)
-                            or (item["lang"] == "en" and not AUTO_EN.search(item["title"]))
-                            or datetime.fromisoformat(item["published"]) < cutoff):
-                        continue
-                    seen.append(bigrams(item["title"]))
-                    picked.append(item)
-                    break
-                if len(picked) >= PER_CATEGORY:
-                    break
+                errors.append(f"{query}: {e}"[:200])
+        if category == "global":
+            cands = select(queues, seen, cutoff, GLOBAL_CANDIDATES)
+            for it in cands:
+                enrich(it, cache, getter, errors, decode)
+            # 한국어 요약이 있는 기사를 우선, 그다음 요약 없는 기사로 채움 (중요도 순서 유지)
+            with_sum = [x for x in cands if x.get("summary_ko")]
+            without = [x for x in cands if not x.get("summary_ko")]
+            picked = (with_sum + without)[:PER_CATEGORY]
+        else:
+            picked = select(queues, seen, cutoff, PER_CATEGORY)
+            for it in picked:
+                enrich(it, cache, getter, errors, decode)
         picked.sort(key=lambda x: x["published"], reverse=True)
         result[category] = picked
-
-    # 해외 기사 제목 한국어 번역
-    for item in result.get("global", []):
-        ko = cache.get(item["title"])
-        if not ko:
-            ko = translate_ko(item["title"], getter, errors)
-            time.sleep(0.5)
-        item["title_ko"] = ko or item["title"]
-        item["translated"] = bool(ko)
     return {"updated": now.isoformat(), "categories": result, "errors": errors}
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
 
 
 def load_holidays(path="holidays.json"):
     """앱이 아침 알림을 쉬는 공휴일 목록."""
-    try:
-        with open(path, encoding="utf-8") as f:
-            return sorted(set(json.load(f).get("dates", [])))
-    except Exception:
-        return []
+    return sorted(set(load_json(path, {}).get("dates", [])))
 
 
-def main(out="news.json"):
-    data = collect(cache=load_cache(out))
+def trim_cache(cache):
+    items = sorted(cache.items(), key=lambda kv: kv[1].get("t", ""), reverse=True)
+    return dict(items[:CACHE_SIZE])
+
+
+def main(out="news.json", cache_path="cache.json"):
+    cache = load_json(cache_path, {})
+    data = collect(cache=cache)
     data["holidays"] = load_holidays()
     total = sum(len(v) for v in data["categories"].values())
     if total == 0:
@@ -233,8 +440,13 @@ def main(out="news.json"):
         sys.exit(1)
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    with open(cache_path, "w", encoding="utf-8") as f:
+        json.dump(trim_cache(cache), f, ensure_ascii=False, indent=0)
+    g = data["categories"].get("global", [])
     counts = {k: len(v) for k, v in data["categories"].items()}
-    print(f"저장 완료 {counts} ({data['updated']})")
+    print(f"저장 완료 {counts} · 해외 요약 {sum(1 for x in g if x.get('summary_ko'))}/{len(g)}"
+          f" · 원문주소 {sum(1 for v in data['categories'].values() for x in v if 'news.google.com' not in x['link'])}/{total}"
+          f" ({data['updated']})")
     if data["errors"]:
         print("일부 실패:", data["errors"])
 
