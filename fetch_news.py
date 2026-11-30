@@ -484,7 +484,11 @@ COMPANIES = [
     ("포드", r"(?<![가-힣])포드|\bFord\b"), ("르노", r"르노|\bRenault\b"), ("KGM", r"\bKGM\b|KG모빌리티"),
     ("리비안", r"리비안|\bRivian\b"), ("루시드", r"루시드|\bLucid\b"), ("샤오미", r"샤오미|\bXiaomi\b"),
     ("지리", r"지리자동차|지커|\bGeely\b|\bZeekr\b"), ("체리", r"체리자동차|\bChery\b"),
-    ("니오", r"니오|\bNio\b"), ("샤오펑", r"샤오펑|\bXPeng\b"), ("웨이모", r"웨이모|\bWaymo\b"),
+    ("니오", r"니오|\bNio\b"), ("GAC", r"\bGAC\b|광저우자동차|광치"), ("SAIC", r"\bSAIC\b|상하이자동차|상하이차"),
+    ("창청", r"창청|\bGreat Wall\b|\bGWM\b"), ("둥펑", r"둥펑|\bDongfeng\b"), ("창안", r"창안|\bChangan\b"),
+    ("리오토", r"리오토|\bLi Auto\b"), ("링파오", r"링파오|\bLeapmotor\b"), ("타타", r"타타모터스|\bTata Motors\b"),
+    ("마힌드라", r"마힌드라|\bMahindra\b"), ("마쓰다", r"마쓰다|마즈다|\bMazda\b"), ("스바루", r"스바루|\bSubaru\b"),
+    ("스즈키", r"스즈키|\bSuzuki\b"), ("미쓰비시", r"미쓰비시|\bMitsubishi\b"), ("재규어랜드로버", r"재규어|랜드로버|\bJaguar\b|\bLand Rover\b|\bJLR\b"), ("샤오펑", r"샤오펑|\bXPeng\b"), ("웨이모", r"웨이모|\bWaymo\b"),
     ("CATL", r"\bCATL\b"), ("LG엔솔", r"LG엔솔|LG에너지솔루션|LG Energy"), ("삼성SDI", r"삼성SDI|Samsung SDI"),
     ("SK온", r"SK온|SK On\b"), ("엔비디아", r"엔비디아|\bNvidia\b"),
 ]
