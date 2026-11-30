@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:43:15.711365+09:00",
+ "updated": "2026-11-30T17:45:08.404586+09:00",
  "categories": {
   "domestic": [
    {
@@ -15,6 +15,19 @@
     ],
     "topic": "전기차·배터리",
     "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "10%대 성장률, 1%대 이익률 ... 속으로 곪는 중국 전기차",
+    "link": "https://www.chosun.com/special/2026/11/30/R7WIQ5JKIREPXHYIIQEZJA4ZHQ/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UTkt6Z3F0aFFZN2J5VXNGbjNxR05DU3UxOE05NTc3bFlyR1paQkp6S0FGSGJkUTB5aGZUWUtTVTBobzZNVnZBNS1VYk43cGpqOVppTFduUEcycWplckJ0ZE5ERDJvaFpaZDI2OUJlcTlhMmFLZTZBdQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-30T17:20:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "chosun.com",
     "coverage": 1
    },
    {
@@ -60,19 +73,6 @@
     "coverage": 1
    },
    {
-    "title": "車업계 \"전기차 세액공제 큰 도움될 것, 충분한 감면 필요\"",
-    "link": "https://www.mt.co.kr/industry/2026/11/30/2026113015525935071",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0NlY2aTNqeUZIM1RQUlJYNHF3UldGekFweGJhekNXNHBieXRva0J1YXZISng3dGFwOENTSjc4dHFPUHlhSVZ0Uk4yZ2xqcFM4Z2ZYRUQwSFpRaUZNMzhaQk1PWFpYQ2w3eElwYtIBckFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-11-30T16:33:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "[현대차 인사②] 완성차 지키고 계열사 바꿨다…4곳 CEO 물갈이",
     "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30151",
     "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rb0l4VnFxaFlzc1BPWW5FSWZyd2dESER4MWFYX25Zc3pWS1otQ21BZTFzTlFHaGxiMS02QlVySjlZc0kwdmVJQkVDZUtyd0RTMkQ1Qkt4OHpCN1NFdlp2NXNSM3JSdDY2UjA4?oc=5",
@@ -85,7 +85,7 @@
     ],
     "topic": "인사·경영",
     "domain": "dhdaily.co.kr",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "현대차·전북대병원, 새만금 의료지원 및 피지컬 AI 연구협력 추진",
@@ -103,6 +103,22 @@
     "coverage": 13
    },
    {
+    "title": "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
+    "link": "https://www.chosun.com/economy/auto/2026/11/30/NAOVVSOJPJHMTOLLXFKSIV2WYE/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRHlyaXl5LTFfSDZrdzdFZGp6azloY19UZm5XYXBtYVpybnJ3RDNuaEV3eER1dEZhcUpTMWtqemJ3MHo5Q2FNeGhUR2FiZEg5RGlodFJOUExnVjFjdmd0Smp6OGZLQ3MxWDFIODh4cUpVNWowU05CNXRIRWdJR2M?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-30T16:00:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "생산·공장",
+    "domain": "chosun.com",
+    "coverage": 13
+   },
+   {
     "title": "케이카, 11월 중고차 시세 하락 확대… 국산차 2.6%·수입차 2.7%↓",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102716",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PeXpwaUxlaXZTZmxvcVdSdzI4TDBUMXFsZnc0UXplOUg5eWVRTEhFRG5MQy04MDFVN2ZVVi1TREN5NTZqQUdaX3ZNQmtLVXVlVmpfeDBYOVB3b3ZR?oc=5",
@@ -113,7 +129,7 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "autoview.co.kr",
-    "coverage": 9
+    "coverage": 8
    },
    {
     "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
@@ -128,23 +144,7 @@
     ],
     "topic": null,
     "domain": "newsverse.kr",
-    "coverage": 2
-   },
-   {
-    "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-11-30T09:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 34
+    "coverage": 1
    }
   ],
   "global": [
@@ -168,7 +168,7 @@
     ],
     "topic": "신차·제품",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -296,7 +296,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "autoblog.com",
-    "coverage": 1
+    "coverage": 3
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
@@ -339,7 +339,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
