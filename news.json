@@ -197,13 +197,17 @@
     "published": "2026-11-30T19:48:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "유럽의 새로운 배출 규정은 EV 배터리에 관해 시사하는 바가 있습니다.",
+    "title_ko": "유럽 배출 규제, EV 배터리 성능 제한 강화",
     "translated": true,
     "summary_ko": "EU의 유로 7 배기가스 배출 표준은 EV 배터리 성능 저하에 대한 제한을 설정하고 중고차 구매자에게 팩의 용량이 얼마나 남아 있는지 확인할 수 있는 방법을 제공합니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "유럽 유로 7 배출 규제가 EV 배터리 성능 저하를 제한한다.",
+     "중고차 구매자에게 배터리 잔량 확인 방법을 제공한다."
+    ]
    },
    {
     "title": "EU Hybrid Quotas Threaten Korean Carmakers' Growth in Europe",
@@ -213,13 +217,17 @@
     "published": "2026-11-30T19:08:20+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EU 하이브리드 쿼터, 한국 자동차 제조사의 유럽 성장 위협",
+    "title_ko": "EU 하이브리드 쿼터, 한국 자동차 수출에 영향",
     "translated": true,
     "summary_ko": "한국산 하이브리드차가 중국산 하이브리드차를 막으려는 유럽연합(EU)의 수입장벽에 걸렸다. 즉각적인 영향은 alloca로 제한됩니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "businesskorea.co.kr",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "EU가 중국산 하이브리드차 수입 증가에 대응해 잠정 세이프가드 조치를 시행한다.",
+     "한국 하이브리드차 수출량은 EU 쿼터 할당량을 초과해 수출 제한 위험에 처했다."
+    ]
    },
    {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
