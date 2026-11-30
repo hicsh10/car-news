@@ -1,259 +1,252 @@
 {
- "decode": [
+ "bing": [
   {
-   "source": "Reuters",
-   "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd",
-   "ok": true,
-   "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
+   "q": "automaker",
+   "n": 12,
+   "items": [
+    {
+     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
+     "desc": "German automaker Mercedes-Benz is planning to introduce a voluntary redundancy programme as part of a broader strategy to reduce operating costs and streamline its workforce.",
+     "src": "AzerNews",
+     "date": "Sun, 29 Nov 2026 13:07:00 GMT",
+     "url": "https://www.azernews.az/region/268321.html"
+    },
+    {
+     "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
+     "desc": "EV battery safety has seen huge advancements in durability and protection. Most brands will showcase that the batteries can withstand puncture tests or crash tests; GAC is taking it further with its ...",
+     "src": "YAHOO!",
+     "date": "Sun, 29 Nov 2026 06:45:00 GMT",
+     "url": "https://autos.yahoo.com/ev-and-future-tech/articles/chinese-automaker-just-released-battery-14450095"
+    },
+    {
+     "title": "Chinese automaker GAC shows new EV battery pack that survives hand grenade detonation",
+     "desc": "Chinese automaker GAC Group has unveiled its third-generation Magazine Battery 3.0, also marketed domestically ...",
+     "src": "Interesting Engineering on MSN",
+     "date": "Sat, 28 Nov 2026 08:52:12 GMT",
+     "url": "https://www.msn.com/en-us/news/other/chinese-automaker-gac-shows-new-ev-battery-pack-that-survives-h"
+    },
+    {
+     "title": "Stellantis vs. Tesla: Which Automaker Giant Stock Is a Better Buy for 2027?",
+     "desc": "Tesla trades at a forward P/E of 236.7x versus Stellantis at 4.2x, but the cheaper stock carried a net loss and negative free cash flow last year.",
+     "src": "Yahoo Finance",
+     "date": "Sat, 28 Nov 2026 07:02:00 GMT",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-vs-tesla-automaker-giant-150202684.html"
+    },
+    {
+     "title": "Stellantis, governments and workers fight over automaker’s future in Canada",
+     "desc": "Unifor said talks reached an impasse because the automaker failed to commit to building new vehicles at its Canadian plants ...",
+     "src": "Windsor Star",
+     "date": "Sat, 28 Nov 2026 00:35:00 GMT",
+     "url": "https://windsorstar.com/news/stellantis-governments-and-workers-fight-over-automakers-future-in-cana"
+    },
+    {
+     "title": "Sazgar Revises GWM PHEV Prices, Becomes First Automaker to Implement NEV Policy BenefitsPublished on: November 27, 2026 10:37 PM",
+     "desc": "Pakistan, Nov. 27 -- Sazgar Engineering Works Limited has announced revised retail prices for its GWM plug-in hybrid electric vehicle (PHEV) lineup, becoming the first automaker in Pakistan to ...",
+     "src": "Daily Times on MSN",
+     "date": "Fri, 27 Nov 2026 15:07:00 GMT",
+     "url": "https://www.msn.com/en-xl/asia/pakistan/sazgar-revises-gwm-phev-prices-becomes-first-automaker-to-im"
+    },
+    {
+     "title": "Premier Ford, Unifor call for automaker exemption from tailpipe compliance penalties",
+     "desc": "OTTAWA - Ontario Premier Doug Ford and Unifor president Lana Payne are calling on Ottawa to exempt automakers from penalties for failing to comply with the government's tailpipe emission standards.",
+     "src": "The Star",
+     "date": "Thu, 26 Nov 2026 09:11:00 GMT",
+     "url": "https://www.thestar.com/business/premier-ford-unifor-call-for-automaker-exemption-from-tailpipe-comp"
+    },
+    {
+     "title": "We Have Data, but Can't See What's Really Happening: Why a Business Planner at a Major Automaker Relearned Data Skills in Her 17th Career Year",
+     "desc": "Ten months have passed since we launched \"Grab Your Career\" (GYC), a data skills training program for working women.Having seen off our first two cohorts, we are reaffirming that data is indeed an ...",
+     "src": "note",
+     "date": "Thu, 26 Nov 2026 03:00:00 GMT",
+     "url": "https://note.com/hideakiishikura/n/n4207c98d1e6a?hl=en"
+    }
    ]
   },
   {
-   "source": "BigGo Finance",
-   "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibWlmRWZ3TXdNX0FGSjk3cWZNb3N",
-   "ok": true,
-   "url": "https://finance.biggo.com/news/b5f09fb0-e0e6-4c04-90ec-150aceba06fb",
-   "raw_keys": [
-    "success",
-    "decoded_url"
+   "q": "electric vehicle",
+   "n": 11,
+   "items": [
+    {
+     "title": "Honda Alpha Electric SUV: Expected Price, Range, Features And More",
+     "desc": "The Honda Alpha electric SUV will mark its global debut on December 2, 2026. Here's a look at the electric SUV's expected price, battery, range, exterior, and interior., Electric Vehicles, Times Now ...",
+     "src": "Times Now",
+     "date": "Sun, 29 Nov 2026 23:06:00 GMT",
+     "url": "https://www.timesnownews.com/auto/electric-vehicles/honda-alpha-electric-suv-expected-price-range-fe"
+    },
+    {
+     "title": "What the Proposals to Phase Out Internal Combustion Engines Mean for Electric Cars",
+     "desc": "In Brussels, negotiations on easing the phase-out of internal combustion engines are entering a decisive phase. In the end, far fewer electric cars might hit the roads.",
+     "src": "Bluewin",
+     "date": "Sun, 29 Nov 2026 19:32:00 GMT",
+     "url": "https://www.bluewin.ch/en/news/what-the-proposals-to-phase-out-internal-combustion-engines-mean-for-"
+    },
+    {
+     "title": "ON Stock Climbs Overnight: ON Semiconductor Bags Hybrid And Electric Vehicle Power-System Deals With Nidec Mobility, Toyota Industries",
+     "desc": "ON Semiconductor announced that Nidec Mobility has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles, and also announced a deal to collaborate with Toyota ...",
+     "src": "Yahoo Finance",
+     "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-climbs-overnight-semiconductor-bags-06302963"
+    },
+    {
+     "title": "3 Electric Cars Most Likely To Last 250,000 Miles, Per iSeeCars",
+     "desc": "According to iSeeCars research, the Tesla Model X, Tesla Model S, and Nissan Leaf are the EVs most likely to hit 250,000 miles, though chances were quite low.",
+     "src": "SlashGear",
+     "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+     "url": "https://www.slashgear.com/2326441/electric-cars-most-likely-to-last-250k-miles/"
+    },
+    {
+     "title": "Janus Electric’s first US diesel-to-electric truck conversion now operational in California",
+     "desc": "Janus Electric announced that its first US heavy-duty dieselto-electric truck conversion for US logistics operator Ability Tri-Modal, powered by Electrovaya battery technology, is now operational in ...",
+     "src": "pv magazine Australia",
+     "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+     "url": "https://www.pv-magazine-australia.com/press-releases/janus-electrics-first-us-diesel-to-electric-tru"
+    },
+    {
+     "title": "9 Cars With Costly Electric Water Pumps",
+     "desc": "An electric water pump may seem like a relatively small component, but its failure can create an expensive repair bill on modern vehicles. Unlike traditional ...",
+     "src": "DAX Street",
+     "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+     "url": "https://daxstreet.com/cars/448707/9-cars-with-costly-electric-water-pumps/"
+    },
+    {
+     "title": "NY Announces $6M for Municipal Electric Vehicles and Charging Stations",
+     "desc": "New York State increases municipal EV rebates to $30,000 per vehicle. This funding, part of $6 million, helps local governments green their fleets.",
+     "src": "Finger Lakes Daily News",
+     "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+     "url": "https://www.fingerlakesdailynews.com/local/ny-announces-6m-for-municipal-electric-vehicles-and-charg"
+    },
+    {
+     "title": "Tesla makes surprising move beyond electric cars",
+     "desc": "Tesla is pursuing a manufacturing specialist whose technology will power its next big business.",
+     "src": "TheStreet on MSN",
+     "date": "Sun, 29 Nov 2026 11:17:00 GMT",
+     "url": "https://www.msn.com/en-us/news/money/tesla-makes-surprising-move-beyond-electric-cars/ar-AA2iucFT"
+    }
    ]
   },
   {
-   "source": "Motor1.com",
-   "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taGFJcEVKaWNsbDNYS0dUYnBVZDB",
-   "ok": true,
-   "url": "https://www.motor1.com/news/798458/new-italian-sports-car/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
+   "q": "Toyota OR Tesla OR BYD OR Volkswagen",
+   "n": 12,
+   "items": [
+    {
+     "title": "Toyota Kluger EREV: Japanese brand's first range-extender EV previewed",
+     "desc": "After decades of leading the industry on hybrid technology – and arguably lagging behind on its EV portfolio – Toyota has previewed its first extended-range electric vehicle (EREV). In partnership ...",
+     "src": "MSN",
+     "date": "Sun, 29 Nov 2026 23:08:00 GMT",
+     "url": "https://www.msn.com/en-au/motoring/electric-cars/toyota-kluger-erev-japanese-brand-s-first-range-ext"
+    },
+    {
+     "title": "Victor Wanyama's wealth: Luxury features of footballer's KSh 30m Volkswagen Crafter van",
+     "desc": "Victor Wanyama’s Volkswagen Crafter packs a KSh 30 million luxury conversion: swivel seats, streaming screens, a PlayStation and advanced 360-degree security.",
+     "src": "Tuko News on MSN",
+     "date": "Sun, 29 Nov 2026 22:51:22 GMT",
+     "url": "https://www.msn.com/en-xl/sports/general/victor-wanyama-s-wealth-luxury-features-of-footballer-s-ksh"
+    },
+    {
+     "title": "“Elon Musk, the I’m not MAGA guy”: Activist reacts to Tiffany Trump’s pic of Elon Musk at Mar-a-Lago alongside Trump and Stephen Miller",
+     "desc": "Elon Musk had previously claimed that he was not a part of the MAGA movement, days after Republicans suffered losses in the midterms.",
+     "src": "PRIMETIMER",
+     "date": "Sun, 29 Nov 2026 22:33:00 GMT",
+     "url": "https://www.primetimer.com/news/elon-musk-the-i-m-not-maga-guy-activist-reacts-to-tiffany-trump-s-pi"
+    },
+    {
+     "title": "Ford reveals new Mustang for 2027 NASCAR Cup Series competition",
+     "desc": "Ford will introduce an updated Mustang body for the 2027 NASCAR Cup Series season. The manufacturer unveiled its new Mustang Dark Horse SC race car on November 11 at the Motorsports Hall of Fame of ...",
+     "src": "Motorsports Wire",
+     "date": "Sun, 29 Nov 2026 22:33:00 GMT",
+     "url": "https://motorsportswire.usatoday.com/story/sports/motor/nascar/2026/11/30/ford-reveals-new-mustang-f"
+    },
+    {
+     "title": "Skoda Volkswagen's ₹12,000 crore customs tax battle: Bombay HC defers verdict to Dec 14",
+     "desc": "The Bombay High Court has deferred its verdict to December 14 on Skoda Auto Volkswagen India's challenge to a $1.4 billion customs tax demand over the classification of imported car parts.",
+     "src": "CNBCTV18",
+     "date": "Sun, 29 Nov 2026 22:32:00 GMT",
+     "url": "https://www.cnbctv18.com/auto/skoda-volkswagens-%E2%82%B912000-crore-customs-tax-battle-bombay-hc-de"
+    },
+    {
+     "title": "ON Stock Climbs Overnight: ON Semiconductor Bags Hybrid And Electric Vehicle Power-System Deals With Nidec Mobility, Toyota Industries",
+     "desc": "ON Semiconductor announced that Nidec Mobility has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles, and also announced a deal to collaborate with Toyota ...",
+     "src": "Stocktwits",
+     "date": "Sun, 29 Nov 2026 22:30:00 GMT",
+     "url": "https://stocktwits.com/news-articles/markets/equity/on-stock-climbs-overnight-on-semiconductor-bags-"
+    },
+    {
+     "title": "TRICON Garage reveals Kaden Honeycutt's crew chief for 2027",
+     "desc": "Kaden Honeycutt will continue working with Scott Zipadelli during the 2027 NASCAR Truck Series season. TRICON Garage confirmed on November 20 that the championship-winning combination will remain ...",
+     "src": "Motorsports Wire",
+     "date": "Sun, 29 Nov 2026 22:22:00 GMT",
+     "url": "https://motorsportswire.usatoday.com/story/sports/motor/nascar/2026/11/30/tricon-garage-reveals-kade"
+    },
+    {
+     "title": "76ers Fall To Rockets As Alperen Şengün Scores 21 Points",
+     "desc": "Alperen Şengün scored 21 points as the Houston Rockets beat the Philadelphia 76ers 131-93 Saturday at Toyota Center. Houston improved to 15-5 with six players in double figures.",
+     "src": "Yardbarker",
+     "date": "Sun, 29 Nov 2026 22:11:00 GMT",
+     "url": "https://www.yardbarker.com/nba/articles/76ers_fall_to_rockets_as_alperen_engn_scores_21_points/s1_17"
+    }
    ]
   },
   {
-   "source": "InsideEVs",
-   "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFF",
-   "ok": true,
-   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Reuters",
-   "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMURJMlpXTkpaTWppVXZWTmF4X1V",
-   "ok": true,
-   "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Motor1.com",
-   "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzBnbG1BeVU0OGY1czZtOXJjVlh",
-   "ok": true,
-   "url": "https://www.motor1.com/features/816977/why-front-and-rear-tires-need-different-pressure/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Automotive News",
-   "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk",
-   "ok": true,
-   "url": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Reuters",
-   "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlB",
-   "ok": true,
-   "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Electrek",
-   "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWN1MW01amFqczZmd3dsLVkzTEx",
-   "ok": true,
-   "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
-   "raw_keys": [
-    "success",
-    "decoded_url"
-   ]
-  },
-  {
-   "source": "Bloomberg",
-   "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1",
-   "ok": true,
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
-   "raw_keys": [
-    "success",
-    "decoded_url"
+   "q": "auto industry tariffs",
+   "n": 11,
+   "items": [
+    {
+     "title": "Carney says Trump's demands would dismantle Canadian auto industry as Trump announces new tariffs",
+     "desc": "TORONTO — Prime Minister Mark Carney said Monday that U.S. trade demands confirmed Canada's fears that U.S. President Donald Trump was seeking to dismantle its auto industry, as Trump threatened new ...",
+     "src": "spectrumlocalnews",
+     "date": "Sun, 29 Nov 2026 12:24:00 GMT",
+     "url": "https://spectrumlocalnews.com/us/snplus/international/2026/08/24/u-s--canada-tariffs-trade-fight"
+    },
+    {
+     "title": "Ford, Unifor’s Payne tie auto emissions penalty relief to production guarantees",
+     "desc": "Ford and Unifor's Lana Payne want automakers to guarantee Canadian production in exchange for emissions penalty relief — a deal that could redraw the EV mandate standoff.",
+     "src": "The Hub",
+     "date": "Sun, 29 Nov 2026 06:21:00 GMT",
+     "url": "https://thehub.ca/2026/11/29/ford-unifors-payne-tie-auto-emissions-penalty-relief-to-production-guar"
+    },
+    {
+     "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+     "desc": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from China.",
+     "src": "FreightWaves",
+     "date": "Sun, 29 Nov 2026 04:00:00 GMT",
+     "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-ch"
+    },
+    {
+     "title": "An automobile market rebrand",
+     "desc": "Whether the market is changing with them depends less on the cars than on how the rules governing them are written. In Pakistan’s automobile sector, market structure is not the outcome of competition ...",
+     "src": "thenews",
+     "date": "Sat, 28 Nov 2026 16:00:00 GMT",
+     "url": "https://www.thenews.pk/tns/detail/1451266-an-automobile-market-rebrand"
+    },
+    {
+     "title": "Carney’s Rival Heads to Washington in Bid to End Trump Tariffs",
+     "desc": "Pierre Poilievre heads to Washington as Trump's tariffs hit Canada's auto industry and American-made vehicles lose market share.",
+     "src": "Newsweek",
+     "date": "Sat, 28 Nov 2026 09:35:00 GMT",
+     "url": "https://www.newsweek.com/carneys-rival-heads-washington-trump-tariffs-canada-12775671"
+    },
+    {
+     "title": "A dismal year for auto sales around Pittsburgh got a surprise October boost",
+     "desc": "Automobile sales in the Pittsburgh region were up a scant 0.9% in October, but compare that with the year-to-date sales numbers, which are down 2.6%.",
+     "src": "Pittsburgh Post-Gazette",
+     "date": "Sat, 28 Nov 2026 01:00:00 GMT",
+     "url": "https://www.post-gazette.com/business/personal-finance/auto-sales-pittsburgh-scott-sturgis-TAYWEJZHI"
+    },
+    {
+     "title": "Renewed US tariffs: Which Malaysian companies are most exposed? [WATCH]",
+     "desc": "Several Malaysian-listed technology companies derive more than half of their revenue from the United States (US), leaving them particularly exposed to Washington's renewed tariff push, according to ...",
+     "src": "KLSE Screener",
+     "date": "Sat, 28 Nov 2026 00:00:00 GMT",
+     "url": "https://www.klsescreener.com/v2/news/view/1837295/renewed-us-tariffs-which-malaysian-companies-are-m"
+    },
+    {
+     "title": "Keeping the (expensive) lights on not enough for SA’s auto sector: report",
+     "desc": "This is according to a report commissioned by Ford South Africa, Making the Case for a Compelling National Proposition, compiled by think-tank the Centre for Risk Analysis (CRA). The report said ...",
+     "src": "sundaytimes.timeslive",
+     "date": "Fri, 27 Nov 2026 21:00:00 GMT",
+     "url": "https://www.sundaytimes.timeslive.co.za/business/2026-11-28-keeping-the-expensive-lights-on-is-not-e"
+    }
    ]
   }
- ],
- "og": [
-  {
-   "source": "Reuters",
-   "status": "<HTTPError 401: 'HTTP Forbidden'>"
-  },
-  {
-   "source": "BigGo Finance",
-   "status": "ok",
-   "len": 150,
-   "desc": "GAC Toyota will launch the Highlander 9X in the first quarter of 2027, making it the first Toyota model worldwide to use a range-extended powertrain.…",
-   "p": [
-    "Ask AINewsMarketsEarnings CallsCalendarWatchlistPodcastsInfluencersEarnings CallsCalendarWatchlistPodcastsInfluencersMoreAsk AINewsWatchlistHoldingsMarketsEarnings CallsCalendarPodcastsInfluencers{\"@c",
-    "GAC Toyota, the venture that builds Toyota vehicles for the Chinese market, said the fifth-generation Highlander will make its global debut in the first quarter of next year. The model is one of two r"
-   ]
-  },
-  {
-   "source": "Motor1.com",
-   "status": "ok",
-   "len": 0,
-   "desc": "",
-   "p": []
-  },
-  {
-   "source": "InsideEVs",
-   "status": "ok",
-   "len": 0,
-   "desc": "",
-   "p": []
-  },
-  {
-   "source": "Reuters",
-   "status": "<HTTPError 401: 'HTTP Forbidden'>"
-  },
-  {
-   "source": "Motor1.com",
-   "status": "ok",
-   "len": 0,
-   "desc": "",
-   "p": []
-  },
-  {
-   "source": "Automotive News",
-   "status": "<HTTPError 403: 'Forbidden'>"
-  },
-  {
-   "source": "Reuters",
-   "status": "<HTTPError 401: 'HTTP Forbidden'>"
-  },
-  {
-   "source": "Electrek",
-   "status": "ok",
-   "len": 129,
-   "desc": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either....",
-   "p": [
-    "Go to the Electrek home page Switch site 9to5Mac Logo9to5Mac 9to5Google Logo9to5Google 9to5Toys Drone DJ LogoDroneDJ Space Explored About Privacy Toggle social menu Toggle dark mode Search for: Submit",
-    "“Do you have an ‘end-of-the-world’ charging plan?” wrote Redditor AshesT0Aces, asking a question that many would-be electric vehicle drivers have probably asked themselves. “Serious question for EV ow"
-   ]
-  },
-  {
-   "source": "Bloomberg",
-   "status": "<HTTPError 403: 'Forbidden'>"
-  }
- ],
- "feeds": [
-  {
-   "name": "CNBC Autos",
-   "items": 30,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "Electrek",
-   "items": 150,
-   "desc_len": 314,
-   "desc": "High fuel prices and the success of Nissan’s latest, EV-first plug-in hybrid Rogue are driving the automaker to a bit of a renaissance, and its US dealers are clamoring for a new, rugged off-roader. N"
-  },
-  {
-   "name": "InsideEVs",
-   "items": 20,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "Motor1",
-   "items": 20,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "Carscoops",
-   "items": 20,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "TechCrunch Transportation",
-   "items": 20,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "The Verge Transportation",
-   "items": 10,
-   "desc_len": 0,
-   "desc": ""
-  },
-  {
-   "name": "Autoblog",
-   "error": "<HTTPError 403: 'Forbidden'>"
-  },
-  {
-   "name": "Automotive News Europe",
-   "error": "<HTTPError 403: 'Forbidden'>"
-  },
-  {
-   "name": "Electrive",
-   "items": 30,
-   "desc_len": 425,
-   "desc": "If an electric vehicle charges inadequately or fails completely, the cause is not necessarily with the operator of the charging station. Multiple stakeholders are often involved, and have so far rarel"
-  },
-  {
-   "name": "Autocar",
-   "items": 39,
-   "desc_len": 6059,
-   "desc": "<a href=\"/car-news/new-cars/new-jeep-renegade-take-vw-t-roc-ice-and-ev-2030\"><img src=\"https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-d"
-  },
-  {
-   "name": "Reuters (google proxy)",
-   "items": 100,
-   "desc_len": 385,
-   "desc": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjhVd0d5RXllWXU0eVIyWEpPOURjZjlFTmRxVlJDRjIxZk9qY1Jzbkh2VVNJd3NOb1puR3dhdDNZMFVSVEJBa1lsWTFOQ085ZXZhZ25hRk95dkE2WTJwU3BfajlIZzd6TjV5T0lBdF"
-  }
- ],
- "translate": {
-  "google_gtx": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
-  },
-  "google_clients5": {
-   "ok": true,
-   "sample": "[\"토요타는 전기차 수요가 증가함에 따라 내년 유럽에서 새로운 하이브리드 SUV를 출시할 계획이다.\"]"
-  },
-  "google_mobile": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
-  },
-  "mymemory": {
-   "ok": false,
-   "sample": "{\"responseData\":{\"translatedText\":\"\\ub3c4\\uc694\\ud0c0\\ub294 \\uc804\\ub3d9\\ud654 \\ucc28\\ub7c9\\uc5d0 \\ub300\\ud55c \\uc218\\uc694\\uac00 \\uc99d\\uac00\\ud568\\uc5d0 \\ub530\\ub77c \\ub0b4\\ub144\\uc5d0 \\uc720\\ub7fd\\"
-  },
-  "clients5_batch": {
-   "ok": true,
-   "sample": "[\"토요타는 전기차 수요가 증가함에 따라 내년 유럽에서 새로운 하이브리드 SUV를 출시할 계획이다.\",\"Stellantis는 유럽에서 Ram Rampage를 보여줍니다.\"]"
-  }
- }
+ ]
 }
