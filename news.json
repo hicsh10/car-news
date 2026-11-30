@@ -1,20 +1,52 @@
 {
- "updated": "2026-11-30T08:33:05.145084+09:00",
+ "updated": "2026-11-30T09:41:43.805514+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "지구 883바퀴 달렸다…현대차그룹 '모하비 지옥' 3540만km",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DcHB3bkpJUnFKdGRxemV1bFc5ZXBiSXdVS0l2RVpnT3FWSjlCU3hzS1o5R25MbnpwSEgzRjlteEtPS192WkJVWVZDWER6cDdJYlRCVFVSa0txeEFGdDdFUHByOVRjLURC?oc=5",
-    "source": "아세안익스프레스",
-    "published": "2026-11-30T07:11:04+09:00",
+    "title": "전기주행 80㎞ 이상 PHEV에 3년 유예…EU, 자동차 탄소배출 규제 또 완화",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWEtrSjVzVkNOeEdjTHp1aTFlMDdrRnpzSGJiVTJxbkk1VXB0dm5ZUGE0RnBhbFdxb0tTa0M5SU5EUXdwWU1jLWoxS1NNN3lmUkZheGMxWXpXVExnYVVkTkI5VHJkMVZsa3c?oc=5",
+    "source": "임팩트온",
+    "published": "2026-11-30T09:31:52+09:00",
     "category": "domestic",
     "lang": "ko"
    },
    {
-    "title": "\"中 BYD, 글로벌 완성차 첫 4위…현대차그룹 바짝 추격\"",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pY1pLMXdmZlY3aEkycmd1LTQwcXVCQmwwLUs0SGN2UmVrajV1aFRDM3JjMjBialNLWFhxNnl6Z0hKMjdhM0pkandMbzlXaWxNRk82SEVwa002MGhqS2ZpMmgxdFZkaVpjemc?oc=5",
-    "source": "뉴스버스",
-    "published": "2026-11-30T06:46:34+09:00",
+    "title": "금호타이어, 아우디 신형 A6 올로드에 신차용 타이어 공급",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vYWtOOTIwYmNrS18talR6TUJpWGpzb1ZqUS0ycnRlc0l4WFZrZTlGckthUXlxSUJsWERZeGZMVUgxSGJBYzlMNEpDaERrQ3F1NGpUaU9SQWh5enlHaHB6eF9rVXExejNBMm9VWUJjMkFndVpvQjdiMk5OMVJNaVXSAZMBQVVfeXFMTzd5QVprdFYtcWdFbEdYYzl3Skx4QVA1YWkzUUNCTnFHQ2xMQ3dTaExpYUI1LXNnZ1R5OTlmVFVIQi1MU3hXbV9oRWNRNmhaN0UycVowRURpMDZmLWpib0x2OTB3TW9UUmJtemJ2SzdqOFRGVzhRcU5WbE9QbXRzUzY0NEJWY19iWlN6eGxBbUxRb3NN?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-11-30T09:20:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXNrbG1uSVZEby1OTXQzUlVTX3cwUXlJcGtTVWhyS0V5S2RZby1nTEhJUTZhZmVmZ2w4WTZtZnhNNnV5VnZhdGxPZjZ6Vmw1amp4bTh6S1dLRHZCMVBzYlBqdF9rNXRwblZ2S2RIMWhRVFl2Mlg2Mm14dzZ2d2tXUVNsTmtfQ252V0NlaHE2bw?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-30T09:01:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점”",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHNkQjdCcUp5V2NGTUFfSWRfV1RaMlREVXJ4THJRMUNBZWJSX2c0UmdZVDE5bjZ2Mk5DbXRPalJyWDVvRDZuaEw2ZmxKNDhXNDExZ0ViTUJoaEhyYW1IU0J3?oc=5",
+    "source": "한겨레",
+    "published": "2026-11-30T08:57:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "현대차·CATL, 배터리 교체 생태계 공동 구축…글로벌 시장 공략 '동맹 강화'",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeUZYRWxwNzlPUGVBYnc0Z1Q4dDFEYjFpcGNGT3l5a3pLZ2JGVVpUZDZiQVN6VHFzWTA1MDE1ZWVtOVZvTl81WmZ4WG01R05ZSnNRMElET0dMRnpZaGEzOEk5NA?oc=5",
+    "source": "더구루",
+    "published": "2026-11-30T08:53:10+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "전남광주통합특별시, 자율주행차 도심 실증 시작…내년 1월까지 200대 투입",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ETEs4QjNKRzBSdEdjbjk2VWluMVdmdVdJRmRVclJtOS1EcFM0MGRLdF9HZkVYT2VUMlhjMl81S3VWNHJtSVlkZWVvXzgyajVlN2dkUTJORGJ3RWlyaGl4SlNRd3M?oc=5",
+    "source": "매일일보",
+    "published": "2026-11-30T08:49:18+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -27,34 +59,10 @@
     "lang": "ko"
    },
    {
-    "title": "한국 전기차 43.2% 점령한 중국산…대당 400만원 지원책 또 연기",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXdzM0NHSnZUYVZVWF9GYTJVM2NPb1lHOGNYQWRUVFZ0ZDU2U0wtbGR0bUZUbzJTdmtZTDRhNW4zVS1mc1A4cUF1YnpCOFdlT3lTdVBxZDVqX3QwUWNkZl91RFBhVFBXaGhpajdBZ1Z2SlRIdlppWW5KZjZfOHRreDZqa1lXekF5?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-11-30T06:22:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점”",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHNkQjdCcUp5V2NGTUFfSWRfV1RaMlREVXJ4THJRMUNBZWJSX2c0UmdZVDE5bjZ2Mk5DbXRPalJyWDVvRDZuaEw2ZmxKNDhXNDExZ0ViTUJoaEhyYW1IU0J3?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-30T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "기아 프랑스 법인의 신차 주문 70%가 순수 전기차로 쏠리며 유럽 전동화 전환 선도",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3YxeWp0YWJaemhmMzR4Skw3ZlNwZnhSOGpmTzNlR0dfUG84ZUtYeXVuRmFyemV4RjRnbU5VY2hOekdRZlZDNWZhZXNLdXRZVm9sWmlKNVo1WkQ4QjlpZkRFb2JfY1VMUUc1V3pQWWUxeVBUa2g4TXhGU0cxZnpHOHNRbE1CR0U1?oc=5",
     "source": "글로벌이코노믹",
     "published": "2026-11-30T05:53:28+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "2035년 새 택시는 100% 전기차로! - 카드/한컷 | 멀티미디어",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2p4aVVWeUhoY0F4UFFHMlJ2V1huRmtuYkxmc0dRQUI5cUFqR2RmcWhLYVhUUHFDVDUzQk5oUkppaTNVU1g3LUJOcjZwVmlFQjdHbE81U0ZKX084TkdMQWNnWkxNS3p1dVBDa09fWHBoS3hzODFGdWFJOVZGY2U5SXU5QXMzOFV0cjVxY3VR?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-11-30T00:22:30+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -68,22 +76,34 @@
    },
    {
     "title": "EU, 플러그인 하이브리드차 배출량 규제 3년 연기…자동차 업계 요구 수용",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB0gGyAUFVX3lxTE10a1U5RDRSUE5DcnVXaDZoUkthMjI3QU9zZGVlR1lfSjEyaURXWjRJSWhLS2xEeGVxT2dMMFZwZDlyR1l3ZnBFUWZqbmxFYXBsbW9CQnUyODNoNW9SaEJuMWROUmlGZngzdHR1UmdId3ZhQU1JenN0aG5ia3VnTllzTkRBTUVkTXhjeWFrZE5Uc1NYSlA1TjJNaE9lUE81VWdZV0w0RnEwajZHSGJZRHRydkE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmdEZktxcDdvY3ZzaHdBLUJ3eTZMa2RNVmhHMmV4QzVqT2paRWVmUlZOdHZFdzZoYWRrTHN6OHNUNC1lUGlfdlBNUUN1VGZUbDYzLTh4Yl9ZUFJxQWw0V0lyTXJpMWh5XzJvazdiWHotWG9YUkNNN2xjcUhKOTNCUnctVXdUZFowMGhHWU5yM2RQS0VNV21CN3FreWotZ9IBsgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB?oc=5",
     "source": "Chosunbiz",
     "published": "2026-11-29T21:36:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "중국산 전기차 공습 가속화… 경남 자동차·부품업계 비상",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pejB4UDZ2blMzV2R3aVh4MEljWlJKMmQzYW01TE85TmVrdVpkLUExb2pwbEt1Q2V0NUduQWxQSUVDbUJUM1RqWUxGaTZjR0VMNFMySVZBSWNwdUFHZGdpbjFJaG8wRGhHb3lv?oc=5",
-    "source": "경남신문",
-    "published": "2026-11-29T18:42:53+09:00",
     "category": "domestic",
     "lang": "ko"
    }
   ],
   "global": [
+   {
+    "title": "Check out Tesla's stock price (TSLA) in real time",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pR213ZUpIdDg2U3dsNmhJSVJfMWtsSGc1Z21nUjZJS0FvY3AzWUJvU3luTHdSVGthcWJUOENBaVJ6RmJXbUs4?oc=5",
+    "source": "CNBC",
+    "published": "2026-11-30T08:29:49+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "테슬라 주가(TSLA)를 실시간으로 확인해보세요",
+    "translated": true
+   },
+   {
+    "title": "A Forgotten Italian Automaker Is Back With A New Sports Car",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taGFJcEVKaWNsbDNYS0dUYnBVZDBZVU9IdThneGQ2Qk9YSkxmMUdjVjU4Wms5eDN1c2tiWGtEM3pPNjVRWmhycWRfTzhjZjAzWU51MjFOaUw2WnVJd0Y5MGowQjNRanBjNlE?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-30T05:27:36+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "잊혀진 이탈리아 자동차 제조업체가 새로운 스포츠카로 돌아왔습니다.",
+    "translated": true
+   },
    {
     "title": "Meet Ford's New Le Mans Fighter: The GT41",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
@@ -125,16 +145,6 @@
     "translated": true
    },
    {
-    "title": "Have it your way: Automakers cater to growing demand for custom vehicles",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGFWX3JabkpvWVBNZnpSVXNIQUlrY1FxckZzSHZnVGhUeFJjandBdzloMmFDclFLVXMtbGJ6Ukh6R25pbWNoZE41SWNwbWhLR24xUHk5ZElmSFoydXI0NmtPeVFVbVhyNmFZV0lGai1USDNHT0U2ZkxWdjIxOVM4eWZUcVRWZw?oc=5",
-    "source": "Automotive News",
-    "published": "2026-11-29T20:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "원하는 대로 진행하세요: 자동차 제조업체는 맞춤형 차량에 대한 수요 증가에 부응합니다.",
-    "translated": true
-   },
-   {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
     "source": "Reuters",
@@ -162,16 +172,6 @@
     "category": "global",
     "lang": "en",
     "title_ko": "미국 폭스바겐에게 풀사이즈 픽업트럭과 SUV는 매우 중요하다",
-    "translated": true
-   },
-   {
-    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUlZVlNEeTluMTYtSkRySVk3TDdZeExId3N2UVEwcmhfaDhFWGp1R1hNT1F4aUVoTlJrMk82U3BjOTdCb1VCWGE1YVdXTi1PNVR6T244WFJjLVdwZ05xZXlrM3Vsd3g3X1VWdkN6WjJCcGdma2wwMDc1Q1QxblRNN3ZDMG1uRktPX19xT1diZlhCMVNwbjBmRmxnYUxmUTJhekZ4U01PN1RDWWhQV3R1THZ2dlUzWkE?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-28T23:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Tesla Powerwall에서는 판매되지 않나요? 훌륭한 배터리 대안이 있습니다 [업데이트]",
     "translated": true
    },
    {
