@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:17:41.471739+09:00",
+ "updated": "2026-11-30T16:20:40.834700+09:00",
  "categories": {
   "domestic": [
    {
@@ -12,11 +12,11 @@
     "lang": "ko"
    },
    {
-    "title": "재경위 조세소위, 주가누르기방지법 의결...국산 전기차 세액공제도 신설",
-    "link": "https://www.chosun.com/politics/politics_general/2026/11/30/CTLVRPDIZBA63LD6PK4IV2Z45M/",
-    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2VLR3hKb2dhMlQwa2pXYnUxTzhXc1k4U0tlVXpSb29Ddm0wRE5UMWk0RTJwRXd1UEY5Nm9YV3BoNHlZY0R6SDlJZ3pWWWZSSldRSDBMd2otQk56U09XRmUwS09HT0VLRElQNDdmZHdhRkVaLW95Z3dxOHhCd2VtZHRsSVd0aXNYRTVGb1pUdU4?oc=5",
-    "source": "조선일보",
-    "published": "2026-11-30T14:14:00+09:00",
+    "title": "[현장] \"운전보조 넘어 완전 무인으로\"…광주도심 달린 자율주행차",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261130087300054",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYUWtlZDUtd0JRcEU0VmpTcUItSTltSFlRdDJ5NzJWb1B4eXVic2x1ZDVBQlJPM18tcFVPOGFxeF9yLWxWMmF3cldCOVFUcXUxa3F0V3RNTUI0Mzl1SGtucdIBYEFVX3lxTFBYUWtlZDUtd0JRcEU0VmpTcUItSTltSFlRdDJ5NzJWb1B4eXVic2x1ZDVBQlJPM18tcFVPOGFxeF9yLWxWMmF3cldCOVFUcXUxa3F0V3RNTUI0Mzl1SGtucQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-11-30T14:08:59+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -95,30 +95,6 @@
   ],
   "global": [
    {
-    "title": "Meet Ford's New Le Mans Fighter: The GT41",
-    "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-30T15:51:51+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
-    "translated": true,
-    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다."
-   },
-   {
-    "title": "How China's BYD laid groundwork for first European car plant deal",
-    "link": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd5a3lBbGFEVFpRcWEwWEVCSmhORWxWWHFha1RUbTR6QU9FQzVJQndzUFpaeW1EMFBqcC1qZUlUQUpnMDc0RVRBUzNwZkpQY2ktWnh4UG4wRUZVZ2ZCdURDRW5fUG94U2Y0WE9GcWR0c190T3hLRzZ5cnVuc1BIbGFQbVdMRTRtY2M1d3BWZHRGZHg0VHljaDI1?oc=5",
-    "source": "Reuters",
-    "published": "2026-11-30T15:03:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국의 BYD가 최초의 유럽 자동차 공장 거래를 위한 토대를 마련한 방법",
-    "translated": true,
-    "summary_ko": "작성자: Giulio Piovaccari, Gilles Guillaume 및 Nick Carey 밀라노/파리/런던, 11월 30일(로이터) - 유럽이 올해 초 국내 자동차 생산에 대한 규정을 강화하고 중국으로부터의 수입을 제한함에 따라…"
-   },
-   {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
     "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
@@ -128,7 +104,7 @@
     "lang": "en",
     "title_ko": "베트남-중국 합작회사, 자동차 공장 설립, 칩, 로봇 공장 건설 시작",
     "translated": true,
-    "summary_ko": "하노이, 11월 30일 (로이터) - 베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다."
+    "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다."
    },
    {
     "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
@@ -143,6 +119,18 @@
     "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…"
    },
    {
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-11-30T02:35:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐딜락 비스티크(Cadillac Vistiq)는 럭셔리하게 좋은 거래이지만 오래 가지 못할 수도 있습니다.",
+    "translated": true,
+    "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다."
+   },
+   {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
     "link": "https://www.azernews.az/region/268321.html",
     "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5",
@@ -153,6 +141,18 @@
     "title_ko": "독일 자동차 제조사 메르세데스-벤츠, 자발적인 인력 감축 계획",
     "translated": true,
     "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다."
+   },
+   {
+    "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
+    "link": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5",
+    "source": "Autoblog",
+    "published": "2026-11-29T23:45:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 제조업체가 수류탄 폭발에도 견딜 수 있는 배터리를 출시했습니다.",
+    "translated": true,
+    "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다."
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
@@ -167,6 +167,30 @@
     "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다."
    },
    {
+    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-29T22:27:12+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "저는 중국차를 수십대 운전해 봤습니다. 미국인들은 이 4가지 기능을 놓치고 있습니다",
+    "translated": true,
+    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다."
+   },
+   {
+    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+    "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
+    "source": "FreightWaves",
+    "published": "2026-11-29T21:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "국경지대 멕시코: 중국 경쟁업체들이 기반을 확보함에 따라 관세로 북미 자동차 제조업체들이 압박을 받고 있습니다.",
+    "translated": true,
+    "summary_ko": "전 도요타 멕시코 CEO 루이스 로자노는 미국, 멕시코, 캐나다가 중국과의 경쟁에 맞서기 위해서는 통합된 산업 및 무역 전략이 필요하다고 말했습니다. 포스트 보더랜드 멕시코: 관세 압박…"
+   },
+   {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
     "link": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
@@ -176,31 +200,7 @@
     "lang": "en",
     "title_ko": "인도는 폭스바겐의 경쟁자들이 자동차 부품을 같은 방식으로 수입한다는 주장은 '오해의 소지가 있다'고 말했습니다.",
     "translated": true,
-    "summary_ko": "뉴델리, 11월 29일(로이터) - 인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 하여 그들이 더 낮은 임금을 지불한다고 주장했다고 ​​밝혔습니다."
-   },
-   {
-    "title": "Shopping the 2025 Kia Telluride vs. the 2027 Kia Telluride",
-    "link": "https://www.caranddriver.com/features/a74554253/2025-kia-telluride-vs-2027-kia-telluride-shopping/",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMwOFNkZnMyWjJVOWdUV2IyQWtmak5TbkIxQWNLUFNpM1A2OEk3WUdqbWxoZmw5OFdRSTJNWWdyWHdMV2RLakV5cGxkQm94UzBUM1YyTzZuaG5BQTU4WHpUMElmTXIya1dIaEc4Nzk0SVdUQzlVN1hBY2pCMW1XTWtia1FVOUtJRmFQalBsaXM0SnR0WW9QcjRNb2RpaGM?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-11-29T05:02:38+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2025년 기아 텔루라이드와 2027년 기아 텔루라이드 쇼핑하기",
-    "translated": true,
-    "summary_ko": "가장 최근의 텔루라이드를 소유하고 있다면 새 것을 교환하고 싶은 충동을 느껴야 합니까? 이제 막 남은 2025 텔루라이드를 구입한 시어머니에게 물어봅니다."
-   },
-   {
-    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-    "link": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
-    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUlZVlNEeTluMTYtSkRySVk3TDdZeExId3N2UVEwcmhfaDhFWGp1R1hNT1F4aUVoTlJrMk82U3BjOTdCb1VCWGE1YVdXTi1PNVR6T244WFJjLVdwZ05xZXlrM3Vsd3g3X1VWdkN6WjJCcGdma2wwMDc1Q1QxblRNN3ZDMG1uRktPX19xT1diZlhCMVNwbjBmRmxnYUxmUTJhekZ4U01PN1RDWWhQV3R1THZ2dlUzWkE?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-28T23:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Tesla Powerwall에서는 판매되지 않나요? 훌륭한 배터리 대안이 있습니다 [업데이트]",
-    "translated": true,
-    "summary_ko": "점점 더 극단적인 날씨, 전력 수요 증가, 데이터 센터의 급속한 확장 사이에서 에너지 독립이 시작되고 있습니다."
+    "summary_ko": "인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 했다고 밝혔습니다."
    },
    {
     "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
@@ -212,11 +212,12 @@
     "lang": "en",
     "title_ko": "볼보는 엘빌의 50주년을 맞아 전기차 반세기를 기념했습니다.",
     "translated": true,
-    "summary_ko": "9.5kW 전기 모터를 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공합니다."
+    "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다."
    }
   ]
  },
  "errors": [
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests",
   "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
   "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
   "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
