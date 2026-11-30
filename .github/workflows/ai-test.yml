@@ -1,0 +1,59 @@
+name: AI 요약 시험 (임시)
+
+on:
+  push:
+    branches: [main]
+    paths: ["summarize.py", ".github/workflows/ai-test.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: 실행 환경 정보
+        run: nproc; free -g | head -2
+      - name: llama.cpp 받기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p llm && cd llm
+          gh release download -R ggml-org/llama.cpp --pattern "*bin-ubuntu-x64.zip" --clobber
+          unzip -q -o *.zip
+          SERVER=$(find "$PWD" -name llama-server -type f | head -1); chmod +x "$SERVER"
+          echo "SERVER=$SERVER" >> $GITHUB_ENV
+          ls *.zip
+      - name: 시험 요약 (작은 모델 1.7B, 비교용 4B)
+        run: |
+          mkdir -p diag
+          echo "[]" > diag/ai_meta.json
+          try_model () {  # 이름, 후보 주소들
+            name=$1; shift
+            for u in "$@"; do
+              if curl -fsSL --retry 3 -o llm/$name.gguf "$u"; then
+                size=$(stat -c %s llm/$name.gguf)
+                start=$(date +%s)
+                python summarize.py "$SERVER" llm/$name.gguf --dry diag/ai_$name.json || true
+                python -c "import json;m=json.load(open('diag/ai_meta.json'));m.append({'name':'$name','url':'$u','bytes':$size,'sec':$(( $(date +%s) - start ))});json.dump(m,open('diag/ai_meta.json','w'))"
+                rm -f llm/$name.gguf
+                return
+              fi
+            done
+            echo "$name 모델을 받지 못함"
+          }
+          try_model q1.7b \
+            "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q4_K_M.gguf" \
+            "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf"
+          try_model q4b \
+            "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf" \
+            "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf"
+      - name: 결과 저장
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add diag/ || true
+          git commit -m "AI 요약 시험 결과" && (git pull --rebase -q origin main && git push) || true
