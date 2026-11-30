@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:20:40.834700+09:00",
+ "updated": "2026-11-30T16:22:29.464814+09:00",
  "categories": {
   "domestic": [
    {
@@ -95,6 +95,18 @@
   ],
   "global": [
    {
+    "title": "Meet Ford's New Le Mans Fighter: The GT41",
+    "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-30T15:51:51+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드의 새로운 르망 파이터: GT41을 만나보세요",
+    "translated": true,
+    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다."
+   },
+   {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
     "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
@@ -119,16 +131,15 @@
     "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…"
    },
    {
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5",
-    "source": "TechCrunch",
-    "published": "2026-11-30T02:35:00+09:00",
+    "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+    "link": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-30T03:34:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "캐딜락 비스티크(Cadillac Vistiq)는 럭셔리하게 좋은 거래이지만 오래 가지 못할 수도 있습니다.",
-    "translated": true,
-    "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다."
+    "title_ko": "Tesla는 이미 캐나다의 중국 EV 수입 할당량의 90%를 차지했습니다.",
+    "translated": true
    },
    {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
@@ -143,18 +154,6 @@
     "summary_ko": "독일 자동차 제조사인 메르세데스-벤츠(Mercedes-Benz)는 운영 비용을 절감하고 인력을 합리화하기 위한 광범위한 전략의 일환으로 자발적 정리해고 프로그램을 도입할 계획입니다."
    },
    {
-    "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
-    "link": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5",
-    "source": "Autoblog",
-    "published": "2026-11-29T23:45:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 제조업체가 수류탄 폭발에도 견딜 수 있는 배터리를 출시했습니다.",
-    "translated": true,
-    "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다."
-   },
-   {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
     "link": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5",
@@ -167,28 +166,15 @@
     "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다."
    },
    {
-    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
-    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-11-29T22:27:12+09:00",
+    "title": "Stellantis brings Brazil-built Ram Rampage to Europe as pickup market shifts",
+    "link": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk0WWpRdXFSOUVUU09sWlRWdklDMDBNWXQtMjRWbVRXWXVMMXdPdEQyRUFvNzVuQ21zNVNBWjhCcEpaYl9MOVlsd2N4dVNxYWk5V2Yya3dRSlN4eEV2a25YQm5jUVAyWHhNczZZRVV4R3FrejdObGt2aFpPZw?oc=5",
+    "source": "Automotive News",
+    "published": "2026-11-29T20:21:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "저는 중국차를 수십대 운전해 봤습니다. 미국인들은 이 4가지 기능을 놓치고 있습니다",
-    "translated": true,
-    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다."
-   },
-   {
-    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-    "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
-    "source": "FreightWaves",
-    "published": "2026-11-29T21:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "국경지대 멕시코: 중국 경쟁업체들이 기반을 확보함에 따라 관세로 북미 자동차 제조업체들이 압박을 받고 있습니다.",
-    "translated": true,
-    "summary_ko": "전 도요타 멕시코 CEO 루이스 로자노는 미국, 멕시코, 캐나다가 중국과의 경쟁에 맞서기 위해서는 통합된 산업 및 무역 전략이 필요하다고 말했습니다. 포스트 보더랜드 멕시코: 관세 압박…"
+    "title_ko": "Stellantis는 픽업 시장의 변화에 ​​따라 브라질에서 제작한 Ram Rampage를 유럽에 선보입니다.",
+    "translated": true
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
@@ -213,18 +199,21 @@
     "title_ko": "볼보는 엘빌의 50주년을 맞아 전기차 반세기를 기념했습니다.",
     "translated": true,
     "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다."
+   },
+   {
+    "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-11-28T17:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
+    "translated": true
    }
   ]
  },
- "errors": [
-  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41",
-  "요약(bing): ParseError not well-formed (invalid token): line 1, column 41"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
