@@ -1,0 +1,111 @@
+[
+ {
+  "title": "Meet Ford's New Le Mans Fighter: The GT41",
+  "src": "요약문",
+  "chars": 94,
+  "sec": 11,
+  "ai": {
+   "title": "Ford의 새로운 Le Mans Fighter: GT41",
+   "points": [
+    "포드가 새로운 GT41 헬리코프드의 V8 엔진을 조립하는 800평방피트의 작업실을 방문했다.",
+    "GT41은 포드의 최신 헬리코프드로, 높은 성능과 효율성을 갖춘 차량이다.",
+    "GT41은 2024년에 출시될 예정이다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
+  "src": "요약문",
+  "chars": 174,
+  "sec": 6,
+  "ai": {
+   "title": "베트남-중국 JV 자동차 공장 개업, 반도체·로봇 공장 건설 시작",
+   "points": [
+    "베트남-중국 JV가 자동차 공장 개업했다.",
+    "반도체 및 로봇 공장 건설이 시작됐다.",
+    "Chery Automobile와 Geleximco가 협력해 자동차 산업에 진입했다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+  "src": "본문",
+  "chars": 3411,
+  "sec": 21,
+  "ai": null
+ },
+ {
+  "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+  "skip": "내용 부족"
+ },
+ {
+  "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
+  "src": "본문",
+  "chars": 2468,
+  "sec": 16,
+  "ai": {
+   "title": "메르เซ데스-벤츠, 2027년까지 3만명 이탈자원 절감 계획 발표",
+   "points": [
+    "메르세데스-벤츠는 2026년 12월부터 2027년 9월까지 3만명 이상의 직원을 대상으로 자원 절감 프로그램을 도입한다.",
+    "직원 중 제조에 직접 참여하지 않는 관리직 및 3년 이상 근무한 직원을 대상으로 한다.",
+    "2027년 3월까지 이탈하는 직원에게 추가 금액 제공을 위한 추가 혜택을 제공한다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
+  "src": "본문",
+  "chars": 3001,
+  "sec": 18,
+  "ai": {
+   "title": "EU 차량 규제 중단, 자동차 제조사 계획에 영향",
+   "points": [
+    "유럽연합은 전기차만으로 80km 이상의 범위를 가진 PHEV의 규제를 중단했다.",
+    "2030년 1월까지 현재의 규제가 유지되며 자동차 제조사에 계획의 안정성을 제공한다.",
+    "중국의 전기차 수입 제한을 강화해 자동차 산업의 경쟁을 가속화하고 있다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "Stellantis brings Brazil-built Ram Rampage to Europe as pickup market shifts",
+  "skip": "내용 부족"
+ },
+ {
+  "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
+  "src": "요약문",
+  "chars": 135,
+  "sec": 8,
+  "ai": {
+   "title": "인도는 벤틸만의 경쟁사들의 동일한 방법을 이용한 주장이 ' misleading' 이라고 말한다",
+   "points": [
+    "인도는 벤틸만의 경쟁사들이 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 ' misleading' 이라고 판단한다.",
+    "인도는 벤틸만이 경쟁사들의 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 'misleading' 이라고 판단한다.",
+    "인도는 벤틸만이 경쟁사들의 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 'misleading' 이라고 판단한다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+  "src": "본문",
+  "chars": 3500,
+  "sec": 20,
+  "ai": {
+   "title": "Volvo Elbil 50주년 기념, 전기차 역사 속에서의 발전",
+   "points": [
+    "Volvo Elbil은 1976년에 출시되며 전기차 역사의 시작을 알렸다.",
+    "Elbil은 Volvo의 전기차 전략에 대한 첫 번째 시도로, 전기차의 미래를 보여주었다.",
+    "Volvo는 2017년부터 전기차만을 제공하기로 결심했으며, 이는 전기차의 주류로 전환된 이후에도 지속되었다."
+   ],
+   "v": 1
+  }
+ },
+ {
+  "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
+  "skip": "내용 부족"
+ }
+]
