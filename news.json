@@ -1,37 +1,49 @@
 {
- "updated": "2026-12-01T06:44:15.295993+09:00",
+ "updated": "2026-12-01T07:56:47.068043+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "스즈키, 희소금속 뺀 ‘日 LFP 배터리’ 자체 양산 선언… 2029년 10월 가동",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/11/2026113022011571010c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdzBoV1lXRFRGYU5wT2I2MTZlRE04STVaOHRrTG1nSXJmQjVzNnlTd0lLS2dxM2paSGRqLURZZ25JV2k5VDRkMW04Q1JHQ0dLREZ1SkVvdHRTTW55M3dqV1lYMXhSRGQ5aEpUZVRFYlJFUXhEdW9ockhJMWlvQmRGcWFTb2ZQdFJP?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-01T06:05:00+09:00",
+    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-01T07:09:05+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "스즈키"
+     "현대차"
     ],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
+    "topic": "생산·공장",
+    "domain": "chosun.com",
     "coverage": 1
    },
    {
-    "title": "현대차·기아 ‘모베드’ 산업현장 첫 투입",
-    "link": "https://www.segye.com/newsView/20261130516045",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54S1RwRzJ4clpXRng4NkhleGR5OGxoVnZFdk9tc2V6bTY1OEJKenY5TG9XOHV6Z3JjMS1TU1NiNkVUV1A0Z2Z6a2RqTTljV3ZtTS0wVnRmRXbSAVRBVV95cUxNVUZIZ0E3NDM5OGNUdEJycXBsR0JLc3dITk1zUGROSEJMNmNCdzl6MzlsVUlSVW5NRWpMS3hHM0l4UEdXdVBWUm4wV0V6a1FBc2N1dXc?oc=5",
-    "source": "세계일보",
-    "published": "2026-12-01T06:00:00+09:00",
+    "title": "현대차 주가 바닥 찍었나...전기차 세액공제에 기대감 '쑥'",
+    "link": "https://www.hankyung.com/article/202611308946i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUWTBuYkN3UHFMNUstbWRKUy1IN1oxeng2eE52aGVPWk5uQ0hTWkZTZmRmWmFDemhiREo5dnlRZkROWEx1eW12NERZTHZZdk1zU0ZjUEptMG9yUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-01T07:00:02+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "현대차"
     ],
-    "topic": null,
-    "domain": "segye.com",
-    "coverage": 5
+    "topic": "정책·규제",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "[인사이드 스토리]'반도체·전기차?' 건설 사장님이 달라졌어요",
+    "link": "https://news.bizwatch.co.kr/article/real_estate/2026/11/30/0043",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESzZoZ3FkUXJoaXQ0bU1GQTNJZUhzVVlIUlJCdkVoUnhTNXRrM2p1MVRCdGNOc3NzWVBXejlreVFValQxNE1kYzZxLTdnMndHRGRZZXI3b2dsT0QxZ2oweVJEQUtKQXI1YWt0ZXpVZGQ?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-01T06:36:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 1
    },
    {
     "title": "“2029년 자율주행 완전 무인화 계획, 운영 사업 역량과 함께해야 가능”",
@@ -75,7 +87,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "dailymedi.com",
-    "coverage": 8
+    "coverage": 7
    },
    {
     "title": "비야디, EU 규제 뚫으려 프랑스 완성차 공장 직접 매입 추진",
@@ -103,22 +115,7 @@
     "companies": [],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
-    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-01T01:05:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 1
+    "coverage": 5
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -144,75 +141,53 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "biz.chosun.com",
-    "coverage": 1
+    "coverage": 2
    }
   ],
   "global": [
-   {
-    "title": "Meet Ford's New Le Mans Fighter: The GT41",
-    "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-01T03:00:51+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, GT41 V8 조립 작업장 개소",
-    "translated": true,
-    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다.",
-    "points": [
-     "포드가 GT41 하이퍼카용 V8 엔진 조립을 위한 작업장을 개소했다.",
-     "작업장 규모는 800평방피트로 알려졌다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 2
-   },
-   {
-    "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
-    "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3o2Ty1ieG5CTG5ieHJySGNlb210U0RPUkVZZkhUbTUwRUV2R3JtOEdCUGNrS0Q2ZHBEblB1OEJRdHMzeDB1ajNIVGNuN0s1Z0pPanR4YWJVa2h4bEUxakp6bkNCdDNzTThJMGNvNTdJZ1NMZ2J4TEdFLS1FT0hSc0JaVlF4SkFIWFRaaDdxLWUxNGlFYnIxWUt4blJONThsTmlQRU5tRQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-01T02:33:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 블랙 프라이데이에 유럽 중심부서 50% 가격 인하",
-    "translated": true,
-    "summary_ko": "블랙 프라이데이에 전기차 절반 할인? BYD는 기회를 이용하여 최대 50%에 가까운 가격을 제공했습니다.",
-    "points": [
-     "BYD가 독일에서 최대 50% 할인된 가격으로 차량을 판매했다.",
-     "2026년 10개월간 EU 등에서 32만 대 이상 차량을 등록하며 성장세를 이어가고 있다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
    {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
     "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
     "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
     "source": "InsideEVs",
-    "published": "2026-12-01T02:25:11+09:00",
+    "published": "2026-12-01T02:00:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "테슬라 모델 Y 유지보수 필수 사항",
     "translated": true,
     "summary_ko": "세계에서 가장 많이 팔리는 전기 크로스오버는 동급 휘발유 자동차에 비해 유지 관리가 훨씬 덜 필요합니다. 하지만 아직은 좀 주의가 필요합니다.",
+    "points": [
+     "테슬라 모델 Y는 휘발유 차량에 비해 유지보수 부담이 적다.",
+     "모델 Y는 일부 부품은 정기 점검이 필요하다."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": null,
     "domain": "insideevs.com",
-    "coverage": 1,
+    "coverage": 1
+   },
+   {
+    "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
+    "link": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMldNSUJhd1l1d1BXdXFoSXhkdXl2Mkl3N2stVXdEWmpXTGJVU1N5OWJPRnhVTkdUSUNPcjZROUZDUms3Q3lTelQ4SW1ieXo0T0E1WkdTcHpaTXkzekE5UDg5Z1F0bDRYUGFWWnlWVGRjbkJjMmNDWTQ1NFNWUnAtTm02bzg?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T00:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, ID. Buzz 미국 복귀 및 ID.4 대체 차량 출시 예정",
+    "translated": true,
+    "summary_ko": "미국에서 폭스바겐 오브 아메리카(Volkswagen of America)의 판매량은 2026년 3분기에 78,179대로 10.9% 더 감소했습니다. ID.4를 중단하고 ID반환을 연기한 후. 버즈, 폭스바겐의 미국 전기차 라인업은…",
     "points": [
-     "테슬라 모델 Y는 휘발유 차량에 비해 유지보수 부담이 적다.",
-     "모델 Y는 일부 부품은 정기 점검이 필요하다."
-    ]
+     "폭스바겐은 ID. Buzz를 미국 시장에 복귀시키고 ID.4를 대체할 예정이다.",
+     "ID. Buzz는 최대 234마일 주행 거리와 6만 달러 이상의 가격으로 미국에서 인기를 끌지 못했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
@@ -255,7 +230,7 @@
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
@@ -341,6 +316,26 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+    "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
+    "source": "FreightWaves",
+    "published": "2026-11-29T21:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 경쟁력 확대로 북미 자동차 제조사 압박 심화",
+    "translated": true,
+    "summary_ko": "전 도요타 멕시코 CEO 루이스 로자노는 미국, 멕시코, 캐나다가 중국과의 경쟁에 맞서기 위해서는 통합된 산업 및 무역 전략이 필요하다고 말했습니다. 포스트 보더랜드 멕시코: 관세 압박…",
+    "points": [
+     "중국 경쟁업체 확대로 북미 자동차 제조사가 관세 압박을 받고 있다.",
+     "멕시코 10월 수출 30% 급증하며 중국 경쟁력 확대 영향이 커지고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "freightwaves.com",
     "coverage": 1
    },
    {
