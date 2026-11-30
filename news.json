@@ -153,13 +153,17 @@
     "published": "2026-12-01T00:11:41+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Avtovaz, 러시아 자동차 제조업체가 자체 개발 라인업을 확장함에 따라 Lada Azimut 크로스오버 판매 시작",
+    "title_ko": "Avtovaz, Lada Azimut 크로스오버 판매 시작",
     "translated": true,
     "summary_ko": "러시아 최대 자동차 제조업체인 Avtovaz는 월요일 자사 최초의 완전 자체 개발 모델 출시를 기념하여 신형 Lada Azimut 크로스오버의 판매를 12월 1일부터 시작할 것이라고 밝혔습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "tradersunion.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Avtovaz가 12월 1일부터 Lada Azimut 크로스오버를 판매 시작한다.",
+     "Lada Azimut는 Avtovaz 최초의 완전 자체 개발 모델이다."
+    ]
    },
    {
     "title": "Nissan NX7 Debuts In China With 1,035 Miles Of Range And A Low Price",
