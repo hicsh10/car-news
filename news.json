@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-01T03:52:27.764681+09:00",
+ "updated": "2026-12-01T04:56:56.117481+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "비야디, EU 규제 뚫으려 프랑스 완성차 공장 직접 매입 추진",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120104312257912bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTWxGVlByaFl6aVVwZ09MaW1HbTBqZkdKTC0xUERQYkxISzNVZEMwMS1HNTBIUTB5dE02a0I1VmhlNXJhOE9hUEJva2lpX2JQZ0tUdndGN3dLem1DRTdvSXlyZHJBNkdmMFNWMHFSamxIaURSRXU5Y3RaRzhaWGhkbG1MUF9YX0Nf?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-01T04:42:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "태광산업, 국내 첫 바이오 원료 기반 나일론 원사 개발",
+    "link": "https://www.mt.co.kr/amp/industry/2026/12/01/2026113019420959331",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iTVBiTHY2OEFfQkRLd1ZDV2FXQThDUnNzTFI5dTdmQ0pGX3FuTmV4a21kZHc5NXRLdnRnM21QM2hjNy1qZV82emgtRlJlN08yZFNBY2pSNlB0ZlNQc0RwSTZNbWJVNkZtQlFrR093bmdoQdIBckFVX3lxTE9iTVBiTHY2OEFfQkRLd1ZDV2FXQThDUnNzTFI5dTdmQ0pGX3FuTmV4a21kZHc5NXRLdnRnM21QM2hjNy1qZV82emgtRlJlN08yZFNBY2pSNlB0ZlNQc0RwSTZNbWJVNkZtQlFrR093bmdoQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-01T03:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "mt.co.kr",
+    "coverage": 4
+   },
    {
     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
     "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
@@ -31,7 +59,7 @@
     ],
     "topic": "로봇·모빌리티",
     "domain": "donga.com",
-    "coverage": 9
+    "coverage": 7
    },
    {
     "title": "광주 도심 누비는 자율주행차 120대…전국 첫 ‘도시 전체’ 실증",
@@ -72,32 +100,19 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "klnews.co.kr",
-    "coverage": 2
+    "coverage": 3
    },
    {
-    "title": "전기차 국내생산세액공제 '청신호'…완성차 “환영”",
-    "link": "https://www.etnews.com/20261130000476",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uLU5zTTkxcWkwZzE1ZFpSQzZMU2xBZy04RkszbjQxdXIyRDdKU3pDZ0gtZUgzMUNDMHFWQzRSZEMwQlFJcGJWLV9CblVaZw?oc=5",
-    "source": "전자신문",
-    "published": "2026-11-30T17:44:38+09:00",
+    "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
+    "link": "https://www.hankyung.com/article/202611309673i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TllJUnNUSnozcmZkYzRvSUY3RzNub0xYWWtBZEpKWGlZUnJ4TlNkSzZYOWlRcmZWSHNRY1hoUVVDWmJHWUdMLVNRbTFQY1lsckctRE5ERUZ3QQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-30T16:58:04+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "etnews.com",
-    "coverage": 4
-   },
-   {
-    "title": "車업계 \"전기차 세액공제 큰 도움될 것, 충분한 감면 필요\"",
-    "link": "https://www.mt.co.kr/amp/industry/2026/11/30/2026113015525935071",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZ9IBckFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-11-30T16:33:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "mt.co.kr",
+    "topic": "실적·판매",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -129,19 +144,6 @@
     "topic": null,
     "domain": "newsverse.kr",
     "coverage": 1
-   },
-   {
-    "title": "EU, 플러그인 하이브리드차 배출량 규제 3년 연기…자동차 업계 요구 수용",
-    "link": "https://biz.chosun.com/international/international_general/2026/11/29/URKVVSX73REGBJ7WGXOPEOC5XY/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmdEZktxcDdvY3ZzaHdBLUJ3eTZMa2RNVmhHMmV4QzVqT2paRWVmUlZOdHZFdzZoYWRrTHN6OHNUNC1lUGlfdlBNUUN1VGZUbDYzLTh4Yl9ZUFJxQWw0V0lyTXJpMWh5XzJvazdiWHotWG9YUkNNN2xjcUhKOTNCUnctVXdUZFowMGhHWU5yM2RQS0VNV21CN3FreWotZ9IBsgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-11-29T21:36:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "biz.chosun.com",
-    "coverage": 2
    }
   ],
   "global": [
@@ -150,7 +152,7 @@
     "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-01T02:39:40+09:00",
+    "published": "2026-12-01T03:00:51+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "포드, GT41 V8 조립 작업장 개소",
@@ -168,26 +170,22 @@
     "coverage": 2
    },
    {
-    "title": "Volkswagen Is Bringing Back the Manual Golf GTI in Limited Numbers, but There’s a Catch",
-    "link": "https://www.caranddriver.com/news/a74564361/volkswagen-golf-gti-1976-manual-limited-edition/",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM3dfMnVNb2lyZEF0VGJxR2I1VnU4Sk9nNGJFQXM5eDNpejRwa29rQ2pmLU5rMGVtaVNPUTM0NXBiM1I5M1l6V0N3UFFSTUh6YldPOUlMOE0yeXhRMDhodXREVDdQWUJHYmJHaEE1TUEzOEJfcDdWYzcwN2Nuck5RRXIwUkZXNFhiYU5LNEJzcVJDam5jbTZz?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-01T00:50:48+09:00",
+    "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+    "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3o2Ty1ieG5CTG5ieHJySGNlb210U0RPUkVZZkhUbTUwRUV2R3JtOEdCUGNrS0Q2ZHBEblB1OEJRdHMzeDB1ajNIVGNuN0s1Z0pPanR4YWJVa2h4bEUxakp6bkNCdDNzTThJMGNvNTdJZ1NMZ2J4TEdFLS1FT0hSc0JaVlF4SkFIWFRaaDdxLWUxNGlFYnIxWUt4blJONThsTmlQRU5tRQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T02:33:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 수동 골프 GTI 1976 한정판 출시",
+    "title_ko": "BYD, 블랙 프라이데이를 맞아 유럽 중심부에서 가격을 거의 50% 인하",
     "translated": true,
-    "summary_ko": "Jolly Old Saint Nick은 수동 골프 GTI의 복귀를 즐길 소수의 유럽 고객들을 위해 일찍 오고 있습니다.",
+    "summary_ko": "블랙 프라이데이에 전기차 절반 할인? BYD는 기회를 이용하여 최대 50%에 가까운 가격을 제공했습니다.",
     "companies": [
-     "폭스바겐"
+     "BYD"
     ],
-    "topic": null,
-    "domain": "caranddriver.com",
-    "coverage": 3,
-    "points": [
-     "폭스바겐이 수동 변속기 골프 GTI 1976 한정판을 2027년 1분기에 유럽에서 출시한다",
-     "한정판 모델은 50년 전 첫 GTI의 유산을 기념하며 320마력과 R-Performance 패키지 탑재"
-    ]
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
