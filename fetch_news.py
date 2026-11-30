@@ -382,6 +382,9 @@ def enrich(item, cache, getter, errors, decode=decode_link):
         item["translated"] = bool(c.get("title_ko"))
         if c.get("summary_ko"):
             item["summary_ko"] = c["summary_ko"]
+        ai = c.get("ai")  # summarize.py가 만든 AI 한국어 제목·핵심 요약
+        if ai and ai.get("title") and ai.get("points"):
+            item["title_ko"], item["points"], item["translated"] = ai["title"], ai["points"], True
     return item
 
 

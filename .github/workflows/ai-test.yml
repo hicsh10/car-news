@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: 실행 환경 정보
@@ -38,7 +38,7 @@ jobs:
           "$SERVER" --version 2>&1 | tail -2 | tee -a ../diag/llama_assets.txt
           echo "SERVER=$SERVER" >> $GITHUB_ENV
           echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> $GITHUB_ENV
-      - name: 시험 요약 (Qwen3 1.7B, 번역본 입력)
+      - name: 시험 요약 (Qwen3 8B, Gemma 3 4B 비교)
         run: |
           mkdir -p diag
           echo "[]" > diag/ai_meta.json
@@ -56,8 +56,12 @@ jobs:
             done
             echo "$name 모델을 받지 못함"
           }
-          try_model q1.7b \
-            "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q4_K_M.gguf"
+          try_model q8b \
+            "https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf" \
+            "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf"
+          try_model gemma4b \
+            "https://huggingface.co/unsloth/gemma-3-4b-it-GGUF/resolve/main/gemma-3-4b-it-Q4_K_M.gguf" \
+            "https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/resolve/main/gemma-3-4b-it-Q4_K_M.gguf"
       - name: 결과 저장
         if: always()
         run: |

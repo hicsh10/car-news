@@ -1,0 +1,65 @@
+name: 해외 기사 AI 요약
+
+# 뉴스 갱신이 끝나면 새로 들어온 해외 기사만 AI로 한국어 핵심 요약
+on:
+  workflow_run:
+    workflows: ["뉴스 갱신"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+env:
+  # 모델을 바꾸려면 아래 두 줄만 고치면 됩니다 (작은 모델: Qwen3-1.7B-Q4_K_M, 약 1.1GB)
+  MODEL_NAME: Qwen3-4B-Instruct-2507-Q4_K_M
+  MODEL_URL: https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+
+jobs:
+  summarize:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: AI 실행 파일 불러오기 (저장본)
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: llm
+          key: llm-${{ env.MODEL_NAME }}-v1
+      - name: AI 실행 파일 받기 (처음 한 번)
+        if: steps.cache.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p llm && cd llm
+          for TAG in $(gh release list -R ggml-org/llama.cpp -L 25 --json tagName -q '.[].tagName'); do
+            ASSET=$(gh release view "$TAG" -R ggml-org/llama.cpp --json assets -q '.assets[].name' | grep -E 'bin-ubuntu-x64\.(zip|tar\.gz)$' | head -1)
+            [ -n "$ASSET" ] && break
+          done
+          gh release download "$TAG" -R ggml-org/llama.cpp --pattern "$ASSET" --clobber
+          case "$ASSET" in *.zip) unzip -q -o "$ASSET" ;; *) tar xzf "$ASSET" ;; esac
+          rm -f "$ASSET"
+          curl -fsSL --retry 3 -o model.gguf "$MODEL_URL"
+      - name: 기사 요약
+        run: |
+          SERVER=$(find "$PWD/llm" -name llama-server -type f | head -1); chmod +x "$SERVER"
+          export LD_LIBRARY_PATH="$(dirname "$SERVER"):$LD_LIBRARY_PATH"
+          python summarize.py "$SERVER" llm/model.gguf
+      - name: 결과 저장
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news.json cache.json
+          git diff --cached --quiet || git commit -m "해외 기사 AI 요약 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase -q origin main && git push

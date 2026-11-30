@@ -192,7 +192,10 @@ def main(server, model, dry_out=None):
     news = json.load(open("news.json", encoding="utf-8"))
     cache = json.load(open("cache.json", encoding="utf-8"))
     items = news["categories"].get("global", [])
-    todo = [x for x in items if (cache.get(x.get("gnews", ""), {}).get("ai") or {}).get("v") != AI_VERSION]
+    def need(x):
+        c = cache.get(x.get("gnews", ""), {})
+        return (c.get("ai") or {}).get("v") != AI_VERSION and c.get("ai_fail", 0) < 2
+    todo = [x for x in items if need(x)]
     print(f"요약할 기사 {len(todo)}/{len(items)}")
     if not todo:
         return
@@ -220,6 +223,7 @@ def main(server, model, dry_out=None):
                 except Exception:
                     text = ""
             if len(text) < 60:
+                c["ai_fail"] = c.get("ai_fail", 0) + 1
                 report.append({"title": it["title"], "skip": "내용 부족"})
                 continue
             t1 = time.time()
@@ -234,6 +238,8 @@ def main(server, model, dry_out=None):
                 print("요약 실패:", it["title"][:50], e)
             report.append({"title": it["title"], "src": src, "chars": len(text), "ko_chars": len(ko),
                            "sec": round(time.time() - t1), "ai": ai})
+            if not ai:
+                c["ai_fail"] = c.get("ai_fail", 0) + 1
             if ai:
                 c["ai"] = ai
                 it["title_ko"], it["points"], it["translated"] = ai["title"], ai["points"], True
