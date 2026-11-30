@@ -44,8 +44,10 @@ for it in items:
     if gnewsdecoder:
         try:
             r = gnewsdecoder(it["link"], interval=1)
-            rec["ok"] = bool(r.get("status"))
-            rec["url"] = r.get("decoded_url") or r.get("message")
+            u = r.get("decoded_url") or ""
+            rec["ok"] = u.startswith("http") and "news.google.com" not in u
+            rec["url"] = u or r.get("message")
+            rec["raw_keys"] = list(r.keys())
         except Exception as e:
             rec["ok"] = False
             rec["url"] = repr(e)[:200]
@@ -54,8 +56,11 @@ for it in items:
     if rec.get("ok"):
         try:
             final, body = get(rec["url"])
-            d = og_desc(body.decode("utf-8", "ignore"))
-            out["og"].append({"source": it["source"], "status": "ok", "len": len(d or ""), "desc": (d or "")[:300]})
+            html = body.decode("utf-8", "ignore")
+            d = og_desc(html)
+            ps = [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", "", p))).strip() for p in re.findall(r"<p[^>]*>(.*?)</p>", html, re.S)]
+            ps = [p for p in ps if len(p) > 80][:2]
+            out["og"].append({"source": it["source"], "status": "ok", "len": len(d or ""), "desc": (d or "")[:300], "p": [p[:200] for p in ps]})
         except Exception as e:
             out["og"].append({"source": it["source"], "status": repr(e)[:120]})
 
@@ -106,5 +111,11 @@ for name, base in TRANS.items():
         out["translate"][name] = {"ok": False, "error": repr(e)[:150]}
     time.sleep(1)
 
+try:
+    qs = "&".join("q=" + urllib.parse.quote(x) for x in [SAMPLE, "Stellantis shows Ram Rampage in Europe."])
+    _, body = get("https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=ko&" + qs)
+    out["translate"]["clients5_batch"] = {"ok": True, "sample": body.decode("utf-8")[:300]}
+except Exception as e:
+    out["translate"]["clients5_batch"] = {"ok": False, "error": repr(e)[:150]}
 json.dump(out, open("diag/result.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(out, ensure_ascii=False)[:3000])
