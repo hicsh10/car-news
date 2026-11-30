@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:56:56.117481+09:00",
+ "updated": "2026-12-01T05:38:27.659046+09:00",
  "categories": {
   "domestic": [
    {
@@ -100,7 +100,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "klnews.co.kr",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -170,6 +170,22 @@
     "coverage": 2
    },
    {
+    "title": "Electrify America is gearing up for 800 kW EV charging",
+    "link": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHJlTWoyZVoyOWxZTklYeFlfTnBpT2FXOFZoOU5ncllvQVUtMDJQeEg4ZURVQXRvTHNGQnNMQkpNUnE2aFJzRmRLYnIxWkFXUmRHbE5iYTZZdlFJYmpRSmZ6eEpOVXNUWURiNzl6dF8tSGFaU080aVh4amd2SFhTdUZyeDhWQkd6a0VGbmYzNA?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T02:56:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Electrify America는 800kW EV 충전을 준비하고 있습니다.",
+    "translated": true,
+    "summary_ko": "Electrify America는 향후 10년을 준비하면서 800kW EV 충전기, 더 큰 충전소, 더 많은 NACS 플러그를 계획하고 있습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
     "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
     "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3o2Ty1ieG5CTG5ieHJySGNlb210U0RPUkVZZkhUbTUwRUV2R3JtOEdCUGNrS0Q2ZHBEblB1OEJRdHMzeDB1ajNIVGNuN0s1Z0pPanR4YWJVa2h4bEUxakp6bkNCdDNzTThJMGNvNTdJZ1NMZ2J4TEdFLS1FT0hSc0JaVlF4SkFIWFRaaDdxLWUxNGlFYnIxWUt4blJONThsTmlQRU5tRQ?oc=5",
@@ -180,16 +196,16 @@
     "title_ko": "BYD, 블랙 프라이데이에 유럽 중심부서 50% 가격 인하",
     "translated": true,
     "summary_ko": "블랙 프라이데이에 전기차 절반 할인? BYD는 기회를 이용하여 최대 50%에 가까운 가격을 제공했습니다.",
+    "points": [
+     "BYD가 독일에서 최대 50% 할인된 가격으로 차량을 판매했다.",
+     "2026년 10개월간 EU 등에서 32만 대 이상 차량을 등록하며 성장세를 이어가고 있다."
+    ],
     "companies": [
      "BYD"
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "BYD가 독일에서 최대 50% 할인된 가격으로 차량을 판매했다.",
-     "2026년 10개월간 EU 등에서 32만 대 이상 차량을 등록하며 성장세를 이어가고 있다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
@@ -273,26 +289,6 @@
     ],
     "companies": [],
     "topic": "정책·규제",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
-    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
-    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-11-30T13:33:13+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국차, 다양한 기능으로 차량 경험 바꾸다",
-    "translated": true,
-    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다.",
-    "points": [
-     "중국차는 차량용 냉장고와 자동 닫히는 문 등 다양한 기능을 갖추고 있다.",
-     "이러한 기능은 사용자 경험을 크게 향상시키고 있다."
-    ],
-    "companies": [],
-    "topic": null,
     "domain": "insideevs.com",
     "coverage": 1
    },
