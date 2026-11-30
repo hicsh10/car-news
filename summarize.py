@@ -17,15 +17,18 @@ import time
 import urllib.request
 from html import unescape
 
+import fetch_news
+
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 PORT = 8089
 AI_VERSION = 1
 TIME_BUDGET = 15 * 60   # 한 번 실행에 최대 15분
 MAX_TEXT = 3500
+KO_TEXT = 1800          # AI에 넣을 한국어 번역 본문 길이
 
 SYSTEM = "너는 한국 자동차 회사 임원을 위해 해외 자동차 뉴스를 한국어로 정리하는 편집자다."
-PROMPT = """아래 영어 기사를 읽고 한국어로 정리해 JSON으로만 답하라.
+PROMPT = """아래 기사(한국어 번역본)를 읽고 핵심만 정리해 JSON으로만 답하라.
 
 규칙
 - title: 기사 핵심을 담은 자연스러운 한국어 제목. 35자 이내. 번역투·물음표·감탄 표현 금지.
@@ -33,9 +36,10 @@ PROMPT = """아래 영어 기사를 읽고 한국어로 정리해 JSON으로만 
   누가, 무엇을, 왜/얼마나를 우선 담는다. 숫자(대수·금액·비율·시점)가 있으면 살린다.
 - 기사에 없는 내용은 절대 쓰지 않는다. 추측하지 않는다.
 - 기자 이름, 작성 날짜, 발신 도시, 언론사 이름, '이 기사는' 같은 말은 쓰지 않는다.
-- 회사·인물·차명은 한국에서 쓰는 한글 표기로 쓴다. 예: Toyota→도요타, Stellantis→스텔란티스, BYD→BYD, Ford→포드.
+- 회사·인물·차명은 기사 본문에 나온 한글 표기를 그대로 쓴다.
 
-기사 제목: {title}
+영어 원제: {title}
+번역 제목: {title_ko}
 
 기사 내용:
 {text}"""
@@ -93,6 +97,29 @@ def article_text(url):
     return text[:MAX_TEXT] if len(text) > 300 else None
 
 
+def translate_long(text):
+    """본문 앞부분을 문장 단위로 나눠 한국어로 번역 (번역기는 fetch_news와 같은 것 사용)."""
+    sents = re.split(r"(?<=[.!?\"”])\s+", text)
+    chunks, cur = [], ""
+    for s in sents:
+        if len(cur) + len(s) > 1100 and cur:
+            chunks.append(cur)
+            cur = ""
+        cur += s + " "
+        if sum(map(len, chunks)) + len(cur) > KO_TEXT * 1.3:
+            break
+    if cur.strip():
+        chunks.append(cur)
+    out = []
+    for ch in chunks:
+        ko = fetch_news.translate_ko(ch.strip())
+        if not ko:
+            break
+        out.append(ko)
+        time.sleep(0.3)
+    return " ".join(out)[:KO_TEXT] if out else None
+
+
 # ---------------------------------------------------------------- AI 모델
 def start_server(server, model):
     proc = subprocess.Popen(
@@ -111,10 +138,10 @@ def start_server(server, model):
     raise RuntimeError("AI 모델을 시작하지 못했습니다")
 
 
-def ask(title, text):
+def ask(title, title_ko, text):
     body = {
         "messages": [{"role": "system", "content": SYSTEM},
-                     {"role": "user", "content": PROMPT.format(title=title, text=text)}],
+                     {"role": "user", "content": PROMPT.format(title=title, title_ko=title_ko or title, text=text)}],
         "temperature": 0.2, "max_tokens": 400,
         "chat_template_kwargs": {"enable_thinking": False},  # 생각 과정 없이 바로 답 (Qwen3)
         "response_format": {"type": "json_schema", "json_schema": {"name": "summary", "schema": SCHEMA}},
@@ -128,16 +155,34 @@ def ask(title, text):
     return json.loads(m.group(0) if m else out)
 
 
+FOREIGN_SCRIPT = re.compile(r"[\u0600-\u06FF\u0E00-\u0E7F\u0400-\u04FF\u3040-\u30FF\u0590-\u05FF]")
+
+
+def grounded(text, source):
+    """요약에 나온 숫자가 원문(영어·번역)에 있는지. 지어낸 연도·수치를 걸러냄."""
+    src = re.sub(r"[,\s]", "", source)
+    for num in re.findall(r"\d[\d,.]*", text):
+        n = num.replace(",", "").rstrip(".")
+        if len(n) >= 2 and n not in src:
+            return False
+    return True
+
+
 BYLINE = re.compile(r"(기자|작성자|로이터|블룸버그|AP통신|\(Reuters\)|\d{1,2}월 \d{1,2}일)")
 
 
-def valid(ai):
-    """한국어인지, 형식이 맞는지, 머리말이 섞이지 않았는지 확인하고 다듬음."""
+def valid(ai, source=""):
+    """한국어인지, 형식이 맞는지, 머리말·외국 문자·지어낸 숫자가 없는지 확인하고 다듬음."""
     title = (ai.get("title") or "").strip().strip('"')
     points = [re.sub(r"^(?:[-•·*]\s*|\d+[.)]\s+)", "", p.strip()).strip()
               for p in ai.get("points") or [] if isinstance(p, str)]
     points = [p for p in points if len(p) >= 8 and re.search(r"[가-힣]", p) and not BYLINE.search(p[:12])]
+    points = list(dict.fromkeys(points))  # 같은 문장 반복 제거
     if not title or not re.search(r"[가-힣]", title) or len(points) < 2:
+        return None
+    if any(FOREIGN_SCRIPT.search(t) for t in [title] + points):
+        return None
+    if source and not all(grounded(t, source) for t in [title] + points):
         return None
     return {"title": title[:60], "points": points[:3], "v": AI_VERSION}
 
@@ -169,15 +214,25 @@ def main(server, model, dry_out=None):
             if not text:
                 text, src = (c.get("summary_en") or ""), "요약문"
             if len(text) < 60:
+                try:
+                    text = fetch_news.bing_summary(it["title"])[0] or ""
+                    src = "Bing 요약문"
+                except Exception:
+                    text = ""
+            if len(text) < 60:
                 report.append({"title": it["title"], "skip": "내용 부족"})
                 continue
             t1 = time.time()
+            ko = translate_long(text)
+            if not ko:
+                report.append({"title": it["title"], "skip": "번역 실패"})
+                continue
             try:
-                ai = valid(ask(it["title"], text))
+                ai = valid(ask(it["title"], it.get("title_ko"), ko), text + " " + ko + " " + it["title"])
             except Exception as e:
                 ai = None
                 print("요약 실패:", it["title"][:50], e)
-            report.append({"title": it["title"], "src": src, "chars": len(text),
+            report.append({"title": it["title"], "src": src, "chars": len(text), "ko_chars": len(ko),
                            "sec": round(time.time() - t1), "ai": ai})
             if ai:
                 c["ai"] = ai

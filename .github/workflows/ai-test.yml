@@ -38,7 +38,7 @@ jobs:
           "$SERVER" --version 2>&1 | tail -2 | tee -a ../diag/llama_assets.txt
           echo "SERVER=$SERVER" >> $GITHUB_ENV
           echo "LD_LIBRARY_PATH=$(dirname "$SERVER"):$LD_LIBRARY_PATH" >> $GITHUB_ENV
-      - name: 시험 요약 (작은 모델 1.7B, 비교용 4B)
+      - name: 시험 요약 (Kanana 2.1B, 비교용 Qwen3 4B)
         run: |
           mkdir -p diag
           echo "[]" > diag/ai_meta.json
@@ -56,12 +56,12 @@ jobs:
             done
             echo "$name 모델을 받지 못함"
           }
-          try_model q1.7b \
-            "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q4_K_M.gguf" \
-            "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf"
+          try_model kanana2.1b \
+            "https://huggingface.co/mradermacher/kanana-1.5-2.1b-instruct-2505-GGUF/resolve/main/kanana-1.5-2.1b-instruct-2505.Q4_K_M.gguf" \
+            "https://huggingface.co/bartowski/kakaocorp_kanana-1.5-2.1b-instruct-2505-GGUF/resolve/main/kakaocorp_kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf" \
+            "https://huggingface.co/QuantFactory/kanana-1.5-2.1b-instruct-2505-GGUF/resolve/main/kanana-1.5-2.1b-instruct-2505.Q4_K_M.gguf"
           try_model q4b \
-            "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf" \
-            "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf"
+            "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
       - name: 결과 저장
         if: always()
         run: |
