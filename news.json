@@ -150,7 +150,7 @@
     "published": "2026-11-30T15:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "샤오미의 5C 충전 파일은 젊은 자동차 제조사가 자체 네트워크 구축을 목표로 하는 가운데 포착됐다.",
+    "title_ko": "샤오미, 자체 5C 충전 파일 개발하며 슈퍼차징 네트워크 구축",
     "translated": true,
     "summary_ko": "Xiaomi는 새로운 5C 충전 파일로 고속 충전 경쟁에 합류했습니다.",
     "companies": [
@@ -158,7 +158,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "carnewschina.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "샤오미가 자체 개발한 5C 충전 파일을 통해 슈퍼차징 네트워크 강화에 나섰다.",
+     "2024년 3월부터 주요 도시에 초고속 충전소를 구축할 계획을 발표했다."
+    ]
    },
    {
     "title": "Meet Ford's New Le Mans Fighter: The GT41",
