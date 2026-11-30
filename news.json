@@ -1,7 +1,66 @@
 {
- "updated": "2026-11-30T23:19:01.740917+09:00",
+ "updated": "2026-12-01T00:51:22.901887+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "中에 ‘수소 사업’ 전진 기지… 현대차의 승부수",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/01/5FWKHXIW5RA35EURZXR263OLIE/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUdwZzN2RFluemlGUnZEVUoybGY1SGF1M0tQdUFOZXBKaXZzUkxzSGlYWUpOQXJ1M2RlQnFqbjdwTEFyb0lWZFA2NzRZLS1BdHRZOUdSU3lkMzlNWC1pS2pPLWNLckZ6d0tuNUJoM2ZhY0FvaGJQZndnRW53b1oyNWRncklET2lpcTRkelVWVQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-01T00:33:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "광주 도심 누비는 자율주행차 120대…전국 첫 ‘도시 전체’ 실증",
+    "link": "https://www.joongang.co.kr/article/25483383",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiY3FTUThNNFoyYl9WUGltMlUtRFpnbFdTbzVqN1gxaVJxdy1tOE9pNndLQ2Q5TmJTNmtYQjg5aGxpN0Vkd1FiSGlmSm0xUVQ0cUdsT2t3?oc=5",
+    "source": "중앙일보",
+    "published": "2026-12-01T00:17:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "joongang.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[사진] 방폐물 순찰…현대차·기아 ‘모베드’ 취업",
+    "link": "https://www.koreadaily.com/article/20261130070251201",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44R1J1bk5qbDdUMzNITzAtcEVGVm5BOHJJaEJQZ01wWldsWUFvTHFaa3V6R0x2eE54MXlSbjJ6aDJ3RHZkY25rbllraThMeGkxemVFVFZ5MFBCazdpQ2FHbHFR?oc=5",
+    "source": "미주중앙일보",
+    "published": "2026-12-01T00:02:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "koreadaily.com",
+    "coverage": 5
+   },
+   {
+    "title": "중국의 ‘수소차 심장부’…그곳엔 현대차 ‘수소 심장’이 뛴다",
+    "link": "https://www.joongang.co.kr/article/25483343",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZUVSYkZxZjY4SVV6MFBwTVNWSFZmNENkTXE4MkVWM0RCdTRpMjVXQlZWNjlBRnJJc2pOVnB6T1BCU3Zwb3lGa0RNWnFkSVMyREZtMkln?oc=5",
+    "source": "중앙일보",
+    "published": "2026-12-01T00:01:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "joongang.co.kr",
+    "coverage": 1
+   },
    {
     "title": "국토부, 광주 자율주행 실증도시 ‘1호 차량’ 투입",
     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
@@ -16,49 +75,6 @@
     "coverage": 2
    },
    {
-    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
-    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
-    "source": "조선일보",
-    "published": "2026-11-30T21:53:46+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "자율주행 실증 시작…내년 1월까지 200대 달린다",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726232",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KS3NxejRtS1Q2OFR4ME0tMy1pdURQZERTbnVmSDBxbGhBY3ZNQ2FfbjVxV3phcjFQNWZsSlZObWZHVGtCUlJBY2dWN3JBSHQxX2VXUnBJaUpQeTRCZE03ak1sZTgwUQ?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-11-30T19:06:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "news.kbs.co.kr",
-    "coverage": 3
-   },
-   {
-    "title": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점”",
-    "link": "https://www.hani.co.kr/arti/economy/car/1289672.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHNkQjdCcUp5V2NGTUFfSWRfV1RaMlREVXJ4THJRMUNBZWJSX2c0UmdZVDE5bjZ2Mk5DbXRPalJyWDVvRDZuaEw2ZmxKNDhXNDExZ0ViTUJoaEhyYW1IU0J3?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-30T18:54:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "전기차 국내생산세액공제 '청신호'…완성차 “환영”",
     "link": "https://www.etnews.com/20261130000476",
     "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uLU5zTTkxcWkwZzE1ZFpSQzZMU2xBZy04RkszbjQxdXIyRDdKU3pDZ0gtZUgzMUNDMHFWQzRSZEMwQlFJcGJWLV9CblVaZw?oc=5",
@@ -69,7 +85,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "etnews.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -126,25 +142,25 @@
     "topic": null,
     "domain": "newsverse.kr",
     "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-11-30T09:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 15
    }
   ],
   "global": [
+   {
+    "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
+    "link": "https://tradersunion.com/news/companies/show/4472936-avtovaz-launches-lada-azimut-crossover/",
+    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmo5VWFheGlUWVBXS3BlNl9KQ0dLTTM3RS1tZ3hrZWxyd2NTRmNxOHhBbjBwWWV6WXlqdEx5blV2bU0zT08yd2EzZjV0YXdwa1RRVGtiNWxwY21WRHVKc3lfQ3k5T0ZvYllzWHYyRGNVSGhiV0dqRTJjR0pQaW1INC1qenZLRVJ5dWd5UXIyWDc4VkhkRWF3?oc=5",
+    "source": "Traders Union",
+    "published": "2026-12-01T00:11:41+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Avtovaz, 러시아 자동차 제조업체가 자체 개발 라인업을 확장함에 따라 Lada Azimut 크로스오버 판매 시작",
+    "translated": true,
+    "summary_ko": "러시아 최대 자동차 제조업체인 Avtovaz는 월요일 자사 최초의 완전 자체 개발 모델 출시를 기념하여 신형 Lada Azimut 크로스오버의 판매를 12월 1일부터 시작할 것이라고 밝혔습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "tradersunion.com",
+    "coverage": 1
+   },
    {
     "title": "Nissan NX7 Debuts In China With 1,035 Miles Of Range And A Low Price",
     "link": "https://www.motor1.com/news/816957/dongfeng-nissan-nx7-suv-china/",
@@ -156,16 +172,18 @@
     "title_ko": "Nissan NX7, 중국서 320km 주행 거리로 데뷔",
     "translated": true,
     "summary_ko": "Dongfeng Nissan의 NX7은 40.9kWh CATL 팩과 CLTC 등급 320km EV 범위를 3가지 트림, LiDAR 지원 및 중국에서만 사용할 수 있는 기능과 결합합니다.",
-    "companies": [
-     "닛산"
-    ],
-    "topic": "실적·판매",
-    "domain": "motor1.com",
-    "coverage": 1,
     "points": [
      "Dongfeng Nissan NX7은 40.9kWh CATL 배터리와 320km 주행 거리를 갖췄다.",
      "NX7은 3가지 트림과 LiDAR 지원 기능을 제공한다."
-    ]
+    ],
+    "companies": [
+     "닛산",
+     "둥펑",
+     "CATL"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
@@ -190,26 +208,46 @@
     "coverage": 2
    },
    {
-    "title": "Meet Ford's New Le Mans Fighter: The GT41",
-    "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
+    "title": "JLR Confirms Range Rover GT Arrives Electric In 2027, Leaving Hybrid Buyers Waiting",
+    "link": "https://www.motor1.com/news/816835/range-rover-gt-electric-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5",
     "source": "Motor1.com",
-    "published": "2026-11-30T15:00:51+09:00",
+    "published": "2026-11-30T14:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, GT41 V8 조립 작업장 개소",
+    "title_ko": "JLR, Range Rover GT 2027년 전기차 출시 발표",
     "translated": true,
-    "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다.",
+    "summary_ko": "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리를 목표로 하며, 2027년 배송을 고려하는 구매자를 위한 전기 전용 선택으로 출시됩니다.",
     "points": [
-     "포드가 GT41 하이퍼카용 V8 엔진 조립을 위한 작업장을 개소했다.",
-     "작업장 규모는 800평방피트로 알려졌다."
+     "JLR이 Range Rover GT를 2027년 전기차로 출시할 것이라고 확인했다.",
+     "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리 차종이다."
     ],
     "companies": [
-     "포드"
+     "재규어랜드로버"
     ],
-    "topic": "신차·제품",
+    "topic": "전기차·배터리",
     "domain": "motor1.com",
-    "coverage": 2
+    "coverage": 1
+   },
+   {
+    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-11-30T13:33:13+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국차, 다양한 기능으로 차량 경험 바꾸다",
+    "translated": true,
+    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다.",
+    "points": [
+     "중국차는 차량용 냉장고와 자동 닫히는 문 등 다양한 기능을 갖추고 있다.",
+     "이러한 기능은 사용자 경험을 크게 향상시키고 있다."
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -234,23 +272,25 @@
     "coverage": 1
    },
    {
-    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
-    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-11-30T10:30:29+09:00",
+    "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+    "link": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
+    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWlSTTRFOGw4cHdXWHEtS0RaOGNnQ2Yzd2RDS2cxYXYyaEowN0hKSFFsT2xqVTlOOWJSaFlMWlZGN2JUdDlxd1NxcHVBbU03YlFlNk9uREtDR0Y5MUloV09Kazd6SUsxazdDZmtXcWQ5SndGUVVYM3ZDajVHTnNxcW5VdmlzM1ZYUGtTbWZ4WE1LZGs0eF9KbjFlUC1jdGdQSXdRVUlR?oc=5",
+    "source": "Electrek",
+    "published": "2026-11-30T07:04:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국차, 다양한 기능으로 차량 경험 바꾸다",
+    "title_ko": "닛산 Xterra PHEV 유출 사진 공개",
     "translated": true,
-    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다.",
+    "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
     "points": [
-     "중국차는 차량용 냉장고와 자동 닫히는 문 등 다양한 기능을 갖추고 있다.",
-     "이러한 기능은 사용자 경험을 크게 향상시키고 있다."
+     "중국 정부 문서에서 닛산 Xterra PHEV 유사한 4×4 온 프레임 차량이 공개되었다.",
+     "2.0리터 터보차지 엔진과 소형 전기 모터를 결합한 플러그인 하이브리드 파워트레인을 탑재할 것으로 예상된다."
     ],
-    "companies": [],
-    "topic": null,
-    "domain": "insideevs.com",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -295,49 +335,7 @@
     ],
     "topic": "인사·경영",
     "domain": "azernews.az",
-    "coverage": 1
-   },
-   {
-    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-    "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODBnc3FJY015ME9ERkdHTkNXRWRlenZId2RENzBqWkFURTFIeGJIY0JwMzFJVEFORFZtZkE2WWw0LVU0WFNjWXU4U3J2ZEZKeEtfbXVLZkY1WDBtMGppY3dEOUlzSEp0dlBmUDkyYnVyQ0RSMmVmNzJpSUFSaWU4WVpkVnBZQzZ5MDlzc2RCdw?oc=5",
-    "source": "TechCrunch",
-    "published": "2026-11-30T02:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Uber와 Nuro, Waymo 영역에 무인 차량 테스트 시작",
-    "translated": true,
-    "summary_ko": "미래 교통의 허브이자 그 어느 때보다 AI가 그 안에서 수행하는 역할인 TechCrunch Mobility에 다시 오신 것을 환영합니다.",
-    "companies": [
-     "웨이모"
-    ],
-    "topic": null,
-    "domain": "techcrunch.com",
-    "coverage": 1,
-    "points": [
-     "Uber와 Nuro가 공공 도로에서 무인 Lucid Gravity SUV 테스트를 시작했다.",
-     "Waymo는 폭풍 중 좌초된 로봇택시 문제 해결을 위해 서비스 중단 후 재개를 준비 중이다."
-    ]
-   },
-   {
-    "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
-    "link": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5",
-    "source": "Briefs Finance",
-    "published": "2026-11-29T23:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "EU, PHEV 규제 연기해 제조사 계획 완화",
-    "translated": true,
-    "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다.",
-    "points": [
-     "EU가 PHEV 유틸리티 요소 업데이트를 연기해 2030년 1월 1일까지 현행 지표 유지",
-     "독일-프랑스 협정 발효로 자동차 제조사 계획에 확실성 제공"
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "briefs.co",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
@@ -364,9 +362,7 @@
    }
   ]
  },
- "errors": [
-  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
