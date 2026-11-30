@@ -3,28 +3,22 @@
   "title": "Meet Ford's New Le Mans Fighter: The GT41",
   "src": "요약문",
   "chars": 94,
-  "sec": 11,
-  "ai": {
-   "title": "Ford의 새로운 Le Mans Fighter: GT41",
-   "points": [
-    "포드가 새로운 GT41 헬리코프드의 V8 엔진을 조립하는 800평방피트의 작업실을 방문했다.",
-    "GT41은 포드의 최신 헬리코프드로, 높은 성능과 효율성을 갖춘 차량이다.",
-    "GT41은 2024년에 출시될 예정이다."
-   ],
-   "v": 1
-  }
+  "ko_chars": 58,
+  "sec": 10,
+  "ai": null
  },
  {
   "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
   "src": "요약문",
   "chars": 174,
-  "sec": 6,
+  "ko_chars": 98,
+  "sec": 8,
   "ai": {
-   "title": "베트남-중국 JV 자동차 공장 개업, 반도체·로봇 공장 건설 시작",
+   "title": "베트남-중국 합작회사, 자동차 공장 설립, 칩, 로봇 공장 건설 시작",
    "points": [
-    "베트남-중국 JV가 자동차 공장 개업했다.",
-    "반도체 및 로봇 공장 건설이 시작됐다.",
-    "Chery Automobile와 Geleximco가 협력해 자동차 산업에 진입했다."
+    "베트남 Geleximco 그룹과 중국 Chery Automobile가 자동차 공장을 가동했다.",
+    "반도체 및 로봇 공학 분야에 기반을 마련했다.",
+    "합작 회사가 자동차 및 기술 분야에 진출했다."
    ],
    "v": 1
   }
@@ -33,8 +27,17 @@
   "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
   "src": "본문",
   "chars": 3411,
-  "sec": 21,
-  "ai": null
+  "ko_chars": 1398,
+  "sec": 22,
+  "ai": {
+   "title": "유출된 차체 온 프레임 4×4 PHEV가 다음 Nissan Xterra를 미리 볼 수 있을까요?",
+   "points": [
+    "중국 정부가 새로운 Xterra PHEV의 모습을 공개했다.",
+    "미국 딜러들이 견고한 오프로더를 요구하고 있다.",
+    "Nissan 플러그인 하이브리드 오프로드 승용차가 공개됨."
+   ],
+   "v": 1
+  }
  },
  {
   "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
@@ -44,13 +47,14 @@
   "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
   "src": "본문",
   "chars": 2468,
-  "sec": 16,
+  "ko_chars": 968,
+  "sec": 25,
   "ai": {
-   "title": "메르เซ데스-벤츠, 2027년까지 3만명 이탈자원 절감 계획 발표",
+   "title": "메르세데스-벤츠, 자발적 인력 감축 계획 발표",
    "points": [
-    "메르세데스-벤츠는 2026년 12월부터 2027년 9월까지 3만명 이상의 직원을 대상으로 자원 절감 프로그램을 도입한다.",
-    "직원 중 제조에 직접 참여하지 않는 관리직 및 3년 이상 근무한 직원을 대상으로 한다.",
-    "2027년 3월까지 이탈하는 직원에게 추가 금액 제공을 위한 추가 혜택을 제공한다."
+    "메르세데스-벤츠는 2026년 12월 1일부터 2027년 9월 30일까지 자발적 정리해고 프로그램을 도입한다.",
+    "2027년 3월 말에 자발적으로 퇴사한 직원에게 추가 금전적 인센티브를 제공한다.",
+    "회사는 30,000명 이상의 직원에게 이 제안을 확대할 계획이다."
    ],
    "v": 1
   }
@@ -59,13 +63,14 @@
   "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
   "src": "본문",
   "chars": 3001,
-  "sec": 18,
+  "ko_chars": 1314,
+  "sec": 24,
   "ai": {
-   "title": "EU 차량 규제 중단, 자동차 제조사 계획에 영향",
+   "title": "EU, PHEV 규칙 중단, 자동차 제조사 계획 완화",
    "points": [
-    "유럽연합은 전기차만으로 80km 이상의 범위를 가진 PHEV의 규제를 중단했다.",
-    "2030년 1월까지 현재의 규제가 유지되며 자동차 제조사에 계획의 안정성을 제공한다.",
-    "중국의 전기차 수입 제한을 강화해 자동차 산업의 경쟁을 가속화하고 있다."
+    "EU가 PHEV 규칙을 중단하고 자동차 제조사 계획을 완화했다.",
+    "전기 전용 주행 거리 80km 이상인 자동차에 적용되는 동결 조치는 2030년 1월 1일까지 유지된다.",
+    "독일-프랑스 협정이 발효되며 자동차 제조사의 계획에 확실성 제공된다."
    ],
    "v": 1
   }
@@ -78,13 +83,14 @@
   "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
   "src": "요약문",
   "chars": 135,
-  "sec": 8,
+  "ko_chars": 64,
+  "sec": 9,
   "ai": {
-   "title": "인도는 벤틸만의 경쟁사들의 동일한 방법을 이용한 주장이 ' misleading' 이라고 말한다",
+   "title": "인도는 폭스바겐의 주장이 '오해의 소지'가 있다",
    "points": [
-    "인도는 벤틸만의 경쟁사들이 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 ' misleading' 이라고 판단한다.",
-    "인도는 벤틸만이 경쟁사들의 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 'misleading' 이라고 판단한다.",
-    "인도는 벤틸만이 경쟁사들의 동일한 방법을 이용해 낮은 금액을 지불하는 주장이 'misleading' 이라고 판단한다."
+    "인도는 폭스바겐의 주장이 '오해의 소지'가 있다.",
+    "폭스바겐은 경쟁사들의 관행에 대해 오해를 줄이려는 주장이다.",
+    "인도는 폭스바겐의 주장에 대해 경쟁사의 관행을 반영했다."
    ],
    "v": 1
   }
@@ -93,13 +99,14 @@
   "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
   "src": "본문",
   "chars": 3500,
-  "sec": 20,
+  "ko_chars": 1411,
+  "sec": 28,
   "ai": {
-   "title": "Volvo Elbil 50주년 기념, 전기차 역사 속에서의 발전",
+   "title": "볼보는 엘빌의 50주년을 기념하며 전기차 반세기를 맞이",
    "points": [
-    "Volvo Elbil은 1976년에 출시되며 전기차 역사의 시작을 알렸다.",
-    "Elbil은 Volvo의 전기차 전략에 대한 첫 번째 시도로, 전기차의 미래를 보여주었다.",
-    "Volvo는 2017년부터 전기차만을 제공하기로 결심했으며, 이는 전기차의 주류로 전환된 이후에도 지속되었다."
+    "볼보 엘빌은 1976년 데뷔 당시 전기차 반세기의 시작이었다.",
+    "엘빌은 스웨덴어로 '전기 자동차'를 의미하며, 기술적 혁신을 이끌었다.",
+    "볼보는 2017년부터 전기차를 제공하며, 엘빌의 50년 후의 전략적 역할을 보여주었다."
    ],
    "v": 1
   }
