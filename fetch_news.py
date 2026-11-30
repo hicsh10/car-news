@@ -296,20 +296,25 @@ def key_tokens(title):
     return out
 
 
-def is_dup(title, seen):
-    """제목 글자가 60% 이상 겹치거나, 흔치 않은 고유 단어를 함께 쓰면 같은 기사로 판단."""
+def dup_index(title, seen):
+    """같은 기사로 보이는 seen 항목의 번호, 없으면 -1.
+    제목 글자가 60% 이상 겹치거나, 흔치 않은 고유 단어를 함께 쓰면 같은 기사로 판단."""
     b = bigrams(title)
     if not b:
-        return True
+        return -2
     hangul = bool(re.search(r"[가-힣]", title))
     toks = key_tokens(title)
-    for ob, otoks in seen:
+    for i, (ob, otoks) in enumerate(seen):
         if len(b & ob) / len(b | ob) >= 0.6:
-            return True
+            return i
         # 한국어 제목끼리만: 고유 단어(모델명 등)를 같이 쓰고 글자도 어느 정도 겹치면 같은 사건
         if hangul and otoks is not None and toks & otoks and len(b & ob) / len(b | ob) >= 0.1:
-            return True
-    return False
+            return i
+    return -1
+
+
+def is_dup(title, seen):
+    return dup_index(title, seen) != -1
 
 
 def parse_feed(xml_bytes, category, lang):
@@ -390,25 +395,108 @@ def enrich(item, cache, getter, errors, decode=decode_link):
     return item
 
 
-def select(queues, seen, cutoff, limit):
-    """각 검색어 결과(구글 뉴스 중요도 순)를 번갈아 가며 뽑음."""
+def _usable(item, cutoff):
+    return not (EXCLUDE.search(item["title"])
+                or item["source"].strip().lower() in BLOCK_SOURCES
+                or (item["lang"] == "en" and not AUTO_EN.search(item["title"]))
+                or datetime.fromisoformat(item["published"]) < cutoff)
+
+
+def _cover(owner, item):
+    """같은 사건을 다룬 언론사 수 세기."""
+    owner.setdefault("_srcs", {owner["source"]}).add(item["source"])
+
+
+def select(queues, seen, cutoff, limit, owners=None):
+    """각 검색어 결과(구글 뉴스 중요도 순)를 번갈아 가며 뽑음.
+    owners가 주어지면 같은 사건을 다룬 다른 언론사 기사도 세어 둠(주요 기사 판단용)."""
+    owners = [None] * len(seen) if owners is None else owners
     picked = []
     while len(picked) < limit and any(queues):
         for q in queues:
             while q:
                 item = q.pop(0)
-                if (EXCLUDE.search(item["title"]) or is_dup(item["title"], seen)
-                        or item["source"].strip().lower() in BLOCK_SOURCES
-                        or (item["lang"] == "en" and not AUTO_EN.search(item["title"]))
-                        or datetime.fromisoformat(item["published"]) < cutoff):
+                if not _usable(item, cutoff):
+                    continue
+                idx = dup_index(item["title"], seen)
+                if idx >= 0 and owners[idx] is not None:
+                    _cover(owners[idx], item)
+                if idx != -1:
                     continue
                 kt = key_tokens(item["title"]) if re.search(r"[가-힣]", item["title"]) else None
                 seen.append((bigrams(item["title"]), kt))
+                owners.append(item)
                 picked.append(item)
                 break
             if len(picked) >= limit:
                 break
+    # 뽑고 남은 기사 중 같은 사건을 다룬 기사도 셈
+    for q in queues:
+        for item in q:
+            if _usable(item, cutoff):
+                idx = dup_index(item["title"], seen)
+                if idx >= 0 and owners[idx] is not None:
+                    _cover(owners[idx], item)
     return picked
+
+
+# ---------------------------------------------------------------- 회사·주제 태그
+COMPANIES = [
+    ("현대차", r"현대차(?!그룹)|현대자동차|\bHyundai\b"), ("현대차그룹", r"현대차그룹|현대자동차그룹"),
+    ("기아", r"(?<![가-힣])기아(?![가-힣]{2})|\bKia\b"), ("제네시스", r"제네시스|\bGenesis\b"),
+    ("현대모비스", r"현대모비스|모비스|Mobis"), ("테슬라", r"테슬라|\bTesla\b"), ("BYD", r"\bBYD\b|비야디"),
+    ("도요타", r"도요타|토요타|렉서스|\bToyota\b|\bLexus\b"), ("혼다", r"혼다|\bHonda\b"),
+    ("닛산", r"닛산|\bNissan\b"), ("폭스바겐", r"폭스바겐|\bVolkswagen\b|\bVW\b"),
+    ("아우디", r"아우디|\bAudi\b"), ("포르쉐", r"포르쉐|\bPorsche\b"), ("BMW", r"\bBMW\b"),
+    ("벤츠", r"벤츠|메르세데스|\bMercedes"), ("볼보", r"볼보|\bVolvo\b"),
+    ("스텔란티스", r"스텔란티스|\bStellantis\b|(?<![가-힣])지프|\bJeep\b|\bRam\b"),
+    ("GM", r"\bGM\b|제너럴모터스|\bGeneral Motors\b|쉐보레|\bChevrolet\b|캐딜락|\bCadillac\b"),
+    ("포드", r"(?<![가-힣])포드|\bFord\b"), ("르노", r"르노|\bRenault\b"), ("KGM", r"\bKGM\b|KG모빌리티"),
+    ("리비안", r"리비안|\bRivian\b"), ("루시드", r"루시드|\bLucid\b"), ("샤오미", r"샤오미|\bXiaomi\b"),
+    ("지리", r"지리자동차|지커|\bGeely\b|\bZeekr\b"), ("체리", r"체리자동차|\bChery\b"),
+    ("니오", r"니오|\bNio\b"), ("샤오펑", r"샤오펑|\bXPeng\b"), ("웨이모", r"웨이모|\bWaymo\b"),
+    ("CATL", r"\bCATL\b"), ("LG엔솔", r"LG엔솔|LG에너지솔루션|LG Energy"), ("삼성SDI", r"삼성SDI|Samsung SDI"),
+    ("SK온", r"SK온|SK On\b"), ("엔비디아", r"엔비디아|\bNvidia\b"),
+]
+COMPANY_RE = [(name, re.compile(pat, re.I if "Hyundai" not in pat else 0)) for name, pat in COMPANIES]
+
+TOPICS = [
+    ("정책·규제", r"관세|규제|보조금|세액공제|세이프가드|정부|법안|국회|의회|무역|쿼터|\btariffs?\b|regulat|\bpolicy\b|subsid|\bban\b|\bEU\b|유럽연합|\bquotas?\b|\bimports?\b|수입 제한"),
+    ("실적·판매", r"판매|실적|영업이익|매출|점유율|수출|적자|흑자|출고|계약|시세|가격|\bsales\b|earnings|profit|revenue|market share|quarter|deliveries"),
+    ("인사·경영", r"인사|사장|부회장|\bCEO\b|대표이사|노조|구조조정|감축|정리해고|희망퇴직|layoffs?|job cuts|\bunion\b|workforce|인수|합병|merger|acqui"),
+    ("자율주행·SW", r"자율주행|\bSDV\b|로보택시|소프트웨어|\bAI\b|autonomous|robotaxi|self-driving|software|\bFSD\b"),
+    ("전기차·배터리", r"전기차|배터리|충전|\bEVs?\b|electric|battery|batteries|charging|PHEV|하이브리드|hybrid|수소"),
+    ("생산·공장", r"공장|생산|양산|\bplants?\b|factory|production|assembly"),
+    ("신차·제품", r"신차|출시|공개|선보|디자인|부분변경|완전변경|launch|unveil|debut|reveal|\bnew\b"),
+    ("로봇·모빌리티", r"로봇|robot|모빌리티|\bUAM\b"),
+]
+TOPIC_RE = [(name, re.compile(pat, re.I)) for name, pat in TOPICS]
+
+
+def tag(item):
+    """회사 이름 태그(최대 3개), 주제 라벨, 언론사 도메인(아이콘용)."""
+    text = " ".join([item.get("title", ""), item.get("title_ko", "")] + list(item.get("points") or []))
+    found = []
+    for name, rx in COMPANY_RE:
+        m = rx.search(text)
+        if m:
+            found.append((m.start(), name))
+    names = []
+    for _, n in sorted(found):
+        if n == "현대차" and "현대차그룹" in names:
+            continue
+        if n not in names:
+            names.append(n)
+    item["companies"] = names[:3]
+    head = " ".join([item.get("title", ""), item.get("title_ko", "")])
+    item["topic"] = next((n for n, rx in TOPIC_RE if rx.search(head)), None) \
+        or next((n for n, rx in TOPIC_RE if rx.search(text)), None)
+    try:
+        item["domain"] = urllib.parse.urlparse(item["link"]).netloc.lower().removeprefix("www.")
+    except Exception:
+        item["domain"] = ""
+    item["coverage"] = len(item.pop("_srcs", None) or {item.get("source")})
+    return item
 
 
 def collect(getter=http_get, cache=None, decode=decode_link):
@@ -416,6 +504,7 @@ def collect(getter=http_get, cache=None, decode=decode_link):
     now = datetime.now(KST)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     seen = []
+    owners = []
     result = {}
     errors = []
     for category, feeds in FEEDS.items():
@@ -426,7 +515,7 @@ def collect(getter=http_get, cache=None, decode=decode_link):
             except Exception as e:  # 한 피드가 실패해도 나머지는 계속
                 errors.append(f"{query}: {e}"[:200])
         if category == "global":
-            cands = select(queues, seen, cutoff, GLOBAL_CANDIDATES)
+            cands = select(queues, seen, cutoff, GLOBAL_CANDIDATES, owners)
             for it in cands:
                 enrich(it, cache, getter, errors, decode)
             cands = [x for x in cands if not SKIP_URL.search(x["link"])]
@@ -435,11 +524,13 @@ def collect(getter=http_get, cache=None, decode=decode_link):
             without = [x for x in cands if not (x.get("summary_ko") or x.get("points"))]
             picked = (with_sum + without)[:PER_CATEGORY]
         else:
-            picked = select(queues, seen, cutoff, PER_CATEGORY)
+            picked = select(queues, seen, cutoff, PER_CATEGORY, owners)
             for it in picked:
                 enrich(it, cache, getter, errors, decode)
         picked.sort(key=lambda x: x["published"], reverse=True)
-        result[category] = picked
+        result[category] = [tag(x) for x in picked]
+    for v in [x for x in owners if x is not None]:
+        v.pop("_srcs", None)
     return {"updated": now.isoformat(), "categories": result, "errors": errors}
 
 

@@ -71,9 +71,9 @@
   }
   nav button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
   main { max-width: 760px; margin: 0 auto; padding: 0 14px calc(28px + env(safe-area-inset-bottom)); }
-  #list ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  #list ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
   li.card {
-    display: flex; gap: 12px;
+    display: flex; gap: 12px; min-width: 0;
     background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 8px 6px 15px;
   }
   a.item { display: block; text-decoration: none; color: inherit; padding-right: 7px; }
@@ -105,10 +105,10 @@
     opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 30; white-space: nowrap;
   }
   #toast.show { opacity: 1; transform: translate(-50%, 0); }
-  .title { font-size: calc(16px * var(--fs)); line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere; }
+  .title { font-size: calc(16.5px * var(--fs)); line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere; }
   .read .title, .read .num { color: var(--muted); font-weight: 500; }
   .meta { margin-top: 6px; font-size: calc(12.5px * var(--fs)); color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .orig { margin-top: 6px; font-size: calc(12.5px * var(--fs)); line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; }
+  .orig { margin-top: 6px; font-size: calc(12px * var(--fs)); line-height: 1.4; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .summary {
     margin-top: 8px; padding: 9px 11px; border-radius: 10px; background: var(--pill);
     font-size: calc(14.5px * var(--fs)); line-height: 1.6; color: var(--ink); font-weight: 400;
@@ -120,6 +120,24 @@
   .summary li { position: relative; padding-left: 13px; }
   .summary li::before { content: ""; position: absolute; left: 2px; top: .72em; width: 5px; height: 5px; border-radius: 50%; background: var(--glo); }
   .read .summary { color: var(--muted); }
+  .src-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 7px; font-size: calc(12.5px * var(--fs)); color: var(--muted); }
+  .fav { width: 16px; height: 16px; border-radius: 4px; flex: none; background: var(--pill); object-fit: cover; }
+  .src-name { color: var(--ink); font-weight: 600; opacity: .8; }
+  .new { font-size: 10.5px; font-weight: 800; letter-spacing: .02em; color: #fff; background: #e11d48; border-radius: 4px; padding: 0 5px; line-height: 16px; }
+  .hot { font-size: calc(11.5px * var(--fs)); font-weight: 700; color: #c2410c; background: rgba(234, 88, 12, .12); border-radius: 6px; padding: 1px 7px; }
+  :root[data-theme="dark"] .hot { color: #fdba74; background: rgba(251, 146, 60, .16); }
+  .tags { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+  .chip { border: 0; font: inherit; font-size: calc(12px * var(--fs)); line-height: 1.2; padding: 5px 9px; border-radius: 999px; background: var(--pill); color: var(--ink); cursor: pointer; }
+  .chip.topic { font-weight: 700; background: transparent; padding-left: 2px; padding-right: 4px; }
+  .chip[data-t="정책·규제"] { color: #7c3aed; } .chip[data-t="실적·판매"] { color: #0369a1; }
+  .chip[data-t="인사·경영"] { color: #be185d; } .chip[data-t="자율주행·SW"] { color: #0f766e; }
+  .chip[data-t="전기차·배터리"] { color: #15803d; } .chip[data-t="생산·공장"] { color: #a16207; }
+  .chip[data-t="신차·제품"] { color: #b91c1c; } .chip[data-t="로봇·모빌리티"] { color: #4338ca; }
+  :root[data-theme="dark"] .chip[data-t="정책·규제"] { color: #c4b5fd; } :root[data-theme="dark"] .chip[data-t="실적·판매"] { color: #7dd3fc; }
+  :root[data-theme="dark"] .chip[data-t="인사·경영"] { color: #f9a8d4; } :root[data-theme="dark"] .chip[data-t="자율주행·SW"] { color: #5eead4; }
+  :root[data-theme="dark"] .chip[data-t="전기차·배터리"] { color: #86efac; } :root[data-theme="dark"] .chip[data-t="생산·공장"] { color: #fde68a; }
+  :root[data-theme="dark"] .chip[data-t="신차·제품"] { color: #fca5a5; } :root[data-theme="dark"] .chip[data-t="로봇·모빌리티"] { color: #a5b4fc; }
+  #filterBar { border-color: var(--accent); }
   .badge { font-size: 11px; font-weight: 600; color: var(--glo); border: 1px solid currentColor; border-radius: 5px; padding: 0 5px; line-height: 17px; }
   h2 { font-size: calc(15px * var(--fs)); margin: 18px 4px 10px; display: flex; align-items: center; gap: 8px; }
   h2:first-child { margin-top: 2px; }
@@ -190,6 +208,7 @@
   <div id="ptr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg><span>당겨서 새로고침</span></div>
   <div class="banner" id="install"><span>휴대폰·PC에 앱으로 설치할 수 있어요.</span><button class="btn" id="installBtn">설치</button></div>
   <div class="banner" id="apk"><span>📲 안드로이드 앱을 받으면 평일 아침 8시에 알림이 와요.</span><a class="btn" href="https://github.com/hicsh10/car-news/releases/latest/download/car-news.apk">앱 받기</a></div>
+  <div class="banner" id="filterBar"><span id="filterText"></span><button class="btn" data-act="clearFilter">전체 보기</button></div>
   <div class="banner warn" id="blocked"><span>🔕 휴대폰 설정에서 알림이 꺼져 있어 아침 알림이 오지 않아요.</span><button class="btn" data-act="sysSettings">설정 열기</button></div>
   <div id="list"></div>
   <div class="state" id="state">뉴스를 불러오는 중…</div>
@@ -272,7 +291,7 @@ function toggleSave(n) {
     saved = saved.filter(s => s.link !== n.link);
     toast("보관함에서 뺐어요");
   } else {
-    saved.unshift({ title: n.title, title_ko: n.title_ko, translated: n.translated, summary_ko: n.summary_ko, points: n.points, link: n.link,
+    saved.unshift({ title: n.title, title_ko: n.title_ko, translated: n.translated, summary_ko: n.summary_ko, points: n.points, companies: n.companies, topic: n.topic, domain: n.domain, link: n.link,
       source: n.source, published: n.published, lang: n.lang, category: n.category, savedAt: new Date().toISOString() });
     saved = saved.slice(0, 500);
     toast("보관함에 저장했어요");
@@ -335,11 +354,30 @@ function rel(iso) {
   if (h < 24) return h + "시간 전";
   return Math.floor(h / 24) + "일 전";
 }
-const fmtDate = d => d.toLocaleDateString("ko-KR", { month: "long", day: "numeric", weekday: "short" });
+const fmtDate = d => `${d.getMonth() + 1}/${d.getDate()}(${"일월화수목금토"[d.getDay()]})`;
 const fmtTime = d => d.toLocaleTimeString("ko-KR", { hour: "numeric", minute: "2-digit" });
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 
 let shown = []; // 화면에 보이는 기사 (버튼이 번호로 찾음)
+
+// 같은 사건을 다룬 언론사 수가 이 이상이면 '주요'로 표시하고 위로 올림
+const HOT = 3;
+let filter = null; // { kind: "c" | "t", value }
+let prevVisit = Number(store.get("lastVisit", "0"));
+const isNew = n => prevVisit > 0 && new Date(n.published).getTime() > prevVisit;
+const favicon = d => d ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=64` : "";
+
+function matches(n) {
+  if (!filter) return true;
+  return filter.kind === "c" ? (n.companies || []).includes(filter.value) : n.topic === filter.value;
+}
+function ordered(items) {
+  // 주요 기사(여러 언론 보도) 먼저, 그다음 최신순
+  return [...items].sort((a, b) => {
+    const ha = (a.coverage || 1) >= HOT ? a.coverage : 0, hb = (b.coverage || 1) >= HOT ? b.coverage : 0;
+    return hb - ha || b.published.localeCompare(a.published);
+  });
+}
 
 function card(n, i, savedView) {
   const idx = shown.push(n) - 1;
@@ -353,14 +391,20 @@ function card(n, i, savedView) {
   const read = store.get("dimRead", "1") === "1" && readSet.has(n.link) ? " read" : "";
   const on = isSaved(n.link);
   const when = savedView
-    ? `<span class="saved-at">${new Date(n.savedAt).toLocaleDateString("ko-KR", { month: "numeric", day: "numeric" })} 저장</span>`
-    : `<span>${rel(n.published)}</span>`;
+    ? `${new Date(n.savedAt).toLocaleDateString("ko-KR", { month: "numeric", day: "numeric" })} 저장`
+    : rel(n.published);
+  const fav = n.domain ? `<img class="fav" src="${favicon(n.domain)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+  const hot = !savedView && (n.coverage || 1) >= HOT ? `<span class="hot">주요 · ${n.coverage}개 언론</span>` : "";
+  const fresh = !savedView && isNew(n) ? `<span class="new">NEW</span>` : "";
+  const topic = n.topic ? `<button class="chip topic" data-t="${esc(n.topic)}" data-ft="${esc(n.topic)}">#${esc(n.topic)}</button>` : "";
+  const comps = (n.companies || []).map(c => `<button class="chip" data-fc="${esc(c)}">${esc(c)}</button>`).join("");
   return `<li class="card${read}">
     <span class="num">${i + 1}</span>
     <div class="body">
+      <div class="src-row">${fav}<span class="src-name">${esc(n.source || "")}</span><span>·</span><span>${when}</span>${fresh}${hot}</div>
       <a class="item" href="${esc(n.link)}" target="_blank" rel="noopener"><div class="title">${esc(title)}</div>${sum}${orig}</a>
       <div class="foot-row">
-        <div class="meta">${foreign ? `<span class="badge">원문 영어</span>` : ""}<span>${esc(n.source || "")}</span>·${when}</div>
+        <div class="tags">${topic}${comps}</div>
         <button class="act" data-share="${idx}" aria-label="공유">${ICON_SHARE}</button>
         <button class="act${on ? " on" : ""}" data-save="${idx}" aria-label="${on ? "보관함에서 빼기" : "보관함에 저장"}">${ICON_SAVE}</button>
       </div>
@@ -379,7 +423,8 @@ function render() {
       return;
     }
     state.hidden = true;
-    list.innerHTML = `<h2>🔖 보관함 ${saved.length}</h2><ol>` + saved.map((n, i) => card(n, i, true)).join("") + "</ol>";
+    const sv = saved.filter(matches);
+    list.innerHTML = `<h2>🔖 보관함 ${sv.length}</h2><ol>` + sv.map((n, i) => card(n, i, true)).join("") + "</ol>";
     return;
   }
   if (!data) return;
@@ -393,10 +438,21 @@ function render() {
   }
   state.hidden = true;
   list.innerHTML = cats.map(k => {
-    const items = c[k] || [];
+    const items = ordered((c[k] || []).filter(matches));
+    if (filter && !items.length) return "";
     const head = tab === "all" ? `<h2><span class="dot ${k}"></span>${LABEL[k]} ${items.length}</h2>` : "";
     return head + "<ol>" + items.map((n, i) => card(n, i, false)).join("") + "</ol>";
-  }).join("");
+  }).join("") || `<div class="state">조건에 맞는 기사가 없어요.</div>`;
+}
+
+function setFilter(f) {
+  filter = f;
+  const bar = document.getElementById("filterBar");
+  bar.classList.toggle("show", !!f);
+  if (f) document.getElementById("filterText").textContent =
+    (f.kind === "c" ? `🏷️ ${f.value}` : `#${f.value}`) + " 기사만 보는 중";
+  render();
+  window.scrollTo({ top: 0 });
 }
 
 async function load() {
@@ -410,9 +466,10 @@ async function load() {
     const cc = data.categories || {};
     document.getElementById("domTab").textContent = "국내 " + (cc.domestic || []).length;
     document.getElementById("gloTab").textContent = "해외 " + (cc.global || []).length;
-    dateEl.textContent = data.updated
-      ? fmtDate(new Date()) + " · " + fmtTime(new Date(data.updated)) + " 업데이트"
-      : fmtDate(new Date());
+    const fresh = Object.values(cc).flat().filter(isNew).length;
+    dateEl.textContent = (data.updated
+      ? fmtDate(new Date()) + " " + fmtTime(new Date(data.updated)) + " 갱신"
+      : fmtDate(new Date())) + (fresh ? ` · 새 기사 ${fresh}` : "");
     document.getElementById("foot").textContent = "뉴스는 약 1시간마다 자동으로 갱신됩니다 · 해외 기사 요약은 자동 번역입니다 · 출처: Google 뉴스, Bing 뉴스";
     render();
   } catch (e) {
@@ -495,10 +552,15 @@ document.addEventListener("click", e => {
   if (a) {
     const act = a.dataset.act;
     if (act === "close") document.body.classList.remove("open");
+    if (act === "clearFilter") setFilter(null);
     if (act === "sysSettings" && inApp) Android.openNotificationSettings();
     if (act === "test" && inApp) { Android.testNotify(); a.textContent = "보냈어요"; setTimeout(() => (a.textContent = "테스트"), 2500); }
     return;
   }
+  const fc = e.target.closest("[data-fc]");
+  if (fc) { setFilter({ kind: "c", value: fc.dataset.fc }); return; }
+  const ft = e.target.closest("[data-ft]");
+  if (ft) { setFilter({ kind: "t", value: ft.dataset.ft }); return; }
   const sh = e.target.closest("[data-share]");
   if (sh) { share(shown[+sh.dataset.share]); return; }
   const sv = e.target.closest("[data-save]");
@@ -555,6 +617,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") document.bod
 // 휴대폰 뒤로가기: 설정 화면이 열려 있으면 닫기만 함
 window.handleBack = () => {
   if (document.body.classList.contains("open")) { document.body.classList.remove("open"); return true; }
+  if (filter) { setFilter(null); return true; }
   return false;
 };
 
@@ -567,7 +630,12 @@ document.getElementById("tabs").addEventListener("click", e => {
   window.scrollTo({ top: 0 });
 });
 document.getElementById("refresh").addEventListener("click", load);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) { applyTheme(); load(); } });
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { store.set("lastVisit", String(Date.now())); return; }
+  prevVisit = Number(store.get("lastVisit", "0"));
+  applyTheme(); load();
+});
+window.addEventListener("pagehide", () => store.set("lastVisit", String(Date.now())));
 
 // ---- 웹앱 설치 (PC 크롬·엣지) ----
 let deferred;
