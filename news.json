@@ -200,7 +200,7 @@
     "published": "2026-12-01T02:25:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla Model Y 유지보수 가이드: 서비스가 필요한 것과 그렇지 않은 것",
+    "title_ko": "테슬라 모델 Y 유지보수 필수 사항",
     "translated": true,
     "summary_ko": "세계에서 가장 많이 팔리는 전기 크로스오버는 동급 휘발유 자동차에 비해 유지 관리가 훨씬 덜 필요합니다. 하지만 아직은 좀 주의가 필요합니다.",
     "companies": [
@@ -208,7 +208,11 @@
     ],
     "topic": null,
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "테슬라 모델 Y는 휘발유 차량에 비해 유지보수 부담이 적다.",
+     "모델 Y는 일부 부품은 정기 점검이 필요하다."
+    ]
    },
    {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
