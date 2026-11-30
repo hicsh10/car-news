@@ -1,19 +1,32 @@
 {
- "updated": "2026-11-30T19:59:06.731284+09:00",
+ "updated": "2026-11-30T20:55:42.023945+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "'주가 누르기 방지법' 2028년 시행…전기차 생산세액공제 신설",
-    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447297",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XY0g2LW9VNUdmS244b2tZM25UN3pNNk1SWUY5RmhXcHJzUUJPbmxWZjhkcWF5dHo4S2hZUFo0VHk3WGJXYlB0ZUl2eDhtTDNMMHdqRXF2SHRSdmFSWWpJVjlFLXdOR05DeHVNcGgyVWI?oc=5",
-    "source": "연합인포맥스",
-    "published": "2026-11-30T18:56:07+09:00",
+    "title": "전기차 생산세액공제, 국회 재경위 통과",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2025307",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BNU1wTEhicF82SnRkOENQNEJ5TW5RRTJ5SlpWOFhzUklMalk2YTJPNEFZRFYzVkhLM1dMMHgwbHNjZEJHdnBtTVVwWXdGV2pMN0FFeXE0UkpXb1dCNWhGTkprWVA?oc=5",
+    "source": "매일일보",
+    "published": "2026-11-30T20:37:27+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "news.einfomax.co.kr",
-    "coverage": 4
+    "domain": "m-i.kr",
+    "coverage": 12
+   },
+   {
+    "title": "글로벌에스엠, 中 전기차 부품 수요에 3분기 순이익 393% 급증",
+    "link": "https://www.newspim.com/news/view/20261130001375",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRlNSUVhlQkJieTBxdWhHbjF5Z0VUT0dNckZGOWg2dGNZQ3Fsc0p6Y3FMUWR2amlKRUoyVWM1d3pOeVk0R1EyaE9FTmRyNkJhdHRaOVV0cjZjNGVD?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-11-30T19:21:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 1
    },
    {
     "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
@@ -43,7 +56,7 @@
     ],
     "topic": "인사·경영",
     "domain": "mt.co.kr",
-    "coverage": 7
+    "coverage": 8
    },
    {
     "title": "현대차그룹 캘리포니아 주행시험장 3,540만 km를 달려온 검증의 여정",
@@ -71,7 +84,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "etnews.com",
-    "coverage": 9
+    "coverage": 6
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -84,22 +97,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "폭스바겐 유럽 질주 SK온 미소…배터리 추가 수주도 성공",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66076",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSTR6d0tpMjlHQ1EwYmt0OFMxZUFtRjJwalpFYmFqRUs2RV9UZWNkV2ZvenVOSHpKSjhRNlUtZS16X0s0OUE3bVNidElwYmgtQ0JBV0ZScUdYTGUzZ0VjMmRlUEJ2QQ?oc=5",
-    "source": "디일렉",
-    "published": "2026-11-30T16:42:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐",
-     "SK온"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "thelec.kr",
     "coverage": 1
    },
    {
@@ -146,11 +143,29 @@
   ],
   "global": [
    {
+    "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
+    "link": "https://carnewschina.com/2026/11/30/xiaomis-5c-charging-pile-spotted/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cV9ENDR0RXc3dW92YTY0YUNyQXBzREk2cDNVQzcxeHJBNTdOMHpxYXMybnBTVUJITlpBMllWLTE3VDdOSU9ESE8tVEl1YnpjczBhMDlJcEtMNGZyVVFJTHNEdHA4NkJlTWRobjVFdXpqMUJhSkoxZg?oc=5",
+    "source": "CarNewsChina.com",
+    "published": "2026-11-30T15:57:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "샤오미의 5C 충전 파일은 젊은 자동차 제조사가 자체 네트워크 구축을 목표로 하는 가운데 포착됐다.",
+    "translated": true,
+    "summary_ko": "Xiaomi는 새로운 5C 충전 파일로 고속 충전 경쟁에 합류했습니다.",
+    "companies": [
+     "샤오미"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "carnewschina.com",
+    "coverage": 2
+   },
+   {
     "title": "Meet Ford's New Le Mans Fighter: The GT41",
     "link": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTjk2YWc4aG9yaFVoOUZDQTlaQllSNlJ2RmpsUmVsVEh3UEFfS25uYXZxcldvaUpyUXF4SFJBNWsyMXdLWWNaaFlwX1hPWHlFVGQzTWd5djdxLVpZNGZVZjRXWWtxRWxKQUVNMzJDZ0hsSldtR0NGU3VhWF8?oc=5",
     "source": "Motor1.com",
-    "published": "2026-11-30T15:51:51+09:00",
+    "published": "2026-11-30T15:00:51+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "포드, GT41 V8 조립 작업장 개소",
@@ -274,28 +289,6 @@
     "topic": "인사·경영",
     "domain": "azernews.az",
     "coverage": 1
-   },
-   {
-    "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
-    "link": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5",
-    "source": "Autoblog",
-    "published": "2026-11-29T23:45:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 회사, 수류탄 폭발 견디는 배터리 출시",
-    "translated": true,
-    "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다.",
-    "points": [
-     "GAC가 수류탄 폭발에 견디는 배터리 개발했다.",
-     "배터리의 내구성과 보호 기능을 강화했다."
-    ],
-    "companies": [
-     "GAC"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "autoblog.com",
-    "coverage": 3
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
