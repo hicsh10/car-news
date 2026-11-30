@@ -1,19 +1,34 @@
 {
- "updated": "2026-11-30T21:54:56.204967+09:00",
+ "updated": "2026-11-30T23:19:01.740917+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "전기차 생산세액공제, 국회 재경위 통과",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2025307",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BNU1wTEhicF82SnRkOENQNEJ5TW5RRTJ5SlpWOFhzUklMalk2YTJPNEFZRFYzVkhLM1dMMHgwbHNjZEJHdnBtTVVwWXdGV2pMN0FFeXE0UkpXb1dCNWhGTkprWVA?oc=5",
-    "source": "매일일보",
-    "published": "2026-11-30T20:37:27+09:00",
+    "title": "국토부, 광주 자율주행 실증도시 ‘1호 차량’ 투입",
+    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323812",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVWFhQVJpQ2JlNnlGN0ZWa2FPNG52RjdVZTlacHZVYlZLd1pVd1ZxT0xHcGsyVGUwV21GaDlzN2RZQlRiT2V4NENGU3ZnanV4LW16YnFSa3daNHUwN2Jib3ZGMHQyWHh5TWpF?oc=5",
+    "source": "물류신문",
+    "published": "2026-11-30T22:34:42+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "m-i.kr",
-    "coverage": 12
+    "topic": "자율주행·SW",
+    "domain": "klnews.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-30T21:53:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "chosun.com",
+    "coverage": 1
    },
    {
     "title": "자율주행 실증 시작…내년 1월까지 200대 달린다",
@@ -44,21 +59,6 @@
     "coverage": 1
    },
    {
-    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
-    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
-    "source": "조선일보",
-    "published": "2026-11-30T18:52:37+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
     "title": "전기차 국내생산세액공제 '청신호'…완성차 “환영”",
     "link": "https://www.etnews.com/20261130000476",
     "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uLU5zTTkxcWkwZzE1ZFpSQzZMU2xBZy04RkszbjQxdXIyRDdKU3pDZ0gtZUgzMUNDMHFWQzRSZEMwQlFJcGJWLV9CblVaZw?oc=5",
@@ -69,7 +69,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "etnews.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
@@ -98,33 +98,19 @@
     "coverage": 1
    },
    {
-    "title": "\"로봇이 지키는 방폐장\"…현대차·기아, 모베드 양산 1호기 인도",
-    "link": "https://news.jtbc.co.kr/article/NB12330526",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nYU01Q3VaT0R6ZGVPMzdLM3BnbGp1SmxuWGZYR29USzBTOF9xb3BZT0JNaDY3bnRQOGNfVkNzQXRWVTdnZEx5LXJ4RXRrejMtUjNJbQ?oc=5",
-    "source": "JTBC",
-    "published": "2026-11-30T16:12:00+09:00",
+    "title": "[현대차 인사②] 완성차 지키고 계열사 바꿨다…4곳 CEO 물갈이",
+    "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30151",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rb0l4VnFxaFlzc1BPWW5FSWZyd2dESER4MWFYX25Zc3pWS1otQ21BZTFzTlFHaGxiMS02QlVySjlZc0kwdmVJQkVDZUtyd0RTMkQ1Qkt4OHpCN1NFdlp2NXNSM3JSdDY2UjA4?oc=5",
+    "source": "대한데일리",
+    "published": "2026-11-30T16:32:57+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "현대차"
     ],
-    "topic": "생산·공장",
-    "domain": "news.jtbc.co.kr",
-    "coverage": 15
-   },
-   {
-    "title": "케이카, 11월 중고차 시세 하락 확대… 국산차 2.6%·수입차 2.7%↓",
-    "link": "https://www.autoview.co.kr/ko-kr/articles/102716",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PeXpwaUxlaXZTZmxvcVdSdzI4TDBUMXFsZnc0UXplOUg5eWVRTEhFRG5MQy04MDFVN2ZVVi1TREN5NTZqQUdaX3ZNQmtLVXVlVmpfeDBYOVB3b3ZR?oc=5",
-    "source": "오토뷰",
-    "published": "2026-11-30T10:36:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "autoview.co.kr",
-    "coverage": 9
+    "topic": "인사·경영",
+    "domain": "dhdaily.co.kr",
+    "coverage": 1
    },
    {
     "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
@@ -140,9 +126,43 @@
     "topic": null,
     "domain": "newsverse.kr",
     "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-11-30T09:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 15
    }
   ],
   "global": [
+   {
+    "title": "Nissan NX7 Debuts In China With 1,035 Miles Of Range And A Low Price",
+    "link": "https://www.motor1.com/news/816957/dongfeng-nissan-nx7-suv-china/",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uX0RhdU1XQ1RxWDJhY3JMYUppLVlCbnhaT3p2LU8tV0VMVUZoWjdUcWFXYk1Fakc3TlF6cktPZHBxQkF4WUphUlQtU0UyVDZ4d0tuYnd0VTJnSHRsYkRNeWFycnRLMmJ0QXY4anpHZFlIaFk?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-30T21:00:57+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Nissan NX7은 1,035마일의 주행 거리와 저렴한 가격으로 중국에서 데뷔합니다.",
+    "translated": true,
+    "summary_ko": "Dongfeng Nissan의 NX7은 40.9kWh CATL 팩과 CLTC 등급 320km EV 범위를 3가지 트림, LiDAR 지원 및 중국에서만 사용할 수 있는 기능과 결합합니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "실적·판매",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
    {
     "title": "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network",
     "link": "https://carnewschina.com/2026/11/30/xiaomis-5c-charging-pile-spotted/",
@@ -188,28 +208,6 @@
     "coverage": 2
    },
    {
-    "title": "JLR Confirms Range Rover GT Arrives Electric In 2027, Leaving Hybrid Buyers Waiting",
-    "link": "https://www.motor1.com/news/816835/range-rover-gt-electric-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-30T14:56:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "JLR, Range Rover GT 2027년 전기차 출시 발표",
-    "translated": true,
-    "summary_ko": "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리를 목표로 하며, 2027년 배송을 고려하는 구매자를 위한 전기 전용 선택으로 출시됩니다.",
-    "points": [
-     "JLR이 Range Rover GT를 2027년 전기차로 출시할 것이라고 확인했다.",
-     "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리 차종이다."
-    ],
-    "companies": [
-     "재규어랜드로버"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
     "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
@@ -252,46 +250,26 @@
     "coverage": 1
    },
    {
-    "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
-    "link": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
-    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWlSTTRFOGw4cHdXWHEtS0RaOGNnQ2Yzd2RDS2cxYXYyaEowN0hKSFFsT2xqVTlOOWJSaFlMWlZGN2JUdDlxd1NxcHVBbU03YlFlNk9uREtDR0Y5MUloV09Kazd6SUsxazdDZmtXcWQ5SndGUVVYM3ZDajVHTnNxcW5VdmlzM1ZYUGtTbWZ4WE1LZGs0eF9KbjFlUC1jdGdQSXdRVUlR?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-30T07:04:00+09:00",
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-11-30T02:35:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산 Xterra PHEV 유출 사진 공개",
+    "title_ko": "캐딜락 비스티크, 고급스러운 인상과 편의성 갖춰",
     "translated": true,
-    "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
+    "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다.",
     "points": [
-     "중국 정부 문서에서 닛산 Xterra PHEV 유사한 4×4 온 프레임 차량이 공개되었다.",
-     "2.0리터 터보차지 엔진과 소형 전기 모터를 결합한 플러그인 하이브리드 파워트레인을 탑재할 것으로 예상된다."
+     "캐딜락 비스티크는 고급스러운 인테리어와 대형 디스플레이를 갖춘 3열 전기차이다.",
+     "비스티크는 자동으로 작동하는 시트 히터와 다양한 마사지 기능을 제공하며 10만 달러 이상의 가격대에 속한다."
     ],
     "companies": [
-     "닛산"
+     "GM"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
+    "topic": "실적·판매",
+    "domain": "techcrunch.com",
     "coverage": 1
-   },
-   {
-    "title": "I Designed My Dream Ferrari 296 Challenge Stradale. It's Ridiculous",
-    "link": "https://www.motor1.com/news/816524/ferrari-296-challenge-stradale-configurator/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnBOZlJQeWJGQlA0b0FGOUJBSTFhYkM4UjFSMGQ2U3ozT0xjZ05ROWRHeTZuMXFsdDBWNlFkWHlEVV9NRFlUWE1XaEx0S2dWRFBvQUFfazk2NG9HYjRqUHhOaV9TYjRnRUlMSE4xSmdMNXpNUFhGd0tMdmJaV25adkhjZWVYUQ?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-30T03:14:29+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "페라리 296 챌린지 스트라달레 온라인 구성에 독특한 옵션 포함",
-    "translated": true,
-    "summary_ko": "새로운 296 Challenge Stradale을 위한 Ferrari의 온라인 구성 프로그램에는 몇 가지 말도 안되는 옵션이 있습니다. 그리고 멋진 것들이 많이 있습니다.",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 1,
-    "points": [
-     "페라리 296 챌린지 스트라달레 온라인 구성에 독특한 옵션이 추가되었다.",
-     "새로운 차량 구성에는 희귀한 디자인 요소와 고급 기능이 포함되어 있다."
-    ]
    },
    {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
@@ -316,6 +294,44 @@
     "coverage": 1
    },
    {
+    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+    "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODBnc3FJY015ME9ERkdHTkNXRWRlenZId2RENzBqWkFURTFIeGJIY0JwMzFJVEFORFZtZkE2WWw0LVU0WFNjWXU4U3J2ZEZKeEtfbXVLZkY1WDBtMGppY3dEOUlzSEp0dlBmUDkyYnVyQ0RSMmVmNzJpSUFSaWU4WVpkVnBZQzZ5MDlzc2RCdw?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-11-30T02:06:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "TechCrunch Mobility: Uber와 Nuro가 Waymo의 영역에 진입",
+    "translated": true,
+    "summary_ko": "미래 교통의 허브이자 그 어느 때보다 AI가 그 안에서 수행하는 역할인 TechCrunch Mobility에 다시 오신 것을 환영합니다.",
+    "companies": [
+     "웨이모"
+    ],
+    "topic": null,
+    "domain": "techcrunch.com",
+    "coverage": 1
+   },
+   {
+    "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
+    "link": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
+    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5",
+    "source": "Briefs Finance",
+    "published": "2026-11-29T23:15:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EU, PHEV 규제 연기해 제조사 계획 완화",
+    "translated": true,
+    "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다.",
+    "points": [
+     "EU가 PHEV 유틸리티 요소 업데이트를 연기해 2030년 1월 1일까지 현행 지표 유지",
+     "독일-프랑스 협정 발효로 자동차 제조사 계획에 확실성 제공"
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "briefs.co",
+    "coverage": 1
+   },
+   {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
     "link": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
@@ -337,32 +353,12 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
-    "link": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSzQtTlc4QVJ2WUUyYXR5OHhsMVQyWDdfWGhaaHdac3E0dnRJNXhVV0JqR0VsRHdJTEZTYmp0OXNGbUY3NW9mWGZ5akJoSU9QTG1Yc25YTTFGOVR5UUdwWjRZZk1rV2NhZl9iTXhIVFZKZFQ4Ym15QUlnUUR4eDE1MDRMVElzeG5CNFQwMHJZSHktRUpLUlZCUHhTYnltVzg?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-28T21:58:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "볼보, 엘빌 50주년을 기념하며 전기차 역사 조명",
-    "translated": true,
-    "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다.",
-    "points": [
-     "볼보 엘빌은 1976년 출시되어 50년 전기차 역사의 시작으로 평가받는다.",
-     "엘빌은 전기 자동차라는 의미를 담고, 실용성 중심의 저가형 차량으로 설계되었다."
-    ],
-    "companies": [
-     "볼보"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
