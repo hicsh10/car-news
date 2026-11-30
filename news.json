@@ -1,20 +1,63 @@
 {
- "updated": "2026-11-30T18:18:48.532174+09:00",
+ "updated": "2026-11-30T19:59:06.731284+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "우주서 보이는 현대차 사막 주행시험장…누적 테스트 3540만㎞ 달성",
-    "link": "https://www.hani.co.kr/arti/economy/car/1289602.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KRmR0bXhjeFJFR3ctZGRZX1M0NzZheEZLa0lnVmMzazgta01hb2Vsb003ZEZySXoyUDFpUGFtS2l4bHNSaUFDcy1kS3A4TmhfVmxqNzN0MWNkNEJVcjA2UTFn?oc=5",
-    "source": "한겨레",
-    "published": "2026-11-30T17:46:00+09:00",
+    "title": "'주가 누르기 방지법' 2028년 시행…전기차 생산세액공제 신설",
+    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447297",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XY0g2LW9VNUdmS244b2tZM25UN3pNNk1SWUY5RmhXcHJzUUJPbmxWZjhkcWF5dHo4S2hZUFo0VHk3WGJXYlB0ZUl2eDhtTDNMMHdqRXF2SHRSdmFSWWpJVjlFLXdOR05DeHVNcGgyVWI?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-11-30T18:56:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.einfomax.co.kr",
+    "coverage": 4
+   },
+   {
+    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
+    "source": "조선일보",
+    "published": "2026-11-30T18:52:37+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
+    "topic": "생산·공장",
+    "domain": "chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 신임 대표이사에 이승조 재경본부장..3인 각자대표 체제",
+    "link": "https://www.mt.co.kr/industry/2026/11/30/2026113018393142345",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YRExXc0dqRVNJUGlHeUNzeTNDWmdtUXR6ckJ2ZHJuV2pWZnByY2hodGFLZEdHZGQ5OWY5QV9laXF4TWRPbTBFcFR3SzJSVGZvOVV4WmZDeEptYUFwR0hxb0hFWkpGSVFIcHp3M9IBckFVX3lxTE9ibnZ5MnZrWS1jQU5uQzN0Y3Z6by0wU3ZZRjVWQ2Ytd3A3NVEyWUFTWjdyTzc2RlNIR0JkSXhpYVIwMUx0ZllPX3FwUUdMcHRnS21JWmQtU0J0YXlsRDNkc3Z0ZEstaHlLQUpacG5IcVpQUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-11-30T18:44:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "mt.co.kr",
+    "coverage": 7
+   },
+   {
+    "title": "현대차그룹 캘리포니아 주행시험장 3,540만 km를 달려온 검증의 여정",
+    "link": "https://www.hyundaimotorgroup.com/ko/infographics/hyundai-motor-groups-california-proving-ground-22-million-miles-of-testing-and-validation",
+    "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUmt5RVBUQ2prR0lTeVF4QkVHS0NMZ1oxZFhOSmVEVENSV0JjWHJEMnVIRlA4VnJWem5wckdyeWQ1d214VGNDNzVLS2hWdk5vQmJqMV9aUVVUUXJmeTNGNnhJczNUWDV0aEpFdjhaQUhTS2J4ODFoUmZIdFJFYUtva01jVEQ1dE5ZNWZwcUZuc21SMGo2RWlSVDVoY3hkdFBmb1ByNDlKRGR2LTBkSEw1Rkpaay01dnI5anpyWjh6eWZ4SHo1a1RzTE5ka0NHUVlCdGoyRXRn?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-11-30T18:19:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
     "topic": null,
-    "domain": "hani.co.kr",
+    "domain": "hyundaimotorgroup.com",
     "coverage": 2
    },
    {
@@ -31,21 +74,6 @@
     "coverage": 9
    },
    {
-    "title": "공정 90% 자동화…中 뚫은 현대차그룹 '수소 전진기지'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-11-30T17:30:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
     "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
     "link": "https://www.hankyung.com/article/202611309673i",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TllJUnNUSnozcmZkYzRvSUY3RzNub0xYWWtBZEpKWGlZUnJ4TlNkSzZYOWlRcmZWSHNRY1hoUVVDWmJHWUdMLVNRbTFQY1lsckctRE5ERUZ3QQ?oc=5",
@@ -56,19 +84,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "인천 자율주행 시범지구 'E등급' ···국토부 \"운영계획·재정지원 없어\"",
-    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327089",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfSnFpTDVMLVJaaGREblVQV2tKMEVqOTZFZEpRRWVvNlRONnlJZktEOW5LM3J6RHdIQUlmYm5OQ0QxUU93clYyaDllc3FRdGR2dWN5T3dIUkdsSlBSc2g5MkYzcGo2cHZ5SnJnNkRDb3k?oc=5",
-    "source": "인천투데이",
-    "published": "2026-11-30T16:51:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "incheontoday.com",
     "coverage": 1
    },
    {
@@ -89,8 +104,8 @@
    },
    {
     "title": "車업계 \"전기차 세액공제 큰 도움될 것, 충분한 감면 필요\"",
-    "link": "https://www.mt.co.kr/industry/2026/11/30/2026113015525935071",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0NlY2aTNqeUZIM1RQUlJYNHF3UldGekFweGJhekNXNHBieXRva0J1YXZISng3dGFwOENTSjc4dHFPUHlhSVZ0Uk4yZ2xqcFM4Z2ZYRUQwSFpRaUZNMzhaQk1PWFpYQ2w3eElwYtIBckFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZw?oc=5",
+    "link": "https://www.mt.co.kr/amp/industry/2026/11/30/2026113015525935071",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZ9IBckFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZw?oc=5",
     "source": "머니투데이",
     "published": "2026-11-30T16:33:30+09:00",
     "category": "domestic",
@@ -99,22 +114,6 @@
     "topic": "정책·규제",
     "domain": "mt.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "현대차·기아 ‘모베드’ 양산 1호, 방사성폐기물 시설 순찰한다",
-    "link": "https://www.chosun.com/economy/auto/2026/11/30/NAOVVSOJPJHMTOLLXFKSIV2WYE/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRHlyaXl5LTFfSDZrdzdFZGp6azloY19UZm5XYXBtYVpybnJ3RDNuaEV3eER1dEZhcUpTMWtqemJ3MHo5Q2FNeGhUR2FiZEg5RGlodFJOUExnVjFjdmd0Smp6OGZLQ3MxWDFIODh4cUpVNWowU05CNXRIRWdJR2M?oc=5",
-    "source": "조선일보",
-    "published": "2026-11-30T16:00:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 11
    },
    {
     "title": "케이카, 11월 중고차 시세 하락 확대… 국산차 2.6%·수입차 2.7%↓",
@@ -127,7 +126,7 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "autoview.co.kr",
-    "coverage": 8
+    "coverage": 9
    },
    {
     "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
@@ -167,6 +166,28 @@
     "topic": "신차·제품",
     "domain": "motor1.com",
     "coverage": 2
+   },
+   {
+    "title": "JLR Confirms Range Rover GT Arrives Electric In 2027, Leaving Hybrid Buyers Waiting",
+    "link": "https://www.motor1.com/news/816835/range-rover-gt-electric-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-11-30T14:56:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "JLR, Range Rover GT 2027년 전기차 출시 발표",
+    "translated": true,
+    "summary_ko": "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리를 목표로 하며, 2027년 배송을 고려하는 구매자를 위한 전기 전용 선택으로 출시됩니다.",
+    "points": [
+     "JLR이 Range Rover GT를 2027년 전기차로 출시할 것이라고 확인했다.",
+     "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리 차종이다."
+    ],
+    "companies": [
+     "재규어랜드로버"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -255,6 +276,28 @@
     "coverage": 1
    },
    {
+    "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
+    "link": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5",
+    "source": "Autoblog",
+    "published": "2026-11-29T23:45:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 회사, 수류탄 폭발 견디는 배터리 출시",
+    "translated": true,
+    "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다.",
+    "points": [
+     "GAC가 수류탄 폭발에 견디는 배터리 개발했다.",
+     "배터리의 내구성과 보호 기능을 강화했다."
+    ],
+    "companies": [
+     "GAC"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "autoblog.com",
+    "coverage": 3
+   },
+   {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
     "link": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5",
@@ -273,26 +316,6 @@
     "topic": "정책·규제",
     "domain": "briefs.co",
     "coverage": 1
-   },
-   {
-    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-    "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
-    "source": "FreightWaves",
-    "published": "2026-11-29T21:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 경쟁력 확대로 북미 자동차 제조사 압박 심화",
-    "translated": true,
-    "summary_ko": "전 도요타 멕시코 CEO 루이스 로자노는 미국, 멕시코, 캐나다가 중국과의 경쟁에 맞서기 위해서는 통합된 산업 및 무역 전략이 필요하다고 말했습니다. 포스트 보더랜드 멕시코: 관세 압박…",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "freightwaves.com",
-    "coverage": 1,
-    "points": [
-     "중국 경쟁업체 확대로 북미 자동차 제조사가 관세 압박을 받고 있다.",
-     "멕시코 10월 수출 30% 급증하며 중국 경쟁력 확대 영향이 커지고 있다."
-    ]
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
@@ -316,28 +339,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "JLR Confirms Range Rover GT Arrives Electric In 2027, Leaving Hybrid Buyers Waiting",
-    "link": "https://www.motor1.com/news/816835/range-rover-gt-electric-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE05bmpFN040MmtFWkdPTEZIekdPVjNaZjBmUjF3MnFPbUltYnpPSFpmczhEVENLZWQ1aWFCeUYxU2JRd2dvdVZNLXQ5SjdoOUx2ejEyMmlOMnM4T3NEZXhfRk5kNHdIcnJBYUc5QTl4QTRrdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-11-29T08:19:23+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "JLR, Range Rover GT 2027년 전기차 출시 발표",
-    "translated": true,
-    "summary_ko": "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리를 목표로 하며, 2027년 배송을 고려하는 구매자를 위한 전기 전용 선택으로 출시됩니다.",
-    "companies": [
-     "재규어랜드로버"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "motor1.com",
-    "coverage": 1,
-    "points": [
-     "JLR이 Range Rover GT를 2027년 전기차로 출시할 것이라고 확인했다.",
-     "Range Rover GT는 플래그십 모델 이하의 온로드 럭셔리 차종이다."
-    ]
    },
    {
     "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
