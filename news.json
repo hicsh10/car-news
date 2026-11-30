@@ -177,7 +177,7 @@
     "published": "2026-12-01T02:33:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 블랙 프라이데이를 맞아 유럽 중심부에서 가격을 거의 50% 인하",
+    "title_ko": "BYD, 블랙 프라이데이에 유럽 중심부서 50% 가격 인하",
     "translated": true,
     "summary_ko": "블랙 프라이데이에 전기차 절반 할인? BYD는 기회를 이용하여 최대 50%에 가까운 가격을 제공했습니다.",
     "companies": [
@@ -185,7 +185,11 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD가 독일에서 최대 50% 할인된 가격으로 차량을 판매했다.",
+     "2026년 10개월간 EU 등에서 32만 대 이상 차량을 등록하며 성장세를 이어가고 있다."
+    ]
    },
    {
     "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
