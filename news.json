@@ -1,22 +1,40 @@
 {
- "updated": "2026-11-30T16:22:29.464814+09:00",
+ "updated": "2026-11-30T16:59:01.588519+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "폭스바겐 유럽 질주 SK온 미소…배터리 추가 수주도 성공",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66076",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSTR6d0tpMjlHQ1EwYmt0OFMxZUFtRjJwalpFYmFqRUs2RV9UZWNkV2ZvenVOSHpKSjhRNlUtZS16X0s0OUE3bVNidElwYmgtQ0JBV0ZScUdYTGUzZ0VjMmRlUEJ2QQ?oc=5",
+    "source": "디일렉",
+    "published": "2026-11-30T16:42:48+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "[현대차 인사②] 완성차 지키고 계열사 바꿨다…4곳 CEO 물갈이",
+    "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30151",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rb0l4VnFxaFlzc1BPWW5FSWZyd2dESER4MWFYX25Zc3pWS1otQ21BZTFzTlFHaGxiMS02QlVySjlZc0kwdmVJQkVDZUtyd0RTMkQ1Qkt4OHpCN1NFdlp2NXNSM3JSdDY2UjA4?oc=5",
+    "source": "대한데일리",
+    "published": "2026-11-30T16:32:57+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
+    "title": "美, 한국 제조업 지원정책까지 겨냥…자동차·석화 산업 재편에 통상 압박",
+    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321235",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWMWY2TmdlaGt1YUd3YVZKM20zejc5YVJVd3RYVU1YQnhQTVR1NG03eWxnQ29iLUdEdXJoY0VJS0c3RXo4ZmhlWTlmWGJxSm0yM2ZOaW9uOTUyVmN4UzFobXBlVVVDbXhoWmc?oc=5",
+    "source": "월요신문",
+    "published": "2026-11-30T15:48:39+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "현대차, 전북대병원과 새만금 의료지원 체계 구축..피지컬 AI 연구 협력",
     "link": "https://www.mt.co.kr/industry/2026/11/30/2026113015082886900",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Jb1pMRFhvc3RiWF9qRmF1d0tzUkdYNHBnc2hiZFNGMk5NcnhhYzc4dzdvY0NsQ3BidHZZdXJZX3NKLXp5M3NwWHdyNVI3MHBVRGJqM3c1Tll5WFBlWm8zb2hOanduWUliX0xDSNIBckFVX3lxTE5ONHlHNjhsSk43RmtQNng2dHhsREt4X2RWVnpmNHdITFVkeC00NXBlZ1RHTFdqVko4OHdYREF3aW1SYmRqdEpJZDVaSzdkRjFUWXk2RDRXdVZqTGxQR3dtejBTejNPbG9EVUNNNXdLOUd1Zw?oc=5",
     "source": "머니투데이",
     "published": "2026-11-30T15:18:56+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "[현장] \"운전보조 넘어 완전 무인으로\"…광주도심 달린 자율주행차",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261130087300054",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYUWtlZDUtd0JRcEU0VmpTcUItSTltSFlRdDJ5NzJWb1B4eXVic2x1ZDVBQlJPM18tcFVPOGFxeF9yLWxWMmF3cldCOVFUcXUxa3F0V3RNTUI0Mzl1SGtucdIBYEFVX3lxTFBYUWtlZDUtd0JRcEU0VmpTcUItSTltSFlRdDJ5NzJWb1B4eXVic2x1ZDVBQlJPM18tcFVPOGFxeF9yLWxWMmF3cldCOVFUcXUxa3F0V3RNTUI0Mzl1SGtucQ?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-11-30T14:08:59+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -39,15 +57,6 @@
     "lang": "ko"
    },
    {
-    "title": "'전기만으로 200㎞'…日·유럽, 플러그인하이브리드 신차 대전",
-    "link": "https://www.yna.co.kr/view/AKR20261130060400009",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54anEyRjNRQ29JZzg4c1pqeGhaTjFQVm80eEdCSDBCLWp2c09GRjloNHhtajVGSVQ1ME5MZnpkS2VvOWlRYzlIMkl4NzNlOHpjMDBCNk5VS1hraHfSAWBBVV95cUxQYmdHWVJpUjZtcThockQ5aDgyclROTWp4STZDVHM5V1FDRHpfT09WcTAzbXhULU1FYUg2R2xyX3Y5Ri1tT1dreWFHMTRwZFZzYm1IVThxdzNSNzJ2YW9Cd3M?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-11-30T11:01:10+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
     "title": "케이카, 11월 중고차 시세 하락 확대… 국산차 2.6%·수입차 2.7%↓",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102716",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PeXpwaUxlaXZTZmxvcVdSdzI4TDBUMXFsZnc0UXplOUg5eWVRTEhFRG5MQy04MDFVN2ZVVi1TREN5NTZqQUdaX3ZNQmtLVXVlVmpfeDBYOVB3b3ZR?oc=5",
@@ -62,15 +71,6 @@
     "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENWFzWTFDRzBpVlUwYWNnZmg0aUpOZ19vYzRTUWJVX2dPZGxKRTBmRXlmalA0Uy1Uanc3SDFqZ1hPX3FaemdCRUk0OWdjQTZVQU50ejI1NzlJb2RPYUlyLXVUTjU5d3c1Q2c?oc=5",
     "source": "뉴스버스",
     "published": "2026-11-30T09:36:46+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "전기주행 80㎞ 이상 PHEV에 3년 유예…EU, 자동차 탄소배출 규제 또 완화",
-    "link": "https://www.impacton.net/news/articleView.html?idxno=30886",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWEtrSjVzVkNOeEdjTHp1aTFlMDdrRnpzSGJiVTJxbkk1VXB0dm5ZUGE0RnBhbFdxb0tTa0M5SU5EUXdwWU1jLWoxS1NNN3lmUkZheGMxWXpXVExnYVVkTkI5VHJkMVZsa3c?oc=5",
-    "source": "임팩트온",
-    "published": "2026-11-30T09:31:52+09:00",
     "category": "domestic",
     "lang": "ko"
    },
