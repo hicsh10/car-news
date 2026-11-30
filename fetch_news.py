@@ -317,6 +317,32 @@ def is_dup(title, seen):
     return dup_index(title, seen) != -1
 
 
+EN_COMMON = set("""
+this that with from into over after amid about their they them what when will would could should says said
+than more most just also have been being were your new news first year years week month today report reports
+car cars auto autos automaker automakers carmaker carmakers vehicle vehicles electric hybrid plugin plug-in
+truck trucks pickup sales market price prices plant plants factory production model models launch launches
+tesla toyota honda nissan ford general motors stellantis volkswagen hyundai mercedes-benz mercedes porsche
+audi volvo china chinese europe european india japan japanese korea korean america american canada mexico
+global industry company companies maker makers billion million percent plans plan deal deals
+""".split())
+
+
+def story_tokens(title):
+    """같은 사건 판별용 핵심 단어 (한국어는 key_tokens, 영어는 흔하지 않은 단어)."""
+    if re.search(r"[가-힣]", title):
+        return key_tokens(title)
+    return {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", title) if w.lower() not in EN_COMMON}
+
+
+def same_story(a, b):
+    """보도 언론 수를 셀 때 쓰는 엄격한 기준: 제목이 많이 겹치거나, 핵심 단어를 2개 이상 같이 씀."""
+    x, y = bigrams(a), bigrams(b)
+    j = len(x & y) / len(x | y) if x and y else 0
+    shared = story_tokens(a) & story_tokens(b)
+    return j >= 0.45 or (len(shared) >= 2 and j >= 0.15) or (len(shared) >= 1 and j >= 0.3)
+
+
 def parse_feed(xml_bytes, category, lang):
     items = []
     root = ET.fromstring(xml_bytes)
@@ -419,7 +445,10 @@ def select(queues, seen, cutoff, limit, owners=None):
                 if not _usable(item, cutoff):
                     continue
                 idx = dup_index(item["title"], seen)
-                if idx >= 0 and owners[idx] is not None:
+                if idx == -1:  # 표현이 다른 같은 사건(주로 영어 기사)
+                    idx = next((i for i, o in enumerate(owners)
+                                if o is not None and same_story(o["title"], item["title"])), -1)
+                if idx >= 0 and owners[idx] is not None and same_story(owners[idx]["title"], item["title"]):
                     _cover(owners[idx], item)
                 if idx != -1:
                     continue
@@ -434,9 +463,10 @@ def select(queues, seen, cutoff, limit, owners=None):
     for q in queues:
         for item in q:
             if _usable(item, cutoff):
-                idx = dup_index(item["title"], seen)
-                if idx >= 0 and owners[idx] is not None:
-                    _cover(owners[idx], item)
+                for o in owners:
+                    if o is not None and same_story(o["title"], item["title"]):
+                        _cover(o, item)
+                        break
     return picked
 
 
