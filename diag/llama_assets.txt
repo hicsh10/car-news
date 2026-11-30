@@ -1,5 +1,0 @@
-b12857: llama-b12857-bin-ubuntu-x64.tar.gz
-선택: b12857 llama-b12857-bin-ubuntu-x64.tar.gz
-server: /home/runner/work/car-news/car-news/llm/llama-b12857/llama-server
-version: 1.1.0-dev (build 12857, commit 2f94007cc)
-built with GNU 11.4.0 for Linux x86_64

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """해외 기사 AI 한국어 요약.
 
-GitHub 서버에서 무료 공개 AI 모델(Qwen3, Apache 2.0 라이선스)을 llama.cpp로 돌려,
+GitHub 서버에서 무료 공개 AI 모델(Qwen3 8B, Apache 2.0 라이선스)을 llama.cpp로 돌려,
 기사 본문을 읽고 '자연스러운 한국어 제목 + 핵심 2~3줄'을 만듭니다.
 - 작성자·날짜·발신지 같은 머리말은 넣지 않습니다.
 - 결과는 cache.json에 저장해 같은 기사는 다시 요약하지 않습니다.
@@ -22,8 +22,8 @@ import fetch_news
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 PORT = 8089
-AI_VERSION = 1
-TIME_BUDGET = 15 * 60   # 한 번 실행에 최대 15분
+AI_VERSION = 2   # 모델·지시문을 바꾸면 올려서 기존 요약을 다시 만듦
+TIME_BUDGET = 20 * 60   # 한 번 실행에 최대 20분
 MAX_TEXT = 3500
 KO_TEXT = 1800          # AI에 넣을 한국어 번역 본문 길이
 
@@ -43,6 +43,15 @@ PROMPT = """아래 기사(한국어 번역본)를 읽고 핵심만 정리해 JSO
 
 기사 내용:
 {text}"""
+
+TITLE_PROMPT = """아래 영어 기사 제목을 한국 신문 기사 제목처럼 자연스러운 한국어로 옮겨 JSON으로만 답하라.
+- 35자 이내, 번역투·물음표·'~습니다' 금지, 명사형 또는 '~했다'로 끝낸다.
+- 제목에 없는 내용은 더하지 않는다. 회사·차명은 참고 번역의 한글 표기를 따른다.
+
+영어 제목: {title}
+참고 번역: {title_ko}"""
+
+TITLE_SCHEMA = {"type": "object", "properties": {"title": {"type": "string"}}, "required": ["title"]}
 
 SCHEMA = {
     "type": "object",
@@ -139,12 +148,16 @@ def start_server(server, model):
 
 
 def ask(title, title_ko, text):
+    """본문이 있으면 제목+핵심, 없으면(text=None) 제목만."""
+    prompt = (PROMPT.format(title=title, title_ko=title_ko or title, text=text) if text
+              else TITLE_PROMPT.format(title=title, title_ko=title_ko or title))
+    schema = SCHEMA if text else TITLE_SCHEMA
     body = {
         "messages": [{"role": "system", "content": SYSTEM},
-                     {"role": "user", "content": PROMPT.format(title=title, title_ko=title_ko or title, text=text)}],
+                     {"role": "user", "content": prompt}],
         "temperature": 0.2, "max_tokens": 400,
         "chat_template_kwargs": {"enable_thinking": False},  # 생각 과정 없이 바로 답 (Qwen3)
-        "response_format": {"type": "json_schema", "json_schema": {"name": "summary", "schema": SCHEMA}},
+        "response_format": {"type": "json_schema", "json_schema": {"name": "summary", "schema": schema}},
     }
     req = urllib.request.Request(f"http://127.0.0.1:{PORT}/v1/chat/completions",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
@@ -169,6 +182,15 @@ def grounded(text, source):
 
 
 BYLINE = re.compile(r"(기자|작성자|로이터|블룸버그|AP통신|\(Reuters\)|\d{1,2}월 \d{1,2}일)")
+
+
+def valid_title(ai, source=""):
+    """제목만 다듬은 결과 검사."""
+    title = (ai.get("title") or "").strip().strip('"')
+    if (not title or not re.search(r"[가-힣]", title) or FOREIGN_SCRIPT.search(title)
+            or title.endswith("습니다.") or (source and not grounded(title, source))):
+        return None
+    return {"title": title[:60], "points": [], "v": AI_VERSION}
 
 
 def valid(ai, source=""):
@@ -223,8 +245,17 @@ def main(server, model, dry_out=None):
                 except Exception:
                     text = ""
             if len(text) < 60:
-                c["ai_fail"] = c.get("ai_fail", 0) + 1
-                report.append({"title": it["title"], "skip": "내용 부족"})
+                # 내용이 없으면 제목만 자연스러운 한국어로 다듬음 (핵심 줄은 지어낼 위험이 있어 생략)
+                try:
+                    ai = valid_title(ask(it["title"], it.get("title_ko"), None), it["title"] + " " + (it.get("title_ko") or ""))
+                except Exception:
+                    ai = None
+                if ai:
+                    c["ai"] = ai
+                    it["title_ko"], it["translated"] = ai["title"], True
+                else:
+                    c["ai_fail"] = c.get("ai_fail", 0) + 1
+                report.append({"title": it["title"], "skip": "내용 부족 → 제목만", "ai": ai})
                 continue
             t1 = time.time()
             ko = translate_long(text)

@@ -15,15 +15,16 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # 모델을 바꾸려면 아래 두 줄만 고치면 됩니다 (작은 모델: Qwen3-1.7B-Q4_K_M, 약 1.1GB)
-  MODEL_NAME: Qwen3-4B-Instruct-2507-Q4_K_M
-  MODEL_URL: https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+  # 모델을 바꾸려면 아래 두 줄만 고치면 됩니다.
+  # 11/30 비교 결과 Qwen3 8B(약 5GB)가 가장 정확해 사용. 더 빠른 대안: Qwen3-4B-Instruct-2507-Q4_K_M(약 2.5GB)
+  MODEL_NAME: Qwen3-8B-Q4_K_M
+  MODEL_URL: https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf
 
 jobs:
   summarize:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:

@@ -24,7 +24,7 @@ from html import unescape
 KST = timezone(timedelta(hours=9))
 MAX_AGE_HOURS = 48
 PER_CATEGORY = 10
-GLOBAL_CANDIDATES = 18      # 요약이 있는 해외 기사를 우선 고르기 위해 더 많이 살펴봄
+GLOBAL_CANDIDATES = 30      # 요약이 있는 해외 기사를 우선 고르기 위해 더 많이 살펴봄
 CACHE_SIZE = 400
 CACHE_VERSION = 2
 # 구매 가이드·리뷰·특집 같은 상시 정보성 기사 주소
@@ -383,8 +383,10 @@ def enrich(item, cache, getter, errors, decode=decode_link):
         if c.get("summary_ko"):
             item["summary_ko"] = c["summary_ko"]
         ai = c.get("ai")  # summarize.py가 만든 AI 한국어 제목·핵심 요약
-        if ai and ai.get("title") and ai.get("points"):
-            item["title_ko"], item["points"], item["translated"] = ai["title"], ai["points"], True
+        if ai and ai.get("title"):
+            item["title_ko"], item["translated"] = ai["title"], True
+            if ai.get("points"):
+                item["points"] = ai["points"]
     return item
 
 
@@ -429,8 +431,8 @@ def collect(getter=http_get, cache=None, decode=decode_link):
                 enrich(it, cache, getter, errors, decode)
             cands = [x for x in cands if not SKIP_URL.search(x["link"])]
             # 한국어 요약이 있는 기사를 우선, 그다음 요약 없는 기사로 채움 (중요도 순서 유지)
-            with_sum = [x for x in cands if x.get("summary_ko")]
-            without = [x for x in cands if not x.get("summary_ko")]
+            with_sum = [x for x in cands if x.get("summary_ko") or x.get("points")]
+            without = [x for x in cands if not (x.get("summary_ko") or x.get("points"))]
             picked = (with_sum + without)[:PER_CATEGORY]
         else:
             picked = select(queues, seen, cutoff, PER_CATEGORY)
