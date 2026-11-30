@@ -1,7 +1,16 @@
 {
- "updated": "2026-11-30T16:59:01.588519+09:00",
+ "updated": "2026-11-30T17:13:30.678446+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "인천 자율주행 시범지구 'E등급' ···국토부 \"운영계획·재정지원 없어\"",
+    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327089",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfSnFpTDVMLVJaaGREblVQV2tKMEVqOTZFZEpRRWVvNlRONnlJZktEOW5LM3J6RHdIQUlmYm5OQ0QxUU93clYyaDllc3FRdGR2dWN5T3dIUkdsSlBSc2g5MkYzcGo2cHZ5SnJnNkRDb3k?oc=5",
+    "source": "인천투데이",
+    "published": "2026-11-30T16:51:02+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
    {
     "title": "폭스바겐 유럽 질주 SK온 미소…배터리 추가 수주도 성공",
     "link": "https://www.thelec.kr/news/articleView.html?idxno=66076",
@@ -21,6 +30,15 @@
     "lang": "ko"
    },
    {
+    "title": "현대차·전북대병원, 새만금 의료지원 및 피지컬 AI 연구협력 추진",
+    "link": "https://www.autoview.co.kr/ko-kr/articles/102723",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqY0xtODJENzk2TDdTb215bmY3bFNhQzBfSjlBdGRBUm9PRU9LQ3Q4SlprQW9CT2p4czV4cmR5Qk5xbmIzV2RzVkIwMkJwbHRHT0ZGN0pidENEdHA0?oc=5",
+    "source": "오토뷰",
+    "published": "2026-11-30T16:11:00+09:00",
+    "category": "domestic",
+    "lang": "ko"
+   },
+   {
     "title": "美, 한국 제조업 지원정책까지 겨냥…자동차·석화 산업 재편에 통상 압박",
     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321235",
     "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWMWY2TmdlaGt1YUd3YVZKM20zejc5YVJVd3RYVU1YQnhQTVR1NG03eWxnQ29iLUdEdXJoY0VJS0c3RXo4ZmhlWTlmWGJxSm0yM2ZOaW9uOTUyVmN4UzFobXBlVVVDbXhoWmc?oc=5",
@@ -30,29 +48,11 @@
     "lang": "ko"
    },
    {
-    "title": "현대차, 전북대병원과 새만금 의료지원 체계 구축..피지컬 AI 연구 협력",
-    "link": "https://www.mt.co.kr/industry/2026/11/30/2026113015082886900",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Jb1pMRFhvc3RiWF9qRmF1d0tzUkdYNHBnc2hiZFNGMk5NcnhhYzc4dzdvY0NsQ3BidHZZdXJZX3NKLXp5M3NwWHdyNVI3MHBVRGJqM3c1Tll5WFBlWm8zb2hOanduWUliX0xDSNIBckFVX3lxTE5ONHlHNjhsSk43RmtQNng2dHhsREt4X2RWVnpmNHdITFVkeC00NXBlZ1RHTFdqVko4OHdYREF3aW1SYmRqdEpJZDVaSzdkRjFUWXk2RDRXdVZqTGxQR3dtejBTejNPbG9EVUNNNXdLOUd1Zw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-11-30T15:18:56+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "유럽·중국서 판매 회복 나선 현대차, 소형 전기차 '승부수'",
-    "link": "https://zdnet.co.kr/view/?no=20261130105224",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmYTMxSGpNQUpFRkd3emx0WG9FRGdBTmdmYkZBRVZoN3JBZHJxd1ZXTExuNE00SFhTcUE4NnFqLTBCcXZoSDVDckZBVGdLLVJ1RlhpSTdB?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-11-30T13:40:31+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "자율주행도 ‘AI 구독’ 시대…앞서가는 美·中, 갈 길 먼 韓",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375471",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vbHkzeE05QjVQc2kycEU0N1QzdTdEY1FYOVNSbHMzQXlLTmdZMmdfVXlCTXViVWV0aVVRalk0cEhlMDRjaDRHTXRkWDlJczBjbUR3WGdzTWhvMS14VnZGWTI1QTlRd2NHNFVoRHJQSXHSAXBBVV95cUxPb2x5M3hNOUI1UHNpMnBFNDdUM3U3RGNRWDlTUmxzM0F5S05nWTJnX1V5Qk11YlVldGlVUWpZNHBIZTA0Y2g0R010ZFg5SXMwY21Ed1hnc01obzEteFZ2RlkyNUE5UXdjRzRVaERyUElx?oc=5",
-    "source": "전기신문",
-    "published": "2026-11-30T13:00:41+09:00",
+    "title": "기아 \"전기차를 벽지·시골마을 이동식 마트로\"",
+    "link": "https://www.hankyung.com/article/2026113081691",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TEJfenJuTnpIQmFidjg1VkZBZlV1UngxdjJVZzlMQVo2NGUtb19qUGtyc19nNE5XenkzWTJobU13ckNLT0JsbXB6Qjgya1l0d243NmdsenY3dw?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-30T15:35:56+09:00",
     "category": "domestic",
     "lang": "ko"
    },
@@ -146,15 +146,28 @@
     ]
    },
    {
-    "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
-    "link": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
+    "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+    "link": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkdKTmtYVVVGUVU2R25ZR2NpSlBZVFhEd1ZzNXpaZHJ0NmY4ckpWUGtuTGhmUGpTLV8yZXhPdzNqV2pHenFxcmhBNVJRZEl4aXlzZ3BXeTI5YXd3YUJuQm9zUTVJaG5hWWlOdlZ4VUJWdw?oc=5",
     "source": "InsideEVs",
-    "published": "2026-11-30T03:34:57+09:00",
+    "published": "2026-11-30T04:27:12+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla는 이미 캐나다의 중국 EV 수입 할당량의 90%를 차지했습니다.",
-    "translated": true
+    "title_ko": "저는 중국차를 수십대 운전해 봤습니다. 미국인들은 이 4가지 기능을 놓치고 있습니다",
+    "translated": true,
+    "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다."
+   },
+   {
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-11-30T02:35:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐딜락 비스티크(Cadillac Vistiq)는 럭셔리하게 좋은 거래이지만 오래 가지 못할 수도 있습니다.",
+    "translated": true,
+    "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다."
    },
    {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
@@ -173,6 +186,18 @@
     ]
    },
    {
+    "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
+    "link": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX21TdjBKanFHQWc3UXdpelUzd2szVm9iSzU0NmtyOGNWYUVBbXRXREtlVDkxQXR5aTRoY1I4dGxwcllPNjBGUE5Bd2xvcUxJaVNPQWptdUJfZWdJRjJoOXQxOEFTZ2NKN3Y1Q0hUNHM3cS0zUWg1Q3BMa1I2bFRqbjR3RWdqb2tCS1FEbnl1TzRTSDA4UzRPck5xSkFTSTdEMWEzVFZJLWtOMlp5QzB3?oc=5",
+    "source": "Autoblog",
+    "published": "2026-11-29T23:45:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 제조업체가 수류탄 폭발에도 견딜 수 있는 배터리를 출시했습니다.",
+    "translated": true,
+    "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다."
+   },
+   {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
     "link": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5",
@@ -188,17 +213,6 @@
      "플러그인 하이브리드 제조사의 계획에 일시적인 유연성을 제공했다.",
      "중국산 하이브리드 수입에 대한 잠정적 제한을 12월부터 도입했다."
     ]
-   },
-   {
-    "title": "Stellantis brings Brazil-built Ram Rampage to Europe as pickup market shifts",
-    "link": "https://www.autonews.com/stellantis/ane-ram-pickup-europe-renault-mercedes-flops-1129/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk0WWpRdXFSOUVUU09sWlRWdklDMDBNWXQtMjRWbVRXWXVMMXdPdEQyRUFvNzVuQ21zNVNBWjhCcEpaYl9MOVlsd2N4dVNxYWk5V2Yya3dRSlN4eEV2a25YQm5jUVAyWHhNczZZRVV4R3FrejdObGt2aFpPZw?oc=5",
-    "source": "Automotive News",
-    "published": "2026-11-29T20:21:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Stellantis는 픽업 시장의 변화에 ​​따라 브라질에서 제작한 Ram Rampage를 유럽에 선보입니다.",
-    "translated": true
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
@@ -233,17 +247,6 @@
      "엘빌은 전기차 실용성과 디자인을 선보였다",
      "2017년부터 볼보는 전기차만 생산한다"
     ]
-   },
-   {
-    "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
-    "source": "Bloomberg",
-    "published": "2026-11-28T17:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "기업 유럽의 중국 고통은 자동차와 럭셔리를 넘어 확산",
-    "translated": true
    }
   ]
  },
