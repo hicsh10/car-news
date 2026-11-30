@@ -219,7 +219,9 @@ def bing_summary(title, getter=http_get):
     """Bing 뉴스에서 같은 기사를 찾아 요약문과 원문 주소를 돌려줌."""
     url = ("https://www.bing.com/news/search?format=rss&cc=US&setlang=en-US&mkt=en-US&q="
            + urllib.parse.quote(title))
-    raw = getter(url).decode("utf-8", "ignore")
+    raw = getter(url).decode("utf-8", "ignore").lstrip("﻿ \r\n")
+    if not raw.startswith(("<?xml", "<rss")):
+        return None, None  # 피드 대신 웹페이지가 온 경우: 기사 페이지 요약문으로 대신함
     raw = re.sub(r"&(?!(amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", raw)  # 깨진 & 고치기
     root = ET.fromstring(raw)
     best, best_sim = None, 0.0
