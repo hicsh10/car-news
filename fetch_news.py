@@ -572,7 +572,23 @@ def main(out="news.json", cache_path="cache.json"):
           f" ({data['updated']})")
     if data["errors"]:
         print("일부 실패:", data["errors"])
+        _annotate("warning", "일부 실패", " / ".join(data["errors"][:6]))
+
+
+def _annotate(level, title, msg):
+    """GitHub Actions 화면(및 공개 기록)에 원인을 남김."""
+    msg = str(msg).replace("%", "%25").replace("\r", "").replace("\n", "%0A")[:1500]
+    print(f"::{level} title={title}::{msg}")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    try:
+        main(*sys.argv[1:])
+    except SystemExit as e:
+        if e.code:
+            _annotate("error", "수집 실패", "뉴스를 하나도 받지 못함 (구글 뉴스 접속 제한 가능성)")
+        raise
+    except Exception:
+        import traceback
+        _annotate("error", "수집 오류", traceback.format_exc()[-1400:])
+        raise
