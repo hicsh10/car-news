@@ -125,13 +125,12 @@
 "summary_ko": "우리는 Ford가 새로운 GT41 하이퍼카용 V8을 조립하는 800평방피트 규모의 작업장을 방문했습니다.",
 "url": "https://www.motor1.com/news/816800/ford-gt41-le-mans-hypercar-debut-bts/",
 "ai": {
-"title": "포드, 르망 파이터 GT41 V8 조립 시작",
+"title": "포드, GT41 V8 조립 작업장 개소",
 "points": [
-"포드가 GT41의 V8 엔진을 조립한다",
-"800평방피트 작업장에서 조립을 진행한다",
-"GT41은 르망 경주를 위한 하이퍼카다"
+"포드가 GT41 하이퍼카용 V8 엔진 조립을 위한 작업장을 개소했다.",
+"작업장 규모는 800평방피트로 알려졌다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVlTc0VOb0lOQldIM2lDaWcwRzk0WWpRdXFSOUVUU09sWlRWdklDMDBNWXQtMjRWbVRXWXVMMXdPdEQyRUFvNzVuQ21zNVNBWjhCcEpaYl9MOVlsd2N4dVNxYWk5V2Yya3dRSlN4eEV2a25YQm5jUVAyWHhNczZZRVV4R3FrejdObGt2aFpPZw?oc=5": {
@@ -149,7 +148,15 @@
 "summary_en": "Battery protection and durability are key components for EVs; GAC ups the stakes by making it grenade-proof.",
 "title_ko": "중국 자동차 제조업체가 수류탄 폭발에도 견딜 수 있는 배터리를 출시했습니다.",
 "summary_ko": "배터리 보호와 내구성은 EV의 핵심 구성 요소입니다. GAC는 수류탄 방지 기능을 제공하여 위험을 높였습니다.",
-"url": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion"
+"url": "https://www.autoblog.com/news/a-chinese-automaker-just-released-a-battery-that-can-survive-a-grenade-explosion",
+"ai": {
+"title": "중국 자동차 회사, 수류탄 폭발 견디는 배터리 출시",
+"points": [
+"GAC가 수류탄 폭발에 견디는 배터리 개발했다.",
+"배터리의 내구성과 보호 기능을 강화했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUl5OXlEdjJGa0hSMUpuYlJmaWZSWGV2LWFKakxZTlZ5eDduWHdVV2V5YmY1YlZUZWM5YXlCZzhiSWdCaWNjV2p2dXRJbXVrTUtGSHIzMUNUMDV0eDM0NXg3YjR0UmlzMU10NUlZQXo4Q0swTmhTWVl6UndZV3dOY0ZGam1MZUtFQlBFRlVMU1hQd2lXREtkU2pBTGJRUE1HWWtXSzRiTQ?oc=5": {
 "t": "2026-11-30T16:21:29.292184+09:00",
@@ -157,7 +164,15 @@
 "summary_en": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
 "title_ko": "캐딜락 비스티크(Cadillac Vistiq)는 럭셔리하게 좋은 거래이지만 오래 가지 못할 수도 있습니다.",
 "summary_ko": "캐딜락 비스티크(Cadillac Vistiq)는 놀랍도록 합리적인 가격을 지닌 뛰어난 럭셔리 EV SUV입니다. 하지만 그 장점은 지속되지 않을 수도 있습니다.",
-"url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+"url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+"ai": {
+"title": "캐딜락 비스티크, 고급스러운 인상과 편의성 갖춰",
+"points": [
+"캐딜락 비스티크는 고급스러운 인테리어와 대형 디스플레이를 갖춘 3열 전기차이다.",
+"비스티크는 자동으로 작동하는 시트 히터와 다양한 마사지 기능을 제공하며 10만 달러 이상의 가격대에 속한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5": {
 "t": "2026-11-30T16:21:26.364985+09:00",
@@ -173,7 +188,15 @@
 "summary_en": "China's car market is full of wild features, from in-car refrigerators to self-closing doors. These are my favorites.",
 "title_ko": "저는 중국차를 수십대 운전해 봤습니다. 미국인들은 이 4가지 기능을 놓치고 있습니다",
 "summary_ko": "중국의 자동차 시장은 차량용 냉장고부터 자동으로 닫히는 문까지 다양한 기능으로 가득 차 있습니다. 이것들은 내가 가장 좋아하는 것입니다.",
-"url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/"
+"url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+"ai": {
+"title": "중국차, 다양한 기능으로 차량 경험 바꾸다",
+"points": [
+"중국차는 차량용 냉장고와 자동 닫히는 문 등 다양한 기능을 갖추고 있다.",
+"이러한 기능은 사용자 경험을 크게 향상시키고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDY2bXpDdDNxUk9JTklRVjVpNEtqeVctUlF0aE8tdnVDT2dZakRheUlfaEtHV1JodDhHdDJSVVF6YWZVQVl3Sm8tcHVvV0JKbFF6UEFBX2V2QXRsQTUyc2xKZUdwMWExeXdZcjFUVk5mMGc4aWItZ0MycUFvLVhPV3h4SHpueXpjdWY0V0sybERmek1QQ2JzNTA5YkEwVEhua25SRWFDTnZ0VWtNOWkwY09MTVg?oc=5": {
 "t": "2026-11-30T16:21:22.057606+09:00",
@@ -207,13 +230,12 @@
 "summary_ko": "9.5kW 전기 모터와 4.3kWh 납산 배터리 팩을 통해 35마일 미만의 주행 거리와 40mph의 최고 속도를 제공하는 볼보 엘빌이 만든 자동차는 회사의 최첨단 EX60과는 거리가 멀었습니다.",
 "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
 "ai": {
-"title": "볼보, 엘빌 50주년을 기념",
+"title": "볼보, 엘빌 50주년을 기념하며 전기차 역사 조명",
 "points": [
-"1976년 볼보가 엘빌을 출시했다",
-"엘빌은 전기차 실용성과 디자인을 선보였다",
-"2017년부터 볼보는 전기차만 생산한다"
+"볼보 엘빌은 1976년 출시되어 50년 전기차 역사의 시작으로 평가받는다.",
+"엘빌은 전기 자동차라는 의미를 담고, 실용성 중심의 저가형 차량으로 설계되었다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXNMajFrZkVIVmtNZnJ0cDFKLXZzRlBFeGZqWUJMdGxOcm1meHhVcFR3eG1pckNmYS0zOURicld2Mkd3anA5U3NOUWZ6YWJSSGU5emRaT3FQTlVhdl9fS3lSVG5sdGgxdm9WbWpCeGtiTmhsakg0YUkyU21TVHRNXzQ3NlF4emNoOGdDMktZaExnZw?oc=5": {
@@ -224,13 +246,12 @@
 "summary_ko": "EU는 더 엄격한 PHEV 유틸리티 요소를 2030년까지 연기하여 중국 경쟁이 치열해지고 산업 구조가 조정되는 가운데 자동차 제조업체에 더 큰 계획 확실성을 제공합니다.",
 "url": "https://www.briefs.co/news/eu-hits-pause-on-tighter-phev-metrics-and-merz-says-that-ste/",
 "ai": {
-"title": "EU, PHEV 규제 연기하고 제조업체 계획 완화",
+"title": "EU, PHEV 규제 연기해 제조사 계획 완화",
 "points": [
-"유럽연합은 PHEV 유틸리티 요소를 2030년 1월 1일까지 연기했다.",
-"플러그인 하이브리드 제조사의 계획에 일시적인 유연성을 제공했다.",
-"중국산 하이브리드 수입에 대한 잠정적 제한을 12월부터 도입했다."
+"EU가 PHEV 유틸리티 요소 업데이트를 연기해 2030년 1월 1일까지 현행 지표 유지",
+"독일-프랑스 협정 발효로 자동차 제조사 계획에 확실성 제공"
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWlSTTRFOGw4cHdXWHEtS0RaOGNnQ2Yzd2RDS2cxYXYyaEowN0hKSFFsT2xqVTlOOWJSaFlMWlZGN2JUdDlxd1NxcHVBbU03YlFlNk9uREtDR0Y5MUloV09Kazd6SUsxazdDZmtXcWQ5SndGUVVYM3ZDajVHTnNxcW5VdmlzM1ZYUGtTbWZ4WE1LZGs0eF9KbjFlUC1jdGdQSXdRVUlR?oc=5": {
@@ -241,13 +262,12 @@
 "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
 "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
 "ai": {
-"title": "유출된 닛산 Xterra PHEV 모델 공개",
+"title": "닛산 Xterra PHEV 유출 사진 공개",
 "points": [
-"닛산이 4×4 프레임온차체 PHEV를 유출했다",
-"2.0리터 터보 엔진과 전기 모터로 268hp를 생성한다",
-"길이 200.7인치로 제이프 그랜드 체라키와 동일하다"
+"중국 정부 문서에서 닛산 Xterra PHEV 유사한 4×4 온 프레임 차량이 공개되었다.",
+"2.0리터 터보차지 엔진과 소형 전기 모터를 결합한 플러그인 하이브리드 파워트레인을 탑재할 것으로 예상된다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5": {
@@ -260,11 +280,10 @@
 "ai": {
 "title": "베트남-중국 합작사 자동차 공장 가동",
 "points": [
-"베트남-중국 합작사가 자동차 공장을 가동했다",
-"반도체 및 로봇 공장 건설을 시작했다",
-"Chery Automobile와 Geleximco가 합작을 진행했다"
+"베트남 Geleximco와 중국 Chery Automobile이 자동차 공장을 가동했다.",
+"합작사는 반도체 및 로봇 공학 분야 기반을 마련했다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtZTh1OXZZUkcwUTRHakhKTkRNN254ZlRZRHlJNjN6WXhfcms0ak1ONGZsR2hVTEVhZ2lwRmpVdExzVWdEaEhmSEY3VkF6YzNMYTFySw?oc=5": {
@@ -277,10 +296,10 @@
 "ai": {
 "title": "메르세데스-벤츠, 자발적 인력 감축 계획 발표",
 "points": [
-"제조에 관여하지 않는 관리 직원을 대상으로 정리해고를 추진한다.",
-"퇴사 선택자에게 최대 422,000유로의 보상이 제공된다."
+"메르세데스-벤츠는 운영 비용 절감을 위해 자발적 정리해고 프로그램을 도입한다.",
+"2026년 12월부터 2027년 9월까지 30,000명 이상의 직원 대상 인력 감축을 계획한다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUdrN0lka1VOTUNNSWw2a0s3TGlNaHRtRmJUQWVKUUhMaEdiMmo0dnNvQkZseExiMnJWUE9BdlYwWkplaHdsZmlkYW5MQlhwZHREaVluQ3lCNGgtTjNMSzJWQU1BMnVfLUFQdnB2cEpIMldVd3hhdkdEZk9qZEk0OQ?oc=5": {
@@ -333,13 +352,12 @@
 "summary_ko": "인도는 폭스바겐이 메르세데스-벤츠를 포함한 경쟁사들의 관행에 대해 \"오해의 소지가 있는\" 주장을 했다고 밝혔습니다.",
 "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
 "ai": {
-"title": "인도, 폭스바겐 주장 오해의 소지라고 밝힘",
+"title": "인도, 폭스바겐 경쟁사 비교 주장 오해 의심",
 "points": [
-"인도는 폭스바겐의 주장이 오해의 소지가 있다고 밝혔다.",
-"폭스바겐이 경쟁사들이 동일한 방식으로 부품을 수입한다고 주장했다.",
-"인도는 이 주장이 사실이 아니라고 지적했다."
+"인도는 폭스바겐이 경쟁사의 관행을 비유해 주장한 점을 오해의 소지가 있다고 지적했다.",
+"폭스바겐이 메르세데스-벤츠 등 경쟁사의 부품 수입 방식을 동일하게 적용했다고 주장했다."
 ],
-"v": 1
+"v": 2
 }
 },
 "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWEtrSjVzVkNOeEdjTHp1aTFlMDdrRnpzSGJiVTJxbkk1VXB0dm5ZUGE0RnBhbFdxb0tTa0M5SU5EUXdwWU1jLWoxS1NNN3lmUkZheGMxWXpXVExnYVVkTkI5VHJkMVZsa3c?oc=5": {
