@@ -1,7 +1,35 @@
 {
- "updated": "2026-11-30T17:13:30.678446+09:00",
+ "updated": "2026-11-30T17:43:15.711365+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "공정 90% 자동화…中 뚫은 현대차그룹 '수소 전진기지'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13dldFeWhhRVRqZVAybGxIMEdsTkplc0oxZExYT1NZblY3U0EtaWphN2RUaXFHTk9LTWkxQXdHa3dEWDVYN0RzSFhNaTlWNzNMcGlvb2NVc0x3UQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-30T17:30:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "중국 막겠다더니 한국까지 불똥…자동차 수출길 '초비상'",
+    "link": "https://www.hankyung.com/article/202611309673i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TllJUnNUSnozcmZkYzRvSUY3RzNub0xYWWtBZEpKWGlZUnJ4TlNkSzZYOWlRcmZWSHNRY1hoUVVDWmJHWUdMLVNRbTFQY1lsckctRE5ERUZ3QQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-11-30T16:58:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
    {
     "title": "인천 자율주행 시범지구 'E등급' ···국토부 \"운영계획·재정지원 없어\"",
     "link": "https://www.incheontoday.com/news/articleView.html?idxno=327089",
@@ -9,7 +37,11 @@
     "source": "인천투데이",
     "published": "2026-11-30T16:51:02+09:00",
     "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "incheontoday.com",
+    "coverage": 1
    },
    {
     "title": "폭스바겐 유럽 질주 SK온 미소…배터리 추가 수주도 성공",
@@ -18,7 +50,27 @@
     "source": "디일렉",
     "published": "2026-11-30T16:42:48+09:00",
     "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [
+     "폭스바겐",
+     "SK온"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
+   {
+    "title": "車업계 \"전기차 세액공제 큰 도움될 것, 충분한 감면 필요\"",
+    "link": "https://www.mt.co.kr/industry/2026/11/30/2026113015525935071",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0NlY2aTNqeUZIM1RQUlJYNHF3UldGekFweGJhekNXNHBieXRva0J1YXZISng3dGFwOENTSjc4dHFPUHlhSVZ0Uk4yZ2xqcFM4Z2ZYRUQwSFpRaUZNMzhaQk1PWFpYQ2w3eElwYtIBckFVX3lxTE9Qak5PRTAyWHktdFBvV2dEUlpONHhza3ZXaWYta0xOT19tZ19CaDNqYWdzdlRyYVJIaG5oVVpndXBDM2Voc0IwWHVnVEs5UUoxamtsc0h3aF80WHA1NEN4N095QzA0ejhBWWpNMjNlNGlkZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-11-30T16:33:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "mt.co.kr",
+    "coverage": 1
    },
    {
     "title": "[현대차 인사②] 완성차 지키고 계열사 바꿨다…4곳 CEO 물갈이",
@@ -27,7 +79,13 @@
     "source": "대한데일리",
     "published": "2026-11-30T16:32:57+09:00",
     "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "dhdaily.co.kr",
+    "coverage": 2
    },
    {
     "title": "현대차·전북대병원, 새만금 의료지원 및 피지컬 AI 연구협력 추진",
@@ -36,25 +94,13 @@
     "source": "오토뷰",
     "published": "2026-11-30T16:11:00+09:00",
     "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "美, 한국 제조업 지원정책까지 겨냥…자동차·석화 산업 재편에 통상 압박",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321235",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWMWY2TmdlaGt1YUd3YVZKM20zejc5YVJVd3RYVU1YQnhQTVR1NG03eWxnQ29iLUdEdXJoY0VJS0c3RXo4ZmhlWTlmWGJxSm0yM2ZOaW9uOTUyVmN4UzFobXBlVVVDbXhoWmc?oc=5",
-    "source": "월요신문",
-    "published": "2026-11-30T15:48:39+09:00",
-    "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "기아 \"전기차를 벽지·시골마을 이동식 마트로\"",
-    "link": "https://www.hankyung.com/article/2026113081691",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TEJfenJuTnpIQmFidjg1VkZBZlV1UngxdjJVZzlMQVo2NGUtb19qUGtyc19nNE5XenkzWTJobU13ckNLT0JsbXB6Qjgya1l0d243NmdsenY3dw?oc=5",
-    "source": "한국경제",
-    "published": "2026-11-30T15:35:56+09:00",
-    "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "autoview.co.kr",
+    "coverage": 13
    },
    {
     "title": "케이카, 11월 중고차 시세 하락 확대… 국산차 2.6%·수입차 2.7%↓",
@@ -63,7 +109,11 @@
     "source": "오토뷰",
     "published": "2026-11-30T10:36:00+09:00",
     "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "autoview.co.kr",
+    "coverage": 9
    },
    {
     "title": "\"차라리 폭스바겐을 중국에 팔자\"…독일 자동차 산업의 위기",
@@ -72,7 +122,13 @@
     "source": "뉴스버스",
     "published": "2026-11-30T09:36:46+09:00",
     "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": null,
+    "domain": "newsverse.kr",
+    "coverage": 2
    },
    {
     "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도",
@@ -81,16 +137,14 @@
     "source": "Hyundai Motor Group",
     "published": "2026-11-30T09:30:00+09:00",
     "category": "domestic",
-    "lang": "ko"
-   },
-   {
-    "title": "EU, 플러그인 하이브리드차 배출량 규제 3년 연기…자동차 업계 요구 수용",
-    "link": "https://biz.chosun.com/international/international_general/2026/11/29/URKVVSX73REGBJ7WGXOPEOC5XY/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmdEZktxcDdvY3ZzaHdBLUJ3eTZMa2RNVmhHMmV4QzVqT2paRWVmUlZOdHZFdzZoYWRrTHN6OHNUNC1lUGlfdlBNUUN1VGZUbDYzLTh4Yl9ZUFJxQWw0V0lyTXJpMWh5XzJvazdiWHotWG9YUkNNN2xjcUhKOTNCUnctVXdUZFowMGhHWU5yM2RQS0VNV21CN3FreWotZ9IBsgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-11-29T21:36:00+09:00",
-    "category": "domestic",
-    "lang": "ko"
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 34
    }
   ],
   "global": [
@@ -108,7 +162,13 @@
     "points": [
      "포드가 GT41 하이퍼카용 V8 엔진 조립을 위한 작업장을 개소했다.",
      "작업장 규모는 800평방피트로 알려졌다."
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
@@ -124,7 +184,13 @@
     "points": [
      "베트남 Geleximco와 중국 Chery Automobile이 자동차 공장을 가동했다.",
      "합작사는 반도체 및 로봇 공학 분야 기반을 마련했다."
-    ]
+    ],
+    "companies": [
+     "체리"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
@@ -140,7 +206,13 @@
     "points": [
      "중국 정부 문서에서 닛산 Xterra PHEV 유사한 4×4 온 프레임 차량이 공개되었다.",
      "2.0리터 터보차지 엔진과 소형 전기 모터를 결합한 플러그인 하이브리드 파워트레인을 탑재할 것으로 예상된다."
-    ]
+    ],
+    "companies": [
+     "닛산"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
@@ -156,7 +228,11 @@
     "points": [
      "중국차는 차량용 냉장고와 자동 닫히는 문 등 다양한 기능을 갖추고 있다.",
      "이러한 기능은 사용자 경험을 크게 향상시키고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
@@ -172,7 +248,13 @@
     "points": [
      "캐딜락 비스티크는 고급스러운 인테리어와 대형 디스플레이를 갖춘 3열 전기차이다.",
      "비스티크는 자동으로 작동하는 시트 히터와 다양한 마사지 기능을 제공하며 10만 달러 이상의 가격대에 속한다."
-    ]
+    ],
+    "companies": [
+     "GM"
+    ],
+    "topic": "실적·판매",
+    "domain": "techcrunch.com",
+    "coverage": 1
    },
    {
     "title": "German automaker Mercedes-Benz plans voluntary workforce reduction",
@@ -188,7 +270,13 @@
     "points": [
      "메르세데스-벤츠는 운영 비용 절감을 위해 자발적 정리해고 프로그램을 도입한다.",
      "2026년 12월부터 2027년 9월까지 30,000명 이상의 직원 대상 인력 감축을 계획한다."
-    ]
+    ],
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "인사·경영",
+    "domain": "azernews.az",
+    "coverage": 1
    },
    {
     "title": "A Chinese Automaker Just Released A Battery That Can Survive a Grenade Explosion",
@@ -204,7 +292,11 @@
     "points": [
      "GAC가 수류탄 폭발에 견디는 배터리 개발했다.",
      "배터리의 내구성과 보호 기능을 강화했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "autoblog.com",
+    "coverage": 1
    },
    {
     "title": "EU Pauses Tougher PHEV Rules, Eases Automaker Planning",
@@ -220,7 +312,11 @@
     "points": [
      "EU가 PHEV 유틸리티 요소 업데이트를 연기해 2030년 1월 1일까지 현행 지표 유지",
      "독일-프랑스 협정 발효로 자동차 제조사 계획에 확실성 제공"
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "briefs.co",
+    "coverage": 1
    },
    {
     "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
@@ -236,7 +332,14 @@
     "points": [
      "인도는 폭스바겐이 경쟁사의 관행을 비유해 주장한 점을 오해의 소지가 있다고 지적했다.",
      "폭스바겐이 메르세데스-벤츠 등 경쟁사의 부품 수입 방식을 동일하게 적용했다고 주장했다."
-    ]
+    ],
+    "companies": [
+     "폭스바겐",
+     "벤츠"
+    ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
@@ -252,7 +355,13 @@
     "points": [
      "볼보 엘빌은 1976년 출시되어 50년 전기차 역사의 시작으로 평가받는다.",
      "엘빌은 전기 자동차라는 의미를 담고, 실용성 중심의 저가형 차량으로 설계되었다."
-    ]
+    ],
+    "companies": [
+     "볼보"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    }
   ]
  },
