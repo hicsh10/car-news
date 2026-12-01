@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T00:58:40.500584+09:00",
+ "updated": "2026-12-02T02:48:33.959327+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "위기의 완성차⋯ 빅2 전기차 집중, 중견3사는 中과 맞손",
+    "link": "https://www.kmib.co.kr/article/20261201502058",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oalgyS3BXSGZkNEhrY0RmMnI0X2UtUlFvNlZjU1dpVzFjU3dvd1UzSUxNODJNeWo1VXdBeDl3ZFE4UEg1RWtiVTd4LWRDT3lVTUVGMmk2OHY?oc=5",
+    "source": "국민일보",
+    "published": "2026-12-02T00:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "kmib.co.kr",
+    "coverage": 1
+   },
    {
     "title": "佛, '메이드 인 유럽'에 韓·日 자동차 부품 포함 반대… \"표결하면 반대표 던질 것\"",
     "link": "https://www.newspim.com/news/view/20261202000004",
@@ -78,35 +91,7 @@
     ],
     "topic": "실적·판매",
     "domain": "imnews.imbc.com",
-    "coverage": 9
-   },
-   {
-    "title": "[월간자동차] 26년 10월, 신차·중고차 시장 동반 반등…전기차 등록 76% 증가",
-    "link": "https://www.donga.com/news/amp/all/20261201/135125225/1",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ndm5KaDZZbGUwNjFiWExac0gwcWh3YUZGQkNWWGxHRy1TelBMV3NkT1Zoei1iNFI5ZUt5Ujd3S0cxQmFwMlBYMXU1WkRrRzQybmplaFFNSTdmajZ1NTJvQTlrRDJkUdIBZkFVX3lxTE9Ndm5KaDZZbGUwNjFiWExac0gwcWh3YUZGQkNWWGxHRy1TelBMV3NkT1Zoei1iNFI5ZUt5Ujd3S0cxQmFwMlBYMXU1WkRrRzQybmplaFFNSTdmajZ1NTJvQTlrRDJkUQ?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-01T18:47:07+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "donga.com",
-    "coverage": 1
-   },
-   {
-    "title": "삼성SDI, 소듐 배터리 수명 연장 기술 개발",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375538",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tS0EwMko5dmNqT2lYUk5ZT3RXRG5RNGU3UV9EMEN0Z0RLWnFCNVhQcWFqd2dKWjdlSndISkVMamZkYjRja0hUdnZQQnA3YkNRNEdidC1HLW1pVWZTS3ZVaTJXN1l4YXQ3U0VITHVqOGHSAXBBVV95cUxNLUtBMDJKOXZjak9pWFJOWU90V0RuUTRlN1FfRDBDdGdES1pxQjVYUHFhandnSlo3ZUp3SEpFTGpmZGI0Y2tIVHZ2UEJwN2JDUTRHYnQtRy1taVVmU0t2VWkyVzdZeGF0N1NFSEx1ajhh?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-01T17:56:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "삼성SDI"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electimes.com",
-    "coverage": 4
+    "coverage": 8
    },
    {
     "title": "11월도 엇갈린 희비…현대차 판매량 6%↓, 기아는 6%↑",
@@ -145,7 +130,7 @@
     "link": "https://atlantak.com/%EA%B8%B0%EC%95%84-%EB%A9%95%EC%8B%9C%EC%BD%94%EC%84%9C-100%EB%A7%8C%EB%8C%80-%ED%8C%94%EC%95%98%EB%8B%A4%ED%98%84%EC%A7%80-%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84-%EC%B5%9C%EB%8B%A8/",
     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlQyNm0wd1RmR2hFVXF4S0lNZWxnVXM4TzlfYXJNeFhzX0hqNFhxUFJ3d0lWTXlobFVFZWhGTUhaOG1udS01WFRtY1RJVDRuN054WnBwaF9VWFRiOU5iNDJSUE1ibzZUZUVJekpXU2JZeklTRUhYNU5MSU9fTWl6UUtUeGlhQVJ1M25JM0RZNVFQVkZwUmZaUG56UllwN1pOdWVMT1VWSi1heUFPRlJPckZmY19iaEwyTkNlV2xVQ2FCV1hNdHV6YmhKdG1QdkFRQ2s5NG5HZjlJeGM4a2lrQ3JRYmx2TUl5cjBmMzFMQnJBVnFfNzhaeVYxM29GOFZKRmkzSVZSejBzWU04N1N0TFl2TUJCTXQyZ1JDUlJCRlgxN1M4MFNZNk4taTRpZkNlSV9zcw?oc=5",
     "source": "애틀랜타 K 뉴스",
-    "published": "2026-12-01T15:37:12+09:00",
+    "published": "2026-12-01T16:01:15+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -153,10 +138,41 @@
     ],
     "topic": null,
     "domain": "atlantak.com",
+    "coverage": 8
+   },
+   {
+    "title": "현대엔지니어링, ‘E-pit’ 브랜드로 전기차 충전 사업 본격 확대",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-engineering-e-pit-ev-charging-expansion",
+    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaURza3ZCNGZSa0RnUkJkOGZxdVgxSnhmX2F0S1N2Zko0Y0d0eVlKN2pwX2JwRmFLQkJyNGZkeDBXNUZrOFFFTFdJZHpPY1VzWFRrRVRBS1FfdG5rWktEeG82anI0QlFmYkNHdDZFQlRnMnBxMHpKaEFWTmlRRFgtdmlPcDl2M0ExYmNhMUY1d3BsOEU?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-01T09:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
     "coverage": 7
    }
   ],
   "global": [
+   {
+    "title": "Ford plans to end vehicle production in Cologne in 2028",
+    "link": "https://www.wardsauto.com/news/ford-plans-to-end-vehicle-production-in-cologne-in-2028/875979/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUp5bW9JaDlDaWZmc21FZUlfZmlZZndHRTBwSmpyTnJlYVpSV0Vmd3pEWk1ZLU83T0pWbE10QWc0cW1CYThDMGxPNlVrY0RhM2xveVRNTHBQRzBSdm42MG9ySF82dElJd0V5NzVXbEw5Wmk0ZDlwOUx4cExWY05UeGR3OFlhdUswRHZiZ1VQNlM5dnUtek8wN0RR?oc=5",
+    "source": "WardsAuto",
+    "published": "2026-12-02T02:04:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드는 2028년 쾰른에서 차량 생산을 중단할 계획이다.",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 높은 인건비와 에너지 비용, 규제 요건, 정부 보조금을 받는 중국 브랜드와의 경쟁과 관련된 지속적인 손실을 언급하고 있습니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": "생산·공장",
+    "domain": "wardsauto.com",
+    "coverage": 2
+   },
    {
     "title": "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027?",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/01/byd-vs-nio-which-chinese-automaker-stock-is-a-better-buy-for-2027/",
@@ -181,28 +197,6 @@
     "coverage": 1
    },
    {
-    "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
-    "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-01T21:44:34+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라 모델 Y 유지보수 필수 사항",
-    "translated": true,
-    "summary_ko": "세계에서 가장 많이 팔리는 전기 크로스오버는 동급 휘발유 자동차에 비해 유지 관리가 훨씬 덜 필요합니다. 하지만 아직은 좀 주의가 필요합니다.",
-    "points": [
-     "테슬라 모델 Y는 휘발유 차량에 비해 유지보수 부담이 적다.",
-     "모델 Y는 일부 부품은 정기 점검이 필요하다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": null,
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
     "title": "Ford stops car production in Germany after nearly a century",
     "link": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html",
     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXN0RGdGb0pyX1NBek85RzNBQjhrTW1XQ1VuZG5BRkhGcDNUalE3ZXh3WkhuUUZObjFUWDdvT2t5Qkhrc0lPM3hZbWV0cnB3ZE81bmNRRUJ0ZUctLTBFUEFwMXFMZ3A5S2U5Q3ZxQ0dvNVViV3ZfbkNIS1dwMkJtOE0xaHAzZHlZUFRLOVdmeFJWWHdScmYxRS1KeFlWd9IBowFBVV95cUxNeDBCalNfOEs3MGM2U0VJMG01cVBVRkdNSFhRbHlXblF1UXYxZGc5cHBIWlRaUm0yNG9hVWN1eWZ4WTBKczJlbklCZ29ub0NkYnQ5X2lGVTZVRGd1VzFfLVpvTDliR2lsZDFCcV9GUjIwdWdNLV9BV0FlY2IyZkdPT0QyTElIa0FudEZiOUlvcmh3NnFuTDBsaFViQVFNOWEwaDhB?oc=5",
@@ -222,7 +216,7 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 6
+    "coverage": 8
    },
    {
     "title": "Porsche launches €150 million deep-tech venture capital fund",
@@ -323,16 +317,17 @@
     "title_ko": "기아 EV3와 쉐보레 이쿼녹스 EV 비교",
     "translated": true,
     "summary_ko": "GM은 2027년형 Chevy Equinox EV가 \"미국에서 가장 저렴한 315마일 범위의 소형 SUV EV\"라고 밝혔지만 여전히 기아 EV3보다 저렴합니까? 쉐보레 이쿼녹스 EV vs 기아 EV3: 주행거리…",
-    "companies": [
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "2027년형 기아 EV3는 EPA 주행 거리 221마일 기준으로 29,890달러에 판매 중이다.",
      "쉐보레 이쿼녹스 EV LT FWD는 35,395달러에 EPA 주행 거리 319마일을 제공한다."
-    ]
+    ],
+    "companies": [
+     "기아",
+     "GM"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "The EV Charging Speed War Is Heating Up In America",
