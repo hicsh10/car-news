@@ -162,7 +162,7 @@
     "published": "2026-12-01T22:26:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD 대 NIO: 2027년에는 어느 중국 자동차 제조업체 주식이 더 나은 매수인가?",
+    "title_ko": "BYD와 NIO, 2027년 주식 매수 비교",
     "translated": true,
     "summary_ko": "BYD의 확장되고 수직적으로 통합된 모델은 NIO의 프리미엄 스마트 자동차 및 배터리 교환 네트워크를 충족하며, 두 가지가 매우 다른 방향으로 투자자를 끌어당깁니다.",
     "companies": [
@@ -171,7 +171,11 @@
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 120개 이상 국가에서 누적 신에너지 차량 판매량 1,650만 대를 기록했다.",
+     "NIO는 2026년 6월 기준 중국과 유럽 고객에게 130만 대 이상 차량을 인도했다."
+    ]
    },
    {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
@@ -203,7 +207,7 @@
     "published": "2026-12-01T21:02:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드는 거의 100년 만에 독일에서 자동차 생산을 중단한다.",
+    "title_ko": "포드 독일 자동차 생산 100년 만에 중단",
     "translated": true,
     "summary_ko": "포드는 높은 비용을 이유로 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 화요일 밝혔다.",
     "companies": [
@@ -211,7 +215,11 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "포드는 2028년 독일 공장에서 자동차 생산을 중단하고 22억 달러의 특별 비용을 감수할 예정이다.",
+     "차량 생산 종료로 2,300개의 일자리가 영향을 받지만, 부품 생산은 계속될 예정이다."
+    ]
    },
    {
     "title": "Ford to end vehicle production at Cologne plant, cut 2,300 jobs",
@@ -221,7 +229,7 @@
     "published": "2026-12-01T19:12:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 쾰른 공장 생산 중단…2300명 감원",
+    "title_ko": "포드, 쾰른 공장 차량 생산 중단",
     "translated": true,
     "summary_ko": "자동차 제조사 포드자동차(F)는 2028년 6월 독일 쾰른 닐 공장에서 차량 생산을 중단하고, 해당 공장에서 부품 생산을 계속할 것이라고 화요일 발표했다.",
     "companies": [
@@ -229,7 +237,11 @@
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드는 2028년 6월 쾰른 공장에서 차량 생산을 중단한다.",
+     "공장은 여전히 부품 생산을 계속할 예정이다."
+    ]
    },
    {
     "title": "Porsche launches €150 million deep-tech venture capital fund",
@@ -239,7 +251,7 @@
     "published": "2026-12-01T17:54:30+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포르쉐, 1억 5천만 유로 규모의 딥테크 벤처 캐피털 펀드 출시",
+    "title_ko": "포르쉐, 1억5천만 유로 규모 딥테크 펀드 출시",
     "translated": true,
     "summary_ko": "스포츠카 제조사 포르쉐는 화요일 자사의 벤처 캐피탈 계열사인 포르쉐 벤처스가 1억 5천만 유로(1억 6400만 달러)를 목표로 하는 딥테크 펀드를 출시했다고 밝혔습니다.",
     "companies": [
@@ -247,7 +259,11 @@
     ],
     "topic": "신차·제품",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포르쉐 벤처스가 1억5천만 유로 규모의 딥테크 펀드를 출시했다.",
+     "펀드는 미래 기술 분야에 투자하여 혁신을 지원할 계획이다."
+    ]
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
