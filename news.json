@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-02T06:46:11.601595+09:00",
+ "updated": "2026-12-02T08:31:57.253533+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "전기차 배터리 '구독'해서 탄다…내년 1월 국산 2000대 시범 도입",
+    "link": "https://www.newspim.com/news/view/20261202000083",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uVWZLQVJtbVUtUmo5di12YTk2QUdWdTRQQWZ4QW00Y2Vaa1FXQTR3c0swNjFNXzh2T3VxLVBaV0NNUFVxN2FWbVhaUTgwM25VVUI4MmFvU29ZazYx?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-02T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "한미글로벌, ‘자율주행 시대, 건설산업의 새로운 기회’ 포럼 10일 개최",
+    "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/02/MQ7VX5Z23NEMLEOOPGO3Z4WPWY/",
+    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVB4eUZoeHJEZ0JsVmN3VlBUT1l5Nk8xYVp6azl5ZXpRT3J5eEJ3M2xpSER0M2xpMjBqZnoyRS1vcy1xNWNhWGV2VThkWmdnekpFTk56Z2lYWkRjWDVaSXVCVW9PMlExZmZaRHJNX3cxQVI5N2J0X3VNRTJPYUpqUGZySmNNc1AtS3NTVkNGMVVqTmJ2WE4yVtIBrAFBVV95cUxNM1NFTmlKbzNfekhyUmpkaUlnVEd4NGI3NTZxaWZMbXNGUmhPR0pVSm1meU5aaGpJRVVNb1I4MndtRURZR2oyWXVXanFDbnpzVlZIQ1NKZnVXM0hvWXp4OXN2Ykhvc2ZGc1VKaUxXZDZsMU5heHhqWXBwWWZxb3JlallJcTFQbnhJZ0pSR1duNVB1ME1JWUZVSWoyUmR1T25OMndVQXZwZjZNRDd1?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-02T08:15:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "biz.chosun.com",
+    "coverage": 2
+   },
+   {
+    "title": "국내 완성차 11월 판매, 'RV·SUV 전성시대'…현대차·기아 비중 65% 육박",
+    "link": "https://www.2news.co.kr/news/articleView.html?idxno=34532",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wNlU1c0FRSUhzb2wzNkIwZnUyR00wbVpPak1uUHBHOF9XeVZuRzVKMDBwUElXaDRKc1dad1FmcFZmSmxUcUREX3Uwb3BIY3BlUGpFZlhaakl2aGRsS0N2M2E4N2RGSzZt?oc=5",
+    "source": "https://www.2news.co.kr/",
+    "published": "2026-12-02T07:35:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "2news.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "KGM 곽재선, 토레스 이어 '렉스턴' 승부수…기아 출신 '이순남' 선봉",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089603",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aFZJTndiQnZTaFIwT1BIdzRuVnp4YnpBdFBwV09rTlhHWnFSQkxVUkdIWUVFc1VzR1lyR2pwb2ZUc3ZDRGFacEZxWTg2cHJkSXpmTHdXVjVjWTFxSUxHNzVCM2JzeHJSbndMTnBRZ0k?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-02T07:10:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "KGM",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "shinailbo.co.kr",
+    "coverage": 1
+   },
    {
     "title": "LG엔솔, 2조 전기차 배터리 투자 연기",
     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/01/0050",
@@ -18,54 +76,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차 11%↓·기아 역대최고…美시장 11월 판매 엇갈린 성적표",
-    "link": "https://www.yna.co.kr/view/AKR20261202011600075",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWFZnZzVHRnRUYlF5Qmlqbi1naE85SlBydS00dC1DUjk2OVRwdTZVMVFYUnZUbDA4cXhDaTNKRkxjN0VuUG93dHhxYXRLcFhjV2JrN1Nrb0szcGvSAWBBVV95cUxNWGp6QU1yanhManVqN01ONGxHVVlCQ3RSeC1HazVTQ2tBVmNVMkhmdGVkSVNsYmMzbXJjRmRaZ1pQLURnYzhxYUpsbmtjUHdTUXpWQmNaNUJvRjlsQk9jQVg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-02T06:31:34+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "유럽연합 '유럽산' 전기차 보조금 규정 추진에 현대차·토요타 역외 생산 비상",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120206022247642bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGZvcW04Wm1OYnBnOFFubzhub05BcjV4U3c5VjJPaFU5Uk1JY2VMNkRQV2thb08xRFoteVREY3d5RnVIMGZTQkJwdGppY1BNSUk4dmlqTTlzYW1FZWpvalU0cThQd2o5Qmp1OW1IUGpKcXRxcXhzdi0yUVAtMnU5dTd1RzYyZG1W?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-02T06:06:12+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "도요타"
-    ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나",
-    "link": "https://www.newspim.com/news/view/20261201000575",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUHMxb2ZYd0JKaERJUHMtWDlZOXVkZ0ZvWTdMSGZWVkV3TXZ3dVhpU2xzcWVZOXduVXl5TFBvRnkzR2Q0Q3Y0dW5udktISk5oWDU2RkVQOUZwZTU3?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-02T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
@@ -76,6 +86,19 @@
     "companies": [],
     "topic": "신차·제품",
     "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "요즘 신차 어쩐지 다 비슷?…국경 넘는 중국식 車 문법",
+    "link": "https://www.mt.co.kr/amp/industry/2026/12/02/2026120113093394406",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zQmFrYnl0WVVHb1Rjc0VoTnZNWTZwYnNGT18tUVkxUWNnYzFlS1FiVVVzeGt6Y3VtT3NvUkF2VW1HZkhYRlVMdmlFeUtwN2JVUE9FQUMtLW1UTHZIWWYyczJQMzJhZWxQQWIwS042V0JzUdIBckFVX3lxTE0zQmFrYnl0WVVHb1Rjc0VoTnZNWTZwYnNGT18tUVkxUWNnYzFlS1FiVVVzeGt6Y3VtT3NvUkF2VW1HZkhYRlVMdmlFeUtwN2JVUE9FQUMtLW1UTHZIWWYyczJQMzJhZWxQQWIwS042V0JzUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-02T05:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -105,39 +128,6 @@
     "coverage": 1
    },
    {
-    "title": "11월 완성차 판매 주춤…기아·한국GM·르노 선방",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2025853",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOd0xQMW5VZ0xJdWJJM1QybUd3NzFjU1FFY2MzU1dVUHhLOHh6aDllZWtZQmNFOFg5dUlJZmNkTmE1RHdudkwtN01kNGFGUjZhdnlONHhFaWRLa1o5S09uZWp4QTc?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-01T22:24:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "GM",
-     "르노"
-    ],
-    "topic": "실적·판매",
-    "domain": "m-i.kr",
-    "coverage": 3
-   },
-   {
-    "title": "현대차 14개월 연속 판매 감소‥기아는 9개월 연속 성장",
-    "link": "https://imnews.imbc.com/news/2026/econo/article/6870105_36932.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81X2VZRFdpTVoyd19sMjU1Q255T1h4MEdMRVlrc3BaZ3J0WEFmSnBPWWN4YW55QTh4NGtIek1YRmtvQzU1YnI0bTBWVEozY181aGgyMUR2d0tlR2JHLTFydXpEeUhLU3UwSDV0WjFlVWg4cUg00gF0QVVfeXFMTWxHblJzR3Y0cTlaYThIQ1JlN1pVQWV6X2g1VEl5aENPaTFWaG1ZT3d2Z25wT2xsT1ZPTGN2QTFsZDZIcVJJRVdiM1dJVW5sb1UtWFViVUF6bW14SGxQdHpPSVlaN3BkTXBUMlpQOUFWckdwTW0?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-01T19:29:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "imnews.imbc.com",
-    "coverage": 8
-   },
-   {
     "title": "기아, 멕시코서 100만대 팔았다…현지 자동차업계 최단 기록",
     "link": "https://atlantak.com/%EA%B8%B0%EC%95%84-%EB%A9%95%EC%8B%9C%EC%BD%94%EC%84%9C-100%EB%A7%8C%EB%8C%80-%ED%8C%94%EC%95%98%EB%8B%A4%ED%98%84%EC%A7%80-%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84-%EC%B5%9C%EB%8B%A8/",
     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlQyNm0wd1RmR2hFVXF4S0lNZWxnVXM4TzlfYXJNeFhzX0hqNFhxUFJ3d0lWTXlobFVFZWhGTUhaOG1udS01WFRtY1RJVDRuN054WnBwaF9VWFRiOU5iNDJSUE1ibzZUZUVJekpXU2JZeklTRUhYNU5MSU9fTWl6UUtUeGlhQVJ1M25JM0RZNVFQVkZwUmZaUG56UllwN1pOdWVMT1VWSi1heUFPRlJPckZmY19iaEwyTkNlV2xVQ2FCV1hNdHV6YmhKdG1QdkFRQ2s5NG5HZjlJeGM4a2lrQ3JRYmx2TUl5cjBmMzFMQnJBVnFfNzhaeVYxM29GOFZKRmkzSVZSejBzWU04N1N0TFl2TUJCTXQyZ1JDUlJCRlgxN1M4MFNZNk4taTRpZkNlSV9zcw?oc=5",
@@ -150,7 +140,7 @@
     ],
     "topic": null,
     "domain": "atlantak.com",
-    "coverage": 9
+    "coverage": 4
    }
   ],
   "global": [
@@ -165,16 +155,16 @@
     "title_ko": "포드, 독일 자동차 생산 중단 발표",
     "translated": true,
     "summary_ko": "포드는 화요일 높은 제조 비용과 중국 경쟁으로 인해 독일에서 자동차 생산을 중단할 계획을 발표했습니다.",
+    "points": [
+     "포드, 높은 제조 비용과 중국 경쟁으로 독일 생산 중단 결정",
+     "EV 전환에 따른 생산 전략 조정에 나서고 있다"
+    ],
     "companies": [
      "포드"
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "포드, 높은 제조 비용과 중국 경쟁으로 독일 생산 중단 결정",
-     "EV 전환에 따른 생산 전략 조정에 나서고 있다"
-    ]
+    "coverage": 1
    },
    {
     "title": "Ford plans to end vehicle production in Cologne in 2028",
@@ -209,16 +199,16 @@
     "title_ko": "포드, 독일 공장 2028년 중반까지 운영 중단",
     "translated": true,
     "summary_ko": "미국 자동차 제조사 포드는 높은 비용, 중국과의 치열한 경쟁, 규제 압박 등을 이유로 독일 쾰른에 있는 니엘 공장에서 2028년 중반까지 자동차 생산을 중단할 것이라고 화요일 밝혔다.",
+    "points": [
+     "포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
+     "높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
+    ],
     "companies": [
      "포드"
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
-     "높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
-    ]
+    "coverage": 1
    },
    {
     "title": "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027?",
@@ -309,52 +299,6 @@
     "coverage": 1
    },
    {
-    "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEtjcW5RajA3MnJEbTljaHE1am9aeEYwVGpSckVLOURVdzBFalg2UENibDRhZUN4dkozLUFSSEZjNjFoOFV2N05Pbm85T3ZBejNfZFJjcTcxNl9RXzBKSXFnYzNwQ1VPOEc5WGh3Uy0zTTdDdnMxOUcyVEtuUWNOMXRzeVRXZ0l6Mll1ejRfYTk4YlpObEFsZUVqTnREVzJPTG8zWGt0MDdkZVEwOUcw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-01T11:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
-    "translated": true,
-    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
-    "points": [
-     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
-     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
-    ],
-    "companies": [
-     "벤츠",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 3
-   },
-   {
-    "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
-    "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlJtcWlaV2s3bHJKZzZxbWJuOGw5VFFIdzdNbGdNSE42WFVCckZaUGhzMUFmVlM5dm81cmEySWpoRW9IYl9lY3pNVk1BS0RjbVFqdmotOXZpNjlVRHhBY0VHQ2laUHRZbmIwTXgyQmxlazgwMFdfbVpkYndyemkxb25WRWs3U0VZaC0wMGdJMWU1VzJaa2RN?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-01T07:20:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "기아 EV3와 쉐보레 이쿼녹스 EV 비교",
-    "translated": true,
-    "summary_ko": "GM은 2027년형 Chevy Equinox EV가 \"미국에서 가장 저렴한 315마일 범위의 소형 SUV EV\"라고 밝혔지만 여전히 기아 EV3보다 저렴합니까? 쉐보레 이쿼녹스 EV vs 기아 EV3: 주행거리…",
-    "points": [
-     "2027년형 기아 EV3는 EPA 주행 거리 221마일 기준으로 29,890달러에 판매 중이다.",
-     "쉐보레 이쿼녹스 EV LT FWD는 35,395달러에 EPA 주행 거리 319마일을 제공한다."
-    ],
-    "companies": [
-     "기아",
-     "GM"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
     "title": "The EV Charging Speed War Is Heating Up In America",
     "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
@@ -373,10 +317,57 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 2
+   },
+   {
+    "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
+    "link": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMldNSUJhd1l1d1BXdXFoSXhkdXl2Mkl3N2stVXdEWmpXTGJVU1N5OWJPRnhVTkdUSUNPcjZROUZDUms3Q3lTelQ4SW1ieXo0T0E1WkdTcHpaTXkzekE5UDg5Z1F0bDRYUGFWWnlWVGRjbkJjMmNDWTQ1NFNWUnAtTm02bzg?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T00:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, ID. Buzz 미국 복귀 및 ID.4 대체 차량 출시 예정",
+    "translated": true,
+    "summary_ko": "미국에서 폭스바겐 오브 아메리카(Volkswagen of America)의 판매량은 2026년 3분기에 78,179대로 10.9% 더 감소했습니다. ID.4를 중단하고 ID반환을 연기한 후. 버즈, 폭스바겐의 미국 전기차 라인업은…",
+    "points": [
+     "폭스바겐은 ID. Buzz를 미국 시장에 복귀시키고 ID.4를 대체할 예정이다.",
+     "ID. Buzz는 최대 234마일 주행 거리와 6만 달러 이상의 가격으로 미국에서 인기를 끌지 못했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
+    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-01T00:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 메르세데스-벤츠 멕시코 공장 빈패스트에 매각",
+    "translated": true,
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
+    "points": [
+     "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
+     "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
+    ],
+    "companies": [
+     "닛산",
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 3
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
