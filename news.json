@@ -156,13 +156,17 @@
     "published": "2026-12-01T14:33:03+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "OPmobility, 중국 주요 자동차 제조업체와 계약 체결",
+    "title_ko": "OPmobility, 중국 자동차 업체와 고압 연료 탱크 공급 계약 체결",
     "translated": true,
     "summary_ko": "OPmobility는 이전에 연료 시스템 솔루션, 산업 역량 및 엔지니어링 지원을 공급하면서 자동차 제조업체와 오랜 파트너십을 유지해 왔습니다. 이 새로운 프로젝트의 시작…",
     "companies": [],
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "OPmobility, 중국 주요 자동차 제조업체에 INWIN 2.0 고압 연료 탱크 공급 계약을 체결했다.",
+     "이 프로젝트는 차세대 PHEV 모델을 대상으로 국내 및 ASEAN, 중동 시장 수요에 맞춰 생산된다."
+    ]
    },
    {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
