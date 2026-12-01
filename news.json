@@ -159,13 +159,17 @@
     "published": "2026-12-01T11:12:17+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "또 다른 자동차 제조업체가 공식적으로 내연기관차 생산을 중단했습니다.",
+    "title_ko": "SAIC MG, 2027년부터 내연기관차 판매 중단",
     "translated": true,
     "summary_ko": "Gasgoo 뮌헨 — SAIC MG의 브랜드 부서는 수요일에 공식적으로 주요 전략 조정을 발표했습니다. 2027년 1월 1일부터 MG는 순수 내연 기관 모델의 판매를 중단할 것입니다.",
     "companies": [],
     "topic": "생산·공장",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "SAIC MG는 2027년 1월 1일부터 중국 본토에서 순수 내연기관차 판매를 중단한다.",
+     "MG는 신에너지 제품 출시와 서비스 네트워크 개발을 가속화하며 전기화 전환을 추진한다."
+    ]
    },
    {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
@@ -219,13 +223,17 @@
     "published": "2026-12-01T04:24:12+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "뉴욕주, 자동차 제조사의 구독 서비스 판매 금지",
+    "title_ko": "뉴욕주, 자동차 구독 서비스 판매 금지",
     "translated": true,
     "summary_ko": "국가가 '구매 후 수수료' 판매를 제한하고, 반복 비용이 발생하는 일부 연결 기능에 대해서만 예외를 두고 있습니다…",
     "companies": [],
     "topic": "실적·판매",
     "domain": "driving.ca",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "뉴욕주지사는 자동차 제조사가 월간 요금을 청구하는 구독 서비스 판매를 명시적으로 금지하는 법률에 서명했다.",
+     "법률은 차량에 내장된 기능에 대해 반복적 요금을 부과하는 행위를 금지하며, 텔레매틱스 서비스나 지도 업데이트 등 지속적 비용이 필요한 서비스는 예외로 인정된다."
+    ]
    },
    {
     "title": "The EV Charging Speed War Is Heating Up In America",
