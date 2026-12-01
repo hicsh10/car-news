@@ -182,7 +182,7 @@
     "published": "2026-12-02T02:04:37+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드는 2028년 쾰른에서 차량 생산을 중단할 계획이다.",
+    "title_ko": "포드, 2028년 쾰른 생산 중단 계획",
     "translated": true,
     "summary_ko": "자동차 제조업체는 높은 인건비와 에너지 비용, 규제 요건, 정부 보조금을 받는 중국 브랜드와의 경쟁과 관련된 지속적인 손실을 언급하고 있습니다.",
     "companies": [
@@ -190,7 +190,11 @@
     ],
     "topic": "생산·공장",
     "domain": "wardsauto.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드는 2028년 쾰른에서 차량 생산을 중단할 계획이다.",
+     "높은 인건비와 에너지 비용, 규제 요건으로 지속적인 손실을 입고 있다."
+    ]
    },
    {
     "title": "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027?",
