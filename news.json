@@ -162,7 +162,7 @@
     "published": "2026-12-02T03:33:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "두 대의 포드가 EV 묘지로 향하고 있습니다",
+    "title_ko": "포드, 독일 자동차 생산 중단 발표",
     "translated": true,
     "summary_ko": "포드는 화요일 높은 제조 비용과 중국 경쟁으로 인해 독일에서 자동차 생산을 중단할 계획을 발표했습니다.",
     "companies": [
@@ -170,7 +170,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드, 높은 제조 비용과 중국 경쟁으로 독일 생산 중단 결정",
+     "EV 전환에 따른 생산 전략 조정에 나서고 있다"
+    ]
    },
    {
     "title": "Ford plans to end vehicle production in Cologne in 2028",
@@ -202,7 +206,7 @@
     "published": "2026-12-02T01:59:19+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "헨리 포드(Henry Ford)는 초석을 놓았습니다. 이제 독일 공장이 문을 닫습니다",
+    "title_ko": "포드, 독일 공장 2028년 중반까지 운영 중단",
     "translated": true,
     "summary_ko": "미국 자동차 제조사 포드는 높은 비용, 중국과의 치열한 경쟁, 규제 압박 등을 이유로 독일 쾰른에 있는 니엘 공장에서 2028년 중반까지 자동차 생산을 중단할 것이라고 화요일 밝혔다.",
     "companies": [
@@ -210,7 +214,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
+     "높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
+    ]
    },
    {
     "title": "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027?",

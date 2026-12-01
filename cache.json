@@ -21,7 +21,15 @@
 "summary_en": "Ford on Tuesday announced plans to stop producing cars in Germany amid high manufacturing costs and Chinese competition.",
 "title_ko": "두 대의 포드가 EV 묘지로 향하고 있습니다",
 "summary_ko": "포드는 화요일 높은 제조 비용과 중국 경쟁으로 인해 독일에서 자동차 생산을 중단할 계획을 발표했습니다.",
-"url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/"
+"url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/",
+"ai": {
+"title": "포드, 독일 자동차 생산 중단 발표",
+"points": [
+"포드, 높은 제조 비용과 중국 경쟁으로 독일 생산 중단 결정",
+"EV 전환에 따른 생산 전략 조정에 나서고 있다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUHMxb2ZYd0JKaERJUHMtWDlZOXVkZ0ZvWTdMSGZWVkV3TXZ3dVhpU2xzcWVZOXduVXl5TFBvRnkzR2Q0Q3Y0dW5udktISk5oWDU2RkVQOUZwZTU3?oc=5": {
 "t": "2026-12-02T06:46:20.516097+09:00",
@@ -62,7 +70,15 @@
 "summary_en": "US automaker Ford said on Tuesday it would end auto production at its Niehl factory in Cologne, Germany, by mid-2028, citing high costs, tough competition from China and a regulatory push towards …",
 "title_ko": "헨리 포드(Henry Ford)는 초석을 놓았습니다. 이제 독일 공장이 문을 닫습니다",
 "summary_ko": "미국 자동차 제조사 포드는 높은 비용, 중국과의 치열한 경쟁, 규제 압박 등을 이유로 독일 쾰른에 있는 니엘 공장에서 2028년 중반까지 자동차 생산을 중단할 것이라고 화요일 밝혔다.",
-"url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/"
+"url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/",
+"ai": {
+"title": "포드, 독일 공장 2028년 중반까지 운영 중단",
+"points": [
+"포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
+"높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FcjJKZnV2d09ISUpXdVNMc25jeW5xbkdjeFMyX0ltR3JyeExoRS15MDNxLVdTRnc0TW1mRmlya0ZYZWtJRGVmZWNJRFIyc29CQklXaEVRdDRVM3dTS0RNSlVwNVN4ZzVjUDc2anhSLVlqWTBL?oc=5": {
 "t": "2026-12-02T04:42:21.259850+09:00",
