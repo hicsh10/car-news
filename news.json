@@ -160,7 +160,7 @@
     "published": "2026-12-01T20:06:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 높은 비용과 중국 경쟁으로 인해 독일에서 자동차 생산 중단",
+    "title_ko": "포드, 독일 자동차 생산 중단 발표",
     "translated": true,
     "summary_ko": "포드는 높은 비용을 이유로 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 화요일 밝혔다.",
     "companies": [
@@ -168,7 +168,11 @@
     ],
     "topic": "생산·공장",
     "domain": "msn.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드는 2028년 중반 독일에서 자동차 생산을 중단한다.",
+     "생산 중단으로 약 2,300개의 일자리가 사라진다."
+    ]
    },
    {
     "title": "Porsche launches €150 million deep-tech venture capital fund",
@@ -196,7 +200,7 @@
     "published": "2026-12-01T16:50:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타·현대차, 중국 겨냥 '메이드 인 유럽' 규제에 압박 받을 위험",
+    "title_ko": "토요타·현대차, 중국 전기차 규제에 압박",
     "translated": true,
     "summary_ko": "중국 전기차 수입으로부터 국내 산업을 보호하려는 브뤼셀의 계획으로 도요타와 현대는 '메이드 인 유럽' 골머리를 앓고 있다.",
     "companies": [
@@ -205,7 +209,11 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "브뤼셀이 중국 전기차 수입을 억제하기 위한 규제로 토요타·현대차가 영향을 받을 위험",
+     "메이드 인 유럽 규제가 국내 자동차 산업 보호를 목표로 하고 있다"
+    ]
    },
    {
     "title": "Roundup: November 2026 deliveries by major automakers in China",
@@ -323,7 +331,7 @@
     "published": "2026-12-01T03:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타 유럽 판매 1위차, 코롤라에 이어 전기차로 변신",
+    "title_ko": "토요타 유럽 베스트셀러 야리스, 전기차로 전환",
     "translated": true,
     "summary_ko": "많은 기대를 모은 전기 코롤라에 이어 토요타는 저렴한 EV로 차세대 야리스를 선보일 예정이다. 토요타는 언제 출시하나…",
     "companies": [
@@ -331,7 +339,11 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "토요타 유럽 베스트셀러인 Yaris Cross Hybrid의 전기 버전이 2026년 이후 출시 예정이다.",
+     "차세대 야리스는 가스, 하이브리드, 100% 전기 파워트레인을 지원하는 신규 플랫폼 기반으로 개발된다."
+    ]
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",

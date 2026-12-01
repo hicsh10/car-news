@@ -37,7 +37,8 @@
 "summary_en": "Sports car maker Porsche said on Tuesday that its venture capital arm Porsche Ventures had launched a deep-tech fund targeting €150 million ($164 million), as the automaker …",
 "title_ko": "포르쉐, 1억 5천만 유로 규모의 딥테크 벤처 캐피털 펀드 출시",
 "summary_ko": "스포츠카 제조사 포르쉐는 화요일 자사의 벤처 캐피탈 계열사인 포르쉐 벤처스가 1억 5천만 유로(1억 6400만 달러)를 목표로 하는 딥테크 펀드를 출시했다고 밝혔습니다.",
-"url": "https://www.reuters.com/markets/funds/porsche-launches-150-million-deep-tech-venture-capital-fund-2026-12-01/"
+"url": "https://www.reuters.com/markets/funds/porsche-launches-150-million-deep-tech-venture-capital-fund-2026-12-01/",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2VzJoMWM0VUxiT255SUx1aVlPT01XQ0ZWeW8xdENXQmhVek1OLS1yQmJ5ejJZVDAtcFhvbzlOb3JBcnI1OXR4ZzB4eUZDZk85QVFaOWVvRGhQOWpVZjBPVVhmVGZ3REhiRnA0cg?oc=5": {
 "t": "2026-12-01T20:10:28.354168+09:00",
@@ -45,7 +46,15 @@
 "summary_en": "Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs, it said on Tuesday, citing high costs, …",
 "title_ko": "포드, 높은 비용과 중국 경쟁으로 인해 독일에서 자동차 생산 중단",
 "summary_ko": "포드는 높은 비용을 이유로 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 화요일 밝혔다.",
-"url": "https://www.msn.com/en-us/money/general/ford-to-stop-producing-cars-in-germany-due-to-high-costs-chinese-rivalry/ar-AA2iCrwK"
+"url": "https://www.msn.com/en-us/money/general/ford-to-stop-producing-cars-in-germany-due-to-high-costs-chinese-rivalry/ar-AA2iCrwK",
+"ai": {
+"title": "포드, 독일 자동차 생산 중단 발표",
+"points": [
+"포드는 2028년 중반 독일에서 자동차 생산을 중단한다.",
+"생산 중단으로 약 2,300개의 일자리가 사라진다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0J0VzNndnFHT1ZSM2ZhNjNGaVUzQ3lzN3BfVmZ3Y1dLV2w3MVZiTFdhd0xHTkF4SnRISmdBZ0E4VXJhcWhYVzZGSV9DSVgtZTZSeWVxRHQxMUJhVUJQMGxGaFJNUkRNOWhqOVRRLXVYbEJsV0pUbmFvYngzaWhPWU1lRGd5TEJ4c2dPMS1KWVdtMmgwcy1ISjVrMF9qRmdKdEtUNnZ5RUJfVVhoSTVxSkZKQnJtVFMwUnJhTWVJV2VCbFR0VXdjZHZCdlotVmJq?oc=5": {
 "t": "2026-12-01T20:10:25.265348+09:00",
@@ -53,7 +62,15 @@
 "summary_en": "Toyota and Hyundai face a \"Made in Europe\" headache, as a plan by Brussels to protect local industry from Chinese EV imports …",
 "title_ko": "토요타·현대차, 중국 겨냥 '메이드 인 유럽' 규제에 압박 받을 위험",
 "summary_ko": "중국 전기차 수입으로부터 국내 산업을 보호하려는 브뤼셀의 계획으로 도요타와 현대는 '메이드 인 유럽' 골머리를 앓고 있다.",
-"url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/"
+"url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/",
+"ai": {
+"title": "토요타·현대차, 중국 전기차 규제에 압박",
+"points": [
+"브뤼셀이 중국 전기차 수입을 억제하기 위한 규제로 토요타·현대차가 영향을 받을 위험",
+"메이드 인 유럽 규제가 국내 자동차 산업 보호를 목표로 하고 있다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83SWp5SnRpUUVoUHRCUkdnbnA0MWcyNEgwMUt4TWtURUoyV3pXYjYzWGM3Qi1LQjBRUmM1WFlCNVkySnAtdkk3bVp5amNoYTF0dktvVGVEalIzOC00S2FWeW5R?oc=5": {
 "t": "2026-12-01T20:10:22.411804+09:00",
@@ -400,7 +417,15 @@
 "summary_en": "After the highly anticipated electric Corolla, Toyota will introduce the next-generation Yaris as an affordable EV. When is Toyota launching …",
 "title_ko": "토요타 유럽 판매 1위차, 코롤라에 이어 전기차로 변신",
 "summary_ko": "많은 기대를 모은 전기 코롤라에 이어 토요타는 저렴한 EV로 차세대 야리스를 선보일 예정이다. 토요타는 언제 출시하나…",
-"url": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/"
+"url": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/",
+"ai": {
+"title": "토요타 유럽 베스트셀러 야리스, 전기차로 전환",
+"points": [
+"토요타 유럽 베스트셀러인 Yaris Cross Hybrid의 전기 버전이 2026년 이후 출시 예정이다.",
+"차세대 야리스는 가스, 하이브리드, 100% 전기 파워트레인을 지원하는 신규 플랫폼 기반으로 개발된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSFVES2NNVUNFZ2dzM1Q5ODlHSi1qYW5rYkF0ZnlNbWlGR3p4alB1VDJxR1phVjAzbVBhX19RQk5WUk5aU1EyS3ExYmpjUl83WHF1Q2tnVk5HUVRRU2VKRU43MVNRWHYza3hWN0FNbVlLcHYyUzlYZ08wc1NPYjFmMV9XMl9aRzhZblM3akhrU2d5akRKLW11TkJOOThxbFNlWUlnNDFPZW9hdmQ2Z01NVmZRbU5yUQ?oc=5": {
 "t": "2026-12-01T08:41:28.463980+09:00",
