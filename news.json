@@ -156,13 +156,17 @@
     "published": "2026-12-01T15:18:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "정리: 중국 주요 자동차 제조사의 2026년 11월 납품",
+    "title_ko": "중국 주요 EV 제조사, 11월 배송 실적 개선",
     "translated": true,
     "summary_ko": "Xpeng과 Leapmotor는 새로운 월별 배송 기록을 세웠으며 Li Auto의 배송은 거의 2년 만에 최고 수준으로 증가했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "cnevpost.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Xpeng은 11월 6만 41대를 배송해 월간 기록을 갱신했다.",
+     "Leapmotor는 8개월 연속 배송 기록을 세우며 연간 목표에 가까워졌다."
+    ]
    },
    {
     "title": "OPmobility Secures Contract from Major Chinese Automaker",
@@ -172,13 +176,17 @@
     "published": "2026-12-01T14:33:03+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "OPmobility, 중국 주요 자동차 제조업체와 계약 체결",
+    "title_ko": "OPmobility, 중국 자동차 제조사와 고압 연료 탱크 공급 계약 체결",
     "translated": true,
     "summary_ko": "OPmobility는 이전에 연료 시스템 솔루션, 산업 역량 및 엔지니어링 지원을 공급하면서 자동차 제조업체와 오랜 파트너십을 유지해 왔습니다. 이 새로운 프로젝트의 시작…",
     "companies": [],
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "OPmobility, 중국 주요 자동차 제조사와 INWIN 2.0 고압 연료 탱크 공급 계약을 체결했다.",
+     "이 프로젝트는 차세대 PHEV 모델을 대상으로 국내 및 ASEAN, 중동 시장 수요에 맞춰 생산한다."
+    ]
    },
    {
     "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
@@ -188,7 +196,7 @@
     "published": "2026-12-01T11:52:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수",
+    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
     "translated": true,
     "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
     "companies": [
@@ -197,7 +205,11 @@
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
+     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
+    ]
    },
    {
     "title": "Another Automaker Officially Ends Internal Combustion Vehicle Production",
@@ -207,13 +219,17 @@
     "published": "2026-12-01T11:12:17+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "또 다른 자동차 제조업체가 공식적으로 내연기관차 생산을 중단했습니다.",
+    "title_ko": "SAIC MG, 2027년부터 내연기관차 판매 중단",
     "translated": true,
     "summary_ko": "Gasgoo 뮌헨 — SAIC MG의 브랜드 부서는 수요일에 공식적으로 주요 전략 조정을 발표했습니다. 2027년 1월 1일부터 MG는 순수 내연 기관 모델의 판매를 중단할 것입니다.",
     "companies": [],
     "topic": "생산·공장",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "SAIC MG는 2027년 1월 1일부터 중국 본토에서 순수 내연기관차 판매를 중단한다.",
+     "MG는 신에너지 제품 출시와 서비스 네트워크 개발을 가속화해 전기화 전환을 추진한다."
+    ]
    },
    {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
