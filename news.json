@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-02T02:48:33.959327+09:00",
+ "updated": "2026-12-02T04:42:14.252681+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "위기의 완성차⋯ 빅2 전기차 집중, 중견3사는 中과 맞손",
-    "link": "https://www.kmib.co.kr/article/20261201502058",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oalgyS3BXSGZkNEhrY0RmMnI0X2UtUlFvNlZjU1dpVzFjU3dvd1UzSUxNODJNeWo1VXdBeDl3ZFE4UEg1RWtiVTd4LWRDT3lVTUVGMmk2OHY?oc=5",
-    "source": "국민일보",
-    "published": "2026-12-02T00:43:00+09:00",
+    "title": "프랑스, 한국산 자동차 부품 EU 우대 반대…통상협상 변수",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120122030229869a1f309431_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVW1mcFhMSzJqTTZveWVsWlNneWdJU0Y3NF9FRFRvWHpRbERVWjNaVmstdGdSVHNLYmNNVnNsdVctaEJhZ1BQLW1ZbUdRUzNFUks5clM4RjM3T0kyOXJmZFBMeTY5LW1lUnJBbzVxUk1QUzZuYm5ucFREdEtwZXg5M2hyZndwbzVU?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-02T04:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "kmib.co.kr",
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -46,6 +46,19 @@
     "coverage": 3
    },
    {
+    "title": "완성차 5사 11월 판매 1% 감소… 내수 부진에 발목",
+    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000002327",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSkhUY3Q2ZWVqaE1aMFFxdUh3SUpibUxlNTNON2E0dmlBWDVYZEI4YWVEcWFDVURaRGtLM0ZOMi1WRUtwUkl0MFU5cHVYN2g5eEZXOHNJRkRLek5WVG5KakxHeWhNaU9BT2VXVEF3eFRZYkVO0gF0QVVfeXFMTWZKSFRjdDZlZWpoTVowUXF1SHdJSmJtTGU1M043YTR2aUFYNVhkQjhhZURxYUNVRFpEa0szRk4yLVZFS3BSSXQwVTlwdVg3aDl4Rlc4c0lGREt6TlZUbkpqTEd5aE1pT0FPZVdUQXd4VFliRU4?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-01T22:13:20+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "it.chosun.com",
+    "coverage": 2
+   },
+   {
     "title": "운전대 뗀 테슬라…벤츠도 자율주행 앞뒀는데, 한국은",
     "link": "https://news.jtbc.co.kr/article/NB12330777",
     "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTZC1NTDN5VmIyZHlTejhzdnMzeUt1U09jWXBxR21iR0o4dkJSWngycmk3LUNIM3h6UlFOT2xQNFNHSGR4ZVJ1SlktYW9WMVNLYU5KMA?oc=5",
@@ -59,22 +72,6 @@
     ],
     "topic": "자율주행·SW",
     "domain": "news.jtbc.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차 막으려던 EU…현대차·도요타에 불똥",
-    "link": "https://www.hankyung.com/article/202612012891i",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUFItVlgxc0szWlEtNEFtUjU5dTAwLWdLYkMxenJNbE96YncxVW4zWWx1U3N6cERsbEc5R1l6MS1IS0hyYVJKSHFmMmgzd3U5WWtIN05Ec3dDUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-01T20:01:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "도요타"
-    ],
-    "topic": "정책·규제",
-    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -95,10 +92,10 @@
    },
    {
     "title": "11월도 엇갈린 희비…현대차 판매량 6%↓, 기아는 6%↑",
-    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447491",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWlhjMTJZRFU3WGVOckwwNFFHYkVXVm1VajlKVVd2Qm45WFhVcENPSnNHeXRqSldFOGE2NGNUYjJXWGdOdUlsRVU0YW5obllFakpGYVhYWmlHTkZvQ1ZseEdQVDVncTc3VWN3eXVwSmM?oc=5",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447491",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FcjJKZnV2d09ISUpXdVNMc25jeW5xbkdjeFMyX0ltR3JyeExoRS15MDNxLVdTRnc0TW1mRmlya0ZYZWtJRGVmZWNJRFIyc29CQklXaEVRdDRVM3dTS0RNSlVwNVN4ZzVjUDc2anhSLVlqWTBL?oc=5",
     "source": "연합인포맥스",
-    "published": "2026-12-01T17:32:14+09:00",
+    "published": "2026-12-01T17:37:44+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -151,10 +148,32 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 7
+    "coverage": 8
    }
   ],
   "global": [
+   {
+    "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+    "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-02T02:39:24+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "테슬라 모델 Y 유지보수 필수 사항",
+    "translated": true,
+    "summary_ko": "세계에서 가장 많이 팔리는 전기 크로스오버는 동급 휘발유 자동차에 비해 유지 관리가 훨씬 덜 필요합니다. 하지만 아직은 좀 주의가 필요합니다.",
+    "points": [
+     "테슬라 모델 Y는 휘발유 차량에 비해 유지보수 부담이 적다.",
+     "모델 Y는 일부 부품은 정기 점검이 필요하다."
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
    {
     "title": "Ford plans to end vehicle production in Cologne in 2028",
     "link": "https://www.wardsauto.com/news/ford-plans-to-end-vehicle-production-in-cologne-in-2028/875979/",
@@ -216,29 +235,7 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 8
-   },
-   {
-    "title": "Porsche launches €150 million deep-tech venture capital fund",
-    "link": "https://www.reuters.com/markets/funds/porsche-launches-150-million-deep-tech-venture-capital-fund-2026-12-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUFWODFuMUJFaUQ2QWpRbmZIcWVNbm1STGdjbjVyN3FzNGloMkZYeHBtQUtsM1lGTnBHSXZjTTQzNGVFRGQwNGs3RFk1cHNubW0xZUEyVXgxSzJ6M3lnTFBLWnZYalBqd2V3SFJ0bGpJemZqS3JvMVctSHQxS09kc3ZhOGxOX2FOV3AweFNvY0xzVEt0ZGZ6dTAtZTVWbG5Id3RFbzB4c0J2S1RvNmc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-01T17:54:30+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포르쉐, 1억5천만 유로 규모 딥테크 펀드 출시",
-    "translated": true,
-    "summary_ko": "스포츠카 제조사 포르쉐는 화요일 자사의 벤처 캐피탈 계열사인 포르쉐 벤처스가 1억 5천만 유로(1억 6400만 달러)를 목표로 하는 딥테크 펀드를 출시했다고 밝혔습니다.",
-    "points": [
-     "포르쉐 벤처스가 1억5천만 유로 규모의 딥테크 펀드를 출시했다.",
-     "펀드는 미래 기술 분야에 투자하여 혁신을 지원할 계획이다."
-    ],
-    "companies": [
-     "포르쉐"
-    ],
-    "topic": "신차·제품",
-    "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 10
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
@@ -284,29 +281,6 @@
     "coverage": 1
    },
    {
-    "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEtjcW5RajA3MnJEbTljaHE1am9aeEYwVGpSckVLOURVdzBFalg2UENibDRhZUN4dkozLUFSSEZjNjFoOFV2N05Pbm85T3ZBejNfZFJjcTcxNl9RXzBKSXFnYzNwQ1VPOEc5WGh3Uy0zTTdDdnMxOUcyVEtuUWNOMXRzeVRXZ0l6Mll1ejRfYTk4YlpObEFsZUVqTnREVzJPTG8zWGt0MDdkZVEwOUcw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-01T11:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
-    "translated": true,
-    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
-    "points": [
-     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
-     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
-    ],
-    "companies": [
-     "벤츠",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 3
-   },
-   {
     "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
     "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
     "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlJtcWlaV2s3bHJKZzZxbWJuOGw5VFFIdzdNbGdNSE42WFVCckZaUGhzMUFmVlM5dm81cmEySWpoRW9IYl9lY3pNVk1BS0RjbVFqdmotOXZpNjlVRHhBY0VHQ2laUHRZbmIwTXgyQmxlazgwMFdfbVpkYndyemkxb25WRWs3U0VZaC0wMGdJMWU1VzJaa2RN?oc=5",
@@ -348,6 +322,29 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 2
+   },
+   {
+    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
+    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-01T00:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 메르세데스-벤츠 멕시코 공장 빈패스트에 매각",
+    "translated": true,
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
+    "points": [
+     "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
+     "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
+    ],
+    "companies": [
+     "닛산",
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 3
    },
    {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
