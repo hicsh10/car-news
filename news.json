@@ -1,13 +1,26 @@
 {
- "updated": "2026-12-01T10:03:46.063728+09:00",
+ "updated": "2026-12-01T12:44:43.672720+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "日 1~10월 중국산 완성차 수입액 65% 증가-Xinhua",
+    "link": "http://kr.news.cn/20261201/c5a2b6a0fb8549be816907c97725f13f/c.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04SkxCb1M3WWd5SDFSZlFzMXZiOEFVUm82Y2Y3N2NjUjc5MXJyemlJaDFRemVrWEdjQXdnRE9VMjdadUFJQk5NTFQxUGRHcDVqdGZ5UGN5UlF1OFAwYUNhWmNWZXBXYnJfNXBoX3hyOWFnVklt?oc=5",
+    "source": "신화망",
+    "published": "2026-12-01T12:11:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "kr.news.cn",
+    "coverage": 1
+   },
    {
     "title": "샤오펑 \"3~5년 내 로봇이 자동차보다 더 벌 것\"",
     "link": "https://zdnet.co.kr/view/?no=20261201085352",
     "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kN1V3dnRFSkdpNlRVYzU1ZlZ4RF9kWDFHWFJZQWx2STQ0TVJhSTJjbWFlNmhCRWJ5XzVrNDIwVWhETkJaUklIblZGbmxucmo4RGZnZWh3?oc=5",
     "source": "지디넷코리아",
-    "published": "2026-12-01T09:10:22+09:00",
+    "published": "2026-12-01T11:44:38+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -18,50 +31,95 @@
     "coverage": 1
    },
    {
-    "title": "기아, 멕시코서 11년 만에 100만대 판매…완성차 브랜드 최단 기록",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089703",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xRk9oNDM3Mkx4c3JHUzJOMHZKTmVod1dKZWlwWFFRYlAwdllseWFMUmlEUHBSWkl4ZUhDU1pKLVNNSk12NkJGbWFMNmt1dzdSTGF2ZnVkUjdpdWZJY0IwbkFwQjZBVTUzVEtmUm41cmo?oc=5",
-    "source": "신아일보",
-    "published": "2026-12-01T09:00:26+09:00",
+    "title": "인도·동남아 가동률 온도차···현대차, 현지화 시험대",
+    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425439",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZLW9CcDVieDY4UW9LZ0ZQUm5hWFhyYXhSeG85Vl9jR0Y5eGNQTk5xR1NrRF9SZkZCdE5FYm4wVDNDeXpnRHhYZWtLZi1XT1NoYU1aQjl2YkVOaVFzZTBLTEVqN2U4R3NrOWZuYTFCZjBlSS1NNHfSAXZBVV95cUxNWS1vQnA1Yng2OFFvS2dGUFJuYVhYcmF4UnhvOVZfY0dGOXhjUE5OcUdTa0RfUmZGQnRORWJuMFQzQ3l6Z0R4WGVrS2YtV09TaGFNWkI5dmJFTmlRc2UwS0xFajdlOEdzazlmbmExQmYwZUktTTR3?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-01T11:07:04+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "shinailbo.co.kr",
-    "coverage": 20
-   },
-   {
-    "title": "현대차그룹, 전기차 충전 시작 20∼30초서 2초대로",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261201033000003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RQzJnUmYzQWdlbDVoQTUxcUZhU3VVVFg4TFNPdllZZk9mZFViNHhjRmY5NTB3cGUtTENiQmgzdFlmTUxTejF6YmVIc3FkZVg1SDY5LUlpVVZfUzdkakNLUtIBYEFVX3lxTE5RQzJnUmYzQWdlbDVoQTUxcUZhU3VVVFg4TFNPdllZZk9mZFViNHhjRmY5NTB3cGUtTENiQmgzdFlmTUxTejF6YmVIc3FkZVg1SDY5LUlpVVZfUzdkakNLUg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-01T08:54:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 7
-   },
-   {
-    "title": "다올증권 \"현대차·기아, 전기차 세액공제로 가치 재평가 기대\"",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261201028900008",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMU0x5N20xdGVNQnNuZ3JOQ05uSHU4LUdjZ0RldWlFNldwMUlhcHNBaVp2aFBrYzIxU1h6YTRBQWp6bVZncUdXNUkyX2wxUnpiQnhldXByTU83YXg5REctVNIBYEFVX3lxTFBMU0x5N20xdGVNQnNuZ3JOQ05uSHU4LUdjZ0RldWlFNldwMUlhcHNBaVp2aFBrYzIxU1h6YTRBQWp6bVZncUdXNUkyX2wxUnpiQnhldXByTU83YXg5REctVA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-01T08:33:39+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
+    "topic": null,
+    "domain": "sisajournal-e.com",
     "coverage": 1
+   },
+   {
+    "title": "[자동차업계 동향] 기아ㆍ제네시스ㆍKGM(12.01)",
+    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804110",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1samhNMkp4T014bG54WGl4VDRMUy1fM3BoajFaOUdJZ1RLVGlsajhfM0ExTUNuREhwa09LSGZIdjhzUnhSM2M3YmVxSjJWRGcyZEZXZ0l6V0hucEV2QnRHbGk5bGFsRjFTaTdYLTJ3?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-01T10:59:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "제네시스",
+     "KGM"
+    ],
+    "topic": null,
+    "domain": "weeklytoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-01T10:13:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, '서비스 온 유어 데이' 론칭...車업계, AS 경쟁 가열",
+    "link": "http://www.choicenews.co.kr/news/articleViewAmp.html?idxno=173659",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84NFpmOEQzdHdKdUlpdGc1N19kWS1QMXhaSHJnazF1Z2hLWnBLVTA4MUE2R3NiMkR1cmxaek50QlppZFZ6RFlaRFRXcktqZU1hVmhuejdNWTQ0Y1FveFljQU1GYzBNaVlOWDBpX282eWkwQjTSAXNBVV95cUxPODRaZjhEM3R3SnVJaXRnNTdfZFktUDF4WkhyZ2sxdWdoS1pwS1UwODFBNkdzYjJEdXJsWnpOdEJaaWRWekRZWkRUV3JLamVNYVZobno3TVk0NGNRb3hZY0FNRmMwTWlZTlgwaV9vNnlpMEI0?oc=5",
+    "source": "초이스경제",
+    "published": "2026-12-01T10:09:05+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "choicenews.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "BMW·벤츠, 연말연시 신차로 도심 주행보조 경쟁…제도 정비 변수",
+    "link": "https://www.bloter.net/news/articleViewAmp.html?idxno=680069",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZV9Hem42V051d0VTOTdHajF6WEwtbXBUMVQxUms4LVJBNkVmcXFVdVdqaG1GRm5Bc0Ryd2E1ZUlSZHBweUZVYXhvbEI0dzNMYnZ0RTdkZ25WcDA0V2lxUkdheHB5R0l5b1lvetIBbEFVX3lxTE5xZV9Hem42V051d0VTOTdHajF6WEwtbXBUMVQxUms4LVJBNkVmcXFVdVdqaG1GRm5Bc0Ryd2E1ZUlSZHBweUZVYXhvbEI0dzNMYnZ0RTdkZ25WcDA0V2lxUkdheHB5R0l5b1lveg?oc=5",
+    "source": "블로터",
+    "published": "2026-12-01T09:54:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BMW",
+     "벤츠"
+    ],
+    "topic": "신차·제품",
+    "domain": "bloter.net",
+    "coverage": 1
+   },
+   {
+    "title": "현대엔지니어링, ‘E-pit’ 브랜드로 전기차 충전 사업 본격 확대",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-engineering-e-pit-ev-charging-expansion",
+    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaURza3ZCNGZSa0RnUkJkOGZxdVgxSnhmX2F0S1N2Zko0Y0d0eVlKN2pwX2JwRmFLQkJyNGZkeDBXNUZrOFFFTFdJZHpPY1VzWFRrRVRBS1FfdG5rWktEeG82anI0QlFmYkNHdDZFQlRnMnBxMHpKaEFWTmlRRFgtdmlPcDl2M0ExYmNhMUY1d3BsOEU?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-01T09:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 12
    },
    {
     "title": "현대차그룹, ‘EV 충전 시작 속도 개선 기술’ 국내 충전기 제조사로 확대",
@@ -76,85 +134,45 @@
     ],
     "topic": "전기차·배터리",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
-    "title": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
-    "link": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-01T07:09:05+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "[인사이드 스토리]'반도체·전기차?' 건설 사장님이 달라졌어요",
-    "link": "https://news.bizwatch.co.kr/article/real_estate/2026/11/30/0043",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESzZoZ3FkUXJoaXQ0bU1GQTNJZUhzVVlIUlJCdkVoUnhTNXRrM2p1MVRCdGNOc3NzWVBXejlreVFValQxNE1kYzZxLTdnMndHRGRZZXI3b2dsT0QxZ2oweVJEQUtKQXI1YWt0ZXpVZGQ?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-01T06:36:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "news.bizwatch.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "비야디, EU 규제 뚫으려 프랑스 완성차 공장 직접 매입 추진",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120104312257912bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTWxGVlByaFl6aVVwZ09MaW1HbTBqZkdKTC0xUERQYkxISzNVZEMwMS1HNTBIUTB5dE02a0I1VmhlNXJhOE9hUEJva2lpX2JQZ0tUdndGN3dLem1DRTdvSXlyZHJBNkdmMFNWMHFSamxIaURSRXU5Y3RaRzhaWGhkbG1MUF9YX0Nf?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-01T04:42:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD"
-    ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "태광산업, 국내 첫 바이오 원료 기반 나일론 원사 개발",
-    "link": "https://www.mt.co.kr/amp/industry/2026/12/01/2026113019420959331",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iTVBiTHY2OEFfQkRLd1ZDV2FXQThDUnNzTFI5dTdmQ0pGX3FuTmV4a21kZHc5NXRLdnRnM21QM2hjNy1qZV82emgtRlJlN08yZFNBY2pSNlB0ZlNQc0RwSTZNbWJVNkZtQlFrR093bmdoQdIBckFVX3lxTE9iTVBiTHY2OEFfQkRLd1ZDV2FXQThDUnNzTFI5dTdmQ0pGX3FuTmV4a21kZHc5NXRLdnRnM21QM2hjNy1qZV82emgtRlJlN08yZFNBY2pSNlB0ZlNQc0RwSTZNbWJVNkZtQlFrR093bmdoQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-01T03:43:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "EU, 플러그인 하이브리드차 배출량 규제 3년 연기…자동차 업계 요구 수용",
-    "link": "https://biz.chosun.com/international/international_general/2026/11/29/URKVVSX73REGBJ7WGXOPEOC5XY/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmdEZktxcDdvY3ZzaHdBLUJ3eTZMa2RNVmhHMmV4QzVqT2paRWVmUlZOdHZFdzZoYWRrTHN6OHNUNC1lUGlfdlBNUUN1VGZUbDYzLTh4Yl9ZUFJxQWw0V0lyTXJpMWh5XzJvazdiWHotWG9YUkNNN2xjcUhKOTNCUnctVXdUZFowMGhHWU5yM2RQS0VNV21CN3FreWotZ9IBsgFBVV95cUxNdGtVOUQ0UlBOQ3J1V2g2aFJLYTIyN0FPc2RlZUdZX0oxMmlEV1o0SUloS0tsRHhlcU9nTDBWcGQ5ckdZd2ZwRVFmam5sRWFwbG1vQkJ1MjgzaDVvUmhCbjFkTlJpRmZ4M3R0dVJnSHd2YUFNSXpzdGhuYmt1Z05Zc05EQU1FZE14Y3lha2ROVHNTWEpQNU4yTWhPZVBPNVVnWVdMNEZxMGo2R0hiWUR0cnZB?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-11-29T21:36:00+09:00",
+    "title": "국산 전기차 싸진다, 내년 세액공제 대상 포함하기로",
+    "link": "https://www.donga.com/news/Economy/article/all/20261201/135118906/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1N1BuTmxrZ3JtUU9aREV1cG1CYlp0ZE5QNnZDTVhZLVVuZWpvbEViQ2ZycXdWdGo2VUdlMkVqaVZ4VUFQUko5aU44LWkwNU40WDFWNTJXY2Fqb0dqam51WTNKekl3Z3JndnhocDVqOWVtX3gwOXfSAWZBVV95cUxOVDFRbTQ1WEEydWo5c1prSEJoNVFGNnZUTW5td1V3T0lQeXMxaHZYOUdyYlNYVzVkV2tZUlphVjZ4X2t2dnp3YjZlWFNyc2d0UEpMN0lRM3RfYUNTMDhUaHpHV0dlbHc?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-01T04:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "biz.chosun.com",
+    "domain": "donga.com",
     "coverage": 1
    }
   ],
   "global": [
    {
+    "title": "Another Automaker Officially Ends Internal Combustion Vehicle Production",
+    "link": "https://autonews.gasgoo.com/articles/market-industry/another-automaker-officially-ends-internal-combustion-vehicle-production-2127586553811365889",
+    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGhxTzU1NnJfaEpLcnVVWnFHZFVINVgyT29wX1VJaGtPTUJvaDM0TzNGQ1VwbXpacjY1alZQLW9rS21BdHpvOGVibVNwcWFfR1RXdjEzV2FEYklDcFdOS214OXh6QjdiUXhXMTlfZ05VTUs0S2VIWFg5WkRxbm9GUWNaX3JOQS1jXzAtaEZILVJoSkRoQTJxb3VpOUIzdFdkanFnaW4tbFh0a0NIdHdfWFNCcVpxRmI4S1lIRmhjYTBNWnNGMllsMWdVd2REVGZ5V0pNM3JwOWFuMkVpN3c?oc=5",
+    "source": "Gasgoo",
+    "published": "2026-12-01T11:12:17+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "또 다른 자동차 제조업체가 공식적으로 내연기관차 생산을 중단했습니다.",
+    "translated": true,
+    "summary_ko": "Gasgoo 뮌헨 — SAIC MG의 브랜드 부서는 수요일에 공식적으로 주요 전략 조정을 발표했습니다. 2027년 1월 1일부터 MG는 순수 내연 기관 모델의 판매를 중단할 것입니다.",
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "autonews.gasgoo.com",
+    "coverage": 1
+   },
+   {
     "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
     "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
     "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
     "source": "InsideEVs",
-    "published": "2026-12-01T08:29:14+09:00",
+    "published": "2026-12-01T08:29:41+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "테슬라 모델 Y 유지보수 필수 사항",
@@ -194,28 +212,20 @@
     "coverage": 1
    },
    {
-    "title": "VinFast reportedly beats out BYD, Geely to acquire Nissan-Mercedes-Benz plant in Mexico",
-    "link": "https://news.dealershipguy.com/p/vinfast-reportedly-beats-out-byd-geely-to-acquire-nissan-mercedes-benz-plant-in-mexico",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYW1waGl0dzAxVU5UV1huS3hWS0gtTmhYbDVsUEdneHR3OTZQN2RpSThXTDFNb0dyXzZLbHF1UnNTb2ZXS1JJallrRzlVaG9kbjJjOHdQOG1MejZsSXhWOUFXd2pYWDAzVzkxdHRWeGhKNHZPcmF1TGd0c28wQzZxOU5uYXZDR3lzMm9iazFyNmF3Nmp4aVNtOTJXM1FOWnZTT0pPSXdwSjVMSlJ3d2FqQTZRelRnM2dVajl3?oc=5",
-    "source": "Car Dealership Guy News",
-    "published": "2026-12-01T06:59:52+09:00",
+    "title": "New York prohibits automakers from selling subscription services",
+    "link": "https://driving.ca/auto-news/industry/new-york-automotive-subscription-services-banned-prohibited",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3RKTFhBa1U3UG1sYzk2cDN0b2RDM0k5MGRQeFZZY08yNUFTNHVma3g1ZzB1YkVGM3hMQ0JlLWE5ZWcwTjVzQXB0YXVKU29xQ3Y4Y0t1NlZlV1h4OUdzdWRocEcxbUhiOWxhWHoyVFNMM0dQcEZRLVBmN01WRU9PYTJHT3VmZHZtTndfUW9RcU9xSWlpbk9nTWZTMEsxUQ?oc=5",
+    "source": "Driving",
+    "published": "2026-12-01T04:24:12+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "VinFast 멕시코 공장 인수 확정",
+    "title_ko": "뉴욕주, 자동차 제조사의 구독 서비스 판매 금지",
     "translated": true,
-    "summary_ko": "베트남 전기 자동차 제조업체 VinFast는 COMPAS 공장에 관심을 표명한 9개 회사 중 하나였습니다. (읽기 3분)",
-    "companies": [
-     "BYD",
-     "지리",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "news.dealershipguy.com",
-    "coverage": 2,
-    "points": [
-     "VinFast, BYD, Geely를 제치고 멕시코 닛산-메르세데스-벤츠 공장 인수 예정이다.",
-     "공장 매각 가격은 약 3억7천만 달러로 추정되며 2027년 1월부터 매각될 예정이다."
-    ]
+    "summary_ko": "국가가 '구매 후 수수료' 판매를 제한하고, 반복 비용이 발생하는 일부 연결 기능에 대해서만 예외를 두고 있습니다…",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "driving.ca",
+    "coverage": 1
    },
    {
     "title": "The EV Charging Speed War Is Heating Up In America",
@@ -228,34 +238,59 @@
     "title_ko": "미국 EV 충전 속도 경쟁 심화",
     "translated": true,
     "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 2,
     "points": [
      "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
      "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
-    ]
-   },
-   {
-    "title": "Avtovaz to start Lada Azimut crossover sales as Russia carmaker expands self-developed lineup",
-    "link": "https://tradersunion.com/news/companies/show/4472936-avtovaz-launches-lada-azimut-crossover/",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmo5VWFheGlUWVBXS3BlNl9KQ0dLTTM3RS1tZ3hrZWxyd2NTRmNxOHhBbjBwWWV6WXlqdEx5blV2bU0zT08yd2EzZjV0YXdwa1RRVGtiNWxwY21WRHVKc3lfQ3k5T0ZvYllzWHYyRGNVSGhiV0dqRTJjR0pQaW1INC1qenZLRVJ5dWd5UXIyWDc4VkhkRWF3?oc=5",
-    "source": "Traders Union",
-    "published": "2026-12-01T00:11:41+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Avtovaz, Lada Azimut 크로스오버 판매 시작",
-    "translated": true,
-    "summary_ko": "러시아 최대 자동차 제조업체인 Avtovaz는 월요일 자사 최초의 완전 자체 개발 모델 출시를 기념하여 신형 Lada Azimut 크로스오버의 판매를 12월 1일부터 시작할 것이라고 밝혔습니다.",
-    "points": [
-     "Avtovaz가 12월 1일부터 Lada Azimut 크로스오버를 판매 시작한다.",
-     "Lada Azimut는 Avtovaz 최초의 완전 자체 개발 모델이다."
     ],
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "tradersunion.com",
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 2
+   },
+   {
+    "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
+    "link": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMldNSUJhd1l1d1BXdXFoSXhkdXl2Mkl3N2stVXdEWmpXTGJVU1N5OWJPRnhVTkdUSUNPcjZROUZDUms3Q3lTelQ4SW1ieXo0T0E1WkdTcHpaTXkzekE5UDg5Z1F0bDRYUGFWWnlWVGRjbkJjMmNDWTQ1NFNWUnAtTm02bzg?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T00:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, ID. Buzz 미국 복귀 및 ID.4 대체 차량 출시 예정",
+    "translated": true,
+    "summary_ko": "미국에서 폭스바겐 오브 아메리카(Volkswagen of America)의 판매량은 2026년 3분기에 78,179대로 10.9% 더 감소했습니다. ID.4를 중단하고 ID반환을 연기한 후. 버즈, 폭스바겐의 미국 전기차 라인업은…",
+    "points": [
+     "폭스바겐은 ID. Buzz를 미국 시장에 복귀시키고 ID.4를 대체할 예정이다.",
+     "ID. Buzz는 최대 234마일 주행 거리와 6만 달러 이상의 가격으로 미국에서 인기를 끌지 못했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
     "coverage": 1
+   },
+   {
+    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
+    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-01T00:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 메르세데스-벤츠 멕시코 공장 빈패스트에 매각",
+    "translated": true,
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
+    "points": [
+     "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
+     "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
+    ],
+    "companies": [
+     "닛산",
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 3
    },
    {
     "title": "How BYD became China's first carmaker to cut deal for a European plant",
@@ -280,26 +315,6 @@
     "coverage": 1
    },
    {
-    "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
-    "link": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82TjdaN042b1IwR3FSUXRMN0xGd0hZcXZmZkhoUkNmTkZxVkpkMGlISFhwVUFJcUo3Zmhqc1poYWRNekxuVGliTzI5YjN0UVhuTFEzZ1dvNFFVLWpPd2I4MGVpM0JmR2xPcjltZUxTLWFXbWlvM0FB?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-11-30T19:48:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "유럽 배출 규제, EV 배터리 성능 제한 강화",
-    "translated": true,
-    "summary_ko": "EU의 유로 7 배기가스 배출 표준은 EV 배터리 성능 저하에 대한 제한을 설정하고 중고차 구매자에게 팩의 용량이 얼마나 남아 있는지 확인할 수 있는 방법을 제공합니다.",
-    "points": [
-     "유럽 유로 7 배출 규제가 EV 배터리 성능 저하를 제한한다.",
-     "중고차 구매자에게 배터리 잔량 확인 방법을 제공한다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
     "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
     "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
@@ -319,28 +334,6 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
-    "link": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
-    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWlSTTRFOGw4cHdXWHEtS0RaOGNnQ2Yzd2RDS2cxYXYyaEowN0hKSFFsT2xqVTlOOWJSaFlMWlZGN2JUdDlxd1NxcHVBbU03YlFlNk9uREtDR0Y5MUloV09Kazd6SUsxazdDZmtXcWQ5SndGUVVYM3ZDajVHTnNxcW5VdmlzM1ZYUGtTbWZ4WE1LZGs0eF9KbjFlUC1jdGdQSXdRVUlR?oc=5",
-    "source": "Electrek",
-    "published": "2026-11-30T07:04:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산 Xterra PHEV 유출 사진 공개",
-    "translated": true,
-    "summary_ko": "높은 연료비와 닛산의 최신 EV 우선 플러그인 하이브리드 Rogue의 성공으로 인해 자동차 제조업체는…",
-    "points": [
-     "중국 정부 문서에서 닛산 Xterra PHEV 유사한 4×4 온 프레임 차량이 공개되었다.",
-     "2.0리터 터보차지 엔진과 소형 전기 모터를 결합한 플러그인 하이브리드 파워트레인을 탑재할 것으로 예상된다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
