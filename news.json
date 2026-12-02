@@ -1,18 +1,46 @@
 {
- "updated": "2026-12-03T02:43:02.963028+09:00",
+ "updated": "2026-12-03T04:43:27.781058+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "국산 전기차 ‘배터리 구독’ 만든다…구매 부담 40% 줄어",
-    "link": "https://www.joongang.co.kr/article/25484125",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYmlNZGR1TFhoVks2bU1zZFY4Y0dNZjR3bkpLUWg1dVBseTl3TlBLSkxxYlB0ZjcwMXhNcWpiM3hxVkR2QzUweWJ3N3gtWTV4ajJwQjBB?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-03T00:15:03+09:00",
+    "title": "'AI 고객님' 모실 준비하는 현대차그룹",
+    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120219415582588",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15N2RsNWVhazB4eS1UcmwtUEpwQVhxaDlaREVyWjlfQUZTdEhaQWQ1Z0FkN3k2dGNvdmVTQ0RmYUtuRWFyOFB2dlBHNzZQalBVRUVsU3BjUENjTzF3ajBITERKajRacTY5cTFjbdIBckFVX3lxTE9KeEVqQkN5WmdaanFxVXpTcm1tTE1DWng0LTRWbC1fcjZLOEkwUEZCRlhlX1FGczA2MUtsc3REVEd3M0ZGVU1EdGNxQWJraDJ6ZHN0aUpueWtvRkY0RXFFNV9rdzZCcERxX2hWdmt0YXVMQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-03T03:54:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "EU서 순수 전기차, 휘발유차 첫 추월…연간 등록 대수 역전",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261203003100098",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14YTlpSFdZWVp0SnpqNm9vVkRjd1ZLcDBLb3NiS0xyR29OY3JZVFl5STF3bnJsdDd1Y1VwLW1WdFJxdk1YTzc4dncyNnhvczR3UldDZ1AyQld3NkZCdEtHVtIBYEFVX3lxTE14YTlpSFdZWVp0SnpqNm9vVkRjd1ZLcDBLb3NiS0xyR29OY3JZVFl5STF3bnJsdDd1Y1VwLW1WdFJxdk1YTzc4dncyNnhvczR3UldDZ1AyQld3NkZCdEtHVg?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-03T02:38:45+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "joongang.co.kr",
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "캐나다 신차판매 증가 5개월 만에 제동",
+    "link": "https://www.koreatimes.net/economy/180955",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RZWxnbGdSTXMzY3Z6RkJVelM5SjhFOElIRFp3am5QUXp3WWxXU2YtakRTM3UtMndhZGoxUnRwaGZ4VGt3cXBsVEhwRVo4VW5sbGNJ?oc=5",
+    "source": "캐나다 한국일보",
+    "published": "2026-12-03T01:11:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "koreatimes.net",
     "coverage": 1
    },
    {
@@ -30,8 +58,8 @@
    },
    {
     "title": "전기차 ‘배터리 리스제’ 도입…차값 낮추고, 기업엔 완성차·핵심 부품 생산세액공제도",
-    "link": "https://www.khan.co.kr/article/202612022129005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjF1b1hoN3JIVFo4U2NDcm5YU0QxbC16S3FtQVltWFc2eUtJQm0xUE1jREtELWJqRDJvbG95X2tidVplNEcyMG9BNGdHUF9MRkhMTGxFN2RxU28tS1lJdGFxZklpejZkNnpOano4THhyajlBV3VlcGlLdTJsUXFRQjY5Qmc4RWFLYml0WmpIRjZrQWR1RVdvN2hYOWE1SjFaRHBIRXZWNzEyUdIBX0FVX3lxTE9ZMHlfS1dvQnRDNGdiWGtXcF9TV3F1VU05c1NyenZGRkd4YUdjS3NBUzFtc1d1cXQ2dzVFUHJjenJEMmZiYTZmM3NCVURmcnMzNTFYWVhCZjdnQlI4UjA4?oc=5",
+    "link": "https://www.khan.co.kr/article/202612022129005",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2aHh5YUtKal9EdEp6bzFLYkxNRUVKVlR2YXVTdkgteXVVQ2dHVUpxdTdaV2pidU1rLWNwLWUydENqeFBzbjRxLUZtVFh1RmxtZ1pEak5HRk5vUdIBX0FVX3lxTE9ZMHlfS1dvQnRDNGdiWGtXcF9TV3F1VU05c1NyenZGRkd4YUdjS3NBUzFtc1d1cXQ2dzVFUHJjenJEMmZiYTZmM3NCVURmcnMzNTFYWVhCZjdnQlI4UjA4?oc=5",
     "source": "경향신문",
     "published": "2026-12-02T21:29:00+09:00",
     "category": "domestic",
@@ -39,7 +67,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "khan.co.kr",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "미국서 현대차·기아 ‘희비 교차’",
@@ -68,23 +96,6 @@
     "companies": [],
     "topic": null,
     "domain": "incheonilbo.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아, 미국서 11월 기준 역대 최대 판매량…현대차·제네시스 제쳐",
-    "link": "https://www.hani.co.kr/arti/economy/car/1290235.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-02T18:18:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차",
-     "제네시스"
-    ],
-    "topic": "실적·판매",
-    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
@@ -130,57 +141,62 @@
     "topic": "생산·공장",
     "domain": "khan.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-02T05:45:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "news.google.com",
-    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Ford Recalls 704,000 SUVs Over Exhaust Leaks After Deaths",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/ford-recalls-704-000-suvs-over-exhaust-leaks-after-two-deaths",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2NCWTNjTXRVWDlLOEt4SkJpYkl6YXVQYTRMNlJXZ1k3LUNZTDdUdnd4aW4zMWtIeVh4N1R1cmtPR25HVG1jMm93eXU2MEtpWFFDenJJaHdKWHZweDV4bDNKSVpuWEFhYXZ5MkxvMUNQeWItNmlpQXlWU3pOM3g2YUIzWTRaRUx1M1JDNTZTUUVHWDVHekVxaFp6ZjZJcjBkUVozUnQtZ19teDd3ZE4tbG9B?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-03T02:17:19+09:00",
+    "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
+    "link": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGYzOFVsOEhXMWhvTm91Y1VnR0gxSlNMbGRraVI4bmctR2xtc0dUNXJFVm1hazVwYnFuQXhDaU9tdWI2aktaTWRkM0RjUUNKalJQNkR0REpxbkgtcEVkaThfT0o5OW1HMDhYNHMzQkpvam05clhlZDZGQmg5RDRkX0dONUo5U2taU3NjRzhNQzdiZFVRM1QtV3UwamlIV0Z2Wkp1c0o4eFpLcGFVUm5R0gG0AUFVX3lxTE9iMHlqSEZuMHhpRmMtVmt5MXFBZVNUVGdqTUtnQU9xV2xJQjBlOXhhTWYtSXQyYnBxMlI0OHkybUZFdVpJTVpPSUZiSUMzV1ctSFdQQnAtc0FfYXJBUXNFdVJSbFQ3RUhVTU4wWTE2UW83NWd2SGZrT2ZkdnZuWlhOcVJ5N0FTMlZ2NnFkaER5ZEFxNmIwcWdBUTNGTXlCbUQzRmdzM0NGdTJiVnhna2lmU0NGdg?oc=5",
+    "source": "Al Jazeera",
+    "published": "2026-12-03T02:43:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 사망 후 배기가스 누출로 SUV 704,000대 리콜",
+    "title_ko": "미국 자동차 제조사 포드가 일산화탄소 위험으로 인해 약 80만 대의 SUV를 리콜한다.",
     "translated": true,
-    "summary_ko": "포드는 잠재적으로 두 명의 사망과 연관될 수 있는 \"중요한 위험\"으로 인해 Escape 또는 Bronco Sport 모델 중 704,000대 이상을 리콜합니다.",
+    "summary_ko": "리콜 대상은 일부 브롱코 스포츠(Bronco Sport)와 이스케이프(Escape) SUV이며, 미국 규제 당국은 이 결함으로 인해 두 명이 사망할 수 있다고 밝혔습니다.",
     "companies": [
      "포드"
     ],
     "topic": null,
-    "domain": "bloomberg.com",
-    "coverage": 4
+    "domain": "aljazeera.com",
+    "coverage": 6
    },
    {
-    "title": "Chinese automaker ban advances, BMW settles $23.7M customs case, AI disrupts dealership ads",
-    "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-02-2026/",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xazhmd21lZVB2U2U2S0tGR1NMTGhWQkE2RmRRMV92bVVZaTlHcWpuRnlHSXI3aXhzY1BDMl95QkctbHdncDdiTmlZTExjYi1qVVk2X2FLX1dwUkw3bS1vcDRBZXNIWUlDdXZ2TUNLRm9icnc?oc=5",
-    "source": "CBT News",
-    "published": "2026-12-03T00:30:27+09:00",
+    "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+    "link": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YS3FuTHN3Z25UamNpcm9OWmlmSmFaV3pRazR2bGdwbm92WU9jdmZxbkJ3MWZvY0t5RHNORDRlZGp4aDFjZHRYS2VQSGdpQ3A0Sm0ybTMxVWY0aUlNZUJ6YjNSY2xhREdOb2hIWnR3?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T02:15:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 제조업체 금지 조치 진행, BMW, 2,370만 달러 규모의 관세 소송 해결, AI가 대리점 광고 방해",
+    "title_ko": "Honda의 새로운 Alpha SUV는 우리가 원하지만 가질 수 없는 20,000달러짜리 EV입니다.",
     "translated": true,
-    "summary_ko": "모레노 상원의원은 중국의 차량 금지 법안이 다음 주 하원 표결을 통과할 수 있다고 말했습니다. 자세히 알아보기",
+    "summary_ko": "혼다는 인도에서 생산된 최초의 100% 전기 SUV인 알파(Alpha)를 출시했습니다. 글로벌로 수출·판매될 예정…",
     "companies": [
-     "BMW"
+     "혼다"
     ],
-    "topic": "정책·규제",
-    "domain": "cbtnews.com",
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
+   },
+   {
+    "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
+    "link": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUhzQUk3NkJPdEUyUkFOMTM0WHBJYnhuMHZPZjRZU1AxNWNaa2xRNDJWSlNpZi1yMHFmUWo4ckx3eUJ3SVMwY3pBdmNBT0tJRGh2XzZfalFVcHRJQlU0ai1GbVNtOTZXd2JQcjN5ejRLN2h5aVNxTEVXUS1YUVk0a1JaYlMzbHdUc3ZER2NuSQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T00:25:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용하여 315마일의 주행 거리를 제공합니다.",
+    "translated": true,
+    "summary_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 탑재한 최초의 차량이 될 것입니다. 2028 토요타 하이랜더…",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Tesla's November China-made EV sales fall 1.1% year on year",
@@ -203,6 +219,22 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "Factorial signs solid-state battery development deal with unnamed top 10 global automaker",
+    "link": "https://www.electrichybridvehicletechnology.com/news/factorial-signs-solid-state-battery-development-deal-with-unnamed-top-10-global-automaker.html",
+    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd09RTWlGZVhrNlBodGV0MjFYOElzdjEzV1lnZXZYZmJ3Y3V2UzFlQjFqX2ptY21rZ2tQVUZMVFpjdmh2T2dyWWo0TnJsYllFUUNla3Y4M0JoQnJqSXNNaEQwR21oenptNC1kd2tnUXBRY1VyUHpuSm1RWE1YeFA3VTFhVmltQWJjLTVxTzBMTkVFS09NVFpSUnA4RWp3VTJMMmM2Qk1mLWt5NDJ5anpKX0Jud2Z3TVV6eC1rc0dwMjIxMmdzUTZWSTZHVWhEZzRDRnRUSzc4cEEwUnN3SldsNg?oc=5",
+    "source": "Electric & Hybrid Vehicle Technology International",
+    "published": "2026-12-02T20:40:03+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 계약 체결",
+    "translated": true,
+    "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrichybridvehicletechnology.com",
+    "coverage": 10
    },
    {
     "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
@@ -264,27 +296,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
-    "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-    "link": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T05:38:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "세계 10대 자동차 제조사 6곳이 전고체 배터리 개발에 참여",
-    "translated": true,
-    "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
-    "points": [
-     "세계 10대 자동차 제조사 중 6곳이 팩토리얼 에너지와 전고체 배터리 개발 계약을 체결했다.",
-     "솔스티스 플랫폼은 최대 450Wh/kg의 에너지 밀도를 제공하며 90°C에서도 안정적이다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -328,27 +340,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 13
-   },
-   {
-    "title": "The EV Charging Speed War Is Heating Up In America",
-    "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-01T04:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 EV 충전 속도 경쟁 심화",
-    "translated": true,
-    "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
-    "points": [
-     "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
-     "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 2
+    "coverage": 16
    }
   ]
  },
