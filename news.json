@@ -154,13 +154,17 @@
     "published": "2026-12-02T09:04:20+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "베트남 자동차 제조업체, 멕시코 인수로 라틴아메리카 진출",
+    "title_ko": "VinFast, 멕시코 제조공장 인수로 라틴아메리카 진출",
     "translated": true,
     "summary_ko": "VinFast는 Mercedes-Benz와 Nissan으로부터 Compas 시설을 구매하기 위해 3억 7천만 달러를 지출합니다.",
     "companies": [],
     "topic": "인사·경영",
     "domain": "latinfinance.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "VinFast, 3억7천만 달러에 멕시코 제조공장 인수로 라틴아메리카 진출한다.",
+     "Aguascalientes 공장은 2015년 설립된 메르세데스-벤츠와 닛산의 합작 기업이다."
+    ]
    },
    {
     "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
@@ -170,7 +174,7 @@
     "published": "2026-12-02T07:21:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "623마일, 충전 정지 없음 — Lucid의 고급 전기 SUV가 세계 신기록을 세웠습니다.",
+    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
     "translated": true,
     "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
     "companies": [
@@ -178,7 +182,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
+     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
+    ]
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
