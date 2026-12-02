@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-02T19:19:05.086705+09:00",
+ "updated": "2026-12-02T21:53:38.364250+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "전기차 ‘배터리 리스제’ 도입…차값 낮추고, 기업엔 완성차·핵심 부품 생산세액공제도",
+    "link": "https://www.khan.co.kr/article/202612022129005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjF1b1hoN3JIVFo4U2NDcm5YU0QxbC16S3FtQVltWFc2eUtJQm0xUE1jREtELWJqRDJvbG95X2tidVplNEcyMG9BNGdHUF9MRkhMTGxFN2RxU28tS1lJdGFxZklpejZkNnpOano4THhyajlBV3VlcGlLdTJsUXFRQjY5Qmc4RWFLYml0WmpIRjZrQWR1RVdvN2hYOWE1SjFaRHBIRXZWNzEyUdIBX0FVX3lxTE9ZMHlfS1dvQnRDNGdiWGtXcF9TV3F1VU05c1NyenZGRkd4YUdjS3NBUzFtc1d1cXQ2dzVFUHJjenJEMmZiYTZmM3NCVURmcnMzNTFYWVhCZjdnQlI4UjA4?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-02T21:29:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "khan.co.kr",
+    "coverage": 4
+   },
+   {
+    "title": "미국서 현대차·기아 ‘희비 교차’",
+    "link": "https://www.khan.co.kr/article/202612022045045/amp",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRlZqU3dYeUhfcEV0dDUwdWNOMWx4QlgtdzJ4Q2Vpb2VlRm9CWXJYNlNYRlc0N3VpSFVqRzd6N0xSQ2Fxdkw2bXpOX0RPZjljT1NqM2ZIN0o1WnN3M1hB0gFfQVVfeXFMUG1GVmpTd1h5SF9wRXR0NTB1Y04xbHhCWC13MnhDZWlvZWVGb0JZclg2U1hGVzQ3dWlIVWpHN3o3TFJDYXF2TDZtek5fRE9mOWNPU2ozZkg3SjVac3czWEE?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-02T20:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "일감 줄고 숙련공 늙고…인천 자동차부품 업계 위기",
+    "link": "http://incheonilbo.com/news/articleView.html?idxno=1338436",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TeE0tOXMydGthWkF0d1VUb29OV1N0U2dDb0pLNXJFN3loMmREcGdlTmtiVld4b21RcDR3eFkwT0RUa3NmcE8tNmhCalNFd1N6amRUVWhrVjZHQUNaclExeDdGUXBHWmNra3c?oc=5",
+    "source": "인천일보",
+    "published": "2026-12-02T19:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "incheonilbo.com",
+    "coverage": 1
+   },
    {
     "title": "현대차, 외부 사업자와 커넥티드카 협업 강화… “차량·운전자 데이터 제공”",
     "link": "https://biz.chosun.com/industry/car/2026/12/02/YBTCVNC7ZZHHHMK7BUALD5WUNI/",
@@ -18,32 +60,34 @@
     "coverage": 1
    },
    {
-    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-02T18:16:09+09:00",
+    "title": "정부, 전기차와 핵심부품 국내 생산세액공제 신설",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66273",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55aU4xdElvR3BrOGo0SUZrN2hWbTdjQThRdGpUTE8teW9TOGNULXlyUXVxUkgyYW1ESVlzbkFWYUxSNzBMalhCaUtXM21QdFNmMGRLRVJlaEN6ZVpMYjNBTEQzZlVIdw?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-02T18:24:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "korea.kr",
-    "coverage": 8
+    "domain": "thelec.kr",
+    "coverage": 2
    },
    {
-    "title": "현대차, 韓·美 비즈니스 얼라이언스 어워드",
-    "link": "https://www.hankyung.com/article/2026120255461",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NN3FKUVJ6MzNvUm1BWU94bjNMS0QxTnlJMnQ5YVd4czR2elFpNmhIc2phLVhrLU9OelJIUFhMbDNKQWJGbjE3VUF5YWZJM0dBTGhKS2dKWUM2QQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-02T18:03:52+09:00",
+    "title": "기아, 미국서 11월 기준 역대 최대 판매량…현대차·제네시스 제쳐",
+    "link": "https://www.hani.co.kr/arti/economy/car/1290235.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-02T18:18:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "기아",
+     "현대차",
+     "제네시스"
     ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 12
+    "topic": "실적·판매",
+    "domain": "hani.co.kr",
+    "coverage": 1
    },
    {
     "title": "`신차급 변화` 벤츠 S클래스, 판매 날개 달았다",
@@ -61,34 +105,6 @@
     "coverage": 1
    },
    {
-    "title": "기아, 미국서 11월 역대 최다 판매 실적…하이브리드차가 이끌어",
-    "link": "https://www.hani.co.kr/arti/economy/car/1290235.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-02T17:53:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "배터리 별도 리스부터 생산세액공제까지…국산 전기차 경쟁력 회복약 될까",
-    "link": "https://www.hani.co.kr/arti/economy/car/1290232.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QNmNTSlYxdmlMWGd6cW5pamdWbWI2al9NVUVDTjZXRXBka2NIVFZvZU54bW5NNE9vMTZlRWV3V3E3cTVoVVhlbnFzdnpWcy10REZYQmZZeG9zMXVzdkdxbXd3?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-02T17:47:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "hani.co.kr",
-    "coverage": 3
-   },
-   {
     "title": "中에 쫓기는 車업계 “전기차 지원책 환영… 지원규모는 아쉬워”",
     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000904",
     "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNdmZNQnRnZE9XSGpnUi0tRWNCTDZSb2R4aFBUUjV0cDdDbE9lNnNlZmZBeFh0UHhlZHpHUzdtbUhjVlZuX1BLR0hEOW5KcjVtOWtFa2l3Mlgtd2ZsWDA3a3R3dS0wTF9fQnlQSjZn?oc=5",
@@ -99,21 +115,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "asiatoday.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[단독]'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
-    "link": "https://www.mt.co.kr/amp/industry/2026/12/02/2026120214234297802",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZ9IBckFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-02T16:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -149,6 +150,24 @@
   ],
   "global": [
    {
+    "title": "Honda plans to export India-made electric SUV to Asia and Europe",
+    "link": "https://www.japantimes.co.jp/business/2026/12/02/honda-india-suv-export/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hejFQMDdxV2FVejRRUHFFVDlocG5jdl92ajlMaVpPLXM5dWFqVXo0eDlFbGxnOWRTaEk3VFBEenVTZGhhSnRIQldhcVV5dWswNDg3U3gtbnNVRGtiZE44RmRYZFNVU2ZoUm4wdThqZVROVGlrOFp3aS1KUjk?oc=5",
+    "source": "The Japan Times",
+    "published": "2026-12-02T18:44:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 인도산 전기 SUV 아시아·유럽에 수출 계획",
+    "translated": true,
+    "summary_ko": "일본 자동차 제조업체는 현지 연구 및 개발 역량을 확대하고 인도 공급업체와 더욱 긴밀히 협력하고 있으며, 국가의 엔지니어링 전문 지식이 인도 공급업체를 지원할 수 있다고 확신하고 있습니다.",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "japantimes.co.jp",
+    "coverage": 2
+   },
+   {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
     "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
@@ -159,16 +178,34 @@
     "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
     "translated": true,
     "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
-    "companies": [
-     "BYD"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 1,
     "points": [
      "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
      "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
-    ]
+    ],
+    "companies": [
+     "BYD"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
+   {
+    "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
+    "link": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
+    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclpGalNGMFFCRnpxeGxOSVZSMWJKZ2h1QzVma1Y3ZzVlNERwNi1wZ2t6dkpWMWN6SDZZMTBFcFdCYUs3WmNpQ1ZYcGtob3ZOV1B3VkFRWVFzMndfeC1DS1gxQXoweVR4ZU5JYVNFc0lGcFhBVWZWSHE5SXBwMlhqSHIyV2xibjFXYW02OVg4UGQwamNPVTJzWDVVSG51Yk52?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T10:54:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국산: Mercedes의 최신 C-Class EV, 68kWh 배터리, 30,000달러 가격으로 데뷔",
+    "translated": true,
+    "summary_ko": "중국 산업정보기술부(MIIT)의 정보에 따르면, 독일의 상징적인 자동차 브랜드 메르세데스-벤츠(Mercedes-Benz)가 대폭적인 판매를 하고 있습니다.",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
@@ -213,28 +250,6 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T07:21:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
-    "translated": true,
-    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
-    "points": [
-     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
-     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
-    ],
-    "companies": [
-     "루시드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 2
    },
    {
@@ -248,80 +263,14 @@
     "title_ko": "세계 10대 자동차 제조사 6곳이 전고체 배터리 개발에 참여",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 4,
     "points": [
      "세계 10대 자동차 제조사 중 6곳이 팩토리얼 에너지와 전고체 배터리 개발 계약을 체결했다.",
      "솔스티스 플랫폼은 최대 450Wh/kg의 에너지 밀도를 제공하며 90°C에서도 안정적이다."
-    ]
-   },
-   {
-    "title": "Two More Fords Are Headed For The EV Graveyard",
-    "link": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjI4cDd1SlE1MTZzdFN4dkVLN2x6czFiTVo5ZkFXVE9SQmtyMW81eTF2N2k2ZUh2Q3Q3LVVYRFlmRnlNdm43Y0RrNzU2WWMya0xNaTN4ZXB4NDg5R3g3Wk5HU0xVc2tiOGU2NC1vVnlnVGRRNXZadE9tUkVUaHlndg?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-02T03:33:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 독일 자동차 생산 중단 발표",
-    "translated": true,
-    "summary_ko": "포드는 화요일 높은 제조 비용과 중국 경쟁으로 인해 독일에서 자동차 생산을 중단할 계획을 발표했습니다.",
-    "points": [
-     "포드, 높은 제조 비용과 중국 경쟁으로 독일 생산 중단 결정",
-     "EV 전환에 따른 생산 전략 조정에 나서고 있다"
     ],
-    "companies": [
-     "포드"
-    ],
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
-    "title": "Ford plans to end vehicle production in Cologne in 2028",
-    "link": "https://www.wardsauto.com/news/ford-plans-to-end-vehicle-production-in-cologne-in-2028/875979/",
-    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUp5bW9JaDlDaWZmc21FZUlfZmlZZndHRTBwSmpyTnJlYVpSV0Vmd3pEWk1ZLU83T0pWbE10QWc0cW1CYThDMGxPNlVrY0RhM2xveVRNTHBQRzBSdm42MG9ySF82dElJd0V5NzVXbEw5Wmk0ZDlwOUx4cExWY05UeGR3OFlhdUswRHZiZ1VQNlM5dnUtek8wN0RR?oc=5",
-    "source": "WardsAuto",
-    "published": "2026-12-02T02:04:37+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 2028년 쾰른 생산 중단 계획",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 높은 인건비와 에너지 비용, 규제 요건, 정부 보조금을 받는 중국 브랜드와의 경쟁과 관련된 지속적인 손실을 언급하고 있습니다.",
-    "points": [
-     "포드는 2028년 쾰른에서 차량 생산을 중단할 계획이다.",
-     "높은 인건비와 에너지 비용, 규제 요건으로 지속적인 손실을 입고 있다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "생산·공장",
-    "domain": "wardsauto.com",
-    "coverage": 1
-   },
-   {
-    "title": "Henry Ford laid its foundation stone. Now German plant is closing",
-    "link": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHUtb2RzakRJTWNFdTVEYURNVkFMQ29pY09wR2RkcWNSWDZ3TTZPdVFBMVUzZmg4UTAtdXJueHpwSGlSakd4NHM3ZE1tQjBkTzVoVDIzNVZkOWhBZHJFMHIwV3d5Yzh4SHBGaFRXbzZKa2ZsSUNUcWdBMmo3RTEybmo0U1lOT3lvQ0xCdmc0OGpHbDRlR1NiRzdXN25CTTVDcTBpUjlIQ3JWTzRFSmc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-02T01:59:19+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 독일 공장 2028년 중반까지 운영 중단",
-    "translated": true,
-    "summary_ko": "미국 자동차 제조사 포드는 높은 비용, 중국과의 치열한 경쟁, 규제 압박 등을 이유로 독일 쾰른에 있는 니엘 공장에서 2028년 중반까지 자동차 생산을 중단할 것이라고 화요일 밝혔다.",
-    "points": [
-     "포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
-     "높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 1
+    "domain": "electrek.co",
+    "coverage": 6
    },
    {
     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
@@ -366,7 +315,50 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 5
+   },
+   {
+    "title": "The EV Charging Speed War Is Heating Up In America",
+    "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-01T04:15:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 EV 충전 속도 경쟁 심화",
+    "translated": true,
+    "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
+    "points": [
+     "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
+     "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 2
+   },
+   {
+    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
+    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-01T00:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 메르세데스-벤츠 멕시코 공장 빈패스트에 매각",
+    "translated": true,
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
+    "points": [
+     "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
+     "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
+    ],
+    "companies": [
+     "닛산",
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 3
    }
   ]
  },
