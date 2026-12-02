@@ -1,47 +1,90 @@
 {
- "updated": "2026-12-02T08:31:57.253533+09:00",
+ "updated": "2026-12-02T09:20:22.192900+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "전기차 배터리 '구독'해서 탄다…내년 1월 국산 2000대 시범 도입",
-    "link": "https://www.newspim.com/news/view/20261202000083",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uVWZLQVJtbVUtUmo5di12YTk2QUdWdTRQQWZ4QW00Y2Vaa1FXQTR3c0swNjFNXzh2T3VxLVBaV0NNUFVxN2FWbVhaUTgwM25VVUI4MmFvU29ZazYx?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-02T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
-    "title": "한미글로벌, ‘자율주행 시대, 건설산업의 새로운 기회’ 포럼 10일 개최",
-    "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/02/MQ7VX5Z23NEMLEOOPGO3Z4WPWY/",
-    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVB4eUZoeHJEZ0JsVmN3VlBUT1l5Nk8xYVp6azl5ZXpRT3J5eEJ3M2xpSER0M2xpMjBqZnoyRS1vcy1xNWNhWGV2VThkWmdnekpFTk56Z2lYWkRjWDVaSXVCVW9PMlExZmZaRHJNX3cxQVI5N2J0X3VNRTJPYUpqUGZySmNNc1AtS3NTVkNGMVVqTmJ2WE4yVtIBrAFBVV95cUxNM1NFTmlKbzNfekhyUmpkaUlnVEd4NGI3NTZxaWZMbXNGUmhPR0pVSm1meU5aaGpJRVVNb1I4MndtRURZR2oyWXVXanFDbnpzVlZIQ1NKZnVXM0hvWXp4OXN2Ykhvc2ZGc1VKaUxXZDZsMU5heHhqWXBwWWZxb3JlallJcTFQbnhJZ0pSR1duNVB1ME1JWUZVSWoyUmR1T25OMndVQXZwZjZNRDd1?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-02T08:15:00+09:00",
+    "title": "[전기차 산업 육성] 자율주행·전기차 데이터 확보 범위 확대",
+    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447553",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWMzJxYjVDUFI0MEU1MzF3Q1BiY2RFbGVsSlVFalNBSEZ3ekkwWFZxQ0xYSlNEa29iZFBwdkhhQXBNcGlCRFpINW5iXzhrWUJEMjhjbEdrWWtpbVpUeE1UUWF0SklIRS1aczZQR3ZIQVU?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-02T08:30:11+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "biz.chosun.com",
-    "coverage": 2
+    "domain": "news.einfomax.co.kr",
+    "coverage": 1
    },
    {
-    "title": "국내 완성차 11월 판매, 'RV·SUV 전성시대'…현대차·기아 비중 65% 육박",
-    "link": "https://www.2news.co.kr/news/articleView.html?idxno=34532",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wNlU1c0FRSUhzb2wzNkIwZnUyR00wbVpPak1uUHBHOF9XeVZuRzVKMDBwUElXaDRKc1dad1FmcFZmSmxUcUREX3Uwb3BIY3BlUGpFZlhaakl2aGRsS0N2M2E4N2RGSzZt?oc=5",
-    "source": "https://www.2news.co.kr/",
-    "published": "2026-12-02T07:35:00+09:00",
+    "title": "배터리 구독에 세액공제까지…국산 전기차 가격 부담 줄어드나",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261201177700003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZLUVOS20wdVY3dzJMQWpfXzlpOUwyVHE4OC1ITkpHNFhhdTBwWl9nT3hSUGdNV1B3RjYzZHkyMnNiX2NCaXVWUERZSmZxQXBsVlBQeE1SaTRCd21YaEhTcNIBYEFVX3lxTFBZLUVOS20wdVY3dzJMQWpfXzlpOUwyVHE4OC1ITkpHNFhhdTBwWl9nT3hSUGdNV1B3RjYzZHkyMnNiX2NCaXVWUERZSmZxQXBsVlBQeE1SaTRCd21YaEhTcA?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-02T08:30:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "비에이치, 현대차 '모베드'용 자동충전 스테이션 공급",
+    "link": "https://zdnet.co.kr/view/?no=20261202002457",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OMXVHejRhclRjbTV5YWx2ZXNFYlY2elBWckFPS1RWYVlLY3MwM19uUGFNaG5SNmdrM3FlMHRyLTMyR3Q1Uk51NVkwMHNabmtMa0J2Q1Zn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-02T08:30:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中 공세에 감세 지원 나선 정부…완성차업계, 가격 인하로 답할까",
+    "link": "https://zdnet.co.kr/view/?no=20261201174139",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sanUxX2Q2UEtnTUdEbEZLUHRUZFJTYV9vR2lmQmxETDhLcHR2UGZwWXJOWmd0Sk5mMllCVUhhNUs0Q3g2S3V0OXpwRFRhNFQ0TVUtWVFR?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-02T08:30:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 연말연시 캠페인 ‘현대 위시 테일’ 시작",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-year-end-new-year-wish-tale-campaign",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tTdDh1NVB6WU1vVWNiQW5DN0lwUlYtQkVfZmVEaWpOSEtHcFdkSzc5WWphaDJlTnNkM1VqajNLdDVNMHlwR2J0U3dJUW85NFgzZmkyclQ5OHdCMWtKVVluUjUtWUR2N3otdG4zOTlfbHN6UF9LY1ZReU9TS1JTRlR0STE1TV8zRWgwSHVDellzZ19BV0JpY2FLR25jNzFvR3c?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-02T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 4
+   },
+   {
+    "title": "[단독] 현대차·기아 美 족쇄 풀렸다…뉴욕·시애틀 등 지자체 28곳과 릴레이 소송 극적 합의",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110462",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjMjlQR3diSUdXMTF5aG1LWGtMaGFmQnRnZnFjZTF4NnFjSHk4NUItNlk2NzJZRk95bDhnMkNxWllJQWhtbVFndmxTb3drWjMtSUVjYWFZS2RORnBORGpYQVRISQ?oc=5",
+    "source": "더구루",
+    "published": "2026-12-02T08:08:09+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차",
      "기아"
     ],
-    "topic": "실적·판매",
-    "domain": "2news.co.kr",
+    "topic": null,
+    "domain": "theguru.co.kr",
     "coverage": 1
    },
    {
@@ -61,21 +104,6 @@
     "coverage": 1
    },
    {
-    "title": "LG엔솔, 2조 전기차 배터리 투자 연기",
-    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/01/0050",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcnlWUkJVMWNqR3FSRlEzUUJHY3E1RUFldEhhUDZGY185TTN5MVpXaVpuYTdFS184S1pqSEkwMUVsOGUyNzN1cThIMXQ4V0F0R1BLYjFQalVpZnF6Yi1ybDNIa0hBTmhRZ2RxMA?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-02T06:40:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "LG엔솔"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "news.bizwatch.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
@@ -86,19 +114,6 @@
     "companies": [],
     "topic": "신차·제품",
     "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "요즘 신차 어쩐지 다 비슷?…국경 넘는 중국식 車 문법",
-    "link": "https://www.mt.co.kr/amp/industry/2026/12/02/2026120113093394406",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zQmFrYnl0WVVHb1Rjc0VoTnZNWTZwYnNGT18tUVkxUWNnYzFlS1FiVVVzeGt6Y3VtT3NvUkF2VW1HZkhYRlVMdmlFeUtwN2JVUE9FQUMtLW1UTHZIWWYyczJQMzJhZWxQQWIwS042V0JzUdIBckFVX3lxTE0zQmFrYnl0WVVHb1Rjc0VoTnZNWTZwYnNGT18tUVkxUWNnYzFlS1FiVVVzeGt6Y3VtT3NvUkF2VW1HZkhYRlVMdmlFeUtwN2JVUE9FQUMtLW1UTHZIWWYyczJQMzJhZWxQQWIwS042V0JzUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-02T05:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -115,19 +130,6 @@
     "coverage": 1
    },
    {
-    "title": "佛, '메이드 인 유럽'에 韓·日 자동차 부품 포함 반대… \"표결하면 반대표 던질 것\"",
-    "link": "https://www.newspim.com/news/view/20261202000004",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrLUVtS3FXSmMtQ002RlZQUUZGVU9yajVSSmVkMWlqWnhQS3BLT2s5eUk2Qmh4MzVKVGxBd2RfVFJFQzFMYzRJUUxBbFYzdUtxQkVyMEJXaWxlNm1k?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-02T00:14:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
     "title": "기아, 멕시코서 100만대 팔았다…현지 자동차업계 최단 기록",
     "link": "https://atlantak.com/%EA%B8%B0%EC%95%84-%EB%A9%95%EC%8B%9C%EC%BD%94%EC%84%9C-100%EB%A7%8C%EB%8C%80-%ED%8C%94%EC%95%98%EB%8B%A4%ED%98%84%EC%A7%80-%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84-%EC%B5%9C%EB%8B%A8/",
     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlQyNm0wd1RmR2hFVXF4S0lNZWxnVXM4TzlfYXJNeFhzX0hqNFhxUFJ3d0lWTXlobFVFZWhGTUhaOG1udS01WFRtY1RJVDRuN054WnBwaF9VWFRiOU5iNDJSUE1ibzZUZUVJekpXU2JZeklTRUhYNU5MSU9fTWl6UUtUeGlhQVJ1M25JM0RZNVFQVkZwUmZaUG56UllwN1pOdWVMT1VWSi1heUFPRlJPckZmY19iaEwyTkNlV2xVQ2FCV1hNdHV6YmhKdG1QdkFRQ2s5NG5HZjlJeGM4a2lrQ3JRYmx2TUl5cjBmMzFMQnJBVnFfNzhaeVYxM29GOFZKRmkzSVZSejBzWU04N1N0TFl2TUJCTXQyZ1JDUlJCRlgxN1M4MFNZNk4taTRpZkNlSV9zcw?oc=5",
@@ -140,10 +142,44 @@
     ],
     "topic": null,
     "domain": "atlantak.com",
-    "coverage": 4
+    "coverage": 6
    }
   ],
   "global": [
+   {
+    "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
+    "link": "https://latinfinance.com/daily-brief/2026/12/01/vietnamese-carmaker-enters-latam-with-mexico-acquisition/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWxiaU56YnB2dWRnUXQ1SkdxSVdZempCQ3JkS0dHN2d0dk9mUXFibENLWUozQmJ3dmFWSG4xakRPVWNGNzNLZjJYU2RkbEV1LU1rQlZ4WGZ2MVpGUzRjUEVHMzZBd2VtbUtKc3d5V2pjUlVkcjlFcEhZMEhUUVlqNVU2M2N4ZUEyNUM0bXdwd252bjdfeTFyX0l5M28ySHB0THRrRDhfbGU?oc=5",
+    "source": "LatinFinance",
+    "published": "2026-12-02T09:04:20+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "베트남 자동차 제조업체, 멕시코 인수로 라틴아메리카 진출",
+    "translated": true,
+    "summary_ko": "VinFast는 Mercedes-Benz와 Nissan으로부터 Compas 시설을 구매하기 위해 3억 7천만 달러를 지출합니다.",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "latinfinance.com",
+    "coverage": 1
+   },
+   {
+    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T07:21:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "623마일, 충전 정지 없음 — Lucid의 고급 전기 SUV가 세계 신기록을 세웠습니다.",
+    "translated": true,
+    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
+    "companies": [
+     "루시드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
     "link": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/",
@@ -211,29 +247,6 @@
     "coverage": 1
    },
    {
-    "title": "BYD vs. NIO: Which Chinese Automaker Stock Is a Better Buy for 2027?",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/01/byd-vs-nio-which-chinese-automaker-stock-is-a-better-buy-for-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXFsSU9STzlKdURWdnVBVGFNaFJWdTJoOTFJQUY5Q3kzajNDdjZZNnA2eHZ3b1dRWWZGWEtwcWdycXZvT0ppbEZQTERJRFNSZjhVQnpiVlZzZktQNEduZHFmbmk5UFNjeUVWZHJwNkctTVY0MTJudC1LUU9pM1UxLUVuVXRPUTkyTFZtc0NDWmppMHlfODVZWHJic1hUMk1UWTJIUGlndG9Bd010U1p4cmVlbUg3YU54Y3c?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-12-01T22:26:01+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD와 NIO, 2027년 주식 매수 비교",
-    "translated": true,
-    "summary_ko": "BYD의 확장되고 수직적으로 통합된 모델은 NIO의 프리미엄 스마트 자동차 및 배터리 교환 네트워크를 충족하며, 두 가지가 매우 다른 방향으로 투자자를 끌어당깁니다.",
-    "points": [
-     "BYD는 120개 이상 국가에서 누적 신에너지 차량 판매량 1,650만 대를 기록했다.",
-     "NIO는 2026년 6월 기준 중국과 유럽 고객에게 130만 대 이상 차량을 인도했다."
-    ],
-    "companies": [
-     "BYD",
-     "니오"
-    ],
-    "topic": "실적·판매",
-    "domain": "fool.com",
-    "coverage": 1
-   },
-   {
     "title": "Ford stops car production in Germany after nearly a century",
     "link": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html",
     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXN0RGdGb0pyX1NBek85RzNBQjhrTW1XQ1VuZG5BRkhGcDNUalE3ZXh3WkhuUUZObjFUWDdvT2t5Qkhrc0lPM3hZbWV0cnB3ZE81bmNRRUJ0ZUctLTBFUEFwMXFMZ3A5S2U5Q3ZxQ0dvNVViV3ZfbkNIS1dwMkJtOE0xaHAzZHlZUFRLOVdmeFJWWHdScmYxRS1KeFlWd9IBowFBVV95cUxNeDBCalNfOEs3MGM2U0VJMG01cVBVRkdNSFhRbHlXblF1UXYxZGc5cHBIWlRaUm0yNG9hVWN1eWZ4WTBKczJlbklCZ29ub0NkYnQ5X2lGVTZVRGd1VzFfLVpvTDliR2lsZDFCcV9GUjIwdWdNLV9BV0FlY2IyZkdPT0QyTElIa0FudEZiOUlvcmh3NnFuTDBsaFViQVFNOWEwaDhB?oc=5",
@@ -276,7 +289,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "OPmobility Secures Contract from Major Chinese Automaker",
@@ -297,26 +310,6 @@
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
     "coverage": 1
-   },
-   {
-    "title": "The EV Charging Speed War Is Heating Up In America",
-    "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-01T04:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 EV 충전 속도 경쟁 심화",
-    "translated": true,
-    "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
-    "points": [
-     "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
-     "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 2
    },
    {
     "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
@@ -365,9 +358,7 @@
    }
   ]
  },
- "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
