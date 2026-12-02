@@ -232,7 +232,7 @@
     "published": "2026-12-02T11:34:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD 월별 매출은 수출 급증으로 2년 만에 최고치로 증가",
+    "title_ko": "BYD, 수출 급증으로 2년 만에 최고 매출 기록",
     "translated": true,
     "summary_ko": "BYD(비야디)가 저렴한 전기차에 대한 해외 수요가 어려움을 겪고 있는 중국 시장을 계속 상쇄하면서 2년 만에 월간 최고 매출을 기록했다.",
     "companies": [
@@ -240,7 +240,11 @@
     ],
     "topic": "실적·판매",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD가 수출 증가로 2년 만에 월간 최고 매출 달성했다.",
+     "해외 수요 확대가 중국 내 저렴한 전기차 수요 부족을 상쇄했다."
+    ]
    },
    {
     "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",

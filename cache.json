@@ -13,7 +13,8 @@
 "summary_en": "Learn how CBIZ helped reconcile $14.1 billion in manufacturing assets for an NA automaker by leveraging over 30 years of FAIR experience.",
 "title_ko": "북미 자동차 제조업체의 제조 자산 141억 달러 조정",
 "summary_ko": "CBIZ가 30년 이상의 FAIR 경험을 활용하여 NA 자동차 제조업체의 제조 자산 141억 달러를 조정하는 데 어떻게 도움을 줬는지 알아보세요.",
-"url": "https://www.cbiz.com/insights/case-study/reconciling-14-1-billion-in-manufacturing-assets-for-a-north-american-automaker"
+"url": "https://www.cbiz.com/insights/case-study/reconciling-14-1-billion-in-manufacturing-assets-for-a-north-american-automaker",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4NnhiSlUzMm1NNHdtVTlXOXJyN2FOaHBOLVdLcE9hQk1waE5wNTZrLVNUaXktMGFfWlV4QkZLX0FIQ3VoMjg3TGZUOVh5ejV5V1R1WC1HYlpvQ19JNUZUakFlYmZpNnR0dFNIblROYzlrbE81?oc=5": {
 "t": "2026-12-03T06:48:06.532059+09:00",
@@ -479,7 +480,15 @@
 "summary_en": "BYD Co. posted the highest monthly sales in two years, as overseas demand for its affordable electric cars continues to offset a struggling Chinese market.",
 "title_ko": "BYD 월별 매출은 수출 급증으로 2년 만에 최고치로 증가",
 "summary_ko": "BYD(비야디)가 저렴한 전기차에 대한 해외 수요가 어려움을 겪고 있는 중국 시장을 계속 상쇄하면서 2년 만에 월간 최고 매출을 기록했다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-01/byd-monthly-sales-rise-to-two-year-high-as-exports-surge"
+"url": "https://www.bloomberg.com/news/articles/2026-12-01/byd-monthly-sales-rise-to-two-year-high-as-exports-surge",
+"ai": {
+"title": "BYD, 수출 급증으로 2년 만에 최고 매출 기록",
+"points": [
+"BYD가 수출 증가로 2년 만에 월간 최고 매출 달성했다.",
+"해외 수요 확대가 중국 내 저렴한 전기차 수요 부족을 상쇄했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ZEtXbC1jNzI1RmhtWUxBa2VFeWZsNkh5b0lLSGR5TnMxeXFhVlY5OVVBTGViQkI0dkJWODFuUlVnNnFTYm1rNXVSZ2szYThpSFZ1XzZ5N3FBQQ?oc=5": {
 "t": "2026-12-02T16:02:21.689649+09:00",
