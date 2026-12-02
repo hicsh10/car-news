@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T00:08:00.247405+09:00",
+ "updated": "2026-12-03T02:43:02.963028+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "국산 전기차 ‘배터리 구독’ 만든다…구매 부담 40% 줄어",
+    "link": "https://www.joongang.co.kr/article/25484125",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYmlNZGR1TFhoVks2bU1zZFY4Y0dNZjR3bkpLUWg1dVBseTl3TlBLSkxxYlB0ZjcwMXhNcWpiM3hxVkR2QzUweWJ3N3gtWTV4ajJwQjBB?oc=5",
+    "source": "중앙일보",
+    "published": "2026-12-03T00:15:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "joongang.co.kr",
+    "coverage": 1
+   },
    {
     "title": "\"국산 전기차 살린다\"...육성 기대 속 실효성 과제",
     "link": "https://www.ytn.co.kr/_ln/0102_202612022251432611",
@@ -16,9 +29,22 @@
     "coverage": 1
    },
    {
+    "title": "전기차 ‘배터리 리스제’ 도입…차값 낮추고, 기업엔 완성차·핵심 부품 생산세액공제도",
+    "link": "https://www.khan.co.kr/article/202612022129005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjF1b1hoN3JIVFo4U2NDcm5YU0QxbC16S3FtQVltWFc2eUtJQm0xUE1jREtELWJqRDJvbG95X2tidVplNEcyMG9BNGdHUF9MRkhMTGxFN2RxU28tS1lJdGFxZklpejZkNnpOano4THhyajlBV3VlcGlLdTJsUXFRQjY5Qmc4RWFLYml0WmpIRjZrQWR1RVdvN2hYOWE1SjFaRHBIRXZWNzEyUdIBX0FVX3lxTE9ZMHlfS1dvQnRDNGdiWGtXcF9TV3F1VU05c1NyenZGRkd4YUdjS3NBUzFtc1d1cXQ2dzVFUHJjenJEMmZiYTZmM3NCVURmcnMzNTFYWVhCZjdnQlI4UjA4?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-02T21:29:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "khan.co.kr",
+    "coverage": 5
+   },
+   {
     "title": "미국서 현대차·기아 ‘희비 교차’",
-    "link": "https://www.khan.co.kr/article/202612022045045/amp",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRlZqU3dYeUhfcEV0dDUwdWNOMWx4QlgtdzJ4Q2Vpb2VlRm9CWXJYNlNYRlc0N3VpSFVqRzd6N0xSQ2Fxdkw2bXpOX0RPZjljT1NqM2ZIN0o1WnN3M1hB0gFfQVVfeXFMUG1GVmpTd1h5SF9wRXR0NTB1Y04xbHhCWC13MnhDZWlvZWVGb0JZclg2U1hGVzQ3dWlIVWpHN3o3TFJDYXF2TDZtek5fRE9mOWNPU2ozZkg3SjVac3czWEE?oc=5",
+    "link": "https://www.khan.co.kr/article/202612022045045",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80X3NKcmxnNUNZVmJmcGlqQVhvZ0VNbGxTOW5xUGsyTGUwLS03dHV1TEV4bDV5MlFpc3NPODNPMGhNWmI1cHAzTjlhZGZsTXVjczluRmQzNjJuUdIBX0FVX3lxTFBtRlZqU3dYeUhfcEV0dDUwdWNOMWx4QlgtdzJ4Q2Vpb2VlRm9CWXJYNlNYRlc0N3VpSFVqRzd6N0xSQ2Fxdkw2bXpOX0RPZjljT1NqM2ZIN0o1WnN3M1hB?oc=5",
     "source": "경향신문",
     "published": "2026-12-02T20:45:00+09:00",
     "category": "domestic",
@@ -45,39 +71,11 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 외부 사업자와 커넥티드카 협업 강화… “차량·운전자 데이터 제공”",
-    "link": "https://biz.chosun.com/industry/car/2026/12/02/YBTCVNC7ZZHHHMK7BUALD5WUNI/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44OEVLd21vTnR1cHVKaVM3OEVUbEJCLTNOM3ZWalg0allkMG1VQTNBdmg0YWJmWHFCQ1NwdjlEZGhBS0FIZ1VOSERCR29jQi12dHF2TXZTdDc0Rk42dno5b0NlWHZONElUREJwOXpxdDhfcTdjR1M1RDByN1ZqdzjSAZMBQVVfeXFMTlcwVFZHODRpNWxYa3g3Vmg2QnNzd3pzWTZ0S3FLMXVMSjFGSnB1S2l0UzNCRld1Ul9MQnNtSzB4RW1IUmdZX0ZtMGl3N200dUgzYTlKZjgzVDdvTXRqNWpNbW10Qy1ONXEyNWFweHllUUlpU25rd2VJWTJLS3RKajd2RlNhLU5jbVlRZlZvVzdOeUNV?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-02T18:39:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "biz.chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-02T18:16:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "korea.kr",
-    "coverage": 11
-   },
-   {
     "title": "기아, 미국서 11월 기준 역대 최대 판매량…현대차·제네시스 제쳐",
     "link": "https://www.hani.co.kr/arti/economy/car/1290235.html",
     "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5",
     "source": "한겨레",
-    "published": "2026-12-02T17:53:00+09:00",
+    "published": "2026-12-02T18:18:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -87,6 +85,22 @@
     ],
     "topic": "실적·판매",
     "domain": "hani.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "기아 'EV5' 244만원 세액공제땐 … 中 BYD보다 131만원 싸진다",
+    "link": "https://www.mk.co.kr/news/business/12224307",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13TFFidFQ1MkhBczFlTzNjd3Exb0RSeDRrVDNaUnowVWx1QVEtZ3RPS2lqbUtCRGdnVlJZa1FlYWczMHZ6WGVQMDRxOHVUS0RtN1ZISEhR?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-02T17:46:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "BYD"
+    ],
+    "topic": "정책·규제",
+    "domain": "mk.co.kr",
     "coverage": 1
    },
    {
@@ -118,19 +132,6 @@
     "coverage": 1
    },
    {
-    "title": "신차보다 비싼 중고차, 왜 생길까? 모델 X·캐스퍼 일렉트릭",
-    "link": "https://story.pay.naver.com/content/4099_24_C62",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DSU1aVWZLZTh4OFIzR0hqTjJueVZ0X3luRVNqTk10XzZTRVhQWFZ4VndnS25HRGdTc284WEV3VVc4T2FjdWNIdUlGNTZVOE93MFdaT2trdWswaTA?oc=5",
-    "source": "네이버페이 머니스토리",
-    "published": "2026-12-02T09:13:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "story.pay.naver.com",
-    "coverage": 1
-   },
-   {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
@@ -146,26 +147,40 @@
   ],
   "global": [
    {
-    "title": "Honda plans to export India-made electric SUV to Europe, Asia",
-    "link": "https://www.autonews.com/manufacturing/ane-honda-0-alpha-ev-india-exports-europe-asia-1202/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2tjajE4dWtiZTUxY2RFemxiVjh0aEMzRFNDNkZfek1vVTRVUk9hVVVGYzVLUUpHdzhIdVhsaWpuM3pkbE9tUkhMMmxYUnBrc2lwaDB5NTM3MjV4RFlOQlN3cjdYZ0V6NUFoNjhKa0RmTDNMYkc3VjdkSkE4aXFoSnVOYjdDdUlsTmFxREtwSlQ5ZXFJeVE?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-02T22:41:00+09:00",
+    "title": "Ford Recalls 704,000 SUVs Over Exhaust Leaks After Deaths",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/ford-recalls-704-000-suvs-over-exhaust-leaks-after-two-deaths",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2NCWTNjTXRVWDlLOEt4SkJpYkl6YXVQYTRMNlJXZ1k3LUNZTDdUdnd4aW4zMWtIeVh4N1R1cmtPR25HVG1jMm93eXU2MEtpWFFDenJJaHdKWHZweDV4bDNKSVpuWEFhYXZ5MkxvMUNQeWItNmlpQXlWU3pOM3g2YUIzWTRaRUx1M1JDNTZTUUVHWDVHekVxaFp6ZjZJcjBkUVozUnQtZ19teDd3ZE4tbG9B?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-03T02:17:19+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다, 인도산 전기 SUV 유럽·아시아 수출 계획",
+    "title_ko": "포드, 사망 후 배기가스 누출로 SUV 704,000대 리콜",
     "translated": true,
-    "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
+    "summary_ko": "포드는 잠재적으로 두 명의 사망과 연관될 수 있는 \"중요한 위험\"으로 인해 Escape 또는 Bronco Sport 모델 중 704,000대 이상을 리콜합니다.",
     "companies": [
-     "혼다"
+     "포드"
     ],
-    "topic": "실적·판매",
-    "domain": "autonews.com",
-    "coverage": 3,
-    "points": [
-     "혼다, 인도산 전기 SUV를 유럽과 아시아로 수출할 계획이다.",
-     "인도의 글로벌 역할 확대에 따라 수출 전략을 강화한다."
-    ]
+    "topic": null,
+    "domain": "bloomberg.com",
+    "coverage": 4
+   },
+   {
+    "title": "Chinese automaker ban advances, BMW settles $23.7M customs case, AI disrupts dealership ads",
+    "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-02-2026/",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xazhmd21lZVB2U2U2S0tGR1NMTGhWQkE2RmRRMV92bVVZaTlHcWpuRnlHSXI3aXhzY1BDMl95QkctbHdncDdiTmlZTExjYi1qVVk2X2FLX1dwUkw3bS1vcDRBZXNIWUlDdXZ2TUNLRm9icnc?oc=5",
+    "source": "CBT News",
+    "published": "2026-12-03T00:30:27+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 제조업체 금지 조치 진행, BMW, 2,370만 달러 규모의 관세 소송 해결, AI가 대리점 광고 방해",
+    "translated": true,
+    "summary_ko": "모레노 상원의원은 중국의 차량 금지 법안이 다음 주 하원 표결을 통과할 수 있다고 말했습니다. 자세히 알아보기",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "정책·규제",
+    "domain": "cbtnews.com",
+    "coverage": 1
    },
    {
     "title": "Tesla's November China-made EV sales fall 1.1% year on year",
@@ -178,16 +193,34 @@
     "title_ko": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
     "translated": true,
     "summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
+    "points": [
+     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
+     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
-     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
-    ]
+    "coverage": 2
+   },
+   {
+    "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/honda-plans-to-export-india-made-electric-suv-to-asia-and-europe",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm8zXzFTVVQxRFg3Y3d5NXo2SkxiVXA0ZExCTk1acTlXRlJVb2JXR2dZZnFiNng5eHhGWUZBT1QwQktmMGotU0hiVWtZMU9fMGhMeDN4dDFNdnR1Y1dvUVNxU1UzY2JvRTJBM3A1V3NsbU5kWXFLdHR0TkVrZGgxR2RLVjFtM3dCUXBMZWUzdE5TX3NyRWxfZDJ6N09UMUVlVXByTkhxSEVsdk5hQldkMU5mSkVRZw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-02T17:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 인도산 전기 SUV 아시아와 유럽에 수출 계획",
+    "translated": true,
+    "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "bloomberg.com",
+    "coverage": 3
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
@@ -212,27 +245,26 @@
     "coverage": 1
    },
    {
-    "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
-    "link": "https://latinfinance.com/daily-brief/2026/12/01/vietnamese-carmaker-enters-latam-with-mexico-acquisition/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWxiaU56YnB2dWRnUXQ1SkdxSVdZempCQ3JkS0dHN2d0dk9mUXFibENLWUozQmJ3dmFWSG4xakRPVWNGNzNLZjJYU2RkbEV1LU1rQlZ4WGZ2MVpGUzRjUEVHMzZBd2VtbUtKc3d5V2pjUlVkcjlFcEhZMEhUUVlqNVU2M2N4ZUEyNUM0bXdwd252bjdfeTFyX0l5M28ySHB0THRrRDhfbGU?oc=5",
-    "source": "LatinFinance",
-    "published": "2026-12-02T09:04:20+09:00",
+    "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
+    "link": "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
+    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTdiRE5BVWZ6SE5JVWt1Y2tzSUw4T1VRbVJ0WElJcXY2eVYxVzluTnhXVV9LNmE3eVk0MEltWklwR0h5UXozSjRBcmUxcEtrNnQ0b2RENGZlMk5oa2lrMmtQUzRwYkx4dTF1cWxBTWNUSUwyeWtlR3FlaUdFOWtIeUxPSy1IU2kxd0M1eGhMazFuVXlBSkRBaVR5MF9hWkUzZ0NPaU5zbThNOXgwbi1WXzdBVUYyRHlPWHhTV2lJWQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-02T08:31:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "VinFast, 멕시코 제조공장 인수로 라틴아메리카 진출",
+    "title_ko": "BMW, X7 루프 레일 관세 논란에 2,370만 달러 지불",
     "translated": true,
-    "summary_ko": "VinFast는 Mercedes-Benz와 Nissan으로부터 Compas 시설을 구매하기 위해 3억 7천만 달러를 지출합니다.",
+    "summary_ko": "⁠럭셔리 ⁠자동차 제조사 BMW는 X7 ​차량용 맞춤형 루프 레일에 부과된 관세 ⁠고의를 ‌회피했다는 ‌주장을 해결하기 위해 2,370만 달러를 지불하기로 합의했습니다.",
     "points": [
-     "VinFast, 3억7천만 달러에 멕시코 제조공장 인수로 라틴아메리카 진출한다.",
-     "Aguascalientes 공장은 2015년 설립된 메르세데스-벤츠와 닛산의 합작 기업이다."
+     "BMW가 X7 루프 레일 관세 부과에 대해 고의를 주장하며 2,370만 달러를 지불하기로 했다.",
+     "BMW는 관세 문제를 해결하기 위해 해당 금액을 합의해 지불할 예정이다."
     ],
     "companies": [
-     "벤츠",
-     "닛산"
+     "BMW"
     ],
-    "topic": "인사·경영",
-    "domain": "latinfinance.com",
-    "coverage": 1
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
@@ -287,62 +319,16 @@
     "title_ko": "포드, 독일 자동차 생산 2028년 중단",
     "translated": true,
     "summary_ko": "포드는 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 밝혔다.",
+    "points": [
+     "포드가 2028년 중반 독일 자동차 생산을 중단한다.",
+     "약 2,300개의 일자리가 줄어든다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 12,
-    "points": [
-     "포드가 2028년 중반 독일 자동차 생산을 중단한다.",
-     "약 2,300개의 일자리가 줄어든다."
-    ]
-   },
-   {
-    "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
-    "link": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0J0VzNndnFHT1ZSM2ZhNjNGaVUzQ3lzN3BfVmZ3Y1dLV2w3MVZiTFdhd0xHTkF4SnRISmdBZ0E4VXJhcWhYVzZGSV9DSVgtZTZSeWVxRHQxMUJhVUJQMGxGaFJNUkRNOWhqOVRRLXVYbEJsV0pUbmFvYngzaWhPWU1lRGd5TEJ4c2dPMS1KWVdtMmgwcy1ISjVrMF9qRmdKdEtUNnZ5RUJfVVhoSTVxSkZKQnJtVFMwUnJhTWVJV2VCbFR0VXdjZHZCdlotVmJq?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-01T16:50:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타·현대차, 중국 전기차 규제에 압박",
-    "translated": true,
-    "summary_ko": "중국 전기차 수입으로부터 국내 산업을 보호하려는 브뤼셀의 계획으로 도요타와 현대는 '메이드 인 유럽' 골머리를 앓고 있다.",
-    "points": [
-     "브뤼셀이 중국 전기차 수입을 억제하기 위한 규제로 토요타·현대차가 영향을 받을 위험",
-     "메이드 인 유럽 규제가 국내 자동차 산업 보호를 목표로 하고 있다"
-    ],
-    "companies": [
-     "도요타",
-     "현대차"
-    ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 4
-   },
-   {
-    "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEtjcW5RajA3MnJEbTljaHE1am9aeEYwVGpSckVLOURVdzBFalg2UENibDRhZUN4dkozLUFSSEZjNjFoOFV2N05Pbm85T3ZBejNfZFJjcTcxNl9RXzBKSXFnYzNwQ1VPOEc5WGh3Uy0zTTdDdnMxOUcyVEtuUWNOMXRzeVRXZ0l6Mll1ejRfYTk4YlpObEFsZUVqTnREVzJPTG8zWGt0MDdkZVEwOUcw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-01T11:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
-    "translated": true,
-    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
-    "points": [
-     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
-     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
-    ],
-    "companies": [
-     "벤츠",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 2
+    "coverage": 13
    },
    {
     "title": "The EV Charging Speed War Is Heating Up In America",
