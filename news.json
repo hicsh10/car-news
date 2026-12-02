@@ -153,7 +153,7 @@
     "published": "2026-12-02T22:41:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다, 인도산 전기 SUV 유럽·아시아에 수출 계획",
+    "title_ko": "혼다, 인도산 전기 SUV 유럽·아시아 수출 계획",
     "translated": true,
     "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
     "companies": [
@@ -161,7 +161,11 @@
     ],
     "topic": "실적·판매",
     "domain": "autonews.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "혼다, 인도산 전기 SUV를 유럽과 아시아로 수출할 계획이다.",
+     "인도의 글로벌 역할 확대에 따라 수출 전략을 강화한다."
+    ]
    },
    {
     "title": "Tesla's November China-made EV sales fall 1.1% year on year",
@@ -171,7 +175,7 @@
     "published": "2026-12-02T21:43:51+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "테슬라, 11월 중국산 전기차 판매량 전년 동기 대비 1.1% 감소",
+    "title_ko": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
     "translated": true,
     "summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
     "companies": [
@@ -179,7 +183,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
+     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
+    ]
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
@@ -276,7 +284,7 @@
     "published": "2026-12-01T18:36:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 약 100년 만에 독일 내 자동차 생산 중단",
+    "title_ko": "포드, 독일 자동차 생산 2028년 중단",
     "translated": true,
     "summary_ko": "포드는 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 밝혔다.",
     "companies": [
@@ -284,7 +292,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 12
+    "coverage": 12,
+    "points": [
+     "포드가 2028년 중반 독일 자동차 생산을 중단한다.",
+     "약 2,300개의 일자리가 줄어든다."
+    ]
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
