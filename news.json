@@ -1,46 +1,111 @@
 {
- "updated": "2026-12-02T09:20:22.192900+09:00",
+ "updated": "2026-12-02T10:30:22.607330+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "[자동차업계 동향] 현대차ㆍ기아ㆍKGM (12.02)",
+    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804246",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RnQ1UFMwWVBrem1YS3NzdVQyc1NJbTBCRlhEX3JXM0RERF9IR0VrU0oyb3dVOUhqVU5XNVNscHpsZUEtQXJ2ZmJPdGtJMjVOMXRyWVEyZ2IzQW1Gd1BXM0hoUXo0S25ZZi1vZEpR?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-02T10:19:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아",
+     "KGM"
+    ],
+    "topic": null,
+    "domain": "weeklytoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
+    "link": "https://www.khan.co.kr/article/202612021014011",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YT2hZenQ4NTN5SGVITGV5NGd0ZFVRanVJVVhMWVpOTVdzR1FUUEJjM29yRGxOeHFyNEhydHlmQl95VVgyQW9TUTYzckFXWFZUNUpwN3lQSjRFZ9IBX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-02T10:14:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中 자동차, 유럽 공장까지 사들인다… 현대차·기아 ‘가격 경쟁’ 비상",
+    "link": "https://www.hdnews.co.kr/news/articleView.html?idxno=364548",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFRVMyUDk1YUZQdTF6dEJfb092Y1o1b3lIYjZ1cTljZjU4a2MtQVo5T0NYcFAtY2k5c3M5X0JhLWkwdUIxRFdENmxBRFM0M2IwZG45NEVyamhMMExtVWUtTXMtNXd3RGcwdGZz?oc=5",
+    "source": "www.hdnews.co.kr",
+    "published": "2026-12-02T10:04:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "hdnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 美 11월 판매 12% 줄고 기아는 신기록… 친환경차서 희비 갈려",
+    "link": "https://biz.chosun.com/industry/car/2026/12/02/L63X7P4D2JFVTPEZZZYXF7UDWQ/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CT3EyVzNtc29nMjJoSHE5NEZkSlM2b216VzBKYmk2dm5oUXhaZExpdENjLTczY2lPb0xwNVI0R0gwUlYtM055NlR5WmdBU3VDTmk3ZEhZenBKa05sRFBhLU5CeFNpTjVCdm9sSzNRak1CeUxKeDI4dTJHLUxFNzDSAZMBQVVfeXFMTlZVNnNpWFdFalRTUnBCN2FsUTRBNFFSNi1GLU5hUi1xNFQtTzVGWTlNeWFsRW9WT1Q3U2tyZDhWaE5LMXNJU3BwOE84ejJpeWRpelVGTDJBZm5FQ0hnVHVnOXNEZWpGXzlsQ2J1UnBaUzdtRE5vM0NaZWkxeGhBUzhQNDFKSGFJMnR0OTk5Q2xfOUpR?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-02T10:04:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "biz.chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "중국산 공세에…국산 전기차 2천대 ‘배터리 구독제’ 도입",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290099.html",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZTnVQUGhnajMyRWRGM05ZSzJ5akxaTDRudDZFU2NSa2tJVkdyZXIzVVdJeVQ0VnRULUZQTEVDbi0xYVltX0dqeDNjMGNwcmR2clFUNU9JeWVydG1vS2pPTjFBclV1cXpiLS1wVWtGMUJsdw?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-02T09:04:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hani.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 양국 경제협력 기여 공로 ‘한·미 비즈니스 얼라이언스 어워드’ 수상",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-korea-us-business-alliance-award-economic-cooperation",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGxHOWctcG5zaTlrRkdPTXdhaW1nQkIwekFlZDRrcFJpNjl3eGx3REk0TUMtMDA1NGZCaHdUUmRxTmVobTR0MXRFZ2JzMFd2VTZIeVpmSUhpeFM4QUlJTXVnLVMza3BJSHdyNHpqZVZJSnFXVjJ5OE5PcndMcnZFTDJEZlVCNzdCa195UkJodzRUT2xSYzFNckJqUndLSEtKMDRJd1RsMEhKTVJ0TUY2VG5ka2dmUQ?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-02T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 11
+   },
+   {
     "title": "[전기차 산업 육성] 자율주행·전기차 데이터 확보 범위 확대",
-    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447553",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWMzJxYjVDUFI0MEU1MzF3Q1BiY2RFbGVsSlVFalNBSEZ3ekkwWFZxQ0xYSlNEa29iZFBwdkhhQXBNcGlCRFpINW5iXzhrWUJEMjhjbEdrWWtpbVpUeE1UUWF0SklIRS1aczZQR3ZIQVU?oc=5",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447553",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVThoQVAxVGRNaXhjLWJFd1JYWmhEcHRzZFVCOTJkbVZ3ak9fV2VrOUw4R1ZWdlFzRUVJbWFjYmVCUU5HZ1lsS2F6dl81QWl2QUJqQ3BpMFdGX0NKX1JSZmV2ODJMWFpxZUp2VTdDdmkxLVRi?oc=5",
     "source": "연합인포맥스",
-    "published": "2026-12-02T08:30:11+09:00",
+    "published": "2026-12-02T08:34:57+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "news.einfomax.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "배터리 구독에 세액공제까지…국산 전기차 가격 부담 줄어드나",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261201177700003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZLUVOS20wdVY3dzJMQWpfXzlpOUwyVHE4OC1ITkpHNFhhdTBwWl9nT3hSUGdNV1B3RjYzZHkyMnNiX2NCaXVWUERZSmZxQXBsVlBQeE1SaTRCd21YaEhTcNIBYEFVX3lxTFBZLUVOS20wdVY3dzJMQWpfXzlpOUwyVHE4OC1ITkpHNFhhdTBwWl9nT3hSUGdNV1B3RjYzZHkyMnNiX2NCaXVWUERZSmZxQXBsVlBQeE1SaTRCd21YaEhTcA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-02T08:30:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "비에이치, 현대차 '모베드'용 자동충전 스테이션 공급",
-    "link": "https://zdnet.co.kr/view/?no=20261202002457",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OMXVHejRhclRjbTV5YWx2ZXNFYlY2elBWckFPS1RWYVlLY3MwM19uUGFNaG5SNmdrM3FlMHRyLTMyR3Q1Uk51NVkwMHNabmtMa0J2Q1Zn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-02T08:30:04+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -54,53 +119,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 연말연시 캠페인 ‘현대 위시 테일’ 시작",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-year-end-new-year-wish-tale-campaign",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tTdDh1NVB6WU1vVWNiQW5DN0lwUlYtQkVfZmVEaWpOSEtHcFdkSzc5WWphaDJlTnNkM1VqajNLdDVNMHlwR2J0U3dJUW85NFgzZmkyclQ5OHdCMWtKVVluUjUtWUR2N3otdG4zOTlfbHN6UF9LY1ZReU9TS1JTRlR0STE1TV8zRWgwSHVDellzZ19BV0JpY2FLR25jNzFvR3c?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-02T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 4
-   },
-   {
-    "title": "[단독] 현대차·기아 美 족쇄 풀렸다…뉴욕·시애틀 등 지자체 28곳과 릴레이 소송 극적 합의",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110462",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjMjlQR3diSUdXMTF5aG1LWGtMaGFmQnRnZnFjZTF4NnFjSHk4NUItNlk2NzJZRk95bDhnMkNxWllJQWhtbVFndmxTb3drWjMtSUVjYWFZS2RORnBORGpYQVRISQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-02T08:08:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "KGM 곽재선, 토레스 이어 '렉스턴' 승부수…기아 출신 '이순남' 선봉",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089603",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aFZJTndiQnZTaFIwT1BIdzRuVnp4YnpBdFBwV09rTlhHWnFSQkxVUkdIWUVFc1VzR1lyR2pwb2ZUc3ZDRGFacEZxWTg2cHJkSXpmTHdXVjVjWTFxSUxHNzVCM2JzeHJSbndMTnBRZ0k?oc=5",
-    "source": "신아일보",
-    "published": "2026-12-02T07:10:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "KGM",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "shinailbo.co.kr",
     "coverage": 1
    },
    {
@@ -128,21 +146,6 @@
     "topic": "정책·규제",
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "기아, 멕시코서 100만대 팔았다…현지 자동차업계 최단 기록",
-    "link": "https://atlantak.com/%EA%B8%B0%EC%95%84-%EB%A9%95%EC%8B%9C%EC%BD%94%EC%84%9C-100%EB%A7%8C%EB%8C%80-%ED%8C%94%EC%95%98%EB%8B%A4%ED%98%84%EC%A7%80-%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84-%EC%B5%9C%EB%8B%A8/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlQyNm0wd1RmR2hFVXF4S0lNZWxnVXM4TzlfYXJNeFhzX0hqNFhxUFJ3d0lWTXlobFVFZWhGTUhaOG1udS01WFRtY1RJVDRuN054WnBwaF9VWFRiOU5iNDJSUE1ibzZUZUVJekpXU2JZeklTRUhYNU5MSU9fTWl6UUtUeGlhQVJ1M25JM0RZNVFQVkZwUmZaUG56UllwN1pOdWVMT1VWSi1heUFPRlJPckZmY19iaEwyTkNlV2xVQ2FCV1hNdHV6YmhKdG1QdkFRQ2s5NG5HZjlJeGM4a2lrQ3JRYmx2TUl5cjBmMzFMQnJBVnFfNzhaeVYxM29GOFZKRmkzSVZSejBzWU04N1N0TFl2TUJCTXQyZ1JDUlJCRlgxN1M4MFNZNk4taTRpZkNlSV9zcw?oc=5",
-    "source": "애틀랜타 K 뉴스",
-    "published": "2026-12-01T16:01:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "atlantak.com",
-    "coverage": 6
    }
   ],
   "global": [
@@ -157,14 +160,17 @@
     "title_ko": "VinFast, 멕시코 제조공장 인수로 라틴아메리카 진출",
     "translated": true,
     "summary_ko": "VinFast는 Mercedes-Benz와 Nissan으로부터 Compas 시설을 구매하기 위해 3억 7천만 달러를 지출합니다.",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "latinfinance.com",
-    "coverage": 1,
     "points": [
      "VinFast, 3억7천만 달러에 멕시코 제조공장 인수로 라틴아메리카 진출한다.",
      "Aguascalientes 공장은 2015년 설립된 메르세데스-벤츠와 닛산의 합작 기업이다."
-    ]
+    ],
+    "companies": [
+     "벤츠",
+     "닛산"
+    ],
+    "topic": "인사·경영",
+    "domain": "latinfinance.com",
+    "coverage": 1
    },
    {
     "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
@@ -177,16 +183,16 @@
     "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
     "translated": true,
     "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
+    "points": [
+     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
+     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
+    ],
     "companies": [
      "루시드"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
-     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -297,7 +303,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "OPmobility Secures Contract from Major Chinese Automaker",
@@ -342,27 +348,26 @@
     "coverage": 1
    },
    {
-    "title": "VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million",
-    "link": "https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUktGcllMWGtFSTU0T2pYdUlUV0JJQ3ltWndqMURwVXVnNVhScHhxRkZTWjJnVXRYRFFsWmEzbXloekpZS1dYVkdYVW1Tb3ZSajNqMlpHQVRHX0llelZITnlqcllERFZJUmNEc09rWWxwU29EcFVQVHphNVh1MkNoN3Q2SXg?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-01T00:00:00+09:00",
+    "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
+    "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-30T11:07:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산, 메르세데스-벤츠 멕시코 공장 빈패스트에 매각",
+    "title_ko": "베트남-중국 합작사 자동차 공장 가동",
     "translated": true,
-    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
+    "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다.",
     "points": [
-     "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
-     "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
+     "베트남 Geleximco와 중국 Chery Automobile이 자동차 공장을 가동했다.",
+     "합작사는 반도체 및 로봇 공학 분야 기반을 마련했다."
     ],
     "companies": [
-     "닛산",
-     "벤츠"
+     "체리"
     ],
     "topic": "생산·공장",
-    "domain": "autonews.com",
-    "coverage": 3
+    "domain": "reuters.com",
+    "coverage": 1
    }
   ]
  },
