@@ -1,31 +1,93 @@
 {
- "updated": "2026-12-02T13:03:06.966187+09:00",
+ "updated": "2026-12-02T16:02:13.735900+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[분석] 전기차, 살 때도 만들 때도 정부 지원…국산 점유율 회복될까",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375555",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5md1NZNDdFNkdlMC1oQkMyelJYUkJRXzNlMEkyRWJSV0gyRHRnN0V2dEZibVBpdXVlTTBpU2lFczJiN1FNTEpsSEhVZTg1YU1oaUx1S1NDNlRncHFuQ0hiakg5dVhFS1YwZFZLU9IBcEFVX3lxTFBtbVhGb251b0d3dVdSRXBwb1ptekQxY0RZcTJKQlJOVDdMRFhDM2NRbnFBTGViN0l3R21mT3BWRHZxR0xDZU5ycEtZcnJ0dmhyRjEzTUpVM05Jc1BLZWpYX29kU2RKNEtVOEN0Z2NTVWE?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-02T12:38:34+09:00",
+    "title": "현대차그룹, '한·미 비즈니스 얼라이언스 어워드' 수상…경제협력 기여 공로",
+    "link": "https://www.hankyung.com/article/202612024933g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ZEtXbC1jNzI1RmhtWUxBa2VFeWZsNkh5b0lLSGR5TnMxeXFhVlY5OVVBTGViQkI0dkJWODFuUlVnNnFTYm1rNXVSZ2szYThpSFZ1XzZ5N3FBQQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-02T15:33:17+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electimes.com",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 18
+   },
+   {
+    "title": "현대차·기아, 美 판매 3달째 뒷걸음…하이브리드가 버팀목",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5panVncmM3WXdfRFJKVWVRVDQySTRES1h5UmxzcFhRTlhlNlRCVUVILXA0dmJEYUYyT0RVeDlkM0NTMjNsRjdJbDlWS0xVWWdITWhwa2hPY0FRN0dT?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5panVncmM3WXdfRFJKVWVRVDQySTRES1h5UmxzcFhRTlhlNlRCVUVILXA0dmJEYUYyT0RVeDlkM0NTMjNsRjdJbDlWS0xVWWdITWhwa2hPY0FRN0dT?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-02T15:09:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "news.google.com",
     "coverage": 1
    },
    {
-    "title": "국산 전기차 세액공제 가시화에도…여전히 복잡한 셈법",
-    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/02/0007",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iVWx0TEJGN1hsT3lMN3hWYTlXdXliakthelg4SmlVLVQ5WVhEemVDSjRULTFMNkxsWW1YeXZWWVNlY0o2M2ZWSTdScjJTdEo5NjVuUmZpQzM5ZENHZFlFWlMzSU9HNHpMWDdTQg?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-02T10:48:02+09:00",
+    "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
+    "link": "https://www.khan.co.kr/article/202612021014011",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YT2hZenQ4NTN5SGVITGV5NGd0ZFVRanVJVVhMWVpOTVdzR1FUUEJjM29yRGxOeHFyNEhydHlmQl95VVgyQW9TUTYzckFXWFZUNUpwN3lQSjRFZ9IBX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-02T15:03:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "외화내빈 中 자동차 산업, 내년부터 진짜 위기",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000893",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NWlpBZFljX1AwTDFoQlVTa19GLVlWZWJ0eFd4RTZhNFZ0STc0SzVFV1F3ajR2aWEtdHcwV2tCTUxLblBXYlZrRjlQcmJfRlY2Y0ljZGV4Yml5U2YyQllVa3ktQldJcnJsdFZ3ZDZB?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-02T14:31:59+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.bizwatch.co.kr",
+    "topic": null,
+    "domain": "asiatoday.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "佛, '메이드인 유럽' 자동차 부품 우대...中 견제에 韓·日도 배제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ieEZVR3d0MTVMbnN5OFNwR0FfWkI2d1BMVmcyeW1IQmVodDFLMXBGc0ZTMHRsbHB0TGh2a1BhMkhtWmZydXVqengyZExpd3lWZUVINnZ6Y19mdEJGdTlfTWxMNFM4ZE12STJvV3JRUWNRaWfSAXNBVV95cUxNYnhGVUd3dDE1TG5zeThTcEdBX1pCNndQTFZnMnltSEJlaHQxSzFwRnNGUzB0bGxwdExodmtQYTJIbVpmcnV1anp4MmRMaXd5VmVFSDZ2emNfZnRCRnU5X01sTDRTOGRNdkkyb1dyUVFjUWln?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ieEZVR3d0MTVMbnN5OFNwR0FfWkI2d1BMVmcyeW1IQmVodDFLMXBGc0ZTMHRsbHB0TGh2a1BhMkhtWmZydXVqengyZExpd3lWZUVINnZ6Y19mdEJGdTlfTWxMNFM4ZE12STJvV3JRUWNRaWfSAXNBVV95cUxNYnhGVUd3dDE1TG5zeThTcEdBX1pCNndQTFZnMnltSEJlaHQxSzFwRnNGUzB0bGxwdExodmtQYTJIbVpmcnV1anp4MmRMaXd5VmVFSDZ2emNfZnRCRnU5X01sTDRTOGRNdkkyb1dyUVFjUWln?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-02T14:26:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "[위기의 현대차그룹] ① '톱 티어' 완성차 기업...성장 공식 흔들린다",
+    "link": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147794",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JaEcyVEVvNFhFM0hrcUtXR28wak9xN0twTml6aUdvLTZrQnRyX2YyeGhMN1EyYTIzWFVvQ3djTG9jcWRkMU5rXy01dWJ6bXZ3T0RTLVE3RUZzWjh3bmpmb2tlSU52dzFLZjV3Ql9xb1VCUQ?oc=5",
+    "source": "오피니언뉴스",
+    "published": "2026-12-02T13:35:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "opinionnews.co.kr",
     "coverage": 1
    },
    {
@@ -46,54 +108,6 @@
     "coverage": 1
    },
    {
-    "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
-    "link": "https://www.khan.co.kr/article/202612021014011/amp",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj0gFfQVVfeXFMUEVoVmF5TUtjMUdCblhjbk9YamV4YWZkRkJuOVNWaTNReTc3eDNjNlRlUndKc2NWY050M0FZR1ZXT0pKVERnemNfZTBDMndXLWZuSjNxTmNXTE1YMUlJeWM?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-02T10:14:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "기아, 11월 미국서 현대차 넘었다…현대차 12%↓·기아 역대최고(종합)",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261202011651075",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3JnTXlrREhMa0pSMjlMM2dSSHFHVU1tTGEtcXlMY2NpSWZhR19Kajg0SkJKd3FocmxsYzZvUjkwMEo4bG1zVDVZMEJSMWFoQnlpQ0g1LTlRczc4RlF0TtIBYEFVX3lxTE9wQ3JnTXlrREhMa0pSMjlMM2dSSHFHVU1tTGEtcXlMY2NpSWZhR19Kajg0SkJKd3FocmxsYzZvUjkwMEo4bG1zVDVZMEJSMWFoQnlpQ0g1LTlRczc4RlF0Tg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-02T10:09:46+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 美 11월 판매 12% 줄고 기아는 신기록… 친환경차서 희비 갈려",
-    "link": "https://biz.chosun.com/industry/car/2026/12/02/L63X7P4D2JFVTPEZZZYXF7UDWQ/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CT3EyVzNtc29nMjJoSHE5NEZkSlM2b216VzBKYmk2dm5oUXhaZExpdENjLTczY2lPb0xwNVI0R0gwUlYtM055NlR5WmdBU3VDTmk3ZEhZenBKa05sRFBhLU5CeFNpTjVCdm9sSzNRak1CeUxKeDI4dTJHLUxFNzDSAZMBQVVfeXFMTlZVNnNpWFdFalRTUnBCN2FsUTRBNFFSNi1GLU5hUi1xNFQtTzVGWTlNeWFsRW9WT1Q3U2tyZDhWaE5LMXNJU3BwOE84ejJpeWRpelVGTDJBZm5FQ0hnVHVnOXNEZWpGXzlsQ2J1UnBaUzdtRE5vM0NaZWkxeGhBUzhQNDFKSGFJMnR0OTk5Q2xfOUpR?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-02T10:04:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "biz.chosun.com",
-    "coverage": 1
-   },
-   {
     "title": "신차보다 비싼 중고차, 왜 생길까? 모델 X·캐스퍼 일렉트릭",
     "link": "https://story.pay.naver.com/content/4099_24_C62",
     "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DSU1aVWZLZTh4OFIzR0hqTjJueVZ0X3luRVNqTk10XzZTRVhQWFZ4VndnS25HRGdTc284WEV3VVc4T2FjdWNIdUlGNTZVOE93MFdaT2trdWswaTA?oc=5",
@@ -107,32 +121,19 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 양국 경제협력 기여 공로 ‘한·미 비즈니스 얼라이언스 어워드’ 수상",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-korea-us-business-alliance-award-economic-cooperation",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGxHOWctcG5zaTlrRkdPTXdhaW1nQkIwekFlZDRrcFJpNjl3eGx3REk0TUMtMDA1NGZCaHdUUmRxTmVobTR0MXRFZ2JzMFd2VTZIeVpmSUhpeFM4QUlJTXVnLVMza3BJSHdyNHpqZVZJSnFXVjJ5OE5PcndMcnZFTDJEZlVCNzdCa195UkJodzRUT2xSYzFNckJqUndLSEtKMDRJd1RsMEhKTVJ0TUY2VG5ka2dmUQ?oc=5",
+    "title": "현대차, 연말연시 캠페인 ‘현대 위시 테일’ 시작",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-year-end-new-year-wish-tale-campaign",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tTdDh1NVB6WU1vVWNiQW5DN0lwUlYtQkVfZmVEaWpOSEtHcFdkSzc5WWphaDJlTnNkM1VqajNLdDVNMHlwR2J0U3dJUW85NFgzZmkyclQ5OHdCMWtKVVluUjUtWUR2N3otdG4zOTlfbHN6UF9LY1ZReU9TS1JTRlR0STE1TV8zRWgwSHVDellzZ19BV0JpY2FLR25jNzFvR3c?oc=5",
     "source": "Hyundai Motor Group",
-    "published": "2026-12-02T09:00:00+09:00",
+    "published": "2026-12-02T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "현대차"
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 18
-   },
-   {
-    "title": "[전기차 산업 육성] 자율주행·전기차 데이터 확보 범위 확대",
-    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447553",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVThoQVAxVGRNaXhjLWJFd1JYWmhEcHRzZFVCOTJkbVZ3ak9fV2VrOUw4R1ZWdlFzRUVJbWFjYmVCUU5HZ1lsS2F6dl81QWl2QUJqQ3BpMFdGX0NKX1JSZmV2ODJMWFpxZUp2VTdDdmkxLVRi?oc=5",
-    "source": "연합인포맥스",
-    "published": "2026-12-02T08:34:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "news.einfomax.co.kr",
-    "coverage": 1
+    "coverage": 7
    },
    {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
@@ -183,38 +184,16 @@
     "title_ko": "BMW, X7 루프 레일 관세 논란에 2,370만 달러 지불",
     "translated": true,
     "summary_ko": "⁠럭셔리 ⁠자동차 제조사 BMW는 X7 ​차량용 맞춤형 루프 레일에 부과된 관세 ⁠고의를 ‌회피했다는 ‌주장을 해결하기 위해 2,370만 달러를 지불하기로 합의했습니다.",
+    "points": [
+     "BMW가 X7 루프 레일 관세 부과에 대해 고의를 주장하며 2,370만 달러를 지불하기로 했다.",
+     "BMW는 관세 문제를 해결하기 위해 해당 금액을 합의해 지불할 예정이다."
+    ],
     "companies": [
      "BMW"
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "BMW가 X7 루프 레일 관세 부과에 대해 고의를 주장하며 2,370만 달러를 지불하기로 했다.",
-     "BMW는 관세 문제를 해결하기 위해 해당 금액을 합의해 지불할 예정이다."
-    ]
-   },
-   {
-    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T07:21:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
-    "translated": true,
-    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
-    "points": [
-     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
-     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
-    ],
-    "companies": [
-     "루시드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -293,16 +272,16 @@
     "title_ko": "포드, 독일 자동차 생산 중단 결정",
     "translated": true,
     "summary_ko": "Ford용 전기 자동차 2대를 생산하는 Cologne Niehl 공장의 차량 생산이 종료되면 약 2,300개의 일자리가 영향을 받을 것입니다.",
+    "points": [
+     "포드는 2028년 독일 공장에서 자동차 생산을 중단하고 최대 22억 달러 비용을 감수할 예정이다.",
+     "이 결정은 유럽 내 중국 자동차 제조사 확장과 미국 관세 부과로 인한 독일 자동차 부문의 어려움에 따른 것이다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 3,
-    "points": [
-     "포드는 2028년 독일 공장에서 자동차 생산을 중단하고 최대 22억 달러 비용을 감수할 예정이다.",
-     "이 결정은 유럽 내 중국 자동차 제조사 확장과 미국 관세 부과로 인한 독일 자동차 부문의 어려움에 따른 것이다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
@@ -351,6 +330,29 @@
     "coverage": 3
    },
    {
+    "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
+    "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
+    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlJtcWlaV2s3bHJKZzZxbWJuOGw5VFFIdzdNbGdNSE42WFVCckZaUGhzMUFmVlM5dm81cmEySWpoRW9IYl9lY3pNVk1BS0RjbVFqdmotOXZpNjlVRHhBY0VHQ2laUHRZbmIwTXgyQmxlazgwMFdfbVpkYndyemkxb25WRWs3U0VZaC0wMGdJMWU1VzJaa2RN?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-01T07:20:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "기아 EV3와 쉐보레 이쿼녹스 EV 비교",
+    "translated": true,
+    "summary_ko": "GM은 2027년형 Chevy Equinox EV가 \"미국에서 가장 저렴한 315마일 범위의 소형 SUV EV\"라고 밝혔지만 여전히 기아 EV3보다 저렴합니까? 쉐보레 이쿼녹스 EV vs 기아 EV3: 주행거리…",
+    "points": [
+     "2027년형 기아 EV3는 EPA 주행 거리 221마일 기준으로 29,890달러에 판매 중이다.",
+     "쉐보레 이쿼녹스 EV LT FWD는 35,395달러에 EPA 주행 거리 319마일을 제공한다."
+    ],
+    "companies": [
+     "기아",
+     "GM"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
     "title": "The EV Charging Speed War Is Heating Up In America",
     "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
@@ -372,7 +374,10 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
