@@ -157,7 +157,7 @@
     "published": "2026-12-02T18:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다, 인도산 전기 SUV 아시아·유럽에 수출 계획",
+    "title_ko": "혼다, 인도산 전기 SUV 아시아·유럽 수출 계획",
     "translated": true,
     "summary_ko": "일본 자동차 제조업체는 현지 연구 및 개발 역량을 확대하고 인도 공급업체와 더욱 긴밀히 협력하고 있으며, 국가의 엔지니어링 전문 지식이 인도 공급업체를 지원할 수 있다고 확신하고 있습니다.",
     "companies": [
@@ -165,7 +165,11 @@
     ],
     "topic": "실적·판매",
     "domain": "japantimes.co.jp",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "혼다, 인도산 전기 SUV를 일본을 포함한 아시아·유럽으로 수출할 계획이다.",
+     "혼다 0 알파는 라자스탄 타푸카라 공장에서 생산되며 내년 수출 예정이다."
+    ]
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
@@ -197,7 +201,7 @@
     "published": "2026-12-02T10:54:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국산: Mercedes의 최신 C-Class EV, 68kWh 배터리, 30,000달러 가격으로 데뷔",
+    "title_ko": "메르세데스-벤츠, 중국산 C-Class EV 출시",
     "translated": true,
     "summary_ko": "중국 산업정보기술부(MIIT)의 정보에 따르면, 독일의 상징적인 자동차 브랜드 메르세데스-벤츠(Mercedes-Benz)가 대폭적인 판매를 하고 있습니다.",
     "companies": [
@@ -205,7 +209,11 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "중국산 C300L 모델은 68kWh 배터리로 최대 602km 주행 가능",
+     "베이징-벤츠 공장에서 생산되는 C-Class EV 가격은 20만 위안부터 시작"
+    ]
    },
    {
     "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
