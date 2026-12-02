@@ -1,93 +1,119 @@
 {
- "updated": "2026-12-02T16:02:13.735900+09:00",
+ "updated": "2026-12-02T19:19:05.086705+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차그룹, '한·미 비즈니스 얼라이언스 어워드' 수상…경제협력 기여 공로",
-    "link": "https://www.hankyung.com/article/202612024933g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ZEtXbC1jNzI1RmhtWUxBa2VFeWZsNkh5b0lLSGR5TnMxeXFhVlY5OVVBTGViQkI0dkJWODFuUlVnNnFTYm1rNXVSZ2szYThpSFZ1XzZ5N3FBQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-02T15:33:17+09:00",
+    "title": "현대차, 외부 사업자와 커넥티드카 협업 강화… “차량·운전자 데이터 제공”",
+    "link": "https://biz.chosun.com/industry/car/2026/12/02/YBTCVNC7ZZHHHMK7BUALD5WUNI/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44OEVLd21vTnR1cHVKaVM3OEVUbEJCLTNOM3ZWalg0allkMG1VQTNBdmg0YWJmWHFCQ1NwdjlEZGhBS0FIZ1VOSERCR29jQi12dHF2TXZTdDc0Rk42dno5b0NlWHZONElUREJwOXpxdDhfcTdjR1M1RDByN1ZqdzjSAZMBQVVfeXFMTlcwVFZHODRpNWxYa3g3Vmg2QnNzd3pzWTZ0S3FLMXVMSjFGSnB1S2l0UzNCRld1Ul9MQnNtSzB4RW1IUmdZX0ZtMGl3N200dUgzYTlKZjgzVDdvTXRqNWpNbW10Qy1ONXEyNWFweHllUUlpU25rd2VJWTJLS3RKajd2RlNhLU5jbVlRZlZvVzdOeUNV?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-02T18:39:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 18
-   },
-   {
-    "title": "현대차·기아, 美 판매 3달째 뒷걸음…하이브리드가 버팀목",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5panVncmM3WXdfRFJKVWVRVDQySTRES1h5UmxzcFhRTlhlNlRCVUVILXA0dmJEYUYyT0RVeDlkM0NTMjNsRjdJbDlWS0xVWWdITWhwa2hPY0FRN0dT?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5panVncmM3WXdfRFJKVWVRVDQySTRES1h5UmxzcFhRTlhlNlRCVUVILXA0dmJEYUYyT0RVeDlkM0NTMjNsRjdJbDlWS0xVWWdITWhwa2hPY0FRN0dT?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-02T15:09:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
-    "link": "https://www.khan.co.kr/article/202612021014011",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YT2hZenQ4NTN5SGVITGV5NGd0ZFVRanVJVVhMWVpOTVdzR1FUUEJjM29yRGxOeHFyNEhydHlmQl95VVgyQW9TUTYzckFXWFZUNUpwN3lQSjRFZ9IBX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-02T15:03:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
      "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
+    "topic": null,
+    "domain": "biz.chosun.com",
     "coverage": 1
    },
    {
-    "title": "외화내빈 中 자동차 산업, 내년부터 진짜 위기",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000893",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NWlpBZFljX1AwTDFoQlVTa19GLVlWZWJ0eFd4RTZhNFZ0STc0SzVFV1F3ajR2aWEtdHcwV2tCTUxLblBXYlZrRjlQcmJfRlY2Y0ljZGV4Yml5U2YyQllVa3ktQldJcnJsdFZ3ZDZB?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-02T14:31:59+09:00",
+    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
+    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-02T18:16:09+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
+    "topic": "정책·규제",
+    "domain": "korea.kr",
+    "coverage": 8
+   },
+   {
+    "title": "현대차, 韓·美 비즈니스 얼라이언스 어워드",
+    "link": "https://www.hankyung.com/article/2026120255461",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NN3FKUVJ6MzNvUm1BWU94bjNMS0QxTnlJMnQ5YVd4czR2elFpNmhIc2phLVhrLU9OelJIUFhMbDNKQWJGbjE3VUF5YWZJM0dBTGhKS2dKWUM2QQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-02T18:03:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
     "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 12
+   },
+   {
+    "title": "`신차급 변화` 벤츠 S클래스, 판매 날개 달았다",
+    "link": "https://www.busan.com/view/busan/view.php?code=2026120218002478890",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RUHJLcEFDb21rakNJcmlWejV2N2h4Tlc3YkhReDFmU0FYM09tdF91ZHpqRFhWWmFnekFiT0VfNW15RTl2Y3U4SzR6QnlpNS1jRUs0RkJpMENpejlLOWRUVHdyQlZUdHBUaXFYdGxUa2NXSzJQ?oc=5",
+    "source": "부산일보",
+    "published": "2026-12-02T18:01:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "실적·판매",
+    "domain": "busan.com",
+    "coverage": 1
+   },
+   {
+    "title": "기아, 미국서 11월 역대 최다 판매 실적…하이브리드차가 이끌어",
+    "link": "https://www.hani.co.kr/arti/economy/car/1290235.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-02T17:53:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "hani.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "배터리 별도 리스부터 생산세액공제까지…국산 전기차 경쟁력 회복약 될까",
+    "link": "https://www.hani.co.kr/arti/economy/car/1290232.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QNmNTSlYxdmlMWGd6cW5pamdWbWI2al9NVUVDTjZXRXBka2NIVFZvZU54bW5NNE9vMTZlRWV3V3E3cTVoVVhlbnFzdnpWcy10REZYQmZZeG9zMXVzdkdxbXd3?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-02T17:47:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "hani.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "中에 쫓기는 車업계 “전기차 지원책 환영… 지원규모는 아쉬워”",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000904",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNdmZNQnRnZE9XSGpnUi0tRWNCTDZSb2R4aFBUUjV0cDdDbE9lNnNlZmZBeFh0UHhlZHpHUzdtbUhjVlZuX1BLR0hEOW5KcjVtOWtFa2l3Mlgtd2ZsWDA3a3R3dS0wTF9fQnlQSjZn?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-02T17:11:14+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
     "domain": "asiatoday.co.kr",
     "coverage": 1
    },
    {
-    "title": "佛, '메이드인 유럽' 자동차 부품 우대...中 견제에 韓·日도 배제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ieEZVR3d0MTVMbnN5OFNwR0FfWkI2d1BMVmcyeW1IQmVodDFLMXBGc0ZTMHRsbHB0TGh2a1BhMkhtWmZydXVqengyZExpd3lWZUVINnZ6Y19mdEJGdTlfTWxMNFM4ZE12STJvV3JRUWNRaWfSAXNBVV95cUxNYnhGVUd3dDE1TG5zeThTcEdBX1pCNndQTFZnMnltSEJlaHQxSzFwRnNGUzB0bGxwdExodmtQYTJIbVpmcnV1anp4MmRMaXd5VmVFSDZ2emNfZnRCRnU5X01sTDRTOGRNdkkyb1dyUVFjUWln?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ieEZVR3d0MTVMbnN5OFNwR0FfWkI2d1BMVmcyeW1IQmVodDFLMXBGc0ZTMHRsbHB0TGh2a1BhMkhtWmZydXVqengyZExpd3lWZUVINnZ6Y19mdEJGdTlfTWxMNFM4ZE12STJvV3JRUWNRaWfSAXNBVV95cUxNYnhGVUd3dDE1TG5zeThTcEdBX1pCNndQTFZnMnltSEJlaHQxSzFwRnNGUzB0bGxwdExodmtQYTJIbVpmcnV1anp4MmRMaXd5VmVFSDZ2emNfZnRCRnU5X01sTDRTOGRNdkkyb1dyUVFjUWln?oc=5",
-    "source": "한국일보",
-    "published": "2026-12-02T14:26:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "[위기의 현대차그룹] ① '톱 티어' 완성차 기업...성장 공식 흔들린다",
-    "link": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147794",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JaEcyVEVvNFhFM0hrcUtXR28wak9xN0twTml6aUdvLTZrQnRyX2YyeGhMN1EyYTIzWFVvQ3djTG9jcWRkMU5rXy01dWJ6bXZ3T0RTLVE3RUZzWjh3bmpmb2tlSU52dzFLZjV3Ql9xb1VCUQ?oc=5",
-    "source": "오피니언뉴스",
-    "published": "2026-12-02T13:35:36+09:00",
+    "title": "[단독]'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
+    "link": "https://www.mt.co.kr/amp/industry/2026/12/02/2026120214234297802",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZ9IBckFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-02T16:20:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
-    "topic": null,
-    "domain": "opinionnews.co.kr",
+    "topic": "자율주행·SW",
+    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -108,34 +134,6 @@
     "coverage": 1
    },
    {
-    "title": "신차보다 비싼 중고차, 왜 생길까? 모델 X·캐스퍼 일렉트릭",
-    "link": "https://story.pay.naver.com/content/4099_24_C62",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DSU1aVWZLZTh4OFIzR0hqTjJueVZ0X3luRVNqTk10XzZTRVhQWFZ4VndnS25HRGdTc284WEV3VVc4T2FjdWNIdUlGNTZVOE93MFdaT2trdWswaTA?oc=5",
-    "source": "네이버페이 머니스토리",
-    "published": "2026-12-02T09:13:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "story.pay.naver.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 연말연시 캠페인 ‘현대 위시 테일’ 시작",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-year-end-new-year-wish-tale-campaign",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tTdDh1NVB6WU1vVWNiQW5DN0lwUlYtQkVfZmVEaWpOSEtHcFdkSzc5WWphaDJlTnNkM1VqajNLdDVNMHlwR2J0U3dJUW85NFgzZmkyclQ5OHdCMWtKVVluUjUtWUR2N3otdG4zOTlfbHN6UF9LY1ZReU9TS1JTRlR0STE1TV8zRWgwSHVDellzZ19BV0JpY2FLR25jNzFvR3c?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-02T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 7
-   },
-   {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
@@ -150,6 +148,24 @@
    }
   ],
   "global": [
+   {
+    "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-02T13:57:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD, 투자자 레이더에 회사를 올려놓은 버핏에게 작별 인사",
+    "translated": true,
+    "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
    {
     "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
     "link": "https://latinfinance.com/daily-brief/2026/12/01/vietnamese-carmaker-enters-latam-with-mexico-acquisition/",
@@ -193,7 +209,45 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 1
+   },
+   {
+    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T07:21:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
+    "translated": true,
+    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
+    "points": [
+     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
+     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
+    ],
+    "companies": [
+     "루시드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
+    "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+    "link": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T05:38:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "세계 10대 자동차 제조사 중 6개가 전고체 EV 배터리 제조사에 투자하고 있습니다.",
+    "translated": true,
+    "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 4
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -281,7 +335,7 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 4
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
@@ -305,79 +359,10 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 4
-   },
-   {
-    "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEtjcW5RajA3MnJEbTljaHE1am9aeEYwVGpSckVLOURVdzBFalg2UENibDRhZUN4dkozLUFSSEZjNjFoOFV2N05Pbm85T3ZBejNfZFJjcTcxNl9RXzBKSXFnYzNwQ1VPOEc5WGh3Uy0zTTdDdnMxOUcyVEtuUWNOMXRzeVRXZ0l6Mll1ejRfYTk4YlpObEFsZUVqTnREVzJPTG8zWGt0MDdkZVEwOUcw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-01T11:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
-    "translated": true,
-    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
-    "points": [
-     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
-     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
-    ],
-    "companies": [
-     "벤츠",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 3
-   },
-   {
-    "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
-    "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlJtcWlaV2s3bHJKZzZxbWJuOGw5VFFIdzdNbGdNSE42WFVCckZaUGhzMUFmVlM5dm81cmEySWpoRW9IYl9lY3pNVk1BS0RjbVFqdmotOXZpNjlVRHhBY0VHQ2laUHRZbmIwTXgyQmxlazgwMFdfbVpkYndyemkxb25WRWs3U0VZaC0wMGdJMWU1VzJaa2RN?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-01T07:20:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "기아 EV3와 쉐보레 이쿼녹스 EV 비교",
-    "translated": true,
-    "summary_ko": "GM은 2027년형 Chevy Equinox EV가 \"미국에서 가장 저렴한 315마일 범위의 소형 SUV EV\"라고 밝혔지만 여전히 기아 EV3보다 저렴합니까? 쉐보레 이쿼녹스 EV vs 기아 EV3: 주행거리…",
-    "points": [
-     "2027년형 기아 EV3는 EPA 주행 거리 221마일 기준으로 29,890달러에 판매 중이다.",
-     "쉐보레 이쿼녹스 EV LT FWD는 35,395달러에 EPA 주행 거리 319마일을 제공한다."
-    ],
-    "companies": [
-     "기아",
-     "GM"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
-   },
-   {
-    "title": "The EV Charging Speed War Is Heating Up In America",
-    "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-01T04:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 EV 충전 속도 경쟁 심화",
-    "translated": true,
-    "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
-    "points": [
-     "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
-     "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 2
    }
   ]
  },
- "errors": [
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests",
-  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
