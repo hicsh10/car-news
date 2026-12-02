@@ -156,7 +156,7 @@
     "published": "2026-12-02T13:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 투자자 레이더에 회사를 올려놓은 버핏에게 작별 인사",
+    "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
     "translated": true,
     "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
+     "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
+    ]
    },
    {
     "title": "Vietnamese carmaker enters LatAm with Mexico acquisition",
@@ -241,13 +245,17 @@
     "published": "2026-12-02T05:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "세계 10대 자동차 제조사 중 6개가 전고체 EV 배터리 제조사에 투자하고 있습니다.",
+    "title_ko": "세계 10대 자동차 제조사 6곳이 전고체 배터리 개발에 참여",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "세계 10대 자동차 제조사 중 6곳이 팩토리얼 에너지와 전고체 배터리 개발 계약을 체결했다.",
+     "솔스티스 플랫폼은 최대 450Wh/kg의 에너지 밀도를 제공하며 90°C에서도 안정적이다."
+    ]
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",

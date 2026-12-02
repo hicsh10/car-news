@@ -13,7 +13,15 @@
 "summary_en": "BYD bids farewell to Buffett after his early investment helped turn the battery maker into a global EV leader. Read more at straitstimes.com.",
 "title_ko": "BYD, 투자자 레이더에 회사를 올려놓은 버핏에게 작별 인사",
 "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars"
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
+"ai": {
+"title": "BYD, 버핏과의 초기 투자 관계 종료",
+"points": [
+"BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
+"버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMickFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZ9IBckFVX3lxTE84ZUZNQm1LdnZ2N2xHVk5ISHpWZE5BOWsyTFZhUjNkckFuMUQzRW1HZDVVd1k0NER0U05JYUxidTRmaDVvYUUtb1Uzdk5TbzFVM0wtMWxXVVV3bTN2elo5OTdoYWZXa3IwWllQV05uREFHZw?oc=5": {
 "t": "2026-12-02T19:19:17.357683+09:00",
@@ -313,7 +321,15 @@
 "summary_en": "Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance …",
 "title_ko": "세계 10대 자동차 제조사 중 6개가 전고체 EV 배터리 제조사에 투자하고 있습니다.",
 "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
-"url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+"url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+"ai": {
+"title": "세계 10대 자동차 제조사 6곳이 전고체 배터리 개발에 참여",
+"points": [
+"세계 10대 자동차 제조사 중 6곳이 팩토리얼 에너지와 전고체 배터리 개발 계약을 체결했다.",
+"솔스티스 플랫폼은 최대 450Wh/kg의 에너지 밀도를 제공하며 90°C에서도 안정적이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5": {
 "t": "2026-12-02T06:46:25.950021+09:00",
