@@ -152,7 +152,7 @@
     "published": "2026-12-03T02:43:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 자동차 제조사 포드가 일산화탄소 위험으로 인해 약 80만 대의 SUV를 리콜한다.",
+    "title_ko": "포드, 일산화탄소 누출 위험으로 SUV 80만대 리콜",
     "translated": true,
     "summary_ko": "리콜 대상은 일부 브롱코 스포츠(Bronco Sport)와 이스케이프(Escape) SUV이며, 미국 규제 당국은 이 결함으로 인해 두 명이 사망할 수 있다고 밝혔습니다.",
     "companies": [
@@ -160,7 +160,11 @@
     ],
     "topic": null,
     "domain": "aljazeera.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "포드가 일산화탄소 누출 위험으로 미국에서 70만4000대 이상의 SUV를 리콜한다.",
+     "리콜 대상 차량은 2021~2024년 브롱코 스포츠 및 2020~2022년 이스케이프 모델이다."
+    ]
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -170,7 +174,7 @@
     "published": "2026-12-03T02:15:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Honda의 새로운 Alpha SUV는 우리가 원하지만 가질 수 없는 20,000달러짜리 EV입니다.",
+    "title_ko": "혼다, 인도에서 출시한 알파 전기 SUV 주목",
     "translated": true,
     "summary_ko": "혼다는 인도에서 생산된 최초의 100% 전기 SUV인 알파(Alpha)를 출시했습니다. 글로벌로 수출·판매될 예정…",
     "companies": [
@@ -178,7 +182,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "혼다, 인도에서 생산된 100% 전기 SUV 알파를 출시하며 글로벌 시장 수출 계획을 발표했다.",
+     "알파는 51.3kWh 배터리로 502km 주행 가능하며, 90kW 충전 시 32분 만에 80% 충전이 가능하다."
+    ]
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -188,7 +196,7 @@
     "published": "2026-12-03T00:25:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용하여 315마일의 주행 거리를 제공합니다.",
+    "title_ko": "토요타 전기 하이랜더, 미국산 배터리로 315마일 주행",
     "translated": true,
     "summary_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 탑재한 최초의 차량이 될 것입니다. 2028 토요타 하이랜더…",
     "companies": [
@@ -196,7 +204,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "토요타 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용해 최대 315마일 주행 가능하다.",
+     "2027년부터 미국과 캐나다에서 판매될 전기 하이랜더는 토요타 최초의 완전 전기 3열 SUV이다."
+    ]
    },
    {
     "title": "Tesla's November China-made EV sales fall 1.1% year on year",
@@ -228,13 +240,17 @@
     "published": "2026-12-02T20:40:03+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 계약 체결",
+    "title_ko": "팩토리얼, 글로벌 10대 자동차사와 전고체 배터리 개발 협약 체결",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "electrichybridvehicletechnology.com",
-    "coverage": 10
+    "coverage": 10,
+    "points": [
+     "팩토리얼은 익명의 글로벌 10대 자동차 제조사와 전고체 배터리 공동 개발 계약을 체결했다.",
+     "이 계약으로 팩토리얼의 자동차 파트너는 미국·유럽 EV 시장의 약 49%를 차지하는 6개사로 확대됐다."
+    ]
    },
    {
     "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
@@ -244,7 +260,7 @@
     "published": "2026-12-02T17:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다, 인도산 전기 SUV 아시아와 유럽에 수출 계획",
+    "title_ko": "혼다, 인도산 전기 SUV 아시아·유럽 수출 추진",
     "translated": true,
     "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
     "companies": [
@@ -252,7 +268,11 @@
     ],
     "topic": "실적·판매",
     "domain": "bloomberg.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "혼다, 인도산 전기 SUV를 일본을 포함한 아시아·유럽으로 수출할 계획이다.",
+     "인도의 글로벌 역할 확대에 따라 혼다의 수출 전략이 변화한다."
+    ]
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",

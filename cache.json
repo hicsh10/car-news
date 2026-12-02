@@ -13,7 +13,15 @@
 "summary_en": "Factorial Energy has signed a joint development agreement with an unnamed top 10 global automaker to test and develop its Solstice sulfide-based Factorial signs a development deal with a sixth top 10 …",
 "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 계약 체결",
 "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
-"url": "https://www.electrichybridvehicletechnology.com/news/factorial-signs-solid-state-battery-development-deal-with-unnamed-top-10-global-automaker.html"
+"url": "https://www.electrichybridvehicletechnology.com/news/factorial-signs-solid-state-battery-development-deal-with-unnamed-top-10-global-automaker.html",
+"ai": {
+"title": "팩토리얼, 글로벌 10대 자동차사와 전고체 배터리 개발 협약 체결",
+"points": [
+"팩토리얼은 익명의 글로벌 10대 자동차 제조사와 전고체 배터리 공동 개발 계약을 체결했다.",
+"이 계약으로 팩토리얼의 자동차 파트너는 미국·유럽 EV 시장의 약 49%를 차지하는 6개사로 확대됐다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YS3FuTHN3Z25UamNpcm9OWmlmSmFaV3pRazR2bGdwbm92WU9jdmZxbkJ3MWZvY0t5RHNORDRlZGp4aDFjZHRYS2VQSGdpQ3A0Sm0ybTMxVWY0aUlNZUJ6YjNSY2xhREdOb2hIWnR3?oc=5": {
 "t": "2026-12-03T04:43:39.742359+09:00",
@@ -21,7 +29,15 @@
 "summary_en": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global …",
 "title_ko": "Honda의 새로운 Alpha SUV는 우리가 원하지만 가질 수 없는 20,000달러짜리 EV입니다.",
 "summary_ko": "혼다는 인도에서 생산된 최초의 100% 전기 SUV인 알파(Alpha)를 출시했습니다. 글로벌로 수출·판매될 예정…",
-"url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/"
+"url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+"ai": {
+"title": "혼다, 인도에서 출시한 알파 전기 SUV 주목",
+"points": [
+"혼다, 인도에서 생산된 100% 전기 SUV 알파를 출시하며 글로벌 시장 수출 계획을 발표했다.",
+"알파는 51.3kWh 배터리로 502km 주행 가능하며, 90kW 충전 시 32분 만에 80% 충전이 가능하다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGYzOFVsOEhXMWhvTm91Y1VnR0gxSlNMbGRraVI4bmctR2xtc0dUNXJFVm1hazVwYnFuQXhDaU9tdWI2aktaTWRkM0RjUUNKalJQNkR0REpxbkgtcEVkaThfT0o5OW1HMDhYNHMzQkpvam05clhlZDZGQmg5RDRkX0dONUo5U2taU3NjRzhNQzdiZFVRM1QtV3UwamlIV0Z2Wkp1c0o4eFpLcGFVUm5R0gG0AUFVX3lxTE9iMHlqSEZuMHhpRmMtVmt5MXFBZVNUVGdqTUtnQU9xV2xJQjBlOXhhTWYtSXQyYnBxMlI0OHkybUZFdVpJTVpPSUZiSUMzV1ctSFdQQnAtc0FfYXJBUXNFdVJSbFQ3RUhVTU4wWTE2UW83NWd2SGZrT2ZkdnZuWlhOcVJ5N0FTMlZ2NnFkaER5ZEFxNmIwcWdBUTNGTXlCbUQzRmdzM0NGdTJiVnhna2lmU0NGdg?oc=5": {
 "t": "2026-12-03T04:43:37.974491+09:00",
@@ -29,7 +45,15 @@
 "summary_en": "The recall covers some Bronco Sport and Escape SUVs, and US regulators say the defect may be linked to two deaths.",
 "title_ko": "미국 자동차 제조사 포드가 일산화탄소 위험으로 인해 약 80만 대의 SUV를 리콜한다.",
 "summary_ko": "리콜 대상은 일부 브롱코 스포츠(Bronco Sport)와 이스케이프(Escape) SUV이며, 미국 규제 당국은 이 결함으로 인해 두 명이 사망할 수 있다고 밝혔습니다.",
-"url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
+"url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk",
+"ai": {
+"title": "포드, 일산화탄소 누출 위험으로 SUV 80만대 리콜",
+"points": [
+"포드가 일산화탄소 누출 위험으로 미국에서 70만4000대 이상의 SUV를 리콜한다.",
+"리콜 대상 차량은 2021~2024년 브롱코 스포츠 및 2020~2022년 이스케이프 모델이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RZWxnbGdSTXMzY3Z6RkJVelM5SjhFOElIRFp3am5QUXp3WWxXU2YtakRTM3UtMndhZGoxUnRwaGZ4VGt3cXBsVEhwRVo4VW5sbGNJ?oc=5": {
 "t": "2026-12-03T04:43:35.036808+09:00",
@@ -65,7 +89,15 @@
 "summary_en": "Toyota’s electric Highlander will be its first vehicle equipped with EV batteries produced in the US. The 2028 Toyota Highlander …",
 "title_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용하여 315마일의 주행 거리를 제공합니다.",
 "summary_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 탑재한 최초의 차량이 될 것입니다. 2028 토요타 하이랜더…",
-"url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/"
+"url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+"ai": {
+"title": "토요타 전기 하이랜더, 미국산 배터리로 315마일 주행",
+"points": [
+"토요타 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용해 최대 315마일 주행 가능하다.",
+"2027년부터 미국과 캐나다에서 판매될 전기 하이랜더는 토요타 최초의 완전 전기 3열 SUV이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5": {
 "t": "2026-12-03T02:43:33.769815+09:00",
@@ -89,7 +121,15 @@
 "summary_en": "Honda Motor Co. plans to export its new India-made electric sport utility vehicle to Europe and Asia, including its home market of Japan, as the carmaker expands the country’s role in its global …",
 "title_ko": "혼다, 인도산 전기 SUV 아시아와 유럽에 수출 계획",
 "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-02/honda-plans-to-export-india-made-electric-suv-to-asia-and-europe"
+"url": "https://www.bloomberg.com/news/articles/2026-12-02/honda-plans-to-export-india-made-electric-suv-to-asia-and-europe",
+"ai": {
+"title": "혼다, 인도산 전기 SUV 아시아·유럽 수출 추진",
+"points": [
+"혼다, 인도산 전기 SUV를 일본을 포함한 아시아·유럽으로 수출할 계획이다.",
+"인도의 글로벌 역할 확대에 따라 혼다의 수출 전략이 변화한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5UjFHSXN4THU1TmVqcXRBWkdSUDV3VlVhT1V3UURVMk9BOXlDbGh4VXRDS0E5MGNrc2NXVlpZZU16OWhZX1lUallHdlp2c2tMalVtUHZYYXpqUkswV1RXYW1zWTkteF9mMXkwZjhaWHAzMzRleUdTd3JB?oc=5": {
 "t": "2026-12-03T02:43:24.382498+09:00",
