@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-02T10:30:22.607330+09:00",
+ "updated": "2026-12-02T13:03:06.966187+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[분석] 전기차, 살 때도 만들 때도 정부 지원…국산 점유율 회복될까",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375555",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5md1NZNDdFNkdlMC1oQkMyelJYUkJRXzNlMEkyRWJSV0gyRHRnN0V2dEZibVBpdXVlTTBpU2lFczJiN1FNTEpsSEhVZTg1YU1oaUx1S1NDNlRncHFuQ0hiakg5dVhFS1YwZFZLU9IBcEFVX3lxTFBtbVhGb251b0d3dVdSRXBwb1ptekQxY0RZcTJKQlJOVDdMRFhDM2NRbnFBTGViN0l3R21mT3BWRHZxR0xDZU5ycEtZcnJ0dmhyRjEzTUpVM05Jc1BLZWpYX29kU2RKNEtVOEN0Z2NTVWE?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-02T12:38:34+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "국산 전기차 세액공제 가시화에도…여전히 복잡한 셈법",
+    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/02/0007",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iVWx0TEJGN1hsT3lMN3hWYTlXdXliakthelg4SmlVLVQ5WVhEemVDSjRULTFMNkxsWW1YeXZWWVNlY0o2M2ZWSTdScjJTdEo5NjVuUmZpQzM5ZENHZFlFWlMzSU9HNHpMWDdTQg?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-02T10:48:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 1
+   },
    {
     "title": "[자동차업계 동향] 현대차ㆍ기아ㆍKGM (12.02)",
     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804246",
@@ -21,8 +47,8 @@
    },
    {
     "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
-    "link": "https://www.khan.co.kr/article/202612021014011",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YT2hZenQ4NTN5SGVITGV5NGd0ZFVRanVJVVhMWVpOTVdzR1FUUEJjM29yRGxOeHFyNEhydHlmQl95VVgyQW9TUTYzckFXWFZUNUpwN3lQSjRFZ9IBX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj?oc=5",
+    "link": "https://www.khan.co.kr/article/202612021014011/amp",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj0gFfQVVfeXFMUEVoVmF5TUtjMUdCblhjbk9YamV4YWZkRkJuOVNWaTNReTc3eDNjNlRlUndKc2NWY050M0FZR1ZXT0pKVERnemNfZTBDMndXLWZuSjNxTmNXTE1YMUlJeWM?oc=5",
     "source": "경향신문",
     "published": "2026-12-02T10:14:00+09:00",
     "category": "domestic",
@@ -36,19 +62,19 @@
     "coverage": 1
    },
    {
-    "title": "中 자동차, 유럽 공장까지 사들인다… 현대차·기아 ‘가격 경쟁’ 비상",
-    "link": "https://www.hdnews.co.kr/news/articleView.html?idxno=364548",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFRVMyUDk1YUZQdTF6dEJfb092Y1o1b3lIYjZ1cTljZjU4a2MtQVo5T0NYcFAtY2k5c3M5X0JhLWkwdUIxRFdENmxBRFM0M2IwZG45NEVyamhMMExtVWUtTXMtNXd3RGcwdGZz?oc=5",
-    "source": "www.hdnews.co.kr",
-    "published": "2026-12-02T10:04:54+09:00",
+    "title": "기아, 11월 미국서 현대차 넘었다…현대차 12%↓·기아 역대최고(종합)",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261202011651075",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3JnTXlrREhMa0pSMjlMM2dSSHFHVU1tTGEtcXlMY2NpSWZhR19Kajg0SkJKd3FocmxsYzZvUjkwMEo4bG1zVDVZMEJSMWFoQnlpQ0g1LTlRczc4RlF0TtIBYEFVX3lxTE9wQ3JnTXlrREhMa0pSMjlMM2dSSHFHVU1tTGEtcXlMY2NpSWZhR19Kajg0SkJKd3FocmxsYzZvUjkwMEo4bG1zVDVZMEJSMWFoQnlpQ0g1LTlRczc4RlF0Tg?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-02T10:09:46+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "기아",
+     "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "hdnews.co.kr",
+    "topic": null,
+    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -68,16 +94,16 @@
     "coverage": 1
    },
    {
-    "title": "중국산 공세에…국산 전기차 2천대 ‘배터리 구독제’ 도입",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290099.html",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZTnVQUGhnajMyRWRGM05ZSzJ5akxaTDRudDZFU2NSa2tJVkdyZXIzVVdJeVQ0VnRULUZQTEVDbi0xYVltX0dqeDNjMGNwcmR2clFUNU9JeWVydG1vS2pPTjFBclV1cXpiLS1wVWtGMUJsdw?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-02T09:04:00+09:00",
+    "title": "신차보다 비싼 중고차, 왜 생길까? 모델 X·캐스퍼 일렉트릭",
+    "link": "https://story.pay.naver.com/content/4099_24_C62",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DSU1aVWZLZTh4OFIzR0hqTjJueVZ0X3luRVNqTk10XzZTRVhQWFZ4VndnS25HRGdTc284WEV3VVc4T2FjdWNIdUlGNTZVOE93MFdaT2trdWswaTA?oc=5",
+    "source": "네이버페이 머니스토리",
+    "published": "2026-12-02T09:13:56+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
+    "topic": "신차·제품",
+    "domain": "story.pay.naver.com",
     "coverage": 1
    },
    {
@@ -93,7 +119,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 11
+    "coverage": 18
    },
    {
     "title": "[전기차 산업 육성] 자율주행·전기차 데이터 확보 범위 확대",
@@ -109,19 +135,6 @@
     "coverage": 1
    },
    {
-    "title": "中 공세에 감세 지원 나선 정부…완성차업계, 가격 인하로 답할까",
-    "link": "https://zdnet.co.kr/view/?no=20261201174139",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sanUxX2Q2UEtnTUdEbEZLUHRUZFJTYV9vR2lmQmxETDhLcHR2UGZwWXJOWmd0Sk5mMllCVUhhNUs0Q3g2S3V0OXpwRFRhNFQ0TVUtWVFR?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-02T08:30:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "글로벌 완성차, ‘오토 광저우’서 신차 절반 이상 휩쓸며 대반격… 中 기술 수혈",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGhyd0Z1ZWtIaDVPblBTNmw1MEUzM2Z6aUNvQmJCLVA4WG56UU1qeThlN3dMVE16ZWhCNFJScFRVU1RaTzFpVmk0a0RCeXk4VTdLd3pPVS03a1ZYM2RROEFHM3V5cmpFVUMtYkE1bzhnT0l2XzVYbGlTVzgyWmFlaEhwSE1UUFJG?oc=5",
@@ -132,19 +145,6 @@
     "companies": [],
     "topic": "신차·제품",
     "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "프랑스, 한국산 자동차 부품 EU 우대 반대…통상협상 변수",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120122030229869a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVW1mcFhMSzJqTTZveWVsWlNneWdJU0Y3NF9FRFRvWHpRbERVWjNaVmstdGdSVHNLYmNNVnNsdVctaEJhZ1BQLW1ZbUdRUzNFUks5clM4RjM3T0kyOXJmZFBMeTY5LW1lUnJBbzVxUk1QUzZuYm5ucFREdEtwZXg5M2hyZndwbzVU?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-02T04:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
     "coverage": 1
    }
   ],
@@ -170,6 +170,24 @@
     ],
     "topic": "인사·경영",
     "domain": "latinfinance.com",
+    "coverage": 1
+   },
+   {
+    "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
+    "link": "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
+    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTdiRE5BVWZ6SE5JVWt1Y2tzSUw4T1VRbVJ0WElJcXY2eVYxVzluTnhXVV9LNmE3eVk0MEltWklwR0h5UXozSjRBcmUxcEtrNnQ0b2RENGZlMk5oa2lrMmtQUzRwYkx4dTF1cWxBTWNUSUwyeWtlR3FlaUdFOWtIeUxPSy1IU2kxd0M1eGhMazFuVXlBSkRBaVR5MF9hWkUzZ0NPaU5zbThNOXgwbi1WXzdBVUYyRHlPWHhTV2lJWQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-02T08:31:14+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW, X7 루프 레일에 대한 미국 관세 부과로 2,370만 달러 지불",
+    "translated": true,
+    "summary_ko": "⁠럭셔리 ⁠자동차 제조사 BMW는 X7 ​차량용 맞춤형 루프 레일에 부과된 관세 ⁠고의를 ‌회피했다는 ‌주장을 해결하기 위해 2,370만 달러를 지불하기로 합의했습니다.",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
     "coverage": 1
    },
    {
@@ -236,7 +254,7 @@
     ],
     "topic": "생산·공장",
     "domain": "wardsauto.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Henry Ford laid its foundation stone. Now German plant is closing",
@@ -261,26 +279,22 @@
     "coverage": 1
    },
    {
-    "title": "Ford stops car production in Germany after nearly a century",
-    "link": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXN0RGdGb0pyX1NBek85RzNBQjhrTW1XQ1VuZG5BRkhGcDNUalE3ZXh3WkhuUUZObjFUWDdvT2t5Qkhrc0lPM3hZbWV0cnB3ZE81bmNRRUJ0ZUctLTBFUEFwMXFMZ3A5S2U5Q3ZxQ0dvNVViV3ZfbkNIS1dwMkJtOE0xaHAzZHlZUFRLOVdmeFJWWHdScmYxRS1KeFlWd9IBowFBVV95cUxNeDBCalNfOEs3MGM2U0VJMG01cVBVRkdNSFhRbHlXblF1UXYxZGc5cHBIWlRaUm0yNG9hVWN1eWZ4WTBKczJlbklCZ29ub0NkYnQ5X2lGVTZVRGd1VzFfLVpvTDliR2lsZDFCcV9GUjIwdWdNLV9BV0FlY2IyZkdPT0QyTElIa0FudEZiOUlvcmh3NnFuTDBsaFViQVFNOWEwaDhB?oc=5",
+    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+    "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSzZnRmptdzhJYVZtOWlUc1VWQ3dLZklmZ1Uwa3Jjb18xZDdPdUg3WU5lQktsZHlIRjNEZGZlVXlKM3hOcjN1SkFLTGt3empvMm1rald3YUlUeVh6SXpmcUdLMnQ2MHdUV3ZsMDFoRzR0bHE5NkttU0ZGbDhReEFhRmdR0gGHAUFVX3lxTE12d1k3UUdLWnp3b3lONG9QZEZGWDNJNVZSTXFCQkowNzZPOHpFN3VfZl9uNDJEdG1ISnJJNmg1aG1aNXNZakdhdUhRNkw5el81N1U1eVRYXzBLZmtrYXJPS0ZfdG9PZnp3WkdBSmRPY1I2d3hrRFZiQkQzQnlYZHFQWXEweXlRZw?oc=5",
     "source": "CNBC",
-    "published": "2026-12-01T21:02:50+09:00",
+    "published": "2026-12-01T22:11:51+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드 독일 자동차 생산 100년 만에 중단",
+    "title_ko": "포드, 독일에서 자동차 생산 중단, 최대 22억 달러 비용 부담",
     "translated": true,
-    "summary_ko": "포드는 높은 비용을 이유로 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 화요일 밝혔다.",
-    "points": [
-     "포드는 2028년 독일 공장에서 자동차 생산을 중단하고 22억 달러의 특별 비용을 감수할 예정이다.",
-     "차량 생산 종료로 2,300개의 일자리가 영향을 받지만, 부품 생산은 계속될 예정이다."
-    ],
+    "summary_ko": "Ford용 전기 자동차 2대를 생산하는 Cologne Niehl 공장의 차량 생산이 종료되면 약 2,300개의 일자리가 영향을 받을 것입니다.",
     "companies": [
      "포드"
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 11
+    "coverage": 3
    },
    {
     "title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
@@ -303,71 +317,50 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
-    "title": "OPmobility Secures Contract from Major Chinese Automaker",
-    "link": "https://autonews.gasgoo.com/articles/news/opmobility-secures-contract-from-major-chinese-automaker-2127637079173292033",
-    "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT0RFT0oyU1hkV3ZNakloaE40SktpSjU4YzJGS000R2FKZTVBdFhFalQtaW1JVmZxRDA2Q09UU2lMVlpwcVVadmg0Z1lzZTczUERnNEdGUE13ZVRhRE9tNkhVdkoteGJiTlFEQWtYaHFERmxFdmx1Vm11UTVZZkNyazJSR0VWX3JlQWMyTkx5bm5nbU5QX2lxQlVvMFZyVF94cExiSWhicTktSUJuMW1JNDhRdHkwQlVBdVE?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-01T14:33:03+09:00",
+    "title": "VinFast Buys Mercedes, Nissan’s Mexico Plant for $370 Million",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMEtjcW5RajA3MnJEbTljaHE1am9aeEYwVGpSckVLOURVdzBFalg2UENibDRhZUN4dkozLUFSSEZjNjFoOFV2N05Pbm85T3ZBejNfZFJjcTcxNl9RXzBKSXFnYzNwQ1VPOEc5WGh3Uy0zTTdDdnMxOUcyVEtuUWNOMXRzeVRXZ0l6Mll1ejRfYTk4YlpObEFsZUVqTnREVzJPTG8zWGt0MDdkZVEwOUcw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-01T11:52:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "OPmobility, 중국 자동차 업체와 고압 연료 탱크 공급 계약 체결",
+    "title_ko": "VinFast, Mercedes와 Nissan의 멕시코 공장 인수",
     "translated": true,
-    "summary_ko": "OPmobility는 이전에 연료 시스템 솔루션, 산업 역량 및 엔지니어링 지원을 공급하면서 자동차 제조업체와 오랜 파트너십을 유지해 왔습니다. 이 새로운 프로젝트의 시작…",
+    "summary_ko": "이번 거래로 VinFast는 Aguascalientes에 연간 200,000대의 차량을 생산할 수 있는 공장을 갖게 될 것이라고 회사가 11월 30일 밝혔습니다.",
     "points": [
-     "OPmobility, 중국 주요 자동차 제조업체에 INWIN 2.0 고압 연료 탱크 공급 계약을 체결했다.",
-     "이 프로젝트는 차세대 PHEV 모델을 대상으로 국내 및 ASEAN, 중동 시장 수요에 맞춰 생산된다."
+     "VinFast가 Mercedes와 Nissan의 멕시코 공장을 3억 7천만 달러에 인수했다.",
+     "인수로 Aguascalientes 공장에서 연간 20만 대 차량 생산이 가능해진다."
+    ],
+    "companies": [
+     "벤츠",
+     "닛산"
+    ],
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 3
+   },
+   {
+    "title": "The EV Charging Speed War Is Heating Up In America",
+    "link": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90RERiT1NTZjJ0RnN2eE0wZnhYQWFrMFNaZ2NsRWVVb2NJX0JPODM2dWJYbHEzMkNFMTFhbnpjZVdnRldLdHZBdlhXTDhsOUtPZDNSSURYenJfeW9nRzdZVWI3WlhiWVVvWnp3TzdkenRjRGdveWc?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-01T04:15:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 EV 충전 속도 경쟁 심화",
+    "translated": true,
+    "summary_ko": "EV 충전 네트워크는 더 높은 출력의 충전소를 구축하기 위해 경쟁하고 있습니다. Electrify America는 내년부터 800kW 충전기를 시범적으로 운영할 것이라고 밝혔습니다. EV 충전 공급업체가 점점 더 빠르게 출시됨에 따라…",
+    "points": [
+     "Electrify America 내년부터 800kW 충전기를 시범 운영한다.",
+     "EV 충전 네트워크가 높은 출력 스테이션 구축에 경쟁하고 있다."
     ],
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "autonews.gasgoo.com",
-    "coverage": 1
-   },
-   {
-    "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
-    "link": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMldNSUJhd1l1d1BXdXFoSXhkdXl2Mkl3N2stVXdEWmpXTGJVU1N5OWJPRnhVTkdUSUNPcjZROUZDUms3Q3lTelQ4SW1ieXo0T0E1WkdTcHpaTXkzekE5UDg5Z1F0bDRYUGFWWnlWVGRjbkJjMmNDWTQ1NFNWUnAtTm02bzg?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-01T00:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, ID. Buzz 미국 복귀 및 ID.4 대체 차량 출시 예정",
-    "translated": true,
-    "summary_ko": "미국에서 폭스바겐 오브 아메리카(Volkswagen of America)의 판매량은 2026년 3분기에 78,179대로 10.9% 더 감소했습니다. ID.4를 중단하고 ID반환을 연기한 후. 버즈, 폭스바겐의 미국 전기차 라인업은…",
-    "points": [
-     "폭스바겐은 ID. Buzz를 미국 시장에 복귀시키고 ID.4를 대체할 예정이다.",
-     "ID. Buzz는 최대 234마일 주행 거리와 6만 달러 이상의 가격으로 미국에서 인기를 끌지 못했다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-    "link": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
-    "source": "Reuters",
-    "published": "2026-11-30T11:07:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "베트남-중국 합작사 자동차 공장 가동",
-    "translated": true,
-    "summary_ko": "베트남 Geleximco 그룹과 중국 자동차 제조사 Chery Automobile의 합작 회사가 새로운 자동차 공장을 가동하고 반도체 및 로봇 공학 분야의 기반을 마련했습니다.",
-    "points": [
-     "베트남 Geleximco와 중국 Chery Automobile이 자동차 공장을 가동했다.",
-     "합작사는 반도체 및 로봇 공학 분야 기반을 마련했다."
-    ],
-    "companies": [
-     "체리"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 1
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 2
    }
   ]
  },
