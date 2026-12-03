@@ -1,18 +1,94 @@
 {
- "updated": "2026-12-03T10:50:32.587773+09:00",
+ "updated": "2026-12-03T16:14:36.232568+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "전기차 열관리, 소프트웨어 경쟁력으로 진화",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7223",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xcVY0VkFoaTlRUG1RaWI0b1k5WmZ4Rk1FeUl4TWszczM0QXk1aEtzSXZzZU5jYlUwN2xRSlp0b3AtRkFuMnE2cjF4S0Z0eVhZakF0dDNkcDd1LS1VNEJRakZTdG9DdDF3N0RmUUhBZXZUYkhu?oc=5",
-    "source": "www.autoelectronics.co.kr",
-    "published": "2026-12-03T10:41:50+09:00",
+    "title": "현대차, 울산EV공장 준공식 개최",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-ulsan-ev-plant-completion-ceremony",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0tCT1hXeEczd2RWRTQ2NnRvNWh1bXVBMlFqZHA4SkN5QTZkcFZjbVZxN2JIaHk0QnI4R1ZGYzFoYmRONTI1SWtOYWpQY1hrS0JGNVVNaXZLZHQ5LUhNeGlCb3k3bFd1Q28xdFcwQmx5cnhvdVpwZWg4bEpVMmlPd1V2bkFtM25TbTQ1cW8wQkdMbXZIRDRWbjg4WEFJdVE?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-03T15:54:38+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 10
+   },
+   {
+    "title": "[현장] 정의선 “자율주행 기술 개발 속도 내고 있다…2년 후 보고 있어”",
+    "link": "https://www.ekn.kr/web/view.php?key=20261203022418424",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nazFGVlRLOERiOHU4X0Z1bzJnZDJ4Wi1zVk5RZGdXRTI5cDRfR0FwdUF4Z2R6VXM4QTRWRGxTMUZFNEZwOHpjS29STmNSazlFUWhOZmU4MzhDMzhDeEVLdWhKSQ?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-03T15:12:43+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "autoelectronics.co.kr",
+    "domain": "ekn.kr",
+    "coverage": 2
+   },
+   {
+    "title": "韓총리 \"2030년 국내 전기차 생산 200만대…구매보조금도 개선\"",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261203134500001",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54N0U5VFY4SFhrdlozSXUtSWhMWjJxYmhKSWItdmxhWl9rR0s3RDJJMloteTdRYmIxTGNDOFluMV9GMUNaZmx2TDJ4UEZQZDhva2hYWV95MzRqN3EwTkxiatIBYEFVX3lxTE54N0U5VFY4SFhrdlozSXUtSWhMWjJxYmhKSWItdmxhWl9rR0s3RDJJMloteTdRYmIxTGNDOFluMV9GMUNaZmx2TDJ4UEZQZDhva2hYWV95MzRqN3EwTkxiag?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-03T15:01:18+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "\"중국 전기차 '빠른 세대교체' 비결은 다양한 공급처..현대차·기아도 주목해야\"",
+    "link": "https://www.mt.co.kr/amp/industry/2026/12/03/2026120312532311657",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2NHVYSW5kUm9FT2xYbTBTeENvUlBpczNFdlBCX1hCVTJYM3N1b0JmbVY4NTRmYWR0YlNCVng0MEw5TGc4ejVRUTU1SkhRMDdUdG9UTGdWZ3hfUDdQOE80dUtmYTg4dmFER21odUdLc3RfZ9IBckFVX3lxTFA2NHVYSW5kUm9FT2xYbTBTeENvUlBpczNFdlBCX1hCVTJYM3N1b0JmbVY4NTRmYWR0YlNCVng0MEw5TGc4ejVRUTU1SkhRMDdUdG9UTGdWZ3hfUDdQOE80dUtmYTg4dmFER21odUdLc3RfZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-03T15:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "울산시 \"현대차, 미래차 제조거점 도약하도록 적극 지원\"",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261203130500057",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoQnI4TUM3R1N0WjNQWF9XTWt5ZzJJVkFDT3ktcXFaMmJEVjJNb0YxcDZNUjVjMEVUWUNpUEwwcnlCNkdGdVdRVHUya2kxZmFMQ1lpTnhIaGRCNHhGMHVYStIBYEFVX3lxTFBoQnI4TUM3R1N0WjNQWF9XTWt5ZzJJVkFDT3ktcXFaMmJEVjJNb0YxcDZNUjVjMEVUWUNpUEwwcnlCNkdGdVdRVHUya2kxZmFMQ1lpTnhIaGRCNHhGMHVYSg?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-03T14:42:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "호주 11월 신차 시장 흔든 비야디·테슬라 급성장, 현대차 판매 34.4% 감소",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120313310410372bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUk1Vjk2ZVdOREtmdENTajBHSHdwRHdIVDFJZUFVbVNZLTRzdjZkYlczNW9pS3RtcUYwbkVxOEczMTd5dzlxcDZPX0pyZHdCdTlJVml2RWhtODBBWWFVTERWUjR2SFdEdHFJOXlOWUdndlluVkF0S09QbkhKaExMR1ppTldOcDdz?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-03T14:27:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD",
+     "테슬라",
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -28,54 +104,20 @@
     ],
     "topic": "실적·판매",
     "domain": "chosun.com",
-    "coverage": 2
+    "coverage": 5
    },
    {
-    "title": "현대차 내수 1위 탈환·기아 해외 호조…완성차 5사 1.0%↓",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375544",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMHNVVjRQb00tTFpFSHNCYXpRU25mMDRGd3I3bUZsNmZWZlZReDROMUtDalp6ZldVQmJMZ0hkTERHdTI1dmlxS3k2dm1OSFl2NzNwSHZPUHVTdk1ySllPUGxDZGdqR09VV2JaUNIBcEFVX3lxTE5CNkdZa2lxT3ZvOVJXVWtWMXBUZWx3dkVuN2V0eWhkejNUUmRFMlN4RFFEa25kWHJlRjFZakJEemlQejZZeXVYcll4WnpHUlU3bkNKVkxlb3c5eE41QmRUd09Tamg1eGRNMU1ZU0l6RkQ?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-03T10:20:21+09:00",
+    "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
+    "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-03T09:37:22+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "electimes.com",
-    "coverage": 2
-   },
-   {
-    "title": "11월 수입차 판매 10대 중 4대는 '테슬라'…전기차 성장세 지속",
-    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120309265396330",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZV9US3VHTnZ5aEtmR01HcEVaN2duUVAyMlZTaURlZnppaEplX3JWOVUwNXQ1TjNWQjNMUnU3RmxDUUttNWZDaW10TzVPZXZBU1BabU52TnNuX2pZU3ZxUENPbElMR3BhM2JmdtIBckFVX3lxTE9lMURoZ252eGVXZTgtQU41b19EakRNV0NnOTBsSEk2SW5OekZUSGQ0VGFtQjJEOVhRbVhHY3BvdVlTYU55bzRndVRGdDRrTXhmWmFNMTk1Y29UZWtZTW5BcjJSVzNTYUNXRkxsSUhsUFo5dw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-03T09:38:26+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "현대차·기아 등 5개사 9만4584대 리콜…조향장치 결함 집중",
-    "link": "https://dealsite.co.kr/articles/174006",
-    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QQ3hPOHRMRWdiTVlHYmNWUktQSnhfV1h6Zmt1aXk1dnEwZ2F4dkh0ejJ4VGQ4b0ZZZDFjUTRPLXhUejBwY1FfV1BFV0JaUG8?oc=5",
-    "source": "딜사이트",
-    "published": "2026-12-03T09:03:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "dealsite.co.kr",
-    "coverage": 4
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "imnews.imbc.com",
+    "coverage": 8
    },
    {
     "title": "자동차 업계, 전기차 국내생산세액공제 통과 환영",
@@ -91,34 +133,6 @@
     "coverage": 12
    },
    {
-    "title": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261203029300003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUNIBYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-03T08:46:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 3
-   },
-   {
-    "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkx0YU5PZGI0RlFBdU1oQm1URWdPeHJVeUV0X0FWdlprQlE4eHd5cGhWODNzc2tjS2V5M0l1dURBRkpJOWdKWm12U3NPYTQtcVVITE8xdTZudVRRbjI0SmZIcHF3eHM5a2pKSjZEUnlsTlRDa2F2Z1Q0cnhnWTBPZnB3aUpUUnBvNTdRbVdWWVRBaTc0ZTM0TWlVMUtIT1B0SnF4Vw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkx0YU5PZGI0RlFBdU1oQm1URWdPeHJVeUV0X0FWdlprQlE4eHd5cGhWODNzc2tjS2V5M0l1dURBRkpJOWdKWm12U3NPYTQtcVVITE8xdTZudVRRbjI0SmZIcHF3eHM5a2pKSjZEUnlsTlRDa2F2Z1Q0cnhnWTBPZnB3aUpUUnBvNTdRbVdWWVRBaTc0ZTM0TWlVMUtIT1B0SnF4Vw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-03T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "news.google.com",
-    "coverage": 20
-   },
-   {
     "title": "“美 자동차 업계, 관세 장벽에 안주 말아야… 中 전기차 노하우 배워야 생존”",
     "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612021842587970c8c1c064d_1",
     "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkh6TzYzaU9LZjVyMGt2cnZILUJxUjAycUtiRHhjZ3VITUZsajFTbGktbkZJYUZ0NWtQNmJ4ZHdOSW1JNlBTbnB6eUs1cDJKek96SWFpWktaVV9QV1NkZktZbEh1b0hyR2VFQ0o4Xy1fRFdEdGJSVDd0ejd5WlFhRnBDZVFjMmM?oc=5",
@@ -130,19 +144,6 @@
     "topic": "정책·규제",
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-03T01:50:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "korea.kr",
-    "coverage": 5
    }
   ],
   "global": [
@@ -192,26 +193,42 @@
     "coverage": 8
    },
    {
-    "title": "Tesla's November China-made EV sales fall 1.1% year on year",
-    "link": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
+    "title": "US House to vote next week on landmark Chinese car ban",
+    "link": "https://www.reuters.com/world/us/us-house-set-vote-chinese-car-ban-next-week-2026-12-02/",
+    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-02T21:43:51+09:00",
+    "published": "2026-12-03T01:02:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
+    "title_ko": "미 하원, 다음 주 중국산 자동차 금지 법안 표결 예정",
     "translated": true,
-    "summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
+    "summary_ko": "미 하원은 패스트트랙 규정에 따라 중국산 차량의 영구 금지에 대한 법안을 다음 주 표결에 부칠 예정이라고 의회 보좌관들이 밝혔습니다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/honda-plans-to-export-india-made-electric-suv-to-asia-and-europe",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm8zXzFTVVQxRFg3Y3d5NXo2SkxiVXA0ZExCTk1acTlXRlJVb2JXR2dZZnFiNng5eHhGWUZBT1QwQktmMGotU0hiVWtZMU9fMGhMeDN4dDFNdnR1Y1dvUVNxU1UzY2JvRTJBM3A1V3NsbU5kWXFLdHR0TkVrZGgxR2RLVjFtM3dCUXBMZWUzdE5TX3NyRWxfZDJ6N09UMUVlVXByTkhxSEVsdk5hQldkMU5mSkVRZw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-02T17:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 인도산 전기 SUV 아시아·유럽 수출 추진",
+    "translated": true,
+    "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
     "points": [
-     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
-     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
+     "혼다, 인도산 전기 SUV를 일본을 포함한 아시아·유럽으로 수출할 계획이다.",
+     "인도의 글로벌 역할 확대에 따라 혼다의 수출 전략이 변화한다."
     ],
     "companies": [
-     "테슬라"
+     "혼다"
     ],
     "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1
+    "domain": "bloomberg.com",
+    "coverage": 3
    },
    {
     "title": "Fully electric cars just outsold gas cars over a year in an EU first",
@@ -232,28 +249,6 @@
     "topic": "정책·규제",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-02T13:57:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
-    "translated": true,
-    "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
-    "points": [
-     "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
-     "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
-    "coverage": 1
    },
    {
     "title": "BYD Monthly Sales Rise to Two Year-High as Exports Surge",
@@ -297,7 +292,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
@@ -317,7 +312,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -361,7 +356,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 16
+    "coverage": 15
    }
   ]
  },
