@@ -159,13 +159,17 @@
     "published": "2026-12-04T02:52:48+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼 에너지(Factorial Energy)는 이름이 알려지지 않은 \"톱 10\" 자동차 제조업체와 파트너십을 맺었습니다.",
+    "title_ko": "팩토리얼 에너지, 익명 '톱 10' 자동차 제조사와 공동 개발 계약 체결",
     "translated": true,
     "summary_ko": "미국에 본사를 둔 배터리 제조 회사는 자동차 제조업체의 차량 성능 요구 사항에 대한 테스트를 위해 Solstice 셀을 제공할 예정입니다.",
     "companies": [],
     "topic": null,
     "domain": "finance.yahoo.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "익명의 '톱 10' 자동차 제조사와 전고체 배터리 공동 개발 계약을 맺었다.",
+     "6개 파트너사는 미국과 유럽 전기차 시장의 약 49%를 점유하고 있다."
+    ]
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -175,7 +179,7 @@
     "published": "2026-12-04T00:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차의 새로운 '모체' EV 공장은 제네시스 GV90을 시작으로 연간 20만 대의 EV를 생산할 수 있습니다.",
+    "title_ko": "현대차, 울산 전기차 공장 준공 연간 20만 대 생산",
     "translated": true,
     "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
     "companies": [
@@ -184,7 +188,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
+     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
+    ]
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
