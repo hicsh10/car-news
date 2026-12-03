@@ -441,7 +441,15 @@
 "title_ko": "완전 전기 자동차는 EU에서 처음으로 1년 동안 휘발유 자동차보다 많이 팔렸습니다.",
 "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
 "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-"ai_fail": 1
+"ai_fail": 1,
+"ai": {
+"title": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
+"points": [
+"EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
+"독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10QUU0cVMwUXVwcTEwNkhRT1I1aDFjcFVRTkIxYVlFWll4UTlpcFFjMVgxT1AzVlFYYURjaU01dzV5TkF3WTEzb2VLdEFKc3ltVEh5eDJFTHdTSUhxYWF0OGFEaHc?oc=5": {
 "t": "2026-12-02T21:54:01.693575+09:00",

@@ -217,13 +217,17 @@
     "published": "2026-12-02T16:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "완전 전기 자동차는 EU에서 처음으로 1년 동안 휘발유 자동차보다 많이 팔렸습니다.",
+    "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
     "translated": true,
     "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
+     "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
+    ]
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
