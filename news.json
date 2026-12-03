@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-04T05:55:00.289502+09:00",
+ "updated": "2026-12-04T07:30:28.983161+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
+    "link": "https://www.newspim.com/news/view/20261203001174",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-04T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "newspim.com",
+    "coverage": 2
+   },
+   {
+    "title": "30년만 국내 신공장 준공…\"전기차 생산 거점\"",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH202612040515419lf",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FV3dlWmRiY0VFSGtYV2ViMzliYTA5ZWhMblBqVzc4QUNCNElvYnhWYTU0WVk2MU9NTU9UQzdwT2JwMzU1ZGlLNkc5NS13bEZQWWJ1TFp4OHBuZHYzNG1NTmZ4YklMVlU?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-04T05:15:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 8
+   },
    {
     "title": "현대차 30년만에 국내 新공장… “미래 모빌리티 제조 혁신 기지로”",
     "link": "https://www.donga.com/news/Economy/article/all/20261204/135141095/2",
@@ -15,20 +43,7 @@
     ],
     "topic": "생산·공장",
     "domain": "donga.com",
-    "coverage": 3
-   },
-   {
-    "title": "EU 판매 전기차 70%, '메이드 인 유럽' 보조금 탈락 위기…완성차 업계 반발",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120322445439682bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTM4eEw1aVNJT0ExSnpnUGNaazhXUlowN2FRVlFucGFWMjRhcmpjZngzOTVCNnRWNXRqLVRYQWdyM09qVnZOTkMwZ1RxUjA2b2pwd0hUQ1FpeFdpNkwwTzYwWXBOUkViVUVoRjJ6TGRxaU5yeFpfRU1BallrdU13TUs3VjVZS3FP?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-04T03:40:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
@@ -76,21 +91,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 30년 만에 국내 新공장… 전기차 거점 본격 가동",
-    "link": "https://www.chosun.com/economy/auto/2026/12/04/PTBIMON7KNDRNJVVDDAIUUB4FY/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TcktzWDlTdVpEQkVFYy1KUm9RTkd0d2VtbTFaODNNNFUxcjUtN1lhQXQ4MHc4bHJxVVRFRExIZlhqNDNIaFNfVkVEalpOdlR5N014N3V5bzJIUHRabUFwaW1hbVF5ZzNEendQLWg2UFo4ODkxSzZGSmU1X2h6Ulk?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-04T00:31:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
     "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
     "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612031918242320fbbec65dfb_1",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW9IYmRUUVRzYzN1eWhYUVZvM3g5eTNEVjMybHRtOTNUWFl0dTBpdHNsZzRmX095OUczeS00aTFnYU5abnFCa1VOY0MyRlAzbWZIQ2l0eUZuMVZQekFwVGQya0JMTEYzMzlwUW45dzFZLTFuY2VJanBwbzY3Zll3Z3BZWTNHWVZz?oc=5",
@@ -107,21 +107,6 @@
     "coverage": 1
    },
    {
-    "title": "'AI 글래스' 자동차와 연결…벤츠·메타, 업계 최초",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091224",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkV3c0MkhDdzZEYkVxZnk4R2EwdDJxYkE0X01vaU1kaXhmX0R6Z01yaERGVnNBOGFRZXlva3ZGUkN3X2RMbjJ5WEJZSmNId0Z4Z1hiLWhmMEdNNkVjRkdkNktxQ3JQMHlBM3o5aHhSNUQ?oc=5",
-    "source": "신아일보",
-    "published": "2026-12-03T17:58:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "shinailbo.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "영국 자동차업계, 전기차 판매 의무 대체로 달성…테슬라 크레딧 흑자 1위",
     "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2197659",
     "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUi1pbFBvcnlIRlo2RDlxSnNNbWxYZjh2TVJoS2xqQTVjZ3YyU0NibzJvaVZESkZVNGRELVZBU1FXNlVoZDJyaDZBamJsbm0zWXVhVTdiRDFETnQ5VmVwTkp0Q3p0RV9JOEF0Y1ZQX2toSXBKM1B3?oc=5",
@@ -135,6 +120,19 @@
     "topic": "실적·판매",
     "domain": "kr.investing.com",
     "coverage": 1
+   },
+   {
+    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
+    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-03T14:48:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "korea.kr",
+    "coverage": 2
    },
    {
     "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
@@ -162,14 +160,14 @@
     "title_ko": "팩토리얼 에너지, 익명 '톱 10' 자동차 제조사와 공동 개발 계약 체결",
     "translated": true,
     "summary_ko": "미국에 본사를 둔 배터리 제조 회사는 자동차 제조업체의 차량 성능 요구 사항에 대한 테스트를 위해 Solstice 셀을 제공할 예정입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "finance.yahoo.com",
-    "coverage": 5,
     "points": [
      "익명의 '톱 10' 자동차 제조사와 전고체 배터리 공동 개발 계약을 맺었다.",
      "6개 파트너사는 미국과 유럽 전기차 시장의 약 49%를 점유하고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "finance.yahoo.com",
+    "coverage": 5
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -182,17 +180,17 @@
     "title_ko": "현대차, 울산 전기차 공장 준공 연간 20만 대 생산",
     "translated": true,
     "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
+    "points": [
+     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
+     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
+    ],
     "companies": [
      "현대차",
      "제네시스"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
-     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
-    ]
+    "coverage": 2
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -259,7 +257,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
@@ -326,6 +324,26 @@
     "coverage": 4
    },
    {
+    "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+    "link": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa01WMkluaDVDQWxPSkFFTFZ4RGU2emRaTGRVZjdHVzdLYVI5OG4wRl81QW9KV3JrM2ZHMnc0WEhva2VXc2ZjMmdzQ3ctM1lEYVJjTXRaUlloMVl5dm42bmFaY1A3Tmh5M0NQaEdHYVNzV1BQVl9Yc0dPWjdxUWhDSlNsU3RSamxBS012R3Q0Z2RXNWd0NGNNVGtucmxIcWRkYnc?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T16:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
+    "points": [
+     "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
+     "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
     "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
     "link": "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
     "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTdiRE5BVWZ6SE5JVWt1Y2tzSUw4T1VRbVJ0WElJcXY2eVYxVzluTnhXVV9LNmE3eVk0MEltWklwR0h5UXozSjRBcmUxcEtrNnQ0b2RENGZlMk5oa2lrMmtQUzRwYkx4dTF1cWxBTWNUSUwyeWtlR3FlaUdFOWtIeUxPSy1IU2kxd0M1eGhMazFuVXlBSkRBaVR5MF9hWkUzZ0NPaU5zbThNOXgwbi1WXzdBVUYyRHlPWHhTV2lJWQ?oc=5",
@@ -346,28 +364,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 5
-   },
-   {
-    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T07:21:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
-    "translated": true,
-    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
-    "points": [
-     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
-     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
-    ],
-    "companies": [
-     "루시드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
    }
   ]
  },
