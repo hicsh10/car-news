@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-04T01:18:45.687557+09:00",
+ "updated": "2026-12-04T03:46:43.765693+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "EU 판매 전기차 70%, '메이드 인 유럽' 보조금 탈락 위기…완성차 업계 반발",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120322445439682bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTM4eEw1aVNJT0ExSnpnUGNaazhXUlowN2FRVlFucGFWMjRhcmpjZngzOTVCNnRWNXRqLVRYQWdyM09qVnZOTkMwZ1RxUjA2b2pwd0hUQ1FpeFdpNkwwTzYwWXBOUkViVUVoRjJ6TGRxaU5yeFpfRU1BallrdU13TUs3VjVZS3FP?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-04T03:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "로봇 546대가 GV90 뚝딱 만든다…현대차의 '2.6조 승부수'",
+    "link": "https://www.hankyung.com/article/2026120382381",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WkF5R3BsSUJLZHRYRGcxendLRU50RHVLd2RzWTFRQlNXbk1tMzhfNVlCZUZCcTVSZm9HVElGTjAxeVR6MHhCMUFfZTFUc3owOU01YXJOMWVRZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-04T02:26:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120313115295833",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMzNpNmFnWk1iZkpKQmFzWWhHX041Rmd4ckdhcFJsNUVTZmJDeVh4QVR6dlBvMUljc0k3VERieUR6OHVESktUMVZIZTgxZW1TRlY1VV9VZ2RUTkZyZ3lQZkpieGRUN2RHdmQ1UNIBckFVX3lxTE0tbDlkX0Qtc1h5Rmk4Z1d2eldyRHozZ25kakJzbEZLd2hXT05OTjZlX2hVQnBKTjgyZkNfazAtYVNEM0tHQU9mLWladXpydXlwY1M1dGxDb2lQUy16dXJxaEhPckZrSzVMaGh0bnpEQjhyUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-04T01:30:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
    {
     "title": "중국산 테슬라, 수입차 ‘역대 최다’ 판매…11만대 돌파",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91dlFDRFFoUHdnY2Eza2ZLbFowTklsTndsa2ZOcElTUWpIVERjaWo2MTlOQWRxSmlFczV1T2Z3ZldiaE5zUXNEc2NUaDlwVE1LYjYxLS1zRkR2Q0s2X1BPbDhB?oc=5",
@@ -48,48 +91,19 @@
     "coverage": 1
    },
    {
-    "title": "현대차의 ‘미래차’…‘포니 고향’서 만든다",
-    "link": "https://www.joongang.co.kr/article/25484486",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZkxIZ0N1c1pwcDB6Y3dXS1RLaW1DTDl6Vmx6YlEtUFlMMTdsWHhPMnFjNVRGRFdacW5DRmtqc0dLcXRHVXktV29RVVdwaEMtRjk5clRR?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-04T00:02:00+09:00",
+    "title": "테슬라, 수입차 최초 연간 10만대 돌파…11월에도 1위",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027040",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hakNoZ2Znel9PeDcxb1dmR0NzNjEyX3lwYTR6TE5qS2UzUDVLc3VYcEZOek1fdXpid090UFh1RjZVMEEyMXo1ZGdjS3dmaWhaUC02N1U3OFppYkJaZWNmMzRvdDI?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-03T22:57:06+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "테슬라"
     ],
     "topic": null,
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612031918242320fbbec65dfb_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW9IYmRUUVRzYzN1eWhYUVZvM3g5eTNEVjMybHRtOTNUWFl0dTBpdHNsZzRmX095OUczeS00aTFnYU5abnFCa1VOY0MyRlAzbWZIQ2l0eUZuMVZQekFwVGQya0JMTEYzMzlwUW45dzFZLTFuY2VJanBwbzY3Zll3Z3BZWTNHWVZz?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-03T19:19:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "벤츠"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "30년 만의 자동차 공장...국산 전기차, 정부 지원에 탄력?",
-    "link": "https://www.ytn.co.kr/_ln/0102_202612031830120980",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42Z0p0bmltVTJuRGROZGJyZVBUOER2V1JlSUc1WmVZa2NsUFRCU3FoZ3ByZzNjMkNLaFlYWDZlWXRLMVJKYm9ZSmx2eVZNdHpMN0ktR3RRTHhxbTlaS1E?oc=5",
-    "source": "YTN",
-    "published": "2026-12-03T18:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "ytn.co.kr",
-    "coverage": 1
+    "domain": "m-i.kr",
+    "coverage": 6
    },
    {
     "title": "영국 자동차업계, 전기차 판매 의무 대체로 달성…테슬라 크레딧 흑자 1위 By Investing.com",
@@ -107,21 +121,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 울산EV공장 준공식 개최",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-ulsan-ev-plant-completion-ceremony",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0tCT1hXeEczd2RWRTQ2NnRvNWh1bXVBMlFqZHA4SkN5QTZkcFZjbVZxN2JIaHk0QnI4R1ZGYzFoYmRONTI1SWtOYWpQY1hrS0JGNVVNaXZLZHQ5LUhNeGlCb3k3bFd1Q28xdFcwQmx5cnhvdVpwZWg4bEpVMmlPd1V2bkFtM25TbTQ1cW8wQkdMbXZIRDRWbjg4WEFJdVE?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-03T11:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 13
-   },
-   {
     "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
     "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
@@ -132,7 +131,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "imnews.imbc.com",
-    "coverage": 10
+    "coverage": 11
    },
    {
     "title": "자동차 업계, 전기차 국내생산세액공제 통과 환영",
@@ -145,10 +144,26 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "seoulfn.com",
-    "coverage": 14
+    "coverage": 15
    }
   ],
   "global": [
+   {
+    "title": "Factorial Energy partners with unnamed “top ten” automaker",
+    "link": "https://www.just-auto.com/news/factorial-energy-partners-top-ten-automaker/",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHlSUVpyb0F4alpiWnhReHlVcjhpTlpYT0F1Y21UdHVLejMxOVpqOUNlcFcxdXJqQjhhaUJwM2JZaXUzNU4tY3dmbDFSMEcyY2Q4dDdQZzk4UnE5TDEzQk9PMDk2MnF6Nk1vTEJyUl92b0p2OUNjUmtQOTRSZmJrZw?oc=5",
+    "source": "Just Auto",
+    "published": "2026-12-04T01:54:12+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "팩토리얼 에너지(Factorial Energy)는 이름이 알려지지 않은 \"톱 10\" 자동차 제조업체와 파트너십을 맺었습니다.",
+    "translated": true,
+    "summary_ko": "미국에 본사를 둔 배터리 제조 회사는 자동차 제조업체의 차량 성능 요구 사항에 대한 테스트를 위해 Solstice 셀을 제공할 예정입니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "just-auto.com",
+    "coverage": 3
+   },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
@@ -160,16 +175,16 @@
     "title_ko": "토요타, 2027년 RAV4 미국 판매 기록 예상",
     "translated": true,
     "summary_ko": "RAV4는 일본 자동차 제조업체의 중요한 제품으로 지난 10년 동안 미국에서 가장 많이 팔린 차량 중 하나였지만 2026년에는 판매량이 감소했습니다.",
+    "points": [
+     "2025년 RAV4 미국 판매량은 약 47만 대로 기록적인 수준이었다.",
+     "2027년 RAV4 판매 기록 달성을 위해 올해부터 두 자릿수 판매 증가가 필요하다."
+    ],
     "companies": [
      "도요타"
     ],
     "topic": "실적·판매",
     "domain": "cnbc.com",
-    "coverage": 2,
-    "points": [
-     "2025년 RAV4 미국 판매량은 약 47만 대로 기록적인 수준이었다.",
-     "2027년 RAV4 판매 기록 달성을 위해 올해부터 두 자릿수 판매 증가가 필요하다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Automaker Earnings: How Production Costs Shape Net Income",
@@ -217,33 +232,11 @@
     "coverage": 5
    },
    {
-    "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-    "link": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGYzOFVsOEhXMWhvTm91Y1VnR0gxSlNMbGRraVI4bmctR2xtc0dUNXJFVm1hazVwYnFuQXhDaU9tdWI2aktaTWRkM0RjUUNKalJQNkR0REpxbkgtcEVkaThfT0o5OW1HMDhYNHMzQkpvam05clhlZDZGQmg5RDRkX0dONUo5U2taU3NjRzhNQzdiZFVRM1QtV3UwamlIV0Z2Wkp1c0o4eFpLcGFVUm5R0gG0AUFVX3lxTE9iMHlqSEZuMHhpRmMtVmt5MXFBZVNUVGdqTUtnQU9xV2xJQjBlOXhhTWYtSXQyYnBxMlI0OHkybUZFdVpJTVpPSUZiSUMzV1ctSFdQQnAtc0FfYXJBUXNFdVJSbFQ3RUhVTU4wWTE2UW83NWd2SGZrT2ZkdnZuWlhOcVJ5N0FTMlZ2NnFkaER5ZEFxNmIwcWdBUTNGTXlCbUQzRmdzM0NGdTJiVnhna2lmU0NGdg?oc=5",
-    "source": "Al Jazeera",
-    "published": "2026-12-03T03:18:32+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 일산화탄소 누출 위험으로 SUV 80만대 리콜",
-    "translated": true,
-    "summary_ko": "리콜 대상은 일부 브롱코 스포츠(Bronco Sport)와 이스케이프(Escape) SUV이며, 미국 규제 당국은 이 결함으로 인해 두 명이 사망할 수 있다고 밝혔습니다.",
-    "points": [
-     "포드가 일산화탄소 누출 위험으로 미국에서 70만4000대 이상의 SUV를 리콜한다.",
-     "리콜 대상 차량은 2021~2024년 브롱코 스포츠 및 2020~2022년 이스케이프 모델이다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "aljazeera.com",
-    "coverage": 8
-   },
-   {
     "title": "US House to vote next week on landmark Chinese car ban",
     "link": "https://www.reuters.com/world/us/us-house-set-vote-chinese-car-ban-next-week-2026-12-02/",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-03T01:02:00+09:00",
+    "published": "2026-12-03T09:55:56+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "미 하원, 중국산 자동차 금지 법안 표결 예정",
@@ -281,6 +274,24 @@
     "coverage": 1
    },
    {
+    "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+    "link": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEw2NlA0cEI5YU9SbFVXSk1SZGhDRUhnbHBiWDZydDg2UTZ4ZHNaNnltUmRURm50OFJQVWZoQ3VQYXV4bFRLZ0pnXzM0dVNXbml3UnNmWjBESEtqS1FWdXAxQlItZlM3NWpzUFNZejNjaWhWNHBVUUpWWV94QklQQXlKSHFZajBTY3ZvRDBnY3hjR3NF0gGaAUFVX3lxTFAwVE1pSTFzbExGVDZnX293dEJXeXRSMDZBd0NBNXVleDFTcV80ZXk1YUlrTWlXMEllNE9zMFV5UEMzSFY1YlhzV1Y0d0s4bEVMeEhWVHpkOTI1QjhHdGhkMll2M2NtOFhUVnJOcjhCNG1EeFBkeFdteWRZd0pyc2R2MVdpYTI5VHpXVzZRdVNNQkRIQ2Y5am44Q3c?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-02T23:57:49+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드, 2명 사망에 일산화탄소 누출로 미국 SUV 80만대 리콜",
+    "translated": true,
+    "summary_ko": "깨진 촉매 입구 콘에 대한 리콜은 1.5L 엔진이 장착된 일부 2021~2024년식 Bronco Sport 모델과 2020~2022 Escape 모델에 적용됩니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 9
+   },
+   {
     "title": "Honda to export India-made Alpha EV to Europe as Skoda Elroq rival",
     "link": "https://www.autonews.com/manufacturing/ane-honda-0-alpha-ev-india-exports-europe-asia-1202/",
     "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2tjajE4dWtiZTUxY2RFemxiVjh0aEMzRFNDNkZfek1vVTRVUk9hVVVGYzVLUUpHdzhIdVhsaWpuM3pkbE9tUkhMMmxYUnBrc2lwaDB5NTM3MjV4RFlOQlN3cjdYZ0V6NUFoNjhKa0RmTDNMYkc3VjdkSkE4aXFoSnVOYjdDdUlsTmFxREtwSlQ5ZXFJeVE?oc=5",
@@ -301,28 +312,6 @@
     "topic": "실적·판매",
     "domain": "autonews.com",
     "coverage": 4
-   },
-   {
-    "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-02T13:57:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
-    "translated": true,
-    "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
-    "points": [
-     "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
-     "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
-    "coverage": 1
    },
    {
     "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
@@ -364,7 +353,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 3
    }
   ]
  },
