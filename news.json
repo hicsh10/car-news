@@ -1,7 +1,78 @@
 {
- "updated": "2026-12-03T08:44:09.873780+09:00",
+ "updated": "2026-12-03T09:40:19.507436+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "EU 연간 신차 등록, 순수 전기차가 휘발유차 첫 추월",
+    "link": "https://www.fnnews.com/news/202612030840420333",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZnYzazBKSzFYaXp0dlhZRVJPMXo5VjdOS25xdnIzajV1RUxKalkwdG8tcGFPNG1sU3BQZGREY0dOZFgwcEstY1JhMF9PMF92ck5UY0E5YzhFUQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "published": "2026-12-03T09:04:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "fnnews.com",
+    "coverage": 7
+   },
+   {
+    "title": "현대차·기아 등 5개사 9만4584대 리콜…조향장치 결함 집중",
+    "link": "https://dealsite.co.kr/articles/174006",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QQ3hPOHRMRWdiTVlHYmNWUktQSnhfV1h6Zmt1aXk1dnEwZ2F4dkh0ejJ4VGQ4b0ZZZDFjUTRPLXhUejBwY1FfV1BFV0JaUG8?oc=5",
+    "source": "딜사이트",
+    "published": "2026-12-03T09:03:38+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "dealsite.co.kr",
+    "coverage": 5
+   },
+   {
+    "title": "자동차 업계, 전기차 국내생산세액공제 통과 환영",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644709",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNU04TGp0R2tCS1BsSThoc2EySGhEZ3NlT1huUHRTSXp0c1djU1dEOUVmUXYtNGpKUko2U1BvNFVrTU12TWJaV2ZVQjdndjFnZjRYTEZ2aXZmN0hHQ3hRVEFFODFyMGUyZUE?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-03T08:54:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "seoulfn.com",
+    "coverage": 8
+   },
+   {
+    "title": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
+    "link": "https://stock.mk.co.kr/news/view/1210411",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYzNUdGFuOXZiTnpwLUZCc2FfOFZTandUb1JIaWZ0bmptVXJkUFpLbjhzRHQ5VFMxRXFEMUdGM0pFUDhMNi1tZXl0RENUYWgxTHc?oc=5",
+    "source": "매일경제 마켓",
+    "published": "2026-12-03T08:46:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "stock.mk.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "[모닝 리포트] \"자동차, 벤츠 자율주행 상용화에 현대차 주목\"",
+    "link": "https://www.newspim.com/news/view/20261203000080",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OcGxTUkZIeFE1OGFMd3hTQXIzV2JTemdpTHRDSXYwYk9YU09NNjJ0RC1hdGhIQnQ0amtZUGtVRnAzT3Y1VkhPYklqcXpQRWJXMFltcHdYNGVMeVlV?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-03T08:41:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠",
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "newspim.com",
+    "coverage": 1
+   },
    {
     "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkx0YU5PZGI0RlFBdU1oQm1URWdPeHJVeUV0X0FWdlprQlE4eHd5cGhWODNzc2tjS2V5M0l1dURBRkpJOWdKWm12U3NPYTQtcVVITE8xdTZudVRRbjI0SmZIcHF3eHM5a2pKSjZEUnlsTlRDa2F2Z1Q0cnhnWTBPZnB3aUpUUnBvNTdRbVdWWVRBaTc0ZTM0TWlVMUtIT1B0SnF4Vw?oc=5",
@@ -15,75 +86,19 @@
     ],
     "topic": "신차·제품",
     "domain": "news.google.com",
-    "coverage": 2
+    "coverage": 17
    },
    {
-    "title": "자동차업계, 전기차 국내생산세액공제 국회 통과 환영…“국산 전기차 경쟁력 강화”",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jaWgxWmZ4ODd6QUhGbzdOR1M3eTlHNWE5Q29OV0l2VkNMdDRlclhMT3RwQXNjdTFwempvcExBNDk5WUlWaWxBZ2l4cWlXQW9FcVkzSw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jaWgxWmZ4ODd6QUhGbzdOR1M3eTlHNWE5Q29OV0l2VkNMdDRlclhMT3RwQXNjdTFwempvcExBNDk5WUlWaWxBZ2l4cWlXQW9FcVkzSw?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-03T08:07:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
-    "coverage": 5
-   },
-   {
-    "title": "전기차 국내생산 세액공제 국회 본회의 통과…車업계 “환영”",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NTlZEWWY0QkljcVpVQnZSbjFvY1RDaUU0azlrUGNldFF6aXZrTUdlSGRzZzdqNWdCY01lOU9tZUhxRF9pT2hpblhQQmwtR0E0YUFWTG9XdTJUMmpDckU4U1JsYVc?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NTlZEWWY0QkljcVpVQnZSbjFvY1RDaUU0azlrUGNldFF6aXZrTUdlSGRzZzdqNWdCY01lOU9tZUhxRF9pT2hpblhQQmwtR0E0YUFWTG9XdTJUMmpDckU4U1JsYVc?oc=5",
-    "source": "서울경제TV",
-    "published": "2026-12-03T08:05:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
-    "coverage": 5
-   },
-   {
-    "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-03T08:04:08+09:00",
+    "title": "경기연구원, “배터리 제조사가 거둬야… 2027년 5월이 마지막 기회”",
+    "link": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72135",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFZCMDNjRjNyaDBxeWgtX29LZ0ZYdWtmalBtUjJ1ZnlCbGdrVkZQOGJodl9pTFVHSmhQOGZVNUNQbnJzV3kxM0c0SV81NTN0MUdUR3kzaGlIU0gxSm9mSXFkeWRZSHo4UTFqRzZ5d19iVjFsYXU1OEV1ZElJZlFlOXMtYXE?oc=5",
+    "source": "경기도뉴스포털",
+    "published": "2026-12-03T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "벤츠, 완성차 최초로 메타 AI 글래스 연동... 2027년 초 S-클래스 등부터",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5scWxrd2lIbTRUbExuRkN1VnRlUjNWNk94TXUyQmJJQlpYbnM0MHg4MHBIc0ZWZDlmdmZCbW1YZzM0T21BZnpaRjM5UjBZMy1VX3luWTR1TTNpYWlVYkVHQWQtcw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5scWxrd2lIbTRUbExuRkN1VnRlUjNWNk94TXUyQmJJQlpYbnM0MHg4MHBIc0ZWZDlmdmZCbW1YZzM0T21BZnpaRjM5UjBZMy1VX3luWTR1TTNpYWlVYkVHQWQtcw?oc=5",
-    "source": "https://www.mocar.kr/",
-    "published": "2026-12-03T07:57:35+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ODMtOXR0UjdVS1c5eEJEN0pFeVc2eS1tWnBic3p6VGhNX2RYWVJta3Z1M2ZYbExYMWQxeUVMdjluV18yUnNvSkkzZG5JQlNrSnZpakVFQUNEUQ?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ODMtOXR0UjdVS1c5eEJEN0pFeVc2eS1tWnBic3p6VGhNX2RYWVJta3Z1M2ZYbExYMWQxeUVMdjluV18yUnNvSkkzZG5JQlNrSnZpakVFQUNEUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-03T06:01:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "news.google.com",
+    "domain": "gnews.gg.go.kr",
     "coverage": 1
    },
    {
@@ -113,21 +128,6 @@
     "coverage": 1
    },
    {
-    "title": "'AI 고객님' 모실 준비하는 현대차그룹",
-    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120219415582588",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15N2RsNWVhazB4eS1UcmwtUEpwQVhxaDlaREVyWjlfQUZTdEhaQWQ1Z0FkN3k2dGNvdmVTQ0RmYUtuRWFyOFB2dlBHNzZQalBVRUVsU3BjUENjTzF3ajBITERKajRacTY5cTFjbdIBckFVX3lxTE9KeEVqQkN5WmdaanFxVXpTcm1tTE1DWng0LTRWbC1fcjZLOEkwUEZCRlhlX1FGczA2MUtsc3REVEd3M0ZGVU1EdGNxQWJraDJ6ZHN0aUpueWtvRkY0RXFFNV9rdzZCcERxX2hWdmt0YXVMQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-03T03:54:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
@@ -138,7 +138,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "korea.kr",
-    "coverage": 6
+    "coverage": 5
    }
   ],
   "global": [
@@ -153,17 +153,17 @@
     "title_ko": "BYD와 Stellantis, 2027년 주식 매수 비교",
     "translated": true,
     "summary_ko": "Ford는 훨씬 더 많은 현금을 창출하는 반면 Stellantis는 대폭 할인된 가격으로 거래되며 둘 사이의 균형은 헤드라인에서 제시하는 것보다 더 첨예합니다.",
+    "points": [
+     "BYD는 중국 시장에서의 지배적 위치를 바탕으로 신에너지 자동차 및 배터리 제조 분야에서 성장하고 있다.",
+     "BYD 2025년 매출은 약 1,191억 달러로 전년 대비 2.2% 증가했으며 순이익률은 4.1%다."
+    ],
     "companies": [
      "BYD",
      "스텔란티스"
     ],
-    "topic": null,
+    "topic": "실적·판매",
     "domain": "fool.com",
-    "coverage": 1,
-    "points": [
-     "BYD는 중국 시장에서의 지배적 위치를 바탕으로 신에너지 자동차 및 배터리 제조 분야에서 성장하고 있다.",
-     "BYD 2025년 매출은 약 1,191억 달러로 전년 대비 2.2% 증가했으며 순이익률은 4.1%다."
-    ]
+    "coverage": 1
    },
    {
     "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
@@ -223,7 +223,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
@@ -309,7 +309,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
