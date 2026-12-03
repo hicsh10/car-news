@@ -1,19 +1,65 @@
 {
- "updated": "2026-12-03T09:40:19.507436+09:00",
+ "updated": "2026-12-03T10:50:32.587773+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "EU 연간 신차 등록, 순수 전기차가 휘발유차 첫 추월",
-    "link": "https://www.fnnews.com/news/202612030840420333",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZnYzazBKSzFYaXp0dlhZRVJPMXo5VjdOS25xdnIzajV1RUxKalkwdG8tcGFPNG1sU3BQZGREY0dOZFgwcEstY1JhMF9PMF92ck5UY0E5YzhFUQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-03T09:04:36+09:00",
+    "title": "전기차 열관리, 소프트웨어 경쟁력으로 진화",
+    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7223",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xcVY0VkFoaTlRUG1RaWI0b1k5WmZ4Rk1FeUl4TWszczM0QXk1aEtzSXZzZU5jYlUwN2xRSlp0b3AtRkFuMnE2cjF4S0Z0eVhZakF0dDNkcDd1LS1VNEJRakZTdG9DdDF3N0RmUUhBZXZUYkhu?oc=5",
+    "source": "www.autoelectronics.co.kr",
+    "published": "2026-12-03T10:41:50+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "fnnews.com",
-    "coverage": 7
+    "topic": "자율주행·SW",
+    "domain": "autoelectronics.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "테슬라, 수입차 최초로 연간 판매 10만대 돌파",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/03/DQQJXDA6IZDZ7DJ6FV7L7ORKWM/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa3AzZmdoeUZ3VTlaeG9ubTJ1OHVvaXlXLTNGbmpmOUVWOW9IWlBDekdOYnotdGZXUi13VW5jZjk1dWg5YmZPc2xNQW05RkZZZ195ejgxcEtFUjNKMkhXSWwzSFUtRkdrSjQtamFWUmVSZ01YT2tmdEMwX0JBeDdLOFpIMW1TSlFuM1JUXzZabw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-03T10:32:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "chosun.com",
+    "coverage": 2
+   },
+   {
+    "title": "현대차 내수 1위 탈환·기아 해외 호조…완성차 5사 1.0%↓",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375544",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMHNVVjRQb00tTFpFSHNCYXpRU25mMDRGd3I3bUZsNmZWZlZReDROMUtDalp6ZldVQmJMZ0hkTERHdTI1dmlxS3k2dm1OSFl2NzNwSHZPUHVTdk1ySllPUGxDZGdqR09VV2JaUNIBcEFVX3lxTE5CNkdZa2lxT3ZvOVJXVWtWMXBUZWx3dkVuN2V0eWhkejNUUmRFMlN4RFFEa25kWHJlRjFZakJEemlQejZZeXVYcll4WnpHUlU3bkNKVkxlb3c5eE41QmRUd09Tamg1eGRNMU1ZU0l6RkQ?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-03T10:20:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "electimes.com",
+    "coverage": 2
+   },
+   {
+    "title": "11월 수입차 판매 10대 중 4대는 '테슬라'…전기차 성장세 지속",
+    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120309265396330",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZV9US3VHTnZ5aEtmR01HcEVaN2duUVAyMlZTaURlZnppaEplX3JWOVUwNXQ1TjNWQjNMUnU3RmxDUUttNWZDaW10TzVPZXZBU1BabU52TnNuX2pZU3ZxUENPbElMR3BhM2JmdtIBckFVX3lxTE9lMURoZ252eGVXZTgtQU41b19EakRNV0NnOTBsSEk2SW5OekZUSGQ0VGFtQjJEOVhRbVhHY3BvdVlTYU55bzRndVRGdDRrTXhmWmFNMTk1Y29UZWtZTW5BcjJSVzNTYUNXRkxsSUhsUFo5dw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-03T09:38:26+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 2
    },
    {
     "title": "현대차·기아 등 5개사 9만4584대 리콜…조향장치 결함 집중",
@@ -29,7 +75,7 @@
     ],
     "topic": null,
     "domain": "dealsite.co.kr",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "자동차 업계, 전기차 국내생산세액공제 통과 환영",
@@ -42,36 +88,20 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "seoulfn.com",
-    "coverage": 8
+    "coverage": 12
    },
    {
     "title": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
-    "link": "https://stock.mk.co.kr/news/view/1210411",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYzNUdGFuOXZiTnpwLUZCc2FfOFZTandUb1JIaWZ0bmptVXJkUFpLbjhzRHQ5VFMxRXFEMUdGM0pFUDhMNi1tZXl0RENUYWgxTHc?oc=5",
-    "source": "매일경제 마켓",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261203029300003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUNIBYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUA?oc=5",
+    "source": "연합뉴스",
     "published": "2026-12-03T08:46:27+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "stock.mk.co.kr",
+    "domain": "yna.co.kr",
     "coverage": 3
-   },
-   {
-    "title": "[모닝 리포트] \"자동차, 벤츠 자율주행 상용화에 현대차 주목\"",
-    "link": "https://www.newspim.com/news/view/20261203000080",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OcGxTUkZIeFE1OGFMd3hTQXIzV2JTemdpTHRDSXYwYk9YU09NNjJ0RC1hdGhIQnQ0amtZUGtVRnAzT3Y1VkhPYklqcXpQRWJXMFltcHdYNGVMeVlV?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-03T08:41:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠",
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "newspim.com",
-    "coverage": 1
    },
    {
     "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개",
@@ -86,33 +116,7 @@
     ],
     "topic": "신차·제품",
     "domain": "news.google.com",
-    "coverage": 17
-   },
-   {
-    "title": "경기연구원, “배터리 제조사가 거둬야… 2027년 5월이 마지막 기회”",
-    "link": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72135",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFZCMDNjRjNyaDBxeWgtX29LZ0ZYdWtmalBtUjJ1ZnlCbGdrVkZQOGJodl9pTFVHSmhQOGZVNUNQbnJzV3kxM0c0SV81NTN0MUdUR3kzaGlIU0gxSm9mSXFkeWRZSHo4UTFqRzZ5d19iVjFsYXU1OEV1ZElJZlFlOXMtYXE?oc=5",
-    "source": "경기도뉴스포털",
-    "published": "2026-12-03T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "gnews.gg.go.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 팔수록 수익성 악화…완성차 업계의 딜레마",
-    "link": "https://www.hankyung.com/article/202611198070G",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SFVPaU1iMWpMbWpKWXdyX2ZuSzlRdnprTGNzNWtUTmw2bVNPZjNha2hUYTZ4VVRoc1VTNVdLbWpDZVZJdE1IRndJbXhGUzQwZ2FEODZFUTEzQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-03T06:01:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
-    "coverage": 1
+    "coverage": 20
    },
    {
     "title": "“美 자동차 업계, 관세 장벽에 안주 말아야… 中 전기차 노하우 배워야 생존”",
@@ -163,7 +167,7 @@
     ],
     "topic": "실적·판매",
     "domain": "fool.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
@@ -185,7 +189,7 @@
     ],
     "topic": null,
     "domain": "aljazeera.com",
-    "coverage": 7
+    "coverage": 8
    },
    {
     "title": "Tesla's November China-made EV sales fall 1.1% year on year",
@@ -220,14 +224,14 @@
     "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
     "translated": true,
     "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
      "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
@@ -293,7 +297,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 5
    },
    {
     "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
@@ -313,7 +317,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "Two More Fords Are Headed For The EV Graveyard",
@@ -357,7 +361,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 11
+    "coverage": 16
    }
   ]
  },
