@@ -200,13 +200,17 @@
     "published": "2026-12-03T01:02:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미 하원, 다음 주 중국산 자동차 금지 법안 표결 예정",
+    "title_ko": "미 하원, 중국산 자동차 금지 법안 표결 예정",
     "translated": true,
     "summary_ko": "미 하원은 패스트트랙 규정에 따라 중국산 차량의 영구 금지에 대한 법안을 다음 주 표결에 부칠 예정이라고 의회 보좌관들이 밝혔습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "미 하원이 다음 주 중국산 차량 영구 금지 법안을 표결에 부칠 예정이다.",
+     "법안은 패스트트랙 규정에 따라 의회 보좌관들이 발표했다."
+    ]
    },
    {
     "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
