@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-04T03:46:43.765693+09:00",
+ "updated": "2026-12-04T05:55:00.289502+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차 30년만에 국내 新공장… “미래 모빌리티 제조 혁신 기지로”",
+    "link": "https://www.donga.com/news/Economy/article/all/20261204/135141095/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GRW9zQ2dWcURrQVNxTG00Mi05alV2T2swekFLYVhpeEl1ekM0M29Fc090UWJmSENhTVl2aFJkOVl1QUJzZXJtM2tiaFJPUGM4WGNQcHM4azlvb2JOVUxXX0NQU3dDS1lTYkpBQ0NyQ0xJdFhVU3fSAWZBVV95cUxQcTZTRWd4eTBnWWVKckMtcjJ4YWo4di1jcUdibjRYZWFtdHNtc0otVG55bm1tUHlLN25EQUhyR3hOTlZZTC1pX2gwZ2lGS1Z1a09PTW9MYmJORTdEZkM2SlA4TUpYSWc?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-04T04:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "donga.com",
+    "coverage": 3
+   },
    {
     "title": "EU 판매 전기차 70%, '메이드 인 유럽' 보조금 탈락 위기…완성차 업계 반발",
     "link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120322445439682bd56fbc3c_1",
@@ -13,21 +28,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "로봇 546대가 GV90 뚝딱 만든다…현대차의 '2.6조 승부수'",
-    "link": "https://www.hankyung.com/article/2026120382381",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WkF5R3BsSUJLZHRYRGcxendLRU50RHVLd2RzWTFRQlNXbk1tMzhfNVlCZUZCcTVSZm9HVElGTjAxeVR6MHhCMUFfZTFUc3owOU01YXJOMWVRZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-04T02:26:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -91,22 +91,38 @@
     "coverage": 1
    },
    {
-    "title": "테슬라, 수입차 최초 연간 10만대 돌파…11월에도 1위",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027040",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hakNoZ2Znel9PeDcxb1dmR0NzNjEyX3lwYTR6TE5qS2UzUDVLc3VYcEZOek1fdXpid090UFh1RjZVMEEyMXo1ZGdjS3dmaWhaUC02N1U3OFppYkJaZWNmMzRvdDI?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-03T22:57:06+09:00",
+    "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612031918242320fbbec65dfb_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW9IYmRUUVRzYzN1eWhYUVZvM3g5eTNEVjMybHRtOTNUWFl0dTBpdHNsZzRmX095OUczeS00aTFnYU5abnFCa1VOY0MyRlAzbWZIQ2l0eUZuMVZQekFwVGQya0JMTEYzMzlwUW45dzFZLTFuY2VJanBwbzY3Zll3Z3BZWTNHWVZz?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-03T19:19:57+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라"
+     "현대차",
+     "벤츠"
     ],
     "topic": null,
-    "domain": "m-i.kr",
-    "coverage": 6
+    "domain": "g-enews.com",
+    "coverage": 1
    },
    {
-    "title": "영국 자동차업계, 전기차 판매 의무 대체로 달성…테슬라 크레딧 흑자 1위 By Investing.com",
+    "title": "'AI 글래스' 자동차와 연결…벤츠·메타, 업계 최초",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091224",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkV3c0MkhDdzZEYkVxZnk4R2EwdDJxYkE0X01vaU1kaXhmX0R6Z01yaERGVnNBOGFRZXlva3ZGUkN3X2RMbjJ5WEJZSmNId0Z4Z1hiLWhmMEdNNkVjRkdkNktxQ3JQMHlBM3o5aHhSNUQ?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-03T17:58:17+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "shinailbo.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "영국 자동차업계, 전기차 판매 의무 대체로 달성…테슬라 크레딧 흑자 1위",
     "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2197659",
     "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUi1pbFBvcnlIRlo2RDlxSnNNbWxYZjh2TVJoS2xqQTVjZ3YyU0NibzJvaVZESkZVNGRELVZBU1FXNlVoZDJyaDZBamJsbm0zWXVhVTdiRDFETnQ5VmVwTkp0Q3p0RV9JOEF0Y1ZQX2toSXBKM1B3?oc=5",
     "source": "Investing.com 한국어",
@@ -132,28 +148,15 @@
     "topic": "정책·규제",
     "domain": "imnews.imbc.com",
     "coverage": 11
-   },
-   {
-    "title": "자동차 업계, 전기차 국내생산세액공제 통과 환영",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644709",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNU04TGp0R2tCS1BsSThoc2EySGhEZ3NlT1huUHRTSXp0c1djU1dEOUVmUXYtNGpKUko2U1BvNFVrTU12TWJaV2ZVQjdndjFnZjRYTEZ2aXZmN0hHQ3hRVEFFODFyMGUyZUE?oc=5",
-    "source": "서울파이낸스",
-    "published": "2026-12-03T08:54:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "seoulfn.com",
-    "coverage": 15
    }
   ],
   "global": [
    {
     "title": "Factorial Energy partners with unnamed “top ten” automaker",
-    "link": "https://www.just-auto.com/news/factorial-energy-partners-top-ten-automaker/",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHlSUVpyb0F4alpiWnhReHlVcjhpTlpYT0F1Y21UdHVLejMxOVpqOUNlcFcxdXJqQjhhaUJwM2JZaXUzNU4tY3dmbDFSMEcyY2Q4dDdQZzk4UnE5TDEzQk9PMDk2MnF6Nk1vTEJyUl92b0p2OUNjUmtQOTRSZmJrZw?oc=5",
-    "source": "Just Auto",
-    "published": "2026-12-04T01:54:12+09:00",
+    "link": "https://finance.yahoo.com/news/factorial-energy-partners-unnamed-top-175248516.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVRMakpQLWNmNVh2M2dxSlJfVG96ZHRzTjdWOTdzbWxPRndHcFBwSDhLemFiQzdQT05RMU1IeWZiMWtHaUR6bjA0ZHZHcUVQQnBaWVkzZGtXNHVZS2NZTXUxV19PNU9SMXl0Y1VDZmNHM0R0LUlHNl9nbWQ4M0RHMzdPQWRkcG9oVUh3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T02:52:48+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "팩토리얼 에너지(Factorial Energy)는 이름이 알려지지 않은 \"톱 10\" 자동차 제조업체와 파트너십을 맺었습니다.",
@@ -161,8 +164,27 @@
     "summary_ko": "미국에 본사를 둔 배터리 제조 회사는 자동차 제조업체의 차량 성능 요구 사항에 대한 테스트를 위해 Solstice 셀을 제공할 예정입니다.",
     "companies": [],
     "topic": null,
-    "domain": "just-auto.com",
-    "coverage": 3
+    "domain": "finance.yahoo.com",
+    "coverage": 5
+   },
+   {
+    "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+    "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXpOR0JzTEpqa09ZZTJndWRQNzF6YUVLaTVLRXVUZVJyLVZnenZJRGV0RE1ocUNaMEdvOHN2a0N3bTcydDFUazVGRVU2NDhteWlpYmpPQnZCaUtmQllJbE9oODE5WkRtTmVXb2oyelk4T1dsZ002dTB0X0xMU2dwdXBPSXZ5LTc5R3RseEV0YW1JdTFXX0ZZMTExZTZXR1RaenYyS3NBWDZZMHBaM29rOUVaS01ZQQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-04T00:44:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대차의 새로운 '모체' EV 공장은 제네시스 GV90을 시작으로 연간 20만 대의 EV를 생산할 수 있습니다.",
+    "translated": true,
+    "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
+    "companies": [
+     "현대차",
+     "제네시스"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -274,28 +296,6 @@
     "coverage": 1
    },
    {
-    "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
-    "link": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEw2NlA0cEI5YU9SbFVXSk1SZGhDRUhnbHBiWDZydDg2UTZ4ZHNaNnltUmRURm50OFJQVWZoQ3VQYXV4bFRLZ0pnXzM0dVNXbml3UnNmWjBESEtqS1FWdXAxQlItZlM3NWpzUFNZejNjaWhWNHBVUUpWWV94QklQQXlKSHFZajBTY3ZvRDBnY3hjR3NF0gGaAUFVX3lxTFAwVE1pSTFzbExGVDZnX293dEJXeXRSMDZBd0NBNXVleDFTcV80ZXk1YUlrTWlXMEllNE9zMFV5UEMzSFY1YlhzV1Y0d0s4bEVMeEhWVHpkOTI1QjhHdGhkMll2M2NtOFhUVnJOcjhCNG1EeFBkeFdteWRZd0pyc2R2MVdpYTI5VHpXVzZRdVNNQkRIQ2Y5am44Q3c?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-02T23:57:49+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 일산화탄소 누출로 미국 SUV 80만대 리콜",
-    "translated": true,
-    "summary_ko": "깨진 촉매 입구 콘에 대한 리콜은 1.5L 엔진이 장착된 일부 2021~2024년식 Bronco Sport 모델과 2020~2022 Escape 모델에 적용됩니다.",
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "cnbc.com",
-    "coverage": 9,
-    "points": [
-     "포드, 2명 사망과 연관된 일산화탄소 누출로 미국 SUV 80만대 리콜 실시",
-     "2021~2024년 브롱코 및 2020~2022년 이스케이프 일부 모델 결함으로 추정"
-    ]
-   },
-   {
     "title": "Honda to export India-made Alpha EV to Europe as Skoda Elroq rival",
     "link": "https://www.autonews.com/manufacturing/ane-honda-0-alpha-ev-india-exports-europe-asia-1202/",
     "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2tjajE4dWtiZTUxY2RFemxiVjh0aEMzRFNDNkZfek1vVTRVUk9hVVVGYzVLUUpHdzhIdVhsaWpuM3pkbE9tUkhMMmxYUnBrc2lwaDB5NTM3MjV4RFlOQlN3cjdYZ0V6NUFoNjhKa0RmTDNMYkc3VjdkSkE4aXFoSnVOYjdDdUlsTmFxREtwSlQ5ZXFJeVE?oc=5",
@@ -337,24 +337,26 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 5
    },
    {
-    "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-    "link": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpub3gwaFlGb3cxckRZcXJjRXpNVVlET1NKUlpkNDNtbFI5YWF4UWZRRU1ZV0JaYmdGTUUycHRJRHBNOGRzbEpMcUxFVGc4NTVTMDhkZTdCOGdOLVNaZzQ3QnNIQUU2ZzFnSVMzSjJfMVRtckp4Q0JtX2Y1RjN6RlpSTXdMN0xjNTlnTEFGRFI1eHMyM1ZXa291bUZzd2pPbV82NTYxTmFaZ21fdzF3?oc=5",
+    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+    "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGVCeEx1amgwSVMyUFJNUjZ0dm1GMXJ6eGNsT2RNQmR0aFpxT3BpUkJyNWhpbWcxajBvU19oY1dFYnBOR3NDTGdUZkFoX0g2d1dXRUtabERJR01mMUR1M2ZwRzM4eDdMTTZMeml2TG11RUxWaDJMUlRJaHBXcG81X2JTVmUtUllCZjRUeW5hOXNFa1NabzRwNUpKV3R6VHZxTFB3?oc=5",
     "source": "Electrek",
-    "published": "2026-12-02T05:38:00+09:00",
+    "published": "2026-12-02T07:21:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "세계 10대 자동차 제조사 6곳이 전고체 배터리 개발에 참여",
+    "title_ko": "루시드, 전기 SUV로 1,002km 주행 세계 신기록",
     "translated": true,
-    "summary_ko": "팩토리얼 에너지(NASDAQ: FAC)는 이제 글로벌 상위 10개 자동차 제조업체 중 6개사와 계약을 체결했습니다.",
+    "summary_ko": "루시드 그래비티(Lucid Gravity)는 충전을 위해 멈추지 않고 1,002km(623마일) 이상을 주행하여 기네스 세계 신기록을 세웠습니다.",
     "points": [
-     "세계 10대 자동차 제조사 중 6곳이 팩토리얼 에너지와 전고체 배터리 개발 계약을 체결했다.",
-     "솔스티스 플랫폼은 최대 450Wh/kg의 에너지 밀도를 제공하며 90°C에서도 안정적이다."
+     "루시드 그래비티가 1회 충전으로 1,002.98km 주행해 전기 SUV 최장 여행 기록을 세웠다.",
+     "기록은 프랑스에서 27시간 6분 56초 동안 산악 도로 등 다양한 조건에서 달성했다."
     ],
-    "companies": [],
+    "companies": [
+     "루시드"
+    ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 3
