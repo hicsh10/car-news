@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:58:03.403699+09:00",
+ "updated": "2026-12-05T05:43:58.448248+09:00",
  "categories": {
   "domestic": [
    {
@@ -54,7 +54,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "korea.kr",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -129,17 +129,17 @@
     "coverage": 1
    },
    {
-    "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
-    "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-03T09:37:22+09:00",
+    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
+    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
+    "source": "인베스트 | invest",
+    "published": "2026-12-04T12:38:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "imnews.imbc.com",
-    "coverage": 11
+    "domain": "investnews.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
@@ -148,20 +148,20 @@
     "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
     "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFpBemJ6MzZBS3MtUlJzME5jUjFGNl8zc0hYVEJkOHV1R3RJVG9CaW9LNlpETFp0aThyazNuWGxUc3ZPYWY4ZVU5eGQ5U1dwVTNJeTFmMERTU1dLSlVkUGdmOU43bWV5dW91V3VRM2tKU0xJc2k3b09FLUZsam1zSGQ1V0xaSVdBZXJCZG5TV0x2SjFsblUycGEybWE3UnZCZlF0YVFYeW1WX1RncUhnSWwtSFF2MVB0bzV6cWV3?oc=5",
     "source": "CompositesWorld",
-    "published": "2026-12-05T04:18:45+09:00",
+    "published": "2026-12-05T04:25:30+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "SGL, 독일 자동차업체 위해 오스트리아 복합 부품 생산 능력 확대",
     "translated": true,
     "summary_ko": "SGL Carbon은 새로운 프레스 및 사전 성형 라인을 통해 독일 자동차 제조업체의 고급 스포츠카용 복합 부품 생산을 증대하기 위해 오스트리아 현장을 확장했습니다.",
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "compositesworld.com",
-    "coverage": 1,
     "points": [
      "SGL Carbon, 독일 자동차 제조사를 위해 오스트리아 현장 복합 부품 생산 능력을 확장했다.",
      "1,500톤 복합 프레스와 자동화 사전 성형 라인 추가로 생산 능력 강화했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "compositesworld.com",
+    "coverage": 1
    },
    {
     "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
@@ -277,26 +277,26 @@
     "coverage": 2
    },
    {
-    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-    "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMkFjSHpoY2ZJeGRGWUNlTHVVNkFfT1JSQUw5dXZpTi1fNWZEckwzdjV4WmI1d28xbHNYWThBMHlVUURHTUQyOGtiUzM1OXBaU2NGTXlPN1dFeEFtT2ZycjZjNEE1UHJENWlF0gFwQVVfeXFMTjBFNWFaU1pNUVVYNHFuZDI1V1BVdzZwVWVNWllHVE81WEVmZGtaY3M0dExjLV9Yc0d0dEhiWHRJcjF6V0l1TzR2aUotR3FaNFZUeFBVRnVJM2NWWEpwVGJ6eGNJc1Flb01tUkZDeWZWTA?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-03T23:33:59+09:00",
+    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T23:35:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 2027년 RAV4 미국 판매 기록 예상",
+    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
     "translated": true,
-    "summary_ko": "RAV4는 일본 자동차 제조업체의 중요한 제품으로 지난 10년 동안 미국에서 가장 많이 팔린 차량 중 하나였지만 2026년에는 판매량이 감소했습니다.",
+    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
     "points": [
-     "2025년 RAV4 미국 판매량은 약 47만 대로 기록적인 수준이었다.",
-     "2027년 RAV4 판매 기록 달성을 위해 올해부터 두 자릿수 판매 증가가 필요하다."
+     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
+     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
     ],
     "companies": [
-     "도요타"
+     "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "cnbc.com",
-    "coverage": 2
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says",
