@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T23:14:22.565842+09:00",
+ "updated": "2026-12-05T01:48:09.391921+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
+    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5",
+    "source": "https://www.autoelectronics.co.kr/",
+    "published": "2026-12-05T00:15:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "autoelectronics.co.kr",
+    "coverage": 1
+   },
    {
     "title": "다 쓴 배터리가 다시 자원으로! '폐배터리 리사이클링' 수집 완료",
     "link": "https://www.korea.kr/video/index.html?newsId=148975231&pWise=mSub&pWiseSub=I1",
@@ -16,17 +29,19 @@
     "coverage": 1
    },
    {
-    "title": "자동차손해배상진흥원, 자율주행차 사고책임 가이드라인 공개… ‘선보상·후구상’ 원칙 제시",
-    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94249",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hRXVqRGRYNnRNNjVVT0JQV1FjZjBLM2RnUVNzVk1Wck9NWWp6ZkF1Q2lhNVNLUklwVkFpY0h2ODNnRHgwYUg0V2xSQi1ZX3FkTEVUeGZINGJ6LUxPaFVyUmI2WkFRT2ZaN0530gFvQVVfeXFMTmNTVzViY2FHQW96WVhSb0FEX3ZHdHJPMmJ0VjFFMUpzUVhDSUs1WDJKOFpsTVphcU5xT3hIVkVqeWJVcEI1cDRFNXpVQlVvNTdMNVZfV3JRME84cmFyX05Kc3dfS1REQ3A4WEtMdllR?oc=5",
-    "source": "한국보험신문",
-    "published": "2026-12-04T19:48:57+09:00",
+    "title": "울산시, 현대차에 4대 분야 공동협력 제안…자율주행·수소산업 등",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772854",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNWF6d3AtWjl3RDcyd1ItTlNfREdWX2xOZThiM2IwQnVlWk9lZVAwZFV1Ym9pbmVESUVUX3dneVhjc25FY0xPSkU0by01akJvejd0R04wZUxSWm1sN0xhc0dNWlJ1UnVxVFdkbUVn?oc=5",
+    "source": "국제뉴스",
+    "published": "2026-12-04T19:29:06+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "현대차"
+    ],
     "topic": "자율주행·SW",
-    "domain": "insnews.co.kr",
-    "coverage": 1
+    "domain": "gukjenews.com",
+    "coverage": 4
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -86,21 +101,6 @@
     "coverage": 2
    },
    {
-    "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화",
-    "link": "https://www.chosun.com/economy/industry-company/2026/12/04/Z3G7BULXK5APBNXUXGX2XUXNVE/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-04T14:28:36+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "chosun.com",
-    "coverage": 17
-   },
-   {
     "title": "현대차 위기론보다 더 심각한 ‘중국화’",
     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
@@ -116,76 +116,102 @@
     "coverage": 1
    },
    {
-    "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
-    "link": "https://imnews.imbc.com/news/2026/world/article/6870914_36926.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mUjZOQnd2Q0d6alJvcUpSU0tVSlRvTlJQUGpWcWR3ZlVPU19LUjJ2THZOQ3dYdWkxS3MyLVlEaml1WEhOanA3elB5V3ljUHdyLUJGYnF5UVVmclM0Tkg4VjlKdVhJdUJxZktWT1p3Z1hoLTFn0gF0QVVfeXFMT2ZSNk5Cd3ZDR3pqUm9xSlJTS1VKVG9OUlBQalZxZHdmVU9TX0tSMnZMdk5Dd1h1aTFLczItWURqaXVYSE5qcDd6UHlXeWNQd3ItQkZicXlRVWZyUzROSDhWOUp1WEl1QnFmS1ZPWndnWGgtMWc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-04T09:08:59+09:00",
+    "title": "[車산업 HOT 뉴스] 수입차 11월 3만3025대 등록…독일 3사 '엇갈린 성적표' 속 중국계 약진 뚜렷전월 대비 6.1%",
+    "link": "https://www.bizwnews.com/news/articleView.html?idxno=154166",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVlNFcEFhYkxmZXZsTXNrNlA4TWdCQUVVNnM1MnE5WklaOFpFdlpnNFZKdnQ0VXZNMmxMT3Qzbkd3Uy03V1hmNEdSUzRrTWJLU1NXV0hqU1BvWFBEMVh0RDNjVkNCYXpnakxZ?oc=5",
+    "source": "비즈월드",
+    "published": "2026-12-04T12:44:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "bizwnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
+    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
+    "source": "인베스트 | invest",
+    "published": "2026-12-04T12:38:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "imnews.imbc.com",
-    "coverage": 2
-   },
-   {
-    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
-    "link": "https://www.newspim.com/news/view/20261203001174",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-04T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "newspim.com",
-    "coverage": 2
+    "domain": "investnews.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Factorial Signs Solid-State Battery Agreement With Top 10 Automaker",
-    "link": "https://theevreport.com/factorial-solid-state-battery-joint-development-agreement-top-10-automaker",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGVzVEZiTjREd2pyaUFqYk9JcjVuYVV0cC1IZVJrczRhYnRpUlJiUHE4d1JjSzN4OXh2SnpfZmhuSlZ1MWxYRVF3R3VWR0Jad1FlNXRaOC05cUxrRW15ZS1ldVdHaUs3UFBNTnVVV18yb1lPY3RKSzU4cmFDTFk1N3pLMThfQi13Wng0My1KRXo1NGR0U1h6b0VqQ21lZkk?oc=5",
-    "source": "The EV Report",
-    "published": "2026-12-04T20:50:54+09:00",
+    "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
+    "link": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tczU5MUdvQVJEMlZCbzBTMTZGallPdHI3Q1JKSHEwbFlyTVNWTUMwaHdCSTBNM1RZTDlBaHdmVnRxeldDVjdTdERaMjZxZlBySEFlX2VvTWZ4WUhHOXRfZ3huNV95Z21SaGFYWWx3OE51cEZacFE?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-04T22:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 협약",
+    "title_ko": "전기세단 5대가 연습장에서 정면 대결을 펼쳤다. BMW i3가 쉽게 승리했습니다",
     "translated": true,
-    "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
-    "points": [
-     "팩토리얼 에너지가 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했다.",
-     "솔스티스 황화물 기반 전고체 배터리의 테스트 및 개발을 진행한다."
+    "summary_ko": "BMW i3는 Carwow의 5대 차량 주행거리 테스트에서 414마일을 주행했습니다. Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 및 BYD Seal을 어떻게 비교했는지 알아보세요.",
+    "companies": [
+     "BMW"
     ],
-    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "theevreport.com",
-    "coverage": 5
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
-    "title": "Ford to end car production in Germany after nearly a century",
-    "link": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
+    "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
+    "link": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
     "source": "Reuters",
-    "published": "2026-12-04T20:48:27+09:00",
+    "published": "2026-12-04T22:26:33+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 독일 자동차 생산 2028년 중단",
+    "title_ko": "Tesla, 규제 돌파구로 중국에서 운전 보조 업그레이드 출시",
     "translated": true,
-    "summary_ko": "포드는 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 밝혔다.",
-    "points": [
-     "포드가 2028년 중반 독일 자동차 생산을 중단한다.",
-     "약 2,300개의 일자리가 줄어든다."
+    "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
+    "companies": [
+     "테슬라"
     ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
+    "link": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnprVnlPUDRlcTNwb01LRHJudFBsbDN6YVQ5QWl2X1gyTTVhQWRrUEUyVDRaS05RLTZneG1RWWRnU3JaMGdINkMzckdXaEh1QXhFcmplMjEtVVVDZmdmenhPT0JPMU43Qk1CUnNpZ3BHeW9JMHpxYXJQdUNiakszNWFVc3J1VnhOc0ZxTXVZZUlSWlJfVlBneGozRWlDeDBBNXNlOQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T21:35:04+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "이 역사적인 자동차 제조업체는 적자 거래를 하고 있습니다. 모건스탠리는 재기할 수 있다고 말했다",
+    "translated": true,
+    "summary_ko": "포드 자동차는 지난 1년 동안 어려움을 겪었지만, 에너지 자회사가 성장함에 따라 주가는 이제 반등할 수 있다고 투자 은행은 말했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "cnbc.com",
+    "coverage": 2
+   },
+   {
+    "title": "Ford carbon monoxide recall renews safety questions, advocates say",
+    "link": "https://www.reuters.com/legal/litigation/ford-carbon-monoxide-recall-renews-safety-questions-advocates-say-2026-12-03/",
+    "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlFxOGhyckwyYzE3T1JYU0lEbVc2eDdEeWkyR3Bxc0VxV3V3VldBRFd2cXNNV1RZaEFEYVhURjlUUUk0NFZDSmpTVjdpblhxc0RZaFZMUEstVDMwT2ZBNEZPWi1salRlaG81SzFIRHQ2MFhXS2llMm9nanR1SldQWkFub3pFcDVhbUNKQ0pkQnZ1bFlrZFZ2VW0wUnZleEk3QzZzSGhxRGFsX3FqNlNJTHpac3FrajJzWVE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-04T07:36:52+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드 일산화탄소 리콜로 인해 안전 문제가 다시 제기되었다고 옹호자들은 말합니다.",
+    "translated": true,
+    "summary_ko": "두 명의 사망과 관련된 결함으로 인해 포드 자동차가 약 80만 대의 스포츠 유틸리티 차량을 리콜하면서 회사가 충분히 신속하게 조치를 취했는지에 대한 조사가 다시 시작되었습니다.",
     "companies": [
      "포드"
     ],
-    "topic": "생산·공장",
+    "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 4
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -296,7 +322,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -319,61 +345,10 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "US House to vote next week on landmark Chinese car ban",
-    "link": "https://www.reuters.com/world/us/us-house-set-vote-chinese-car-ban-next-week-2026-12-02/",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-03T01:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미 하원, 중국산 자동차 금지 법안 표결 예정",
-    "translated": true,
-    "summary_ko": "미 하원은 패스트트랙 규정에 따라 중국산 차량의 영구 금지에 대한 법안을 다음 주 표결에 부칠 예정이라고 의회 보좌관들이 밝혔습니다.",
-    "points": [
-     "미 하원이 다음 주 중국산 차량 영구 금지 법안을 표결에 부칠 예정이다.",
-     "법안은 패스트트랙 규정에 따라 의회 보좌관들이 발표했다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
-    "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
-    "link": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUhzQUk3NkJPdEUyUkFOMTM0WHBJYnhuMHZPZjRZU1AxNWNaa2xRNDJWSlNpZi1yMHFmUWo4ckx3eUJ3SVMwY3pBdmNBT0tJRGh2XzZfalFVcHRJQlU0ai1GbVNtOTZXd2JQcjN5ejRLN2h5aVNxTEVXUS1YUVk0a1JaYlMzbHdUc3ZER2NuSQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-03T00:25:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타 전기 하이랜더, 미국산 배터리로 315마일 주행",
-    "translated": true,
-    "summary_ko": "토요타의 전기 하이랜더는 미국에서 생산된 EV 배터리를 탑재한 최초의 차량이 될 것입니다. 2028 토요타 하이랜더…",
-    "points": [
-     "토요타 전기 하이랜더는 미국에서 생산된 EV 배터리를 사용해 최대 315마일 주행 가능하다.",
-     "2027년부터 미국과 캐나다에서 판매될 전기 하이랜더는 토요타 최초의 완전 전기 3열 SUV이다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
