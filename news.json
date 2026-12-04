@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-04T13:09:42.675439+09:00",
+ "updated": "2026-12-04T14:51:24.962527+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[AI 카드뉴스] 전기차 배터리, 수명이 다하면 어떻게 될까?",
+    "link": "https://www.newspim.com/news/view/20261204000756",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbGh4UVU3d1dILXNFMDl1OFV3U2d1YTB2SjhZcWlOanZMeksxQnYweVBYUjg2VVZzUHFpQ2VLdGRHb2NZVW9rODRXTEx4OGRyU3p1RzRxeXQzZEh0?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-04T14:23:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
+    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
+    "source": "인베스트 | invest",
+    "published": "2026-12-04T12:38:10+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "investnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "운전자 없는 현대차 로보택시, 美 누빈다",
+    "link": "https://www.munhwa.com/article/11636360",
+    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JNVFVUHN2VTFCb3hWaTJPazhjZkE2Y3lxUG0tRXZoYXUzdXpYYm5JWHEzTEp2REYxTDVBaFVmQm1YQm54UEFjQVRrNG5INXhh?oc=5",
+    "source": "문화일보",
+    "published": "2026-12-04T12:04:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "munhwa.com",
+    "coverage": 3
+   },
    {
     "title": "자동차업계의 AI 업무 자동화, 첫 도구 3가지",
     "link": "https://brunch.co.kr/@kimbranding/136",
@@ -13,34 +54,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "brunch.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-04T11:36:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T10:06:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
@@ -56,7 +69,7 @@
     ],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
@@ -82,19 +95,21 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "yna.co.kr",
-    "coverage": 3
+    "coverage": 4
    },
    {
-    "title": "美 의회, 中 자동차 생산까지 차단…2042년까지 금지 추진",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612040834281749a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFllN1AyUmY0T3hhckV2STRYaC1CSmZPQ2lHQVJEZExJcTBZeXpGc05hUk43azdYbjZrQVdLWm1Xd1JYX2twRjhXRDRacEpoNzhTemMyNzZiVl9URTJ4WGh4VEFhdVVHSHRSTFI4UlozdWI1UlhJXzU0VUN5VjRFUjdCdENScDg?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-04T08:36:54+09:00",
+    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
+    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-04T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -111,21 +126,6 @@
     "topic": "로봇·모빌리티",
     "domain": "newspim.com",
     "coverage": 2
-   },
-   {
-    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
-    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-04T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 1
    },
    {
     "title": "중국산 테슬라, 수입차 ‘역대 최다’ 판매…11만대 돌파",
@@ -155,16 +155,16 @@
     "title_ko": "포드, Fathom EV로 핸즈프리 운전 저렴하게 제공",
     "translated": true,
     "summary_ko": "Ford는 더 많은 운전자가 실제로 감당할 수 있는 핸즈프리 운전을 만들고 싶어하며 30,000달러의 전기 자동차로 시작합니다.",
+    "points": [
+     "포드는 30,000달러 Fathom EV를 통해 핸즈프리 운전을 저렴하게 제공할 계획이다.",
+     "Fathom은 차세대 BlueCruise 시스템을 탑재해 고속도로 주행을 지원한다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 5,
-    "points": [
-     "포드는 30,000달러 Fathom EV를 통해 핸즈프리 운전을 저렴하게 제공할 계획이다.",
-     "Fathom은 차세대 BlueCruise 시스템을 탑재해 고속도로 주행을 지원한다."
-    ]
+    "coverage": 5
    },
    {
     "title": "Factorial signs development deal with unnamed automaker for Solstice solid-state cells",
@@ -177,14 +177,14 @@
     "title_ko": "팩토리얼, 익명 자동차 제조사와 전고체 배터리 공동 개발 협약 체결",
     "translated": true,
     "summary_ko": "Factorial Energy는 미래의 EV 애플리케이션을 위한 Solstice 전고체 배터리 셀을 발전시키기 위해 최고의 자동차 제조업체와 공동 개발 계약을 체결했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "chargedevs.com",
-    "coverage": 5,
     "points": [
      "팩토리얼은 익명 자동차 제조사와 Solstice 전고체 배터리 공동 개발 계약을 체결했다.",
      "양사는 Solstice 셀의 차량 통합 방안을 평가하고, 추가 개발 및 최적화를 위한 기초 자료를 확보할 예정이다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "chargedevs.com",
+    "coverage": 5
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -252,6 +252,24 @@
     "topic": "생산·공장",
     "domain": "reuters.com",
     "coverage": 5
+   },
+   {
+    "title": "Hyundai Opens $2 Billion EV Plant Into Tougher Global Market",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/hyundai-opens-2-billion-ev-plant-into-tougher-global-market",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVRZeU9KaG9WUS1hczQxWVR0NWRXVUFzLVpjOTdfQWRTR0JWcmd3UVVjeGg5Yk5VMlpndERqSkxmV3BNQmhiUVBlczJ2S2ppRUh2X2N0Mm9yTGpiTXRuYzlYM3JiVEktZXV5Z3ZnTG9oTU5EdUtuU1dQTFVNaGtEZzlqbDNVZFdoS0NTSG5LaGZVd2hTUjhab1UwU3c4Qlptb19RWVdyYlZUOU9iMkE4?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-03T14:49:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대자동차, 20억 달러 규모의 EV 공장을 더욱 험난한 글로벌 시장에 진출",
+    "translated": true,
+    "summary_ko": "현대차는 울산항 현대차 단지 내 옛 시험장 부지 55만㎡를 대상으로 새로 출시된 전기차 제네시스 GV90을 비롯한 모델 생산에 들어간다.",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
     "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
@@ -338,28 +356,6 @@
     "topic": "실적·판매",
     "domain": "autonews.com",
     "coverage": 4
-   },
-   {
-    "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-02T13:57:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
-    "translated": true,
-    "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
-    "points": [
-     "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
-     "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
-    "coverage": 1
    }
   ]
  },
