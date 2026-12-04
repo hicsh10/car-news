@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:50:30.818666+09:00",
+ "updated": "2026-12-04T20:52:14.881000+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,19 +16,6 @@
     "coverage": 1
    },
    {
-    "title": "라이드플럭스, 380억원 규모 자율주행 국책과제 주도",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027389",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQWgxTXU5SVJHVVktTVVRR2NVQ296dXRuVlRoRWtaM0JfdlMxLUZGZEM4cmp4SkMtZHFXZVlSTHhybzhqUmhfTU94UjllN2FqMXlqTE9TdXNaREgyRFA3a3I0Vmo?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-04T17:16:12+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "m-i.kr",
-    "coverage": 10
-   },
-   {
     "title": "제네시스, 美 자동차 브랜드 평가 3위 도약…신뢰성 개선 통했다",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
@@ -42,6 +29,19 @@
     "topic": null,
     "domain": "news.google.com",
     "coverage": 1
+   },
+   {
+    "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관으로 선정",
+    "link": "https://www.hellot.net/news/article.html?no=116937",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RRExERk9YZ1h2ZFRNSzdFaWNNUGstejJZOFVBcnpncEg1UFFXcnQybGhtQnNBcm9YMDhmcmJfdkxYam5kQVBOd18wbmFQWlI5QlJFcEhUYzQ2VGdwZ2VF?oc=5",
+    "source": "헬로티",
+    "published": "2026-12-04T16:23:25+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hellot.net",
+    "coverage": 11
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -101,6 +101,19 @@
     "coverage": 2
    },
    {
+    "title": "영국 11월 신차 판매, 2017년 이후 최대…전기차 판매 급증",
+    "link": "https://kr.investing.com/news/economy-news/article-93CH-2199224",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NMnZUNHNtcFM3M0wwVWFSNGlHdlVHM0UyTEpUUVpPODBZNk9ESmt4U1JJSHVHNEowRDU1d3VRczRPMl9DbWNnenlQbTVvNGgxWXlxQWd0bU1kYXZraXpCN0pvS0trZ2hSU21wcDc1X20?oc=5",
+    "source": "Investing.com 한국어",
+    "published": "2026-12-04T14:44:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "kr.investing.com",
+    "coverage": 1
+   },
+   {
     "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화",
     "link": "https://www.chosun.com/economy/industry-company/2026/12/04/Z3G7BULXK5APBNXUXGX2XUXNVE/",
     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
@@ -116,54 +129,65 @@
     "coverage": 18
    },
    {
-    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
-    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
-    "source": "인베스트 | invest",
-    "published": "2026-12-04T12:38:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "investnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
-    "link": "https://www.newspim.com/news/view/20261203001174",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-04T07:00:00+09:00",
+    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-04T09:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라"
+     "현대차"
     ],
-    "topic": "로봇·모빌리티",
-    "domain": "newspim.com",
-    "coverage": 2
+    "topic": null,
+    "domain": "hani.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Factorial Adds Another Top 10 Automaker to Solid-State Battery Development Push",
-    "link": "https://electriccarsreport.com/2026/12/factorial-new-automaker-partner-solstice-solid-state-batteries/",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHprcy1sOGQtaTNjUlk0UWhCYU9kd2hKUjdjUEhpRlY0Uk00a1BmR085cFdlTHF2STd6Q29PaXhQRVlJYndNU0lzX2NId1FCcTdza2dCSk9CcXJkV1g3S0FCUTZfMlB6YmVBTjlBYUlNaGJlVFluUEV0SFdpZ2dQQ2hUVzY2dXlLLU1QLWVsM2N2NzZ6MjdvX0RMMkVwZlRNeTlETg?oc=5",
-    "source": "Electric Cars Report",
-    "published": "2026-12-04T18:27:49+09:00",
+    "title": "Ford to end car production in Germany after nearly a century",
+    "link": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-04T20:48:27+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 전고체 배터리 개발에 또 다른 자동차 업체 추가",
+    "title_ko": "포드, 독일 자동차 생산 2028년 중단",
     "translated": true,
-    "summary_ko": "팩토리얼 에너지(Factorial Energy)는 에너지 밀도 450Wh/kg을 목표로 전고체 배터리를 발전시키기 위해 상위 10개 자동차 제조업체와 새로운 계약을 체결했습니다.",
+    "summary_ko": "포드는 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 밝혔다.",
     "points": [
-     "팩토리얼이 전고체 배터리 개발에 또 다른 상위 10개 자동차 제조사와 협력 계약 체결했다.",
-     "솔스티스 전고체 배터리 기술이 에너지 밀도 450Wh/kg과 높은 열 안정성을 갖추고 있다."
+     "포드가 2028년 중반 독일 자동차 생산을 중단한다.",
+     "약 2,300개의 일자리가 줄어든다."
     ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electriccarsreport.com",
-    "coverage": 4
+    "companies": [
+     "포드"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T06:36:46+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
+    "translated": true,
+    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
+    "points": [
+     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
+     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 5
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -339,28 +363,6 @@
     "topic": "실적·판매",
     "domain": "autonews.com",
     "coverage": 2
-   },
-   {
-    "title": "Tesla's November China-made EV sales fall 1.1% year on year",
-    "link": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-02T21:43:51+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
-    "translated": true,
-    "summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
-    "points": [
-     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
-     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1
    }
   ]
  },
