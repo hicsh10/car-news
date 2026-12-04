@@ -173,7 +173,7 @@
     "published": "2026-12-05T01:08:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "르노, '메이드 인 유럽'으로 인해 유럽 자동차 제조사들이 피해를 입을 수 있다고 경고",
+    "title_ko": "르노, '메이드 인 유럽' 규제로 유럽 자동차 업계 피해 우려",
     "translated": true,
     "summary_ko": "자동차 제조업체는 규정 초안의 \"매우 복잡한 텍스트\"로 인해 전기 자동차 판매 성공이 위험에 처할 수 있다고 말했습니다. …",
     "companies": [
@@ -181,7 +181,11 @@
     ],
     "topic": "정책·규제",
     "domain": "wardsauto.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "르노, '메이드 인 유럽' 규제로 유럽 자동차 제조사 피해 가능성 경고",
+     "전기차 판매 성공에 규정 초안 복잡성으로 인해 위협 가능성 제기"
+    ]
    },
    {
     "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
