@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:50:53.763258+09:00",
+ "updated": "2026-12-05T04:58:03.403699+09:00",
  "categories": {
   "domestic": [
    {
@@ -44,17 +44,17 @@
     "coverage": 1
    },
    {
-    "title": "다 쓴 배터리가 다시 자원으로! '폐배터리 리사이클링' 수집 완료",
-    "link": "https://www.korea.kr/video/index.html?newsId=148975231&pWise=mSub&pWiseSub=I1",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhLSjIwWmpodGNqWlg2ZU1NWEdzU24wa0JMLVRBYXllREx5eTFUZHJjRTlha2JKSTJkLWNnYndBTW1XSDRLdEg0dFdCbVR0UVhoeHcwR1hVN0YtTzFxNzN6bFNCdkFad1h6LWlrSG43Mkx3enQ4QXVZSzZOVVNNXzgzVQ?oc=5",
+    "title": "공적주택 21만 8000호 공급…청년 월세지원·자율주행 투자 확대",
+    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977128",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BZUlDT3FVTE81VkQxOXlINTVJdWpubkVuekZYTDQycmdhcGNHZ0RVU2I3eERaOVNoWWRGWV94VEpZX3U5NFZWa29yUmExM0lGdVNWSE5UZjZpanJNSTFTa2lTeGNHTmthT0Nfcw?oc=5",
     "source": "대한민국 정책브리핑",
-    "published": "2026-12-04T20:58:40+09:00",
+    "published": "2026-12-04T17:15:14+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
+    "topic": "자율주행·SW",
     "domain": "korea.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -129,20 +129,36 @@
     "coverage": 1
    },
    {
-    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
-    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
-    "source": "인베스트 | invest",
-    "published": "2026-12-04T12:38:10+09:00",
+    "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
+    "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-03T09:37:22+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "investnews.co.kr",
-    "coverage": 1
+    "domain": "imnews.imbc.com",
+    "coverage": 11
    }
   ],
   "global": [
+   {
+    "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
+    "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFpBemJ6MzZBS3MtUlJzME5jUjFGNl8zc0hYVEJkOHV1R3RJVG9CaW9LNlpETFp0aThyazNuWGxUc3ZPYWY4ZVU5eGQ5U1dwVTNJeTFmMERTU1dLSlVkUGdmOU43bWV5dW91V3VRM2tKU0xJc2k3b09FLUZsam1zSGQ1V0xaSVdBZXJCZG5TV0x2SjFsblUycGEybWE3UnZCZlF0YVFYeW1WX1RncUhnSWwtSFF2MVB0bzV6cWV3?oc=5",
+    "source": "CompositesWorld",
+    "published": "2026-12-05T04:18:45+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "SGL은 독일 자동차 제조업체를 위해 오스트리아 현장에서 복합 부품 생산 능력을 조정하고 구축합니다.",
+    "translated": true,
+    "summary_ko": "SGL Carbon은 새로운 프레스 및 사전 성형 라인을 통해 독일 자동차 제조업체의 고급 스포츠카용 복합 부품 생산을 증대하기 위해 오스트리아 현장을 확장했습니다.",
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "compositesworld.com",
+    "coverage": 1
+   },
    {
     "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
     "link": "https://www.reuters.com/business/world-at-work/union-says-wage-agreement-with-volkswagen-unrealistic-this-year-2026-12-04/",
@@ -154,16 +170,16 @@
     "title_ko": "폭스바겐, 연말 전 임금 협상 합의 기대 안해",
     "translated": true,
     "summary_ko": "독일 IG메탈 노조는 1월 7일 폴크스바겐과 3차 임금협상을 제안하며 연말 이전에는 합의가 이뤄질 것으로 기대하지 않는다며 파업 가능성을 높였다.",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1,
     "points": [
      "IG메탈 노조가 폴크스바겐과 3차 임금 협상 제안하며 연말 전 합의 가능성 낮다고 밝혔다.",
      "노조는 파업 가능성 제기하며 협상 진척 상황에 우려를 표명했다."
-    ]
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
@@ -255,28 +271,6 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
-    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-03T23:35:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
-    "translated": true,
-    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
-    "points": [
-     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
-     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
-    ],
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 1
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
