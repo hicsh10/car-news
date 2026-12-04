@@ -151,13 +151,17 @@
     "published": "2026-12-04T20:50:54+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 상위 10개 자동차 제조사와 전고체 배터리 계약 체결",
+    "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 협약",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "theevreport.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "팩토리얼 에너지가 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했다.",
+     "솔스티스 황화물 기반 전고체 배터리의 테스트 및 개발을 진행한다."
+    ]
    },
    {
     "title": "Ford to end car production in Germany after nearly a century",
