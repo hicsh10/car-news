@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:59:44.438620+09:00",
+ "updated": "2026-12-04T23:14:22.565842+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,16 +16,16 @@
     "coverage": 1
    },
    {
-    "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5",
-    "source": "www.autoelectronics.co.kr",
-    "published": "2026-12-04T18:15:54+09:00",
+    "title": "자동차손해배상진흥원, 자율주행차 사고책임 가이드라인 공개… ‘선보상·후구상’ 원칙 제시",
+    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94249",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hRXVqRGRYNnRNNjVVT0JQV1FjZjBLM2RnUVNzVk1Wck9NWWp6ZkF1Q2lhNVNLUklwVkFpY0h2ODNnRHgwYUg0V2xSQi1ZX3FkTEVUeGZINGJ6LUxPaFVyUmI2WkFRT2ZaN0530gFvQVVfeXFMTmNTVzViY2FHQW96WVhSb0FEX3ZHdHJPMmJ0VjFFMUpzUVhDSUs1WDJKOFpsTVphcU5xT3hIVkVqeWJVcEI1cDRFNXpVQlVvNTdMNVZfV3JRME84cmFyX05Kc3dfS1REQ3A4WEtMdllR?oc=5",
+    "source": "한국보험신문",
+    "published": "2026-12-04T19:48:57+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "autoelectronics.co.kr",
+    "domain": "insnews.co.kr",
     "coverage": 1
    },
    {
@@ -116,30 +116,32 @@
     "coverage": 1
    },
    {
-    "title": "[車산업 HOT 뉴스] 수입차 11월 3만3025대 등록…독일 3사 '엇갈린 성적표' 속 중국계 약진 뚜렷전월 대비 6.1%",
-    "link": "https://www.bizwnews.com/news/articleView.html?idxno=154166",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVlNFcEFhYkxmZXZsTXNrNlA4TWdCQUVVNnM1MnE5WklaOFpFdlpnNFZKdnQ0VXZNMmxMT3Qzbkd3Uy03V1hmNEdSUzRrTWJLU1NXV0hqU1BvWFBEMVh0RDNjVkNCYXpnakxZ?oc=5",
-    "source": "비즈월드",
-    "published": "2026-12-04T12:44:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "bizwnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
-    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
-    "source": "인베스트 | invest",
-    "published": "2026-12-04T12:38:10+09:00",
+    "title": "미국 의회, 중국차 수입·판매·현지 생산 2042년까지 금지 추진",
+    "link": "https://imnews.imbc.com/news/2026/world/article/6870914_36926.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mUjZOQnd2Q0d6alJvcUpSU0tVSlRvTlJQUGpWcWR3ZlVPU19LUjJ2THZOQ3dYdWkxS3MyLVlEaml1WEhOanA3elB5V3ljUHdyLUJGYnF5UVVmclM0Tkg4VjlKdVhJdUJxZktWT1p3Z1hoLTFn0gF0QVVfeXFMT2ZSNk5Cd3ZDR3pqUm9xSlJTS1VKVG9OUlBQalZxZHdmVU9TX0tSMnZMdk5Dd1h1aTFLczItWURqaXVYSE5qcDd6UHlXeWNQd3ItQkZicXlRVWZyUzROSDhWOUp1WEl1QnFmS1ZPWndnWGgtMWc?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-04T09:08:59+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "investnews.co.kr",
-    "coverage": 1
+    "domain": "imnews.imbc.com",
+    "coverage": 2
+   },
+   {
+    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
+    "link": "https://www.newspim.com/news/view/20261203001174",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-04T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "newspim.com",
+    "coverage": 2
    }
   ],
   "global": [
@@ -154,14 +156,14 @@
     "title_ko": "팩토리얼, 글로벌 10대 자동차 제조사와 전고체 배터리 개발 협약",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "theevreport.com",
-    "coverage": 5,
     "points": [
      "팩토리얼 에너지가 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했다.",
      "솔스티스 황화물 기반 전고체 배터리의 테스트 및 개발을 진행한다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "theevreport.com",
+    "coverage": 5
    },
    {
     "title": "Ford to end car production in Germany after nearly a century",
@@ -207,6 +209,28 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
+   },
+   {
+    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T23:35:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
+    "translated": true,
+    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
+    "points": [
+     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
+     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
+    ],
+    "companies": [
+     "현대차"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -272,7 +296,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -314,7 +338,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -337,32 +361,19 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Honda to export India-made Alpha EV to Europe as Skoda Elroq rival",
-    "link": "https://www.autonews.com/manufacturing/ane-honda-0-alpha-ev-india-exports-europe-asia-1202/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2tjajE4dWtiZTUxY2RFemxiVjh0aEMzRFNDNkZfek1vVTRVUk9hVVVGYzVLUUpHdzhIdVhsaWpuM3pkbE9tUkhMMmxYUnBrc2lwaDB5NTM3MjV4RFlOQlN3cjdYZ0V6NUFoNjhKa0RmTDNMYkc3VjdkSkE4aXFoSnVOYjdDdUlsTmFxREtwSlQ5ZXFJeVE?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-02T22:41:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 인도산 전기 SUV 유럽·아시아 수출 계획",
-    "translated": true,
-    "summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
-    "points": [
-     "혼다, 인도산 전기 SUV를 유럽과 아시아로 수출할 계획이다.",
-     "인도의 글로벌 역할 확대에 따라 수출 전략을 강화한다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "실적·판매",
-    "domain": "autonews.com",
-    "coverage": 2
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
