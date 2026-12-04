@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:40:28.048745+09:00",
+ "updated": "2026-12-05T08:45:01.271716+09:00",
  "categories": {
   "domestic": [
    {
@@ -28,22 +28,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "newsis.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
-    "link": "https://www.hankyung.com/article/2026120405761",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-05T07:13:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -99,6 +83,22 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+    "link": "https://www.hankyung.com/article/2026120405761",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-05T06:00:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라",
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
