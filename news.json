@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-05T07:45:11.564272+09:00",
+ "updated": "2026-12-05T08:40:28.048745+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹 싱크탱크 “내년 중국과 경쟁 더 심화…글로벌 수요 1.6% 증가 그쳐”",
+    "link": "https://mbiz.heraldcorp.com/article/10959683",
+    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52THVKQU9OcHZwTWIxRzlkQVV0UEVZbldZaHpFM2VhTUdlTDBNVFp5X0lrTEpGVXpZRTdMZ05PczZxcEc5bXIxNzVPXzlJbU9VS1VDTldEYw?oc=5",
+    "source": "헤럴드경제",
+    "published": "2026-12-05T08:00:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "mbiz.heraldcorp.com",
+    "coverage": 1
+   },
+   {
+    "title": "250만원이냐, 400만원이냐…성패는 세액공제 설계 [전기차 안방 사수③]",
+    "link": "https://www.newsis.com/view/NISX20261203_0003893755",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TjNZZUJzc2RaNHJheXpQX0ZaLXFXSWdBeGh0YjdOVmhJdEtZZGNTOTd2ZVBKNFlxbEtWQXhaT3dOWkNCdjBiTHRZU1JfTzRWbTdEX3Zadk45NlVJTHZSUtIBeEFVX3lxTFBNNmdlTXIwZEFpdG9VNmlwLUgwMWxnRGh4cFFKeFJfdDZLRkI5OXY5XzVfb3YzNHBKUXo2VldKNEtDelpXdTVLVGoyNzZFbnJ2b3NUazVqU3RucTV5RHZ5ekt2c2FLVE5qOUhCUTVDUVNhd3FqeVQ3aQ?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-05T08:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "newsis.com",
+    "coverage": 1
+   },
    {
     "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
     "link": "https://www.hankyung.com/article/2026120405761",
@@ -20,8 +48,8 @@
    },
    {
     "title": "“연말에 한 대라도 더”… 완성차 5사, 12월 내수방어 총력전",
-    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002631",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUnFYT0FUckhMbHFhUW82cjd2NHFLc3c2c3dFVFVSM1B3ZFhVcHRfMm9aZWN5elhmZXlEWFJRNVRIUV9hOUsza3pUVW16VHlPUl8yMWo5VzE3N2djUVBGZ0VMRENHMlIzRXQwY3RMelHSAXRBVV95cUxQdUdBZ0ZqLS1HTHd2bC1KcS1xYjNIMmozVmxJMG9weVcyTGZnMFN5RWhOUVRuM3N5U21TR2g5LWRvZzdkUXhpSXN1YXA4WEp1UzJydEthUDdSYjd3c2JSZ21FU3ZRV3FEOWw3MzdLOF9DSkNVMA?oc=5",
+    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000002631",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1R0FnRmotLUdMd3ZsLUpxLXFiM0gyajNWbEkwb3B5VzJMZmcwU3lFaE5RVG4zc3lTbVNHaDktZG9nN2RReGlJc3VhcDhYSnVTMnJ0S2FQN1JiN3dzYlJnbUVTdlFXcUQ5bDczN0s4X0NKQ1Uw0gF0QVVfeXFMUHVHQWdGai0tR0x3dmwtSnEtcWIzSDJqM1ZsSTBvcHlXMkxmZzBTeUVoTlFUbjNzeVNtU0doOS1kb2c3ZFF4aUlzdWFwOFhKdVMycnRLYVA3UmI3d3NiUmdtRVN2UVdxRDlsNzM3SzhfQ0pDVTA?oc=5",
     "source": "IT조선",
     "published": "2026-12-05T07:00:00+09:00",
     "category": "domestic",
@@ -33,8 +61,8 @@
    },
    {
     "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
-    "link": "https://kpinews.kr/newsView/1065562142715231",
-    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uYUZJN1FrbmJvTmdjQXR1Wm1TWEhyQ1pMdTZmbGhlU0Vya0JzYlhKRWFkb0VtR09fOVViR1NNOFRnZXlWdHV4T3RzSnBZR1p1SDRRMlFfUdIBU0FVX3lxTE90SGVOVnEwSjcta2lfcVU5YnBWdElWYmQ4ZjlCWDFOUl9pRUVZRHNHSC1LeUQ5ZHBCSDN4MFYzc2JON3FGelo3V25IY3Z0Vy1EemRF?oc=5",
+    "link": "https://m.kpinews.kr/amp/1065562142715231",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90SGVOVnEwSjcta2lfcVU5YnBWdElWYmQ4ZjlCWDFOUl9pRUVZRHNHSC1LeUQ5ZHBCSDN4MFYzc2JON3FGelo3V25IY3Z0Vy1EemRF0gFTQVVfeXFMT3RIZU5WcTBKNy1raV9xVTlicFZ0SVZiZDhmOUJYMU5SX2lFRVlEc0dILUt5RDlkcEJIM3gwVjNzYk43cUZ6WjdXbkhjdnRXLUR6ZEU?oc=5",
     "source": "KPI뉴스",
     "published": "2026-12-05T06:34:45+09:00",
     "category": "domestic",
@@ -44,7 +72,7 @@
      "GM"
     ],
     "topic": "신차·제품",
-    "domain": "kpinews.kr",
+    "domain": "m.kpinews.kr",
     "coverage": 1
    },
    {
@@ -74,33 +102,18 @@
     "coverage": 1
    },
    {
-    "title": "아틀라스 들어와서 사람 싹 없어진다?…현대차 회장이 밝힌 ‘사실은’ [이런뉴스]",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8730825",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUjFpUkZJUlZFRGpCNUhLcHItSlAxbUExX3pzREVRMVlBV0E5VGd6YUM2OTBFTTg5SXpUamluaUgydDdqa2g2cmFhZ0xFOWVjM01CM1djOGtkR2c?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-05T06:01:00+09:00",
+    "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
+    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733770",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CbkZVQklKYU9NT0ZNajgxRWtybF96SDhrOURnSFVpc0ktekt6eHExYWhtYlFVYTRWSWlJemdaUHBZREZ2MG1jZUNUQXNUaFh2d0pPZ1AyWjBEM3VhWGFpRTJnM2ZySTNx?oc=5",
+    "source": "www.ebn.co.kr",
+    "published": "2026-12-05T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 印 누적 판매 1000만대 달성…현지 생산거점 확충 속도",
-    "link": "https://www.sedaily.com/article/20123054",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lLWYwMVBYZHRyamhMd2t4LXNOTHo3cnFYQTk0SkJ2ckdfc2NFQy1reVNPUjJlaWpNR2xVakQ5eWVsaldUVGk2LVFPdTZoc21UY2fSAVNBVV95cUxQNkZJUjdBR0dtWXFWRU55QjFXcmQxM040RnF6Q0ZFc0w4UVVRR1cwOVdmWFVxRzhNOXU0bDFFbDlzZUROZ09iX0ZWeVVoaEZsUTdTUQ?oc=5",
-    "source": "서울경제",
-    "published": "2026-12-05T05:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "sedaily.com",
+    "domain": "ebn.co.kr",
     "coverage": 1
    },
    {
@@ -130,19 +143,6 @@
     "topic": null,
     "domain": "hani.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
-    "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-03T09:37:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "imnews.imbc.com",
-    "coverage": 11
    }
   ],
   "global": [
@@ -164,29 +164,6 @@
     "companies": [],
     "topic": "생산·공장",
     "domain": "compositesworld.com",
-    "coverage": 1
-   },
-   {
-    "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
-    "link": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
-    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXFKUlBUTV9sVDBibHJSWF82Z2xJSkRoeC1OYU1ya2kzSUJ0MUhoSkJWZnQ2b1hxbzdxMFNZVks3dktJM0hZZHlVTHRqLU5oS01IaUo1eVB0Z3NVU05hZGRYTUJJdm1OamctdXd4VHdrVmFVbzVoLWR6a1R4VWJ4dUVCZzNlNXE2UnlLZUJB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-05T03:28:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "5대 장거리 EV, 1회 충전으로 가장 멀리 주행하는 차는?",
-    "translated": true,
-    "summary_ko": "BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7 또는 BYD Seal. 가장 멀리 주행할 수 있는 전기차는?…",
-    "points": [
-     "BMW 신형 i3는 566마일의 WLTP 주행 거리를 제공하며 영국에서 가장 긴 주행 거리를 기록했다.",
-     "Tesla Model 3는 466마일의 WLTP 주행 거리로 테스트 차량 중 두 번째로 긴 주행 거리를 보였다."
-    ],
-    "companies": [
-     "BMW",
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -325,6 +302,28 @@
     "coverage": 2
    },
    {
+    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+    "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMkFjSHpoY2ZJeGRGWUNlTHVVNkFfT1JSQUw5dXZpTi1fNWZEckwzdjV4WmI1d28xbHNYWThBMHlVUURHTUQyOGtiUzM1OXBaU2NGTXlPN1dFeEFtT2ZycjZjNEE1UHJENWlF0gFwQVVfeXFMTjBFNWFaU1pNUVVYNHFuZDI1V1BVdzZwVWVNWllHVE81WEVmZGtaY3M0dExjLV9Yc0d0dEhiWHRJcjF6V0l1TzR2aUotR3FaNFZUeFBVRnVJM2NWWEpwVGJ6eGNJc1Flb01tUkZDeWZWTA?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-03T23:33:59+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 2027년 RAV4 미국 판매 기록 예상",
+    "translated": true,
+    "summary_ko": "RAV4는 일본 자동차 제조업체의 중요한 제품으로 지난 10년 동안 미국에서 가장 많이 팔린 차량 중 하나였지만 2026년에는 판매량이 감소했습니다.",
+    "points": [
+     "2025년 RAV4 미국 판매량은 약 47만 대로 기록적인 수준이었다.",
+     "2027년 RAV4 판매 기록 달성을 위해 올해부터 두 자릿수 판매 증가가 필요하다."
+    ],
+    "companies": [
+     "도요타"
+    ],
+    "topic": "실적·판매",
+    "domain": "cnbc.com",
+    "coverage": 2
+   },
+   {
     "title": "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says",
     "link": "https://www.reuters.com/world/china/stellantis-considering-partnership-with-chinese-automaker-germany-le-monde-says-2026-12-03/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDNDUzZJWVFvcTU5RFhTaUJPa3dnbjlKY1o3M3Vya2pmV2JZUDJtRUtZa1poZXBxalo3UkEzUWdNY2NGcklhckVfRGpFTzVpcENJUkR2NE9VdzAwMlZLZ0UzakpMUUZhRlVMaTluSGNQd01PdnpkNzFLQ1J4UGVySTZBVzdZRnk0c1BZSVE4RTQ4cU5MTDFVNmZoa0RBOUNqT1F5aVZBZF9mWVVjZVp3MDNyRHNWZjlaYVl0U0Jqc2l4eXdpd2c?oc=5",
@@ -344,7 +343,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "Ford to end car production in Germany after nearly a century",
