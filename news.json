@@ -1,13 +1,56 @@
 {
- "updated": "2026-12-04T09:40:27.029676+09:00",
+ "updated": "2026-12-04T11:57:32.154393+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "美하원 '中자동차 수입 금지법' 내주 표결…양원 초당적 합의",
+    "link": "https://www.news1.kr/world/usa-canada/6376210",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aV2NHVGg3WDc4Y2NQNGZKZ3laQWc3aDBfUDBQaEpQN1ZXMVdTN2xwSktKd01sRkY2dFgxMFBucDZiNS01X2xaX3pNcWN1cTE4a1hGRWRoeDc?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-04T11:24:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "news1.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 ‘울산EV공장’ 준공… 30년 만에 여는 전동화 전진기지",
+    "link": "https://www.donga.com/news/Economy/article/all/20261204/135142681/1",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fcjM5aEE1V3ZFVEo4UGRrZ1dieldFblNuNzE0UFY0eWM4aDNUQUFsaGtuWlRhc1NyNzhZQmtGVnQ3SzctVW1vREFteFRtXzBMZ0Fsc1gwT095U1ZaRmo3aXlPRXEybjF5ZGgtLXJLX2NQd25ZWlHSAWZBVV95cUxOV3FuQzRPcmlkTU5OWFAyTGtmc1R0ekRPQkdCWnRZSmhqdUdUQXc4dnJ4WTZrR1lRVzFJSkljU3E5R29xTzBXcFhTUHVNMFNNeDN5R0ZnS2Zob3lMclQ4QTNQenNKNXc?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-04T10:35:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "donga.com",
+    "coverage": 6
+   },
+   {
+    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-04T10:06:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hani.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375608",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLTVycWRJQzV1SkRrNGZiSDdNLXpUR05qOXNqWS1JNmZ5ZE0taExnNWpBbnNTbG13akhCcWJWMjhOMDkyX3R2M25vYW90T2NTTGdDQ0I0YXZzUkY4UEJPMk9JZkg3b05abEpaYdIBcEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aUI?oc=5",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375608",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aULSAXBBVV95cUxNVjVsTUFWS3V1N1BDM0NuMFlDRWRKLTk1eFRRdmlKQ1dsRG5aWERwdFEtTG9mSzFjWGxQb0pfV3hCY1lPUDRlR2s3MnpQb0NYaUpwYXBkS1czc2U4U0w3a3Z0NU1OY2RfYmZpdFMyemlC?oc=5",
     "source": "전기신문",
-    "published": "2026-12-04T09:26:45+09:00",
+    "published": "2026-12-04T09:30:20+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -17,8 +60,8 @@
    },
    {
     "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
-    "link": "https://www.yna.co.kr/view/AKR20261204032500008",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84aTVkSkNXVXV0clVqOXZPOVZLNzlNOEFzcUtkc1hnc1RwbUMzWjV1R0l6WkxoTWl0dEVyODZ3RkZiSjhRb1BlT2paTTNTdkFaMFhaQTdGaU1oNUnSAWBBVV95cUxNS3I0TENyUTg4Y2hGb3d2c0UtbHREUFRUdUZNWURlSm5BelN2OGwyNmxTcUNUa2hqS0FXbWxZNEw2WE9hUWI2ZlJ3TEY1ZHJGWU1kaDYtQnhmT0VMdFZKeV8?oc=5",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261204032500008",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5X9IBYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5Xw?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-04T09:06:43+09:00",
     "category": "domestic",
@@ -33,8 +76,8 @@
    },
    {
     "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
-    "link": "https://www.yna.co.kr/view/AKR20261204028200009",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGduRGpBbUcxb2U1MjVOcEV4VmJsMUVzaExTX3JmTjZneHc3cEp5V3BMV0x5enJCOWN2UHRNOW5JMERfZTlYQ1pGNjZlYmIwSXlxQ19JMVlTWE3SAWBBVV95cUxNZHBCVDB4c1I0ZHp6YW5aLW1reW01eldSbmVKVjA0WVYtZTBNbGJpRmtqVllUQmxZMktYaGgxejVjWGVyRHR3TEt2MnNwN0pYaXZURnhUQ3d3N1N3enVpTDI?oc=5",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261204028200009",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMtIBYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMg?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-04T08:43:44+09:00",
     "category": "domestic",
@@ -42,7 +85,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 3
    },
    {
     "title": "美 의회, 中 자동차 생산까지 차단…2042년까지 금지 추진",
@@ -58,54 +101,11 @@
     "coverage": 1
    },
    {
-    "title": "한국투자증권 \"2차전지, 전기차 시장에서 LFP 시장 지배력 확대\"",
-    "link": "https://www.g-enews.com/article/Securities/2026/12/20261204083315374644093b5d4e_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1NxUkRiTll2cmVyVmlsQXhHcFF3WVo0UkE4NXFkUnRqb1RZR2F1STNQeF84OVJrd05WZUM0enVSc085M2ZqSm8ycGlQUG9JZUpmRDEwWjA5Z2FRTU9PN05QSE4yMlFuVmhfa3pwUG1TQzFMTllHNDV5dGlyY3VSZFpHV2NxNnpG?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-04T08:36:37+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[가봤더니] 30년 만의 현대차 신공장…달라진 자동차 생산 방식",
-    "link": "https://dealsite.co.kr/articles/174089",
-    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xdDB6NVl2OXh1MDMySC1BeHg3NFdsdGRBZzc1ZXBTeVo4VlY5ZHBMR2UwekQ3a05IU1RrNFZzRW1KMC1vT3FpOEhjaU50R3M?oc=5",
-    "source": "딜사이트",
-    "published": "2026-12-04T08:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "dealsite.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
-    "link": "https://www.newspim.com/news/view/20261203001174",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-04T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "newspim.com",
-    "coverage": 2
-   },
-   {
-    "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
-    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120313115295833",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMzNpNmFnWk1iZkpKQmFzWWhHX041Rmd4ckdhcFJsNUVTZmJDeVh4QVR6dlBvMUljc0k3VERieUR6OHVESktUMVZIZTgxZW1TRlY1VV9VZ2RUTkZyZ3lQZkpieGRUN2RHdmQ1UNIBckFVX3lxTE0tbDlkX0Qtc1h5Rmk4Z1d2eldyRHozZ25kakJzbEZLd2hXT05OTjZlX2hVQnBKTjgyZkNfazAtYVNEM0tHQU9mLWladXpydXlwY1M1dGxDb2lQUy16dXJxaEhPckZrSzVMaGh0bnpEQjhyUQ?oc=5",
+    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
+    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
     "source": "머니투데이",
-    "published": "2026-12-04T01:30:48+09:00",
+    "published": "2026-12-04T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -131,45 +131,22 @@
     "coverage": 4
    },
    {
-    "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
-    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612031918242320fbbec65dfb_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW9IYmRUUVRzYzN1eWhYUVZvM3g5eTNEVjMybHRtOTNUWFl0dTBpdHNsZzRmX095OUczeS00aTFnYU5abnFCa1VOY0MyRlAzbWZIQ2l0eUZuMVZQekFwVGQya0JMTEYzMzlwUW45dzFZLTFuY2VJanBwbzY3Zll3Z3BZWTNHWVZz?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-03T19:19:57+09:00",
+    "title": "테슬라, 수입차 최초 연간 10만대 돌파…11월에도 1위",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027040",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hakNoZ2Znel9PeDcxb1dmR0NzNjEyX3lwYTR6TE5qS2UzUDVLc3VYcEZOek1fdXpid090UFh1RjZVMEEyMXo1ZGdjS3dmaWhaUC02N1U3OFppYkJaZWNmMzRvdDI?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-03T22:57:06+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "벤츠"
+     "테슬라"
     ],
     "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
+    "domain": "m-i.kr",
+    "coverage": 7
    }
   ],
   "global": [
-   {
-    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T06:36:46+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
-    "translated": true,
-    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
-    "points": [
-     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
-     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 4
-   },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
     "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
@@ -192,6 +169,24 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
+   },
+   {
+    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T23:35:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대자동차의 차기 싼타페는 600마일 주행이 가능한 EREV로 2027년 출시됩니다.",
+    "translated": true,
+    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -258,7 +253,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
@@ -347,24 +342,26 @@
     "coverage": 4
    },
    {
-    "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-    "link": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa01WMkluaDVDQWxPSkFFTFZ4RGU2emRaTGRVZjdHVzdLYVI5OG4wRl81QW9KV3JrM2ZHMnc0WEhva2VXc2ZjMmdzQ3ctM1lEYVJjTXRaUlloMVl5dm42bmFaY1A3Tmh5M0NQaEdHYVNzV1BQVl9Yc0dPWjdxUWhDSlNsU3RSamxBS012R3Q0Z2RXNWd0NGNNVGtucmxIcWRkYnc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T16:00:00+09:00",
+    "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-02T13:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
+    "title_ko": "BYD, 버핏과의 초기 투자 관계 종료",
     "translated": true,
-    "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
+    "summary_ko": "BYD는 초기 투자를 통해 배터리 제조업체를 글로벌 EV 리더로 만든 버핏과 작별을 고했습니다. straitstimes.com에서 자세한 내용을 읽어보세요.",
     "points": [
-     "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
-     "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
+     "BYD는 버핏의 초기 투자에 감사하며 관계를 마무리했다.",
+     "버핏의 투자로 BYD가 글로벌 EV 리더로 성장했다."
     ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electrek.co",
-    "coverage": 2
+    "companies": [
+     "BYD"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloomberg.com",
+    "coverage": 1
    }
   ]
  },
