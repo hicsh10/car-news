@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-05T01:48:09.391921+09:00",
+ "updated": "2026-12-05T02:50:17.254799+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹 모셔널, 라스베이거스서 ‘아이오닉 5’ 로보택시 상용화..자율주행 ‘레벨 4’",
+    "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63369",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUWRGTkJZSFRLc01IVlU1SnVHVVpTd2pJbnFjbkVIN292cDVDb09QY2NneTBHeWYwdmlhN1R3QmNqV1lTQ3dKTERvMjZXcldWMjV5ajNjU3Q0ZmlHOTYxdlhQWHNXWWdqT0lUNnBDUHRPSVR6Nnc?oc=5",
+    "source": "데일리카",
+    "published": "2026-12-05T02:01:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "dailycar.co.kr",
+    "coverage": 17
+   },
    {
     "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
     "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
@@ -27,21 +42,6 @@
     "topic": "전기차·배터리",
     "domain": "korea.kr",
     "coverage": 1
-   },
-   {
-    "title": "울산시, 현대차에 4대 분야 공동협력 제안…자율주행·수소산업 등",
-    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772854",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNWF6d3AtWjl3RDcyd1ItTlNfREdWX2xOZThiM2IwQnVlWk9lZVAwZFV1Ym9pbmVESUVUX3dneVhjc25FY0xPSkU0by01akJvejd0R04wZUxSWm1sN0xhc0dNWlJ1UnVxVFdkbUVn?oc=5",
-    "source": "국제뉴스",
-    "published": "2026-12-04T19:29:06+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "gukjenews.com",
-    "coverage": 4
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -101,6 +101,19 @@
     "coverage": 2
    },
    {
+    "title": "영국 11월 신차 판매, 2017년 이후 최대…전기차 판매 급증",
+    "link": "https://kr.investing.com/news/economy-news/article-93CH-2199224",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NMnZUNHNtcFM3M0wwVWFSNGlHdlVHM0UyTEpUUVpPODBZNk9ESmt4U1JJSHVHNEowRDU1d3VRczRPMl9DbWNnenlQbTVvNGgxWXlxQWd0bU1kYXZraXpCN0pvS0trZ2hSU21wcDc1X20?oc=5",
+    "source": "Investing.com 한국어",
+    "published": "2026-12-04T14:44:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "kr.investing.com",
+    "coverage": 1
+   },
+   {
     "title": "현대차 위기론보다 더 심각한 ‘중국화’",
     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
@@ -113,19 +126,6 @@
     ],
     "topic": null,
     "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[車산업 HOT 뉴스] 수입차 11월 3만3025대 등록…독일 3사 '엇갈린 성적표' 속 중국계 약진 뚜렷전월 대비 6.1%",
-    "link": "https://www.bizwnews.com/news/articleView.html?idxno=154166",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVlNFcEFhYkxmZXZsTXNrNlA4TWdCQUVVNnM1MnE5WklaOFpFdlpnNFZKdnQ0VXZNMmxMT3Qzbkd3Uy03V1hmNEdSUzRrTWJLU1NXV0hqU1BvWFBEMVh0RDNjVkNCYXpnakxZ?oc=5",
-    "source": "비즈월드",
-    "published": "2026-12-04T12:44:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "bizwnews.com",
     "coverage": 1
    },
    {
@@ -144,6 +144,46 @@
   ],
   "global": [
    {
+    "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
+    "link": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T01:26:11+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "테슬라, 중국에서 운전 보조 업그레이드 출시",
+    "translated": true,
+    "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
+    "points": [
+     "테슬라는 중국에서 일부 모델 대상으로 보조 운전 소프트웨어 업그레이드를 출시할 예정이다.",
+     "이 업그레이드는 오랫동안 지연된 노력의 주요 단계로 간주된다."
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
+    "link": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFAxLVFwWEQ4WGhLb0tOQzBRRzIzWGt3U1NvdkZrNE1HSFk1cV9XT0NJVlBuRmFYMG5XLUtNLWdqQXdIRnN1VTdtQzhSYVlnR29pY3pfdmFuRXJzMTZGTmdzdmxyMm52eUFZWFUxbi1FR240SWJOQjNjN0JaNk5qTnJ2ZWFvX2c3MmVMQ3Y1dDdfMTVWX0tyWThDbXZ1Uzg?oc=5",
+    "source": "WardsAuto",
+    "published": "2026-12-05T01:08:31+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "르노, '메이드 인 유럽'으로 인해 유럽 자동차 제조사들이 피해를 입을 수 있다고 경고",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 규정 초안의 \"매우 복잡한 텍스트\"로 인해 전기 자동차 판매 성공이 위험에 처할 수 있다고 말했습니다. …",
+    "companies": [
+     "르노"
+    ],
+    "topic": "정책·규제",
+    "domain": "wardsauto.com",
+    "coverage": 2
+   },
+   {
     "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
     "link": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tczU5MUdvQVJEMlZCbzBTMTZGallPdHI3Q1JKSHEwbFlyTVNWTUMwaHdCSTBNM1RZTDlBaHdmVnRxeldDVjdTdERaMjZxZlBySEFlX2VvTWZ4WUhHOXRfZ3huNV95Z21SaGFYWWx3OE51cEZacFE?oc=5",
@@ -154,38 +194,18 @@
     "title_ko": "BMW i3, 전기세단 주행거리 테스트에서 414마일 기록",
     "translated": true,
     "summary_ko": "BMW i3는 Carwow의 5대 차량 주행거리 테스트에서 414마일을 주행했습니다. Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 및 BYD Seal을 어떻게 비교했는지 알아보세요.",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
     "points": [
      "BMW i3가 Carwow 주행거리 테스트에서 414마일을 기록했다.",
      "테슬라 모델3, 메르세데스 C클래스 등 5대 전기세단과 비교했다."
-    ]
-   },
-   {
-    "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
-    "link": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-04T22:26:33+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 중국에서 운전 보조 업그레이드 출시",
-    "translated": true,
-    "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
-    "companies": [
-     "테슬라"
     ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "테슬라는 중국에서 일부 모델 대상으로 보조 운전 소프트웨어 업그레이드를 출시할 예정이다.",
-     "이 업그레이드는 오랫동안 지연된 노력의 주요 단계로 간주된다."
-    ]
+    "companies": [
+     "BMW",
+     "테슬라",
+     "벤츠"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
@@ -198,14 +218,16 @@
     "title_ko": "포드, 에너지 자회사 성장에 주가 반등 기대",
     "translated": true,
     "summary_ko": "포드 자동차는 지난 1년 동안 어려움을 겪었지만, 에너지 자회사가 성장함에 따라 주가는 이제 반등할 수 있다고 투자 은행은 말했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "cnbc.com",
-    "coverage": 2,
     "points": [
      "포드 자동차는 지난 1년간 어려움을 겪었으나 에너지 자회사 성장으로 주가 반등 가능성이 제기되었다.",
      "모건스탠리가 포드의 재기 가능성을 분석하며 긍정적 전망을 내놓았다."
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 2
    },
    {
     "title": "Ford carbon monoxide recall renews safety questions, advocates say",
@@ -218,16 +240,16 @@
     "title_ko": "포드, 일산화탄소 결함으로 80만 대 리콜",
     "translated": true,
     "summary_ko": "두 명의 사망과 관련된 결함으로 인해 포드 자동차가 약 80만 대의 스포츠 유틸리티 차량을 리콜하면서 회사가 충분히 신속하게 조치를 취했는지에 대한 조사가 다시 시작되었습니다.",
+    "points": [
+     "포드가 일산화탄소 결함으로 80만 대 차량을 리콜했다.",
+     "두 명의 사망 사고와 관련된 결함으로 리콜이 결정되었다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 4,
-    "points": [
-     "포드가 일산화탄소 결함으로 80만 대 차량을 리콜했다.",
-     "두 명의 사망 사고와 관련된 결함으로 리콜이 결정되었다."
-    ]
+    "coverage": 3
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -316,7 +338,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
@@ -338,29 +360,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 5
-   },
-   {
-    "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
-    "link": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YS3FuTHN3Z25UamNpcm9OWmlmSmFaV3pRazR2bGdwbm92WU9jdmZxbkJ3MWZvY0t5RHNORDRlZGp4aDFjZHRYS2VQSGdpQ3A0Sm0ybTMxVWY0aUlNZUJ6YjNSY2xhREdOb2hIWnR3?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-03T02:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 인도에서 출시한 알파 전기 SUV 주목",
-    "translated": true,
-    "summary_ko": "혼다는 인도에서 생산된 최초의 100% 전기 SUV인 알파(Alpha)를 출시했습니다. 글로벌로 수출·판매될 예정…",
-    "points": [
-     "혼다, 인도에서 생산된 100% 전기 SUV 알파를 출시하며 글로벌 시장 수출 계획을 발표했다.",
-     "알파는 51.3kWh 배터리로 502km 주행 가능하며, 90kW 충전 시 32분 만에 80% 충전이 가능하다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 4
    }
   ]
  },
