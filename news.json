@@ -1,34 +1,32 @@
 {
- "updated": "2026-12-04T11:57:32.154393+09:00",
+ "updated": "2026-12-04T13:09:42.675439+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "美하원 '中자동차 수입 금지법' 내주 표결…양원 초당적 합의",
-    "link": "https://www.news1.kr/world/usa-canada/6376210",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aV2NHVGg3WDc4Y2NQNGZKZ3laQWc3aDBfUDBQaEpQN1ZXMVdTN2xwSktKd01sRkY2dFgxMFBucDZiNS01X2xaX3pNcWN1cTE4a1hGRWRoeDc?oc=5",
-    "source": "뉴스1",
-    "published": "2026-12-04T11:24:00+09:00",
+    "title": "자동차업계의 AI 업무 자동화, 첫 도구 3가지",
+    "link": "https://brunch.co.kr/@kimbranding/136",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16ZEJuREpVUjNsNkViNmVSU2IyWEh6djdFNGZXWFk5X2xRVjlyamdrb1hXNlZILW5ZLWtIRTdOSVhxUXB2b3ZvQ0VQbWV4UQ?oc=5",
+    "source": "브런치",
+    "published": "2026-12-04T11:36:30+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "news1.kr",
+    "topic": "자율주행·SW",
+    "domain": "brunch.co.kr",
     "coverage": 1
    },
    {
-    "title": "현대차 ‘울산EV공장’ 준공… 30년 만에 여는 전동화 전진기지",
-    "link": "https://www.donga.com/news/Economy/article/all/20261204/135142681/1",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fcjM5aEE1V3ZFVEo4UGRrZ1dieldFblNuNzE0UFY0eWM4aDNUQUFsaGtuWlRhc1NyNzhZQmtGVnQ3SzctVW1vREFteFRtXzBMZ0Fsc1gwT095U1ZaRmo3aXlPRXEybjF5ZGgtLXJLX2NQd25ZWlHSAWZBVV95cUxOV3FuQzRPcmlkTU5OWFAyTGtmc1R0ekRPQkdCWnRZSmhqdUdUQXc4dnJ4WTZrR1lRVzFJSkljU3E5R29xTzBXcFhTUHVNMFNNeDN5R0ZnS2Zob3lMclQ4QTNQenNKNXc?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-04T10:35:02+09:00",
+    "title": "배터리 빌려 타면‥국산 전기차 얼마나 싸질까?",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdk93M21WS0s1TG1Ua1RLOXBzaWtXWmY4dWV1eGJtTW51dzVvYVp6TmFka1N6bjFrVjczVmNoUklOamtrczhGbVhuVXJlQ3pHLU5BTkpkeXVGUjVMSk5KaHQ3bDBZclRNUXI1T3RZRzFyZ3FPcHFCSFVB0gF6QVVfeXFMT2ZOV3FhOTAza1lIMjdYS2xpQmxSb2dRYWhJSFgwcm1aRlNULWEyT25jY2xBZi12b2syM1VDNDRuRDFjVkFJR28ybU04bXZjWU9uVER3QVBlc25MMzRRVzZMWkNnaDRRVkRDdWFENUtuR1ZfMHQzc25RYnc?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-04T11:36:09+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "donga.com",
-    "coverage": 6
+    "domain": "news.google.com",
+    "coverage": 1
    },
    {
     "title": "현대차 위기론보다 더 심각한 ‘중국화’",
@@ -46,6 +44,21 @@
     "coverage": 1
    },
    {
+    "title": "제네시스, 美 컨슈머리포트 자동차 브랜드 평가서 3위 올라",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261204048400003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlYzR0l1X0dPTmRvQ3NZbWxUMmhMUnplbU1TMGdyalB4WkpHbDIwN1dHQkFCU0tHUzJqNmpqRHQ4Rk9rdXREcnc1aGI1MzdLUUlWRlBEZkNXeC15TjZzRNIBYEFVX3lxTE9NYlYzR0l1X0dPTmRvQ3NZbWxUMmhMUnplbU1TMGdyalB4WkpHbDIwN1dHQkFCU0tHUzJqNmpqRHQ4Rk9rdXREcnc1aGI1MzdLUUlWRlBEZkNXeC15TjZzRA?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-04T09:53:12+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
     "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375608",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aULSAXBBVV95cUxNVjVsTUFWS3V1N1BDM0NuMFlDRWRKLTk1eFRRdmlKQ1dsRG5aWERwdFEtTG9mSzFjWGxQb0pfV3hCY1lPUDRlR2s3MnpQb0NYaUpwYXBkS1czc2U4U0w3a3Z0NU1OY2RfYmZpdFMyemlC?oc=5",
@@ -56,22 +69,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "electimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204032500008",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5X9IBYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5Xw?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-04T09:06:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -99,6 +96,21 @@
     "topic": "정책·규제",
     "domain": "g-enews.com",
     "coverage": 1
+   },
+   {
+    "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
+    "link": "https://www.newspim.com/news/view/20261203001174",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-04T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "newspim.com",
+    "coverage": 2
    },
    {
     "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
@@ -129,24 +141,43 @@
     "topic": "실적·판매",
     "domain": "news.google.com",
     "coverage": 4
-   },
-   {
-    "title": "테슬라, 수입차 최초 연간 10만대 돌파…11월에도 1위",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027040",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hakNoZ2Znel9PeDcxb1dmR0NzNjEyX3lwYTR6TE5qS2UzUDVLc3VYcEZOek1fdXpid090UFh1RjZVMEEyMXo1ZGdjS3dmaWhaUC02N1U3OFppYkJaZWNmMzRvdDI?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-03T22:57:06+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": null,
-    "domain": "m-i.kr",
-    "coverage": 7
    }
   ],
   "global": [
+   {
+    "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+    "link": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWktdmdHTlRtNlVzOFVBRnVPUUk4V3A1dC1jd1JERDNMV1k1a293eXZxMXJCUnV4aUVNSkNQamNNVW1TZV85Mmh1S3FLOHVQQzlGQnM1QlFfTHN4ZURQTTNGUktMY3AyVHFTZktaeTBmeVI0UGd1cEhTMk1Qbk1zVGthcEJsZW1FNGp4R2hySFI3c2p1bEpwYkNaRHhYSEloalE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-04T02:51:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Ford는 30,000달러짜리 Fathom EV 픽업부터 시작하여 핸즈프리 운전을 더 저렴하게 만들고 싶어합니다.",
+    "translated": true,
+    "summary_ko": "Ford는 더 많은 운전자가 실제로 감당할 수 있는 핸즈프리 운전을 만들고 싶어하며 30,000달러의 전기 자동차로 시작합니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 5
+   },
+   {
+    "title": "Factorial signs development deal with unnamed automaker for Solstice solid-state cells",
+    "link": "https://chargedevs.com/newswire/factorial-signs-development-deal-with-unnamed-automaker-for-solstice-solid-state-cells/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3dUc0FtQlBxX3lGQWJnSjV4WTE1N3YwSENEWXM5RnJBZUIyN0hnUjlnNnR6WjJnLV9UWFU5emlJOGs4aW1YcmZzWlBmdHMySGN2aW1TQnVZdU9pT2Fka3VXWGtDZG9PWk12ZzdMNG5SQkh2eEtOejY1LW5sLVFrb0pHU1ppcEVZNWFrT2dGMDUxc0pZajVlSUZjd2tpbmtRZU1QOXRGZWhzVnk2VEJWb2E1bTRqb0tWSjBJ?oc=5",
+    "source": "Charged EVs",
+    "published": "2026-12-04T02:20:48+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Solstice 고체 셀에 대한 익명의 자동차 제조업체와 팩토리얼 서명 개발 계약",
+    "translated": true,
+    "summary_ko": "Factorial Energy는 미래의 EV 애플리케이션을 위한 Solstice 전고체 배터리 셀을 발전시키기 위해 최고의 자동차 제조업체와 공동 개발 계약을 체결했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "chargedevs.com",
+    "coverage": 5
+   },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
     "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
@@ -171,28 +202,6 @@
     "coverage": 2
    },
    {
-    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
-    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-03T23:35:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
-    "translated": true,
-    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
-     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
-    ]
-   },
-   {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
     "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMkFjSHpoY2ZJeGRGWUNlTHVVNkFfT1JSQUw5dXZpTi1fNWZEckwzdjV4WmI1d28xbHNYWThBMHlVUURHTUQyOGtiUzM1OXBaU2NGTXlPN1dFeEFtT2ZycjZjNEE1UHJENWlF0gFwQVVfeXFMTjBFNWFaU1pNUVVYNHFuZDI1V1BVdzZwVWVNWllHVE81WEVmZGtaY3M0dExjLV9Yc0d0dEhiWHRJcjF6V0l1TzR2aUotR3FaNFZUeFBVRnVJM2NWWEpwVGJ6eGNJc1Flb01tUkZDeWZWTA?oc=5",
@@ -213,29 +222,6 @@
     "topic": "실적·판매",
     "domain": "cnbc.com",
     "coverage": 2
-   },
-   {
-    "title": "Automaker Earnings: How Production Costs Shape Net Income",
-    "link": "https://mexicobusiness.news/automotive/news/automaker-earnings-how-production-costs-shape-net-income",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2VYUUxkek1yR09zUWZzd3ZyNUpmdGNRSFJlOHBWZjZER3hoSl9OZ25SOVh3Mm5xLWFwZzJsQUxOd2dGTEtJaWMtYkdsQm1OOThVeS1lVmd3NXlVWEdCcTd4aldRVnEwQUhQY1JRUDVtbGNQZXoxUVFDQ0R4RjFwbmFITXpTNDBka3JSdlc0d0pDMEs1S2ZsaUE5OUFPaXBCTHc?oc=5",
-    "source": "Mexico Business News",
-    "published": "2026-12-03T20:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "제조업체 수익 비교: 생산 비용과 순이익 차이",
-    "translated": true,
-    "summary_ko": "General Motors, Ford, Tesla, Stellantis 및 Rivian의 분기별 수익은 생산 비용이 순이익에 어떻게 영향을 미치는지 보여 준다고 August Mars는 썼습니다.",
-    "points": [
-     "제너럴모터스는 포드보다 두 배 이상의 순이익을 기록했다.",
-     "포드는 고비용 운영으로 순이익 감소를 겪었고, 이자와 세금 부담이 컸다."
-    ],
-    "companies": [
-     "GM",
-     "포드"
-    ],
-    "topic": "실적·판매",
-    "domain": "mexicobusiness.news",
-    "coverage": 1
    },
    {
     "title": "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says",
@@ -279,7 +265,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
@@ -349,7 +335,7 @@
     "title": "BYD Bids Farewell to Buffett, Who Put Company on Investor Radars",
     "link": "https://www.bloomberg.com/news/articles/2026-12-02/byd-bids-farewell-to-buffett-who-put-company-on-investor-radars",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1FYalJnZjFzeVFjcTBJSldVQ2VKYkVPQjRYV3RjdTVobThWNjNEOFdFY3VMa3B5cmZ0S1FFQnh4dVFTMHJyR1pXcE41NHhyZm5vRV9iMUR3TklMcVpucjJBWVg2dXpVaUFJb3g3VDdZaVBqY2NuNUhtTGNoc1gwcE13cDhaMGZIWUNwYkhVMjYtSW5abHVsRkppR1VWZldFNUNWWGJWZEZ4cnJWaVdvNmFPWk0?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-02T13:57:00+09:00",
     "category": "global",
     "lang": "en",
