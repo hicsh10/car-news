@@ -151,7 +151,7 @@
     "published": "2026-12-04T22:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "전기세단 5대가 연습장에서 정면 대결을 펼쳤다. BMW i3가 쉽게 승리했습니다",
+    "title_ko": "BMW i3, 전기세단 주행거리 테스트에서 414마일 기록",
     "translated": true,
     "summary_ko": "BMW i3는 Carwow의 5대 차량 주행거리 테스트에서 414마일을 주행했습니다. Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 및 BYD Seal을 어떻게 비교했는지 알아보세요.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BMW i3가 Carwow 주행거리 테스트에서 414마일을 기록했다.",
+     "테슬라 모델3, 메르세데스 C클래스 등 5대 전기세단과 비교했다."
+    ]
    },
    {
     "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
@@ -169,7 +173,7 @@
     "published": "2026-12-04T22:26:33+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla, 규제 돌파구로 중국에서 운전 보조 업그레이드 출시",
+    "title_ko": "테슬라, 중국에서 운전 보조 업그레이드 출시",
     "translated": true,
     "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
     "companies": [
@@ -177,7 +181,11 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "테슬라는 중국에서 일부 모델 대상으로 보조 운전 소프트웨어 업그레이드를 출시할 예정이다.",
+     "이 업그레이드는 오랫동안 지연된 노력의 주요 단계로 간주된다."
+    ]
    },
    {
     "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
@@ -187,13 +195,17 @@
     "published": "2026-12-04T21:35:04+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이 역사적인 자동차 제조업체는 적자 거래를 하고 있습니다. 모건스탠리는 재기할 수 있다고 말했다",
+    "title_ko": "포드, 에너지 자회사 성장에 주가 반등 기대",
     "translated": true,
     "summary_ko": "포드 자동차는 지난 1년 동안 어려움을 겪었지만, 에너지 자회사가 성장함에 따라 주가는 이제 반등할 수 있다고 투자 은행은 말했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드 자동차는 지난 1년간 어려움을 겪었으나 에너지 자회사 성장으로 주가 반등 가능성이 제기되었다.",
+     "모건스탠리가 포드의 재기 가능성을 분석하며 긍정적 전망을 내놓았다."
+    ]
    },
    {
     "title": "Ford carbon monoxide recall renews safety questions, advocates say",
@@ -203,7 +215,7 @@
     "published": "2026-12-04T07:36:52+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드 일산화탄소 리콜로 인해 안전 문제가 다시 제기되었다고 옹호자들은 말합니다.",
+    "title_ko": "포드, 일산화탄소 결함으로 80만 대 리콜",
     "translated": true,
     "summary_ko": "두 명의 사망과 관련된 결함으로 인해 포드 자동차가 약 80만 대의 스포츠 유틸리티 차량을 리콜하면서 회사가 충분히 신속하게 조치를 취했는지에 대한 조사가 다시 시작되었습니다.",
     "companies": [
@@ -211,7 +223,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "포드가 일산화탄소 결함으로 80만 대 차량을 리콜했다.",
+     "두 명의 사망 사고와 관련된 결함으로 리콜이 결정되었다."
+    ]
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",

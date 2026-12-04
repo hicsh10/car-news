@@ -45,7 +45,15 @@
 "summary_en": "Ford Motor’s recall of nearly 800,000 sport utility vehicles because of a defect linked to two deaths has renewed scrutiny of whether the company moved quickly enough …",
 "title_ko": "포드 일산화탄소 리콜로 인해 안전 문제가 다시 제기되었다고 옹호자들은 말합니다.",
 "summary_ko": "두 명의 사망과 관련된 결함으로 인해 포드 자동차가 약 80만 대의 스포츠 유틸리티 차량을 리콜하면서 회사가 충분히 신속하게 조치를 취했는지에 대한 조사가 다시 시작되었습니다.",
-"url": "https://www.reuters.com/legal/litigation/ford-carbon-monoxide-recall-renews-safety-questions-advocates-say-2026-12-03/"
+"url": "https://www.reuters.com/legal/litigation/ford-carbon-monoxide-recall-renews-safety-questions-advocates-say-2026-12-03/",
+"ai": {
+"title": "포드, 일산화탄소 결함으로 80만 대 리콜",
+"points": [
+"포드가 일산화탄소 결함으로 80만 대 차량을 리콜했다.",
+"두 명의 사망 사고와 관련된 결함으로 리콜이 결정되었다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tczU5MUdvQVJEMlZCbzBTMTZGallPdHI3Q1JKSHEwbFlyTVNWTUMwaHdCSTBNM1RZTDlBaHdmVnRxeldDVjdTdERaMjZxZlBySEFlX2VvTWZ4WUhHOXRfZ3huNV95Z21SaGFYWWx3OE51cEZacFE?oc=5": {
 "t": "2026-12-05T01:48:18.541356+09:00",
@@ -53,7 +61,15 @@
 "summary_en": "The BMW i3 traveled 414 miles in Carwow’s five-car range test. See how the Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 and BYD Seal compared.",
 "title_ko": "전기세단 5대가 연습장에서 정면 대결을 펼쳤다. BMW i3가 쉽게 승리했습니다",
 "summary_ko": "BMW i3는 Carwow의 5대 차량 주행거리 테스트에서 414마일을 주행했습니다. Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 및 BYD Seal을 어떻게 비교했는지 알아보세요.",
-"url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/"
+"url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
+"ai": {
+"title": "BMW i3, 전기세단 주행거리 테스트에서 414마일 기록",
+"points": [
+"BMW i3가 Carwow 주행거리 테스트에서 414마일을 기록했다.",
+"테슬라 모델3, 메르세데스 C클래스 등 5대 전기세단과 비교했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNWF6d3AtWjl3RDcyd1ItTlNfREdWX2xOZThiM2IwQnVlWk9lZVAwZFV1Ym9pbmVESUVUX3dneVhjc25FY0xPSkU0by01akJvejd0R04wZUxSWm1sN0xhc0dNWlJ1UnVxVFdkbUVn?oc=5": {
 "t": "2026-12-05T01:48:11.412145+09:00",
@@ -66,7 +82,15 @@
 "summary_en": "Tesla will roll out an upgrade of its assisted-driving software to select models in China, it said on Friday, a major step in the automaker's long-delayed effort to …",
 "title_ko": "Tesla, 규제 돌파구로 중국에서 운전 보조 업그레이드 출시",
 "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
-"url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
+"url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
+"ai": {
+"title": "테슬라, 중국에서 운전 보조 업그레이드 출시",
+"points": [
+"테슬라는 중국에서 일부 모델 대상으로 보조 운전 소프트웨어 업그레이드를 출시할 예정이다.",
+"이 업그레이드는 오랫동안 지연된 노력의 주요 단계로 간주된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3M4RlBjbkxZSG54M1FUandKc2hhRWFOVDF0YUJwU1kzYUJJRnZ4a0paX2xQVFBCR2RpbXBYelc5eDZpN0tER2V2ZVVXMzhSZnIxWGRnNWxZcVVqUTIzQUxQenlCRV9WelM3d25sU3MybEhNYXV3aEpoZVQyU1pSazlqVm5kX29YazJRVFRVdFVxV0t1VW5CTTVqRGhvMmVfLUR2WWwyT29NNzRpYVlzNlRzVHpMUnpPV3hmUk5jNUlVTlphV1l3RzV2NGNxakdwNDNqYVo0NmxLQ0k?oc=5": {
 "t": "2026-12-04T23:14:37.556585+09:00",
@@ -82,7 +106,15 @@
 "summary_en": "Ford Motor has struggled over the past year, but the stock could rally now as its energy subsidiary grows, the investment bank says.",
 "title_ko": "이 역사적인 자동차 제조업체는 적자 거래를 하고 있습니다. 모건스탠리는 재기할 수 있다고 말했다",
 "summary_ko": "포드 자동차는 지난 1년 동안 어려움을 겪었지만, 에너지 자회사가 성장함에 따라 주가는 이제 반등할 수 있다고 투자 은행은 말했습니다.",
-"url": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html"
+"url": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
+"ai": {
+"title": "포드, 에너지 자회사 성장에 주가 반등 기대",
+"points": [
+"포드 자동차는 지난 1년간 어려움을 겪었으나 에너지 자회사 성장으로 주가 반등 가능성이 제기되었다.",
+"모건스탠리가 포드의 재기 가능성을 분석하며 긍정적 전망을 내놓았다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mUjZOQnd2Q0d6alJvcUpSU0tVSlRvTlJQUGpWcWR3ZlVPU19LUjJ2THZOQ3dYdWkxS3MyLVlEaml1WEhOanA3elB5V3ljUHdyLUJGYnF5UVVmclM0Tkg4VjlKdVhJdUJxZktWT1p3Z1hoLTFn0gF0QVVfeXFMT2ZSNk5Cd3ZDR3pqUm9xSlJTS1VKVG9OUlBQalZxZHdmVU9TX0tSMnZMdk5Dd1h1aTFLczItWURqaXVYSE5qcDd6UHlXeWNQd3ItQkZicXlRVWZyUzROSDhWOUp1WEl1QnFmS1ZPWndnWGgtMWc?oc=5": {
 "t": "2026-12-04T23:14:30.600294+09:00",
