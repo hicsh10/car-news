@@ -178,7 +178,7 @@
     "published": "2026-12-03T23:35:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대자동차의 차기 싼타페는 600마일 주행이 가능한 EREV로 2027년 출시됩니다.",
+    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
     "translated": true,
     "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
     "companies": [
@@ -186,7 +186,11 @@
     ],
     "topic": "신차·제품",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
+     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
+    ]
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
