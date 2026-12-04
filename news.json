@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04T15:56:08.567697+09:00",
+ "updated": "2026-12-04T17:25:46.403940+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "제네시스, 美 자동차 브랜드 평가 3위 도약…신뢰성 개선 통했다",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-04T16:56:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"아이오닉5 4000만원대 가능\"…현대차 반등 기대감 '쑥'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdmFORklmNG9STFI4eWtEVEpyTXdEbW93ekdDR011WTJIUEFhMFkzTFd6ZXRhdXZ3QklWeEk0MlFEQnFDZFZpMHQ5WDBPZnFDQXYyNUFIa1VSdw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdmFORklmNG9STFI4eWtEVEpyTXdEbW93ekdDR011WTJIUEFhMFkzTFd6ZXRhdXZ3QklWeEk0MlFEQnFDZFZpMHQ5WDBPZnFDQXYyNUFIa1VSdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-04T15:58:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
+   },
    {
     "title": "기아, 기아 포용 주간 운영",
     "link": "https://www.hyundaimotorgroup.com/ko/tv/kia-inclusion-week",
@@ -31,6 +61,19 @@
     "coverage": 1
    },
    {
+    "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-04T15:24:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.google.com",
+    "coverage": 3
+   },
+   {
     "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정",
     "link": "https://www.thelec.kr/news/articleView.html?idxno=66381",
     "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MeEZhdzR2a2VQQmJjcS1mOUdSNHhUc1dpSnNMYXpxVnpxeWNtYjlQMDJ2TUtnT2MwSXFNRVZQN2dycFJwLV9OUTl2dkx3N2t5dUdLRkVxZFoyeHY0YWVtV0h0VmJnQQ?oc=5",
@@ -42,21 +85,6 @@
     "topic": "자율주행·SW",
     "domain": "thelec.kr",
     "coverage": 9
-   },
-   {
-    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T14:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hani.co.kr",
-    "coverage": 1
    },
    {
     "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
@@ -72,21 +100,6 @@
     "coverage": 1
    },
    {
-    "title": "제네시스, 美 컨슈머리포트 자동차 브랜드 평가서 3위 올라",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204048400003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlYzR0l1X0dPTmRvQ3NZbWxUMmhMUnplbU1TMGdyalB4WkpHbDIwN1dHQkFCU0tHUzJqNmpqRHQ4Rk9rdXREcnc1aGI1MzdLUUlWRlBEZkNXeC15TjZzRNIBYEFVX3lxTE9NYlYzR0l1X0dPTmRvQ3NZbWxUMmhMUnplbU1TMGdyalB4WkpHbDIwN1dHQkFCU0tHUzJqNmpqRHQ4Rk9rdXREcnc1aGI1MzdLUUlWRlBEZkNXeC15TjZzRA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-04T09:53:12+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 2
-   },
-   {
     "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
     "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375608",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aULSAXBBVV95cUxNVjVsTUFWS3V1N1BDM0NuMFlDRWRKLTk1eFRRdmlKQ1dsRG5aWERwdFEtTG9mSzFjWGxQb0pfV3hCY1lPUDRlR2s3MnpQb0NYaUpwYXBkS1czc2U4U0w3a3Z0NU1OY2RfYmZpdFMyemlC?oc=5",
@@ -98,19 +111,6 @@
     "topic": "자율주행·SW",
     "domain": "electimes.com",
     "coverage": 1
-   },
-   {
-    "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204028200009",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMtIBYEFVX3lxTE1kcEJUMHhzUjRkenphblotbWt5bTV6V1JuZUpWMDRZVi1lME1sYmlGa2pWWVRCbFkyS1hoaDF6NWNYZXJEdHdMS3Yyc3A3SlhpdlRGeFRDd3c3U3d6dWlMMg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-04T08:43:44+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 5
    },
    {
     "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
@@ -269,7 +269,29 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
+   },
+   {
+    "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+    "link": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YS3FuTHN3Z25UamNpcm9OWmlmSmFaV3pRazR2bGdwbm92WU9jdmZxbkJ3MWZvY0t5RHNORDRlZGp4aDFjZHRYS2VQSGdpQ3A0Sm0ybTMxVWY0aUlNZUJ6YjNSY2xhREdOb2hIWnR3?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-03T02:15:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 인도에서 출시한 알파 전기 SUV 주목",
+    "translated": true,
+    "summary_ko": "혼다는 인도에서 생산된 최초의 100% 전기 SUV인 알파(Alpha)를 출시했습니다. 글로벌로 수출·판매될 예정…",
+    "points": [
+     "혼다, 인도에서 생산된 100% 전기 SUV 알파를 출시하며 글로벌 시장 수출 계획을 발표했다.",
+     "알파는 51.3kWh 배터리로 502km 주행 가능하며, 90kW 충전 시 32분 만에 80% 충전이 가능하다."
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
@@ -289,7 +311,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -333,27 +355,7 @@
     ],
     "topic": "실적·판매",
     "domain": "autonews.com",
-    "coverage": 4
-   },
-   {
-    "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-    "link": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa01WMkluaDVDQWxPSkFFTFZ4RGU2emRaTGRVZjdHVzdLYVI5OG4wRl81QW9KV3JrM2ZHMnc0WEhva2VXc2ZjMmdzQ3ctM1lEYVJjTXRaUlloMVl5dm42bmFaY1A3Tmh5M0NQaEdHYVNzV1BQVl9Yc0dPWjdxUWhDSlNsU3RSamxBS012R3Q0Z2RXNWd0NGNNVGtucmxIcWRkYnc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-02T16:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
-    "translated": true,
-    "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
-    "points": [
-     "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
-     "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 3
    }
   ]
  },
