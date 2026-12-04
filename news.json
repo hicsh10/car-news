@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-04T07:30:28.983161+09:00",
+ "updated": "2026-12-04T09:29:18.656298+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
+    "link": "https://www.yna.co.kr/view/AKR20261204032500008",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84aTVkSkNXVXV0clVqOXZPOVZLNzlNOEFzcUtkc1hnc1RwbUMzWjV1R0l6WkxoTWl0dEVyODZ3RkZiSjhRb1BlT2paTTNTdkFaMFhaQTdGaU1oNUnSAWBBVV95cUxNS3I0TENyUTg4Y2hGb3d2c0UtbHREUFRUdUZNWURlSm5BelN2OGwyNmxTcUNUa2hqS0FXbWxZNEw2WE9hUWI2ZlJ3TEY1ZHJGWU1kaDYtQnhmT0VMdFZKeV8?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-04T09:06:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "美의회, 중국車 수입·판매·현지 생산 2042년까지 금지 추진",
+    "link": "https://www.yna.co.kr/view/AKR20261204028200009",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGduRGpBbUcxb2U1MjVOcEV4VmJsMUVzaExTX3JmTjZneHc3cEp5V3BMV0x5enJCOWN2UHRNOW5JMERfZTlYQ1pGNjZlYmIwSXlxQ19JMVlTWE3SAWBBVV95cUxNZHBCVDB4c1I0ZHp6YW5aLW1reW01eldSbmVKVjA0WVYtZTBNbGJpRmtqVllUQmxZMktYaGgxejVjWGVyRHR3TEt2MnNwN0pYaXZURnhUQ3d3N1N3enVpTDI?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-04T08:43:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "美 의회, 中 자동차 생산까지 차단…2042년까지 금지 추진",
+    "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612040834281749a1f309431_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFllN1AyUmY0T3hhckV2STRYaC1CSmZPQ2lHQVJEZExJcTBZeXpGc05hUk43azdYbjZrQVdLWm1Xd1JYX2twRjhXRDRacEpoNzhTemMyNzZiVl9URTJ4WGh4VEFhdVVHSHRSTFI4UlozdWI1UlhJXzU0VUN5VjRFUjdCdENScDg?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-04T08:36:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "한국투자증권 \"2차전지, 전기차 시장에서 LFP 시장 지배력 확대\"",
+    "link": "https://www.g-enews.com/article/Securities/2026/12/20261204083315374644093b5d4e_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1NxUkRiTll2cmVyVmlsQXhHcFF3WVo0UkE4NXFkUnRqb1RZR2F1STNQeF84OVJrd05WZUM0enVSc085M2ZqSm8ycGlQUG9JZUpmRDEwWjA5Z2FRTU9PN05QSE4yMlFuVmhfa3pwUG1TQzFMTllHNDV5dGlyY3VSZFpHV2NxNnpG?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-04T08:36:37+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "[가봤더니] 30년 만의 현대차 신공장…달라진 자동차 생산 방식",
+    "link": "https://dealsite.co.kr/articles/174089",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xdDB6NVl2OXh1MDMySC1BeHg3NFdsdGRBZzc1ZXBTeVo4VlY5ZHBMR2UwekQ3a05IU1RrNFZzRW1KMC1vT3FpOEhjaU50R3M?oc=5",
+    "source": "딜사이트",
+    "published": "2026-12-04T08:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "dealsite.co.kr",
+    "coverage": 1
+   },
    {
     "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
     "link": "https://www.newspim.com/news/view/20261203001174",
@@ -18,32 +88,17 @@
     "coverage": 2
    },
    {
-    "title": "30년만 국내 신공장 준공…\"전기차 생산 거점\"",
-    "link": "https://www.yonhapnewstv.co.kr/news/MYH202612040515419lf",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FV3dlWmRiY0VFSGtYV2ViMzliYTA5ZWhMblBqVzc4QUNCNElvYnhWYTU0WVk2MU9NTU9UQzdwT2JwMzU1ZGlLNkc5NS13bEZQWWJ1TFp4OHBuZHYzNG1NTmZ4YklMVlU?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-04T05:15:00+09:00",
+    "title": "\"국내 전기차 생산세액공제, 국민 세금으로 시간 벌어줘\"",
+    "link": "https://m.joseilbo.com/news/view.htm?newsid=581074&class2=&class=5",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YTTIxTzdmWTNhNDR6a0dIaHZISkpaTHpONTRmMGNVTzFhb3Z4Q1d0V2Fzb3pYcDNMcEp0bUM1Q2hlWW9DMnlDZDBYRlVDM29WUHc2UHhTX1VnVFhVUnVCVHI4ckJVc3A1WlFOeEhDaVN5Tnpk?oc=5",
+    "source": "조세일보",
+    "published": "2026-12-04T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 8
-   },
-   {
-    "title": "현대차 30년만에 국내 新공장… “미래 모빌리티 제조 혁신 기지로”",
-    "link": "https://www.donga.com/news/Economy/article/all/20261204/135141095/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GRW9zQ2dWcURrQVNxTG00Mi05alV2T2swekFLYVhpeEl1ekM0M29Fc090UWJmSENhTVl2aFJkOVl1QUJzZXJtM2tiaFJPUGM4WGNQcHM4azlvb2JOVUxXX0NQU3dDS1lTYkpBQ0NyQ0xJdFhVU3fSAWZBVV95cUxQcTZTRWd4eTBnWWVKckMtcjJ4YWo4di1jcUdibjRYZWFtdHNtc0otVG55bm1tUHlLN25EQUhyR3hOTlZZTC1pX2gwZ2lGS1Z1a09PTW9MYmJORTdEZkM2SlA4TUpYSWc?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-04T04:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "donga.com",
-    "coverage": 2
+    "topic": "정책·규제",
+    "domain": "m.joseilbo.com",
+    "coverage": 1
    },
    {
     "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
@@ -76,21 +131,6 @@
     "coverage": 3
    },
    {
-    "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
-    "link": "https://www.hani.co.kr/arti/economy/marketing/1290435.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T00:55:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
     "link": "https://www.g-enews.com/article/Global-Biz/2026/12/202612031918242320fbbec65dfb_1",
     "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW9IYmRUUVRzYzN1eWhYUVZvM3g5eTNEVjMybHRtOTNUWFl0dTBpdHNsZzRmX095OUczeS00aTFnYU5abnFCa1VOY0MyRlAzbWZIQ2l0eUZuMVZQekFwVGQya0JMTEYzMzlwUW45dzFZLTFuY2VJanBwbzY3Zll3Z3BZWTNHWVZz?oc=5",
@@ -105,69 +145,26 @@
     "topic": null,
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "영국 자동차업계, 전기차 판매 의무 대체로 달성…테슬라 크레딧 흑자 1위",
-    "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2197659",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUi1pbFBvcnlIRlo2RDlxSnNNbWxYZjh2TVJoS2xqQTVjZ3YyU0NibzJvaVZESkZVNGRELVZBU1FXNlVoZDJyaDZBamJsbm0zWXVhVTdiRDFETnQ5VmVwTkp0Q3p0RV9JOEF0Y1ZQX2toSXBKM1B3?oc=5",
-    "source": "Investing.com 한국어",
-    "published": "2026-12-03T16:10:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "kr.investing.com",
-    "coverage": 1
-   },
-   {
-    "title": "전기차·핵심부품 생산세액공제 추진…배터리 리스제 시범 도입",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-03T14:48:45+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "korea.kr",
-    "coverage": 2
-   },
-   {
-    "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
-    "link": "https://imnews.imbc.com/news/2026/econo/article/6870578_36932.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMVVFY1gwY3dMcmVLSnBnYlFVVjI2YXV1MUJKMjVWcTBRLWJOSTQxSF83ZHVSYW1KbXJLcDhQaTZtOFA5blIxMFAtQ0h0ZE94aGY5cEFadFVHSnJCTklwMXg4UlFxakpON3FwX2hyYlFKbVQx0gF0QVVfeXFMTlhJVzR4b2xac1VpcTJNNjZVWXkyM1Z6WHY1cE1WNXRXTTRVN1Zfc2Iyb2Z5a0pVNTZFNDd5YlBVOHptT2ZrT215X2xkVDNCTzN0MGtoSURXMWNqcVFhQlhoZTl2aUJuMVY2bTRoanZybTBPOTc?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-03T09:37:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "imnews.imbc.com",
-    "coverage": 11
    }
   ],
   "global": [
    {
-    "title": "Factorial Energy partners with unnamed “top ten” automaker",
-    "link": "https://finance.yahoo.com/news/factorial-energy-partners-unnamed-top-175248516.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZVRMakpQLWNmNVh2M2dxSlJfVG96ZHRzTjdWOTdzbWxPRndHcFBwSDhLemFiQzdQT05RMU1IeWZiMWtHaUR6bjA0ZHZHcUVQQnBaWVkzZGtXNHVZS2NZTXUxV19PNU9SMXl0Y1VDZmNHM0R0LUlHNl9nbWQ4M0RHMzdPQWRkcG9oVUh3?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T02:52:48+09:00",
+    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T06:36:46+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼 에너지, 익명 '톱 10' 자동차 제조사와 공동 개발 계약 체결",
+    "title_ko": "Tesla 회장 Robyn Denholm은 회사가 SpaceX와 합병 합의에 도달하지 못했다고 말했습니다.",
     "translated": true,
-    "summary_ko": "미국에 본사를 둔 배터리 제조 회사는 자동차 제조업체의 차량 성능 요구 사항에 대한 테스트를 위해 Solstice 셀을 제공할 예정입니다.",
-    "points": [
-     "익명의 '톱 10' 자동차 제조사와 전고체 배터리 공동 개발 계약을 맺었다.",
-     "6개 파트너사는 미국과 유럽 전기차 시장의 약 49%를 점유하고 있다."
+    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
+    "companies": [
+     "테슬라"
     ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "finance.yahoo.com",
-    "coverage": 5
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 4
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -260,11 +257,29 @@
     "coverage": 6
    },
    {
+    "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
+    "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+    "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-03T07:01:56+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드, 2명 사망에 일산화탄소 누출로 미국 SUV 70만4000대 리콜",
+    "translated": true,
+    "summary_ko": "포드 자동차가 일산화탄소 누출을 일으킬 수 있는 결함으로 인해 미국에서 브롱코(Bronco)와 이스케이프(Escape) 스포츠 유틸리티 차량 704,000대를 리콜합니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 7
+   },
+   {
     "title": "US House to vote next week on landmark Chinese car ban",
     "link": "https://www.reuters.com/world/us/us-house-set-vote-chinese-car-ban-next-week-2026-12-02/",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-03T09:55:56+09:00",
+    "published": "2026-12-03T01:02:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "미 하원, 중국산 자동차 금지 법안 표결 예정",
@@ -342,28 +357,6 @@
     "topic": "정책·규제",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
-    "link": "https://www.reuters.com/business/autos-transportation/bmw-pay-237-million-over-us-customs-duties-x7-roof-rails-2026-12-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTdiRE5BVWZ6SE5JVWt1Y2tzSUw4T1VRbVJ0WElJcXY2eVYxVzluTnhXVV9LNmE3eVk0MEltWklwR0h5UXozSjRBcmUxcEtrNnQ0b2RENGZlMk5oa2lrMmtQUzRwYkx4dTF1cWxBTWNUSUwyeWtlR3FlaUdFOWtIeUxPSy1IU2kxd0M1eGhMazFuVXlBSkRBaVR5MF9hWkUzZ0NPaU5zbThNOXgwbi1WXzdBVUYyRHlPWHhTV2lJWQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-02T08:31:14+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW, X7 루프 레일 관세 논란에 2,370만 달러 지불",
-    "translated": true,
-    "summary_ko": "⁠럭셔리 ⁠자동차 제조사 BMW는 X7 ​차량용 맞춤형 루프 레일에 부과된 관세 ⁠고의를 ‌회피했다는 ‌주장을 해결하기 위해 2,370만 달러를 지불하기로 합의했습니다.",
-    "points": [
-     "BMW가 X7 루프 레일 관세 부과에 대해 고의를 주장하며 2,370만 달러를 지불하기로 했다.",
-     "BMW는 관세 문제를 해결하기 위해 해당 금액을 합의해 지불할 예정이다."
-    ],
-    "companies": [
-     "BMW"
-    ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 5
    }
   ]
  },
