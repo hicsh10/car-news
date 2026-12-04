@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T20:52:14.881000+09:00",
+ "updated": "2026-12-04T21:59:44.438620+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "다 쓴 배터리가 다시 자원으로! '폐배터리 리사이클링' 수집 완료",
+    "link": "https://www.korea.kr/video/index.html?newsId=148975231&pWise=mSub&pWiseSub=I1",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhLSjIwWmpodGNqWlg2ZU1NWEdzU24wa0JMLVRBYXllREx5eTFUZHJjRTlha2JKSTJkLWNnYndBTW1XSDRLdEg0dFdCbVR0UVhoeHcwR1hVN0YtTzFxNzN6bFNCdkFad1h6LWlrSG43Mkx3enQ4QXVZSzZOVVNNXzgzVQ?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-04T20:58:40+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "korea.kr",
+    "coverage": 1
+   },
    {
     "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
     "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
@@ -14,34 +27,6 @@
     "topic": "자율주행·SW",
     "domain": "autoelectronics.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "제네시스, 美 자동차 브랜드 평가 3위 도약…신뢰성 개선 통했다",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-04T16:56:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관으로 선정",
-    "link": "https://www.hellot.net/news/article.html?no=116937",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RRExERk9YZ1h2ZFRNSzdFaWNNUGstejJZOFVBcnpncEg1UFFXcnQybGhtQnNBcm9YMDhmcmJfdkxYam5kQVBOd18wbmFQWlI5QlJFcEhUYzQ2VGdwZ2VF?oc=5",
-    "source": "헬로티",
-    "published": "2026-12-04T16:23:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hellot.net",
-    "coverage": 11
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -101,19 +86,6 @@
     "coverage": 2
    },
    {
-    "title": "영국 11월 신차 판매, 2017년 이후 최대…전기차 판매 급증",
-    "link": "https://kr.investing.com/news/economy-news/article-93CH-2199224",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NMnZUNHNtcFM3M0wwVWFSNGlHdlVHM0UyTEpUUVpPODBZNk9ESmt4U1JJSHVHNEowRDU1d3VRczRPMl9DbWNnenlQbTVvNGgxWXlxQWd0bU1kYXZraXpCN0pvS0trZ2hSU21wcDc1X20?oc=5",
-    "source": "Investing.com 한국어",
-    "published": "2026-12-04T14:44:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "kr.investing.com",
-    "coverage": 1
-   },
-   {
     "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화",
     "link": "https://www.chosun.com/economy/industry-company/2026/12/04/Z3G7BULXK5APBNXUXGX2XUXNVE/",
     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
@@ -126,14 +98,14 @@
     ],
     "topic": "자율주행·SW",
     "domain": "chosun.com",
-    "coverage": 18
+    "coverage": 17
    },
    {
     "title": "현대차 위기론보다 더 심각한 ‘중국화’",
     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
     "source": "한겨레",
-    "published": "2026-12-04T09:00:00+09:00",
+    "published": "2026-12-04T14:05:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -142,9 +114,51 @@
     "topic": null,
     "domain": "hani.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "[車산업 HOT 뉴스] 수입차 11월 3만3025대 등록…독일 3사 '엇갈린 성적표' 속 중국계 약진 뚜렷전월 대비 6.1%",
+    "link": "https://www.bizwnews.com/news/articleView.html?idxno=154166",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVlNFcEFhYkxmZXZsTXNrNlA4TWdCQUVVNnM1MnE5WklaOFpFdlpnNFZKdnQ0VXZNMmxMT3Qzbkd3Uy03V1hmNEdSUzRrTWJLU1NXV0hqU1BvWFBEMVh0RDNjVkNCYXpnakxZ?oc=5",
+    "source": "비즈월드",
+    "published": "2026-12-04T12:44:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "bizwnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
+    "link": "https://www.investnews.co.kr/news/articleViewAmp.html?idxno=3002987",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VUmJITkdnM1FUZXU2OG5aaC1nZUpuaWJUWkJ2bmhpWHV2OWVCQmRNZjl5anhHWmJwbERpUGFjNUxrMTlBRnNVM0hBcENNS0x3R19qNE1vbVo5bHhtTDFFVXhvaHlUdVp3SW42MkxDdDZsX2FIVXfSAXZBVV95cUxPVVJiSE5HZzNRVGV1NjhuWmgtZ2VKbmliVFpCdm5oaVh1djllQkJkTWY5eWp4R1picGxEaVBhYzVMazE5QUZzVTNIQXBDTUtMd0dfajRNb21aOWx4bUwxRVV4b2h5VHVad0luNjJMQ3Q2bF9hSFV3?oc=5",
+    "source": "인베스트 | invest",
+    "published": "2026-12-04T12:38:10+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "investnews.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Factorial Signs Solid-State Battery Agreement With Top 10 Automaker",
+    "link": "https://theevreport.com/factorial-solid-state-battery-joint-development-agreement-top-10-automaker",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGVzVEZiTjREd2pyaUFqYk9JcjVuYVV0cC1IZVJrczRhYnRpUlJiUHE4d1JjSzN4OXh2SnpfZmhuSlZ1MWxYRVF3R3VWR0Jad1FlNXRaOC05cUxrRW15ZS1ldVdHaUs3UFBNTnVVV18yb1lPY3RKSzU4cmFDTFk1N3pLMThfQi13Wng0My1KRXo1NGR0U1h6b0VqQ21lZkk?oc=5",
+    "source": "The EV Report",
+    "published": "2026-12-04T20:50:54+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "팩토리얼, 상위 10개 자동차 제조사와 전고체 배터리 계약 체결",
+    "translated": true,
+    "summary_ko": "팩토리얼 에너지(Factorial Energy)는 솔스티스(Solstice) 황화물 기반 팩토리얼을 테스트 및 개발하기 위해 익명의 글로벌 10대 자동차 제조사와 공동 개발 계약을 체결했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "theevreport.com",
+    "coverage": 5
+   },
    {
     "title": "Ford to end car production in Germany after nearly a century",
     "link": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
@@ -166,28 +180,6 @@
     "topic": "생산·공장",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T06:36:46+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
-    "translated": true,
-    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
-    "points": [
-     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
-     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 5
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -276,7 +268,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 7
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -318,7 +310,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
