@@ -1,18 +1,61 @@
 {
- "updated": "2026-12-04T14:51:24.962527+09:00",
+ "updated": "2026-12-04T15:56:08.567697+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[AI 카드뉴스] 전기차 배터리, 수명이 다하면 어떻게 될까?",
-    "link": "https://www.newspim.com/news/view/20261204000756",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CbGh4UVU3d1dILXNFMDl1OFV3U2d1YTB2SjhZcWlOanZMeksxQnYweVBYUjg2VVZzUHFpQ2VLdGRHb2NZVW9rODRXTEx4OGRyU3p1RzRxeXQzZEh0?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-04T14:23:00+09:00",
+    "title": "기아, 기아 포용 주간 운영",
+    "link": "https://www.hyundaimotorgroup.com/ko/tv/kia-inclusion-week",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2allFbTNJMTdVQVFGZDQ2SWtQMDdYN2xjRklkRXlBdkZqM1h0UXc0cHNEY2tNZXdPV2FTSjhWQzR5ejNibllzQXZhYUY1ejNiQmJrSEhTclNEUDZyWVVyRHlXakY1bzcwV0E?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-04T15:42:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 1
+   },
+   {
+    "title": "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연구",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041523378190041",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dlM2WENuZ2d5WUZmMk1DQWp6aHFTV0VwSk9SMUtibGRjU0o2TW9Xc29MdmN2dGx6VE10M3UtQlhNdDUwOFlXaElTN1BvaEpoNVdLeUwzV0tZRHliV2RkMXNQRzgyaXUyVlMzRkZkQ2xnQkVS?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-04T15:24:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "dnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66381",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MeEZhdzR2a2VQQmJjcS1mOUdSNHhUc1dpSnNMYXpxVnpxeWNtYjlQMDJ2TUtnT2MwSXFNRVZQN2dycFJwLV9OUTl2dkx3N2t5dUdLRkVxZFoyeHY0YWVtV0h0VmJnQQ?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-04T14:38:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "newspim.com",
+    "domain": "thelec.kr",
+    "coverage": 9
+   },
+   {
+    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-04T14:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
@@ -26,34 +69,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "investnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "운전자 없는 현대차 로보택시, 美 누빈다",
-    "link": "https://www.munhwa.com/article/11636360",
-    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JNVFVUHN2VTFCb3hWaTJPazhjZkE2Y3lxUG0tRXZoYXUzdXpYYm5JWHEzTEp2REYxTDVBaFVmQm1YQm54UEFjQVRrNG5INXhh?oc=5",
-    "source": "문화일보",
-    "published": "2026-12-04T12:04:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "munhwa.com",
-    "coverage": 3
-   },
-   {
-    "title": "자동차업계의 AI 업무 자동화, 첫 도구 3가지",
-    "link": "https://brunch.co.kr/@kimbranding/136",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16ZEJuREpVUjNsNkViNmVSU2IyWEh6djdFNGZXWFk5X2xRVjlyamdrb1hXNlZILW5ZLWtIRTdOSVhxUXB2b3ZvQ0VQbWV4UQ?oc=5",
-    "source": "브런치",
-    "published": "2026-12-04T11:36:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "brunch.co.kr",
     "coverage": 1
    },
    {
@@ -95,22 +110,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "yna.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
-    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-04T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 1
+    "coverage": 5
    },
    {
     "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
@@ -145,28 +145,6 @@
   ],
   "global": [
    {
-    "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
-    "link": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWktdmdHTlRtNlVzOFVBRnVPUUk4V3A1dC1jd1JERDNMV1k1a293eXZxMXJCUnV4aUVNSkNQamNNVW1TZV85Mmh1S3FLOHVQQzlGQnM1QlFfTHN4ZURQTTNGUktMY3AyVHFTZktaeTBmeVI0UGd1cEhTMk1Qbk1zVGthcEJsZW1FNGp4R2hySFI3c2p1bEpwYkNaRHhYSEloalE?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-04T02:51:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, Fathom EV로 핸즈프리 운전 저렴하게 제공",
-    "translated": true,
-    "summary_ko": "Ford는 더 많은 운전자가 실제로 감당할 수 있는 핸즈프리 운전을 만들고 싶어하며 30,000달러의 전기 자동차로 시작합니다.",
-    "points": [
-     "포드는 30,000달러 Fathom EV를 통해 핸즈프리 운전을 저렴하게 제공할 계획이다.",
-     "Fathom은 차세대 BlueCruise 시스템을 탑재해 고속도로 주행을 지원한다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 5
-   },
-   {
     "title": "Factorial signs development deal with unnamed automaker for Solstice solid-state cells",
     "link": "https://chargedevs.com/newswire/factorial-signs-development-deal-with-unnamed-automaker-for-solstice-solid-state-cells/",
     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3dUc0FtQlBxX3lGQWJnSjV4WTE1N3YwSENEWXM5RnJBZUIyN0hnUjlnNnR6WjJnLV9UWFU5emlJOGs4aW1YcmZzWlBmdHMySGN2aW1TQnVZdU9pT2Fka3VXWGtDZG9PWk12ZzdMNG5SQkh2eEtOejY1LW5sLVFrb0pHU1ppcEVZNWFrT2dGMDUxc0pZajVlSUZjd2tpbmtRZU1QOXRGZWhzVnk2VEJWb2E1bTRqb0tWSjBJ?oc=5",
@@ -184,7 +162,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "chargedevs.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -291,7 +269,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 7
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
@@ -311,7 +289,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -333,7 +311,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Honda to export India-made Alpha EV to Europe as Skoda Elroq rival",
@@ -356,6 +334,26 @@
     "topic": "실적·판매",
     "domain": "autonews.com",
     "coverage": 4
+   },
+   {
+    "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+    "link": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa01WMkluaDVDQWxPSkFFTFZ4RGU2emRaTGRVZjdHVzdLYVI5OG4wRl81QW9KV3JrM2ZHMnc0WEhva2VXc2ZjMmdzQ3ctM1lEYVJjTXRaUlloMVl5dm42bmFaY1A3Tmh5M0NQaEdHYVNzV1BQVl9Yc0dPWjdxUWhDSlNsU3RSamxBS012R3Q0Z2RXNWd0NGNNVGtucmxIcWRkYnc?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-02T16:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EU 전기차, 휘발유차보다 1년간 더 많이 팔렸다",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 처음으로 12개월 동안 EU에서 휘발유 자동차보다 많이 팔렸습니다. 독일과 프랑스가 전기차 판매 성장의 61%를 주도했다.",
+    "points": [
+     "EU에서 완전 전기차가 2026년 10월까지 12개월간 휘발유차보다 더 많이 등록됐다",
+     "독일과 프랑스가 EU 전기차 등록 증가의 61%를 차지하며 선두를 이어갔다"
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electrek.co",
+    "coverage": 2
    }
   ]
  },
