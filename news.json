@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:29:18.656298+09:00",
+ "updated": "2026-12-04T09:30:51.071693+09:00",
  "categories": {
   "domestic": [
    {
@@ -73,6 +73,21 @@
     "coverage": 1
    },
    {
+    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
+    "link": "https://www.mt.co.kr/amp/industry/2026/12/04/2026120316582865691",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUdIBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-04T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
     "link": "https://www.newspim.com/news/view/20261203001174",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
@@ -98,21 +113,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "m.joseilbo.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
-    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120313115295833",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMzNpNmFnWk1iZkpKQmFzWWhHX041Rmd4ckdhcFJsNUVTZmJDeVh4QVR6dlBvMUljc0k3VERieUR6OHVESktUMVZIZTgxZW1TRlY1VV9VZ2RUTkZyZ3lQZkpieGRUN2RHdmQ1UNIBckFVX3lxTE0tbDlkX0Qtc1h5Rmk4Z1d2eldyRHozZ25kakJzbEZLd2hXT05OTjZlX2hVQnBKTjgyZkNfazAtYVNEM0tHQU9mLWladXpydXlwY1M1dGxDb2lQUy16dXJxaEhPckZrSzVMaGh0bnpEQjhyUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-04T01:30:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -272,7 +272,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
