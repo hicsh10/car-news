@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T09:30:51.071693+09:00",
+ "updated": "2026-12-04T09:40:27.029676+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375608",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLTVycWRJQzV1SkRrNGZiSDdNLXpUR05qOXNqWS1JNmZ5ZE0taExnNWpBbnNTbG13akhCcWJWMjhOMDkyX3R2M25vYW90T2NTTGdDQ0I0YXZzUkY4UEJPMk9JZkg3b05abEpaYdIBcEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aUI?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-04T09:26:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
    {
     "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
     "link": "https://www.yna.co.kr/view/AKR20261204032500008",
@@ -73,21 +86,6 @@
     "coverage": 1
    },
    {
-    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
-    "link": "https://www.mt.co.kr/amp/industry/2026/12/04/2026120316582865691",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUdIBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-04T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'① 中 완성차 업체 본격 참전",
     "link": "https://www.newspim.com/news/view/20261203001174",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWYm9qdG9PWXRFSEtxZ2lodm4tQmZ2MHI2dmtaZjZJNnNFTkdZNU9oTlNURG1kdVZabGI5WElweHhINkhERFZPTFQ1a3hfenZnRzM2NENkOVUtZ2N5?oc=5",
@@ -103,16 +101,18 @@
     "coverage": 2
    },
    {
-    "title": "\"국내 전기차 생산세액공제, 국민 세금으로 시간 벌어줘\"",
-    "link": "https://m.joseilbo.com/news/view.htm?newsid=581074&class2=&class=5",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YTTIxTzdmWTNhNDR6a0dIaHZISkpaTHpONTRmMGNVTzFhb3Z4Q1d0V2Fzb3pYcDNMcEp0bUM1Q2hlWW9DMnlDZDBYRlVDM29WUHc2UHhTX1VnVFhVUnVCVHI4ckJVc3A1WlFOeEhDaVN5Tnpk?oc=5",
-    "source": "조세일보",
-    "published": "2026-12-04T07:00:00+09:00",
+    "title": "현대차 전기차 울산 시대 연다…정의선 \"글로벌 경쟁 살아남을 것\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/03/2026120313115295833",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMzNpNmFnWk1iZkpKQmFzWWhHX041Rmd4ckdhcFJsNUVTZmJDeVh4QVR6dlBvMUljc0k3VERieUR6OHVESktUMVZIZTgxZW1TRlY1VV9VZ2RUTkZyZ3lQZkpieGRUN2RHdmQ1UNIBckFVX3lxTE0tbDlkX0Qtc1h5Rmk4Z1d2eldyRHozZ25kakJzbEZLd2hXT05OTjZlX2hVQnBKTjgyZkNfazAtYVNEM0tHQU9mLWladXpydXlwY1M1dGxDb2lQUy16dXJxaEhPckZrSzVMaGh0bnpEQjhyUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-04T01:30:48+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "m.joseilbo.com",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -128,7 +128,7 @@
     ],
     "topic": "실적·판매",
     "domain": "news.google.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "팩토리얼, 현대차·벤츠 등 완성차 6곳과 협약…1200km 전고체 상용화 추진",
@@ -159,16 +159,16 @@
     "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
     "translated": true,
     "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
+    "points": [
+     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
+     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4,
-    "points": [
-     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
-     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
-    ]
+    "coverage": 4
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -271,16 +271,16 @@
     "title_ko": "포드, 일산화탄소 누출로 SUV 70만4000대 리콜",
     "translated": true,
     "summary_ko": "포드 자동차가 일산화탄소 누출을 일으킬 수 있는 결함으로 인해 미국에서 브롱코(Bronco)와 이스케이프(Escape) 스포츠 유틸리티 차량 704,000대를 리콜합니다.",
+    "points": [
+     "포드가 일산화탄소 누출 결함으로 미국 SUV 704,000대를 리콜한다.",
+     "결함으로 인한 사망 사고가 발생해 리콜이 결정되었다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6,
-    "points": [
-     "포드가 일산화탄소 누출 결함으로 미국 SUV 704,000대를 리콜한다.",
-     "결함으로 인한 사망 사고가 발생해 리콜이 결정되었다."
-    ]
+    "coverage": 7
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
