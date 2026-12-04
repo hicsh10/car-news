@@ -151,7 +151,7 @@
     "published": "2026-12-05T01:39:49+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "파업이 가까워지면서 폭스바겐의 올해 거래는 비현실적이라고 노조는 말했다.",
+    "title_ko": "폭스바겐, 연말 전 임금 협상 합의 기대 안해",
     "translated": true,
     "summary_ko": "독일 IG메탈 노조는 1월 7일 폴크스바겐과 3차 임금협상을 제안하며 연말 이전에는 합의가 이뤄질 것으로 기대하지 않는다며 파업 가능성을 높였다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "IG메탈 노조가 폴크스바겐과 3차 임금 협상 제안하며 연말 전 합의 가능성 낮다고 밝혔다.",
+     "노조는 파업 가능성 제기하며 협상 진척 상황에 우려를 표명했다."
+    ]
    },
    {
     "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
