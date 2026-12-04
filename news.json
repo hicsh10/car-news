@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:56:50.767831+09:00",
+ "updated": "2026-12-04T19:50:30.818666+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,21 +16,6 @@
     "coverage": 1
    },
    {
-    "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
-    "link": "https://www.hani.co.kr/arti/economy/marketing/1290435.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T17:55:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "라이드플럭스, 380억원 규모 자율주행 국책과제 주도",
     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027389",
     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQWgxTXU5SVJHVVktTVVRR2NVQ296dXRuVlRoRWtaM0JfdlMxLUZGZEM4cmp4SkMtZHFXZVlSTHhybzhqUmhfTU94UjllN2FqMXlqTE9TdXNaREgyRFA3a3I0Vmo?oc=5",
@@ -41,7 +26,22 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "m-i.kr",
-    "coverage": 9
+    "coverage": 10
+   },
+   {
+    "title": "제네시스, 美 자동차 브랜드 평가 3위 도약…신뢰성 개선 통했다",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-04T16:56:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -59,6 +59,19 @@
     "coverage": 1
    },
    {
+    "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-04T15:33:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.google.com",
+    "coverage": 3
+   },
+   {
     "title": "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연구",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041523378190041",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dlM2WENuZ2d5WUZmMk1DQWp6aHFTV0VwSk9SMUtibGRjU0o2TW9Xc29MdmN2dGx6VE10M3UtQlhNdDUwOFlXaElTN1BvaEpoNVdLeUwzV0tZRHliV2RkMXNQRzgyaXUyVlMzRkZkQ2xnQkVS?oc=5",
@@ -70,19 +83,6 @@
     "topic": null,
     "domain": "dnews.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-04T15:24:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
-    "coverage": 3
    },
    {
     "title": "'수입차보다 비싼 국산차' 소비자 외면…테슬라·BYD 약진 '지각변동'",
@@ -113,7 +113,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "chosun.com",
-    "coverage": 17
+    "coverage": 18
    },
    {
     "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
@@ -156,36 +156,14 @@
     "title_ko": "팩토리얼, 전고체 배터리 개발에 또 다른 자동차 업체 추가",
     "translated": true,
     "summary_ko": "팩토리얼 에너지(Factorial Energy)는 에너지 밀도 450Wh/kg을 목표로 전고체 배터리를 발전시키기 위해 상위 10개 자동차 제조업체와 새로운 계약을 체결했습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electriccarsreport.com",
-    "coverage": 4,
     "points": [
      "팩토리얼이 전고체 배터리 개발에 또 다른 상위 10개 자동차 제조사와 협력 계약 체결했다.",
      "솔스티스 전고체 배터리 기술이 에너지 밀도 450Wh/kg과 높은 열 안정성을 갖추고 있다."
-    ]
-   },
-   {
-    "title": "Stellantis ready to share struggling German plant with Chinese carmaker",
-    "link": "https://www.lemonde.fr/en/economy/article/2026/12/04/stellantis-ready-to-share-struggling-german-plant-with-chinese-carmaker_6794680_19.html",
-    "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnhlQXRIajVuNXVGdzZQNnQwOGVSXzdFUlFtNUY0Z3JCaXI5ckx3R0Fqdnl6RUxBZnd2ek1MWGpHSW9LZFF6TFZHNnFkRHBIVUEwNktxNW9fQnQya3dWZ21ER3RKVG1wX0NMRGM4V3RNbWE1dnByakhQOE5CTE13SjFDNTJlX1JGcDB4YmRmRl9oRXBMMk1mbWlnQjE3a05JaUNDNnpmWElTVzl2dVFtaGdiX011TERZekd4a0JFUTBuQTNMSGR5dzhRNzgxcFpXUTlyVjhMNA?oc=5",
-    "source": "Le Monde.fr",
-    "published": "2026-12-04T11:58:51+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 독일 공장 중국 업체와 공유 검토",
-    "translated": true,
-    "summary_ko": "유럽의 Stellantis 공장 중 차량 생산량이 가장 적은 Opel의 Eisenach 공장은 본사가 있는 GAC를 포함하여 여러 중국 자동차 제조업체가 방문했습니다.",
-    "companies": [
-     "스텔란티스"
     ],
-    "topic": "생산·공장",
-    "domain": "lemonde.fr",
-    "coverage": 2,
-    "points": [
-     "스텔란티스, 생산량 적은 독일 공장 중국 업체 방문",
-     "GAC 등 중국 자동차 제조사가 공장 현황 점검 중"
-    ]
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electriccarsreport.com",
+    "coverage": 4
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -274,7 +252,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -316,7 +294,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -361,6 +339,28 @@
     "topic": "실적·판매",
     "domain": "autonews.com",
     "coverage": 2
+   },
+   {
+    "title": "Tesla's November China-made EV sales fall 1.1% year on year",
+    "link": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-02T21:43:51+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
+    "translated": true,
+    "summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
+    "points": [
+     "테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
+     "Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 1
    }
   ]
  },
