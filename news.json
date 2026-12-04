@@ -170,13 +170,17 @@
     "published": "2026-12-05T03:28:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "5대의 장거리 EV, 1회 충전 — 어느 것이 가장 멀리 갈까요? [동영상]",
+    "title_ko": "5대 장거리 EV, 1회 충전으로 가장 멀리 주행하는 차는?",
     "translated": true,
     "summary_ko": "BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7 또는 BYD Seal. 가장 멀리 주행할 수 있는 전기차는?…",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BMW 신형 i3는 566마일의 WLTP 주행 거리를 제공하며 영국에서 가장 긴 주행 거리를 기록했다.",
+     "Tesla Model 3는 466마일의 WLTP 주행 거리로 테스트 차량 중 두 번째로 긴 주행 거리를 보였다."
+    ]
    },
    {
     "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
