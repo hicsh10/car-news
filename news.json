@@ -156,7 +156,7 @@
     "published": "2026-12-04T06:36:46+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla 회장 Robyn Denholm은 회사가 SpaceX와 합병 합의에 도달하지 못했다고 말했습니다.",
+    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
     "translated": true,
     "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
+     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
+    ]
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -264,7 +268,7 @@
     "published": "2026-12-03T07:01:56+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 2명 사망에 일산화탄소 누출로 미국 SUV 70만4000대 리콜",
+    "title_ko": "포드, 일산화탄소 누출로 SUV 70만4000대 리콜",
     "translated": true,
     "summary_ko": "포드 자동차가 일산화탄소 누출을 일으킬 수 있는 결함으로 인해 미국에서 브롱코(Bronco)와 이스케이프(Escape) 스포츠 유틸리티 차량 704,000대를 리콜합니다.",
     "companies": [
@@ -272,7 +276,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "포드가 일산화탄소 누출 결함으로 미국 SUV 704,000대를 리콜한다.",
+     "결함으로 인한 사망 사고가 발생해 리콜이 결정되었다."
+    ]
    },
    {
     "title": "US House to vote next week on landmark Chinese car ban",
