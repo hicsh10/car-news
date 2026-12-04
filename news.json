@@ -1,36 +1,47 @@
 {
- "updated": "2026-12-04T17:25:46.403940+09:00",
+ "updated": "2026-12-04T18:56:50.767831+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "제네시스, 美 자동차 브랜드 평가 3위 도약…신뢰성 개선 통했다",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRXE3RzAyYTZkYjFpVmRNVjNZTmpyOWMwZTBXN1laaHhnSFJRNWMtRUg0djZwWHppMGV0WkN6RWk5NXQ2X0JGRjJZYXJRMnRfektJZlRybnpQMkNhOXVjZnpra1Q?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-04T16:56:56+09:00",
+    "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
+    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5",
+    "source": "www.autoelectronics.co.kr",
+    "published": "2026-12-04T18:15:54+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "news.google.com",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "autoelectronics.co.kr",
     "coverage": 1
    },
    {
-    "title": "\"아이오닉5 4000만원대 가능\"…현대차 반등 기대감 '쑥'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdmFORklmNG9STFI4eWtEVEpyTXdEbW93ekdDR011WTJIUEFhMFkzTFd6ZXRhdXZ3QklWeEk0MlFEQnFDZFZpMHQ5WDBPZnFDQXYyNUFIa1VSdw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdmFORklmNG9STFI4eWtEVEpyTXdEbW93ekdDR011WTJIUEFhMFkzTFd6ZXRhdXZ3QklWeEk0MlFEQnFDZFZpMHQ5WDBPZnFDQXYyNUFIa1VSdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-04T15:58:13+09:00",
+    "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1290435.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-04T17:55:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": null,
-    "domain": "news.google.com",
+    "topic": "전기차·배터리",
+    "domain": "hani.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "라이드플럭스, 380억원 규모 자율주행 국책과제 주도",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2027389",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQWgxTXU5SVJHVVktTVVRR2NVQ296dXRuVlRoRWtaM0JfdlMxLUZGZEM4cmp4SkMtZHFXZVlSTHhybzhqUmhfTU94UjllN2FqMXlqTE9TdXNaREgyRFA3a3I0Vmo?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-04T17:16:12+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "m-i.kr",
+    "coverage": 9
    },
    {
     "title": "기아, 기아 포용 주간 운영",
@@ -74,17 +85,35 @@
     "coverage": 3
    },
    {
-    "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66381",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MeEZhdzR2a2VQQmJjcS1mOUdSNHhUc1dpSnNMYXpxVnpxeWNtYjlQMDJ2TUtnT2MwSXFNRVZQN2dycFJwLV9OUTl2dkx3N2t5dUdLRkVxZFoyeHY0YWVtV0h0VmJnQQ?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-04T14:38:21+09:00",
+    "title": "'수입차보다 비싼 국산차' 소비자 외면…테슬라·BYD 약진 '지각변동'",
+    "link": "https://www.news1.kr/industry/auto-industry/6376499",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSY1Z6VkFuQkVZMkdFNGRvSE8yT2hhR3QyZWFKV2tYckRZQ0tsb2RyYkpISkNjVFlkLW44cVdMRWpLb09JekNFTVdNUFBNZUtEemRTMFYzaXNWanEzeU82UA?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-04T15:09:26+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "테슬라",
+     "BYD"
+    ],
+    "topic": null,
+    "domain": "news1.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/04/Z3G7BULXK5APBNXUXGX2XUXNVE/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-04T14:28:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
     "topic": "자율주행·SW",
-    "domain": "thelec.kr",
-    "coverage": 9
+    "domain": "chosun.com",
+    "coverage": 17
    },
    {
     "title": "[현장] 전기차 생산세액공제는 '징검다리'… 국내 자동차산업 경쟁력 확보 시급",
@@ -97,19 +126,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "investnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375608",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aULSAXBBVV95cUxNVjVsTUFWS3V1N1BDM0NuMFlDRWRKLTk1eFRRdmlKQ1dsRG5aWERwdFEtTG9mSzFjWGxQb0pfV3hCY1lPUDRlR2s3MnpQb0NYaUpwYXBkS1czc2U4U0w3a3Z0NU1OY2RfYmZpdFMyemlC?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-04T09:30:20+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "electimes.com",
     "coverage": 1
    },
    {
@@ -126,43 +142,42 @@
     "topic": "로봇·모빌리티",
     "domain": "newspim.com",
     "coverage": 2
-   },
-   {
-    "title": "중국산 테슬라, 수입차 ‘역대 최다’ 판매…11만대 돌파",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91dlFDRFFoUHdnY2Eza2ZLbFowTklsTndsa2ZOcElTUWpIVERjaWo2MTlOQWRxSmlFczV1T2Z3ZldiaE5zUXNEc2NUaDlwVE1LYjYxLS1zRkR2Q0s2X1BPbDhB?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91dlFDRFFoUHdnY2Eza2ZLbFowTklsTndsa2ZOcElTUWpIVERjaWo2MTlOQWRxSmlFczV1T2Z3ZldiaE5zUXNEc2NUaDlwVE1LYjYxLS1zRkR2Q0s2X1BPbDhB?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T01:02:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "news.google.com",
-    "coverage": 4
    }
   ],
   "global": [
    {
-    "title": "Factorial signs development deal with unnamed automaker for Solstice solid-state cells",
-    "link": "https://chargedevs.com/newswire/factorial-signs-development-deal-with-unnamed-automaker-for-solstice-solid-state-cells/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3dUc0FtQlBxX3lGQWJnSjV4WTE1N3YwSENEWXM5RnJBZUIyN0hnUjlnNnR6WjJnLV9UWFU5emlJOGs4aW1YcmZzWlBmdHMySGN2aW1TQnVZdU9pT2Fka3VXWGtDZG9PWk12ZzdMNG5SQkh2eEtOejY1LW5sLVFrb0pHU1ppcEVZNWFrT2dGMDUxc0pZajVlSUZjd2tpbmtRZU1QOXRGZWhzVnk2VEJWb2E1bTRqb0tWSjBJ?oc=5",
-    "source": "Charged EVs",
-    "published": "2026-12-04T02:20:48+09:00",
+    "title": "Factorial Adds Another Top 10 Automaker to Solid-State Battery Development Push",
+    "link": "https://electriccarsreport.com/2026/12/factorial-new-automaker-partner-solstice-solid-state-batteries/",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHprcy1sOGQtaTNjUlk0UWhCYU9kd2hKUjdjUEhpRlY0Uk00a1BmR085cFdlTHF2STd6Q29PaXhQRVlJYndNU0lzX2NId1FCcTdza2dCSk9CcXJkV1g3S0FCUTZfMlB6YmVBTjlBYUlNaGJlVFluUEV0SFdpZ2dQQ2hUVzY2dXlLLU1QLWVsM2N2NzZ6MjdvX0RMMkVwZlRNeTlETg?oc=5",
+    "source": "Electric Cars Report",
+    "published": "2026-12-04T18:27:49+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 익명 자동차 제조사와 전고체 배터리 공동 개발 협약 체결",
+    "title_ko": "Factorial, 전고체 배터리 개발 추진에 또 다른 상위 10개 자동차 제조업체 추가",
     "translated": true,
-    "summary_ko": "Factorial Energy는 미래의 EV 애플리케이션을 위한 Solstice 전고체 배터리 셀을 발전시키기 위해 최고의 자동차 제조업체와 공동 개발 계약을 체결했습니다.",
-    "points": [
-     "팩토리얼은 익명 자동차 제조사와 Solstice 전고체 배터리 공동 개발 계약을 체결했다.",
-     "양사는 Solstice 셀의 차량 통합 방안을 평가하고, 추가 개발 및 최적화를 위한 기초 자료를 확보할 예정이다."
-    ],
+    "summary_ko": "팩토리얼 에너지(Factorial Energy)는 에너지 밀도 450Wh/kg을 목표로 전고체 배터리를 발전시키기 위해 상위 10개 자동차 제조업체와 새로운 계약을 체결했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "chargedevs.com",
+    "domain": "electriccarsreport.com",
     "coverage": 4
+   },
+   {
+    "title": "Stellantis ready to share struggling German plant with Chinese carmaker",
+    "link": "https://www.lemonde.fr/en/economy/article/2026/12/04/stellantis-ready-to-share-struggling-german-plant-with-chinese-carmaker_6794680_19.html",
+    "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnhlQXRIajVuNXVGdzZQNnQwOGVSXzdFUlFtNUY0Z3JCaXI5ckx3R0Fqdnl6RUxBZnd2ek1MWGpHSW9LZFF6TFZHNnFkRHBIVUEwNktxNW9fQnQya3dWZ21ER3RKVG1wX0NMRGM4V3RNbWE1dnByakhQOE5CTE13SjFDNTJlX1JGcDB4YmRmRl9oRXBMMk1mbWlnQjE3a05JaUNDNnpmWElTVzl2dVFtaGdiX011TERZekd4a0JFUTBuQTNMSGR5dzhRNzgxcFpXUTlyVjhMNA?oc=5",
+    "source": "Le Monde.fr",
+    "published": "2026-12-04T11:58:51+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis, 어려움을 겪고 있는 독일 공장을 중국 자동차 제조업체와 공유할 준비가 되어 있음",
+    "translated": true,
+    "summary_ko": "유럽의 Stellantis 공장 중 차량 생산량이 가장 적은 Opel의 Eisenach 공장은 본사가 있는 GAC를 포함하여 여러 중국 자동차 제조업체가 방문했습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "lemonde.fr",
+    "coverage": 2
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
@@ -232,24 +247,6 @@
     "coverage": 5
    },
    {
-    "title": "Hyundai Opens $2 Billion EV Plant Into Tougher Global Market",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/hyundai-opens-2-billion-ev-plant-into-tougher-global-market",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVRZeU9KaG9WUS1hczQxWVR0NWRXVUFzLVpjOTdfQWRTR0JWcmd3UVVjeGg5Yk5VMlpndERqSkxmV3BNQmhiUVBlczJ2S2ppRUh2X2N0Mm9yTGpiTXRuYzlYM3JiVEktZXV5Z3ZnTG9oTU5EdUtuU1dQTFVNaGtEZzlqbDNVZFdoS0NTSG5LaGZVd2hTUjhab1UwU3c4Qlptb19RWVdyYlZUOU9iMkE4?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-03T14:49:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대자동차, 20억 달러 규모의 EV 공장을 더욱 험난한 글로벌 시장에 진출",
-    "translated": true,
-    "summary_ko": "현대차는 울산항 현대차 단지 내 옛 시험장 부지 55만㎡를 대상으로 새로 출시된 전기차 제네시스 GV90을 비롯한 모델 생산에 들어간다.",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
     "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
     "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5",
@@ -269,7 +266,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 7
    },
    {
     "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
@@ -311,7 +308,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
@@ -355,7 +352,7 @@
     ],
     "topic": "실적·판매",
     "domain": "autonews.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
