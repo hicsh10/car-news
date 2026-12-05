@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T21:46:20.712458+09:00",
+ "updated": "2026-12-05T22:57:35.323098+09:00",
  "categories": {
   "domestic": [
    {
     "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "link": "http://www.yeongnam.com/web/view.php?key=20261205024484805",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zWDJiS3BOejE2RldCTEVUZm5QS2ZFT3BsYVVhUE9GUG1JZk5hSTJmOTYySjlPQ1Z3NG9qZDdaNE1xYWVMRFl5SHNETlpNVHZxWDRuU1FMQ3JNN0RVaTdOSnJvcG1jTFBNUnc?oc=5",
+    "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
     "source": "영남일보",
     "published": "2026-12-05T17:59:48+09:00",
     "category": "domestic",
@@ -57,6 +57,21 @@
     "coverage": 1
    },
    {
+    "title": "포드, 독일 쾰른 니엘 공장 2028년 6월 완성차 생산 종료",
+    "link": "http://www.jemin.com/news/articleView.html?idxno=850119",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41M1NRSGVMNDVpMTd1V3lReldHRHlEM2libWNBZHFEWjVUM2V6YzJwNC0yLVdoV2xUWWJudWcwSW5EM3NrczJ1MXVCYUVoeTVtMEhWcmMzSGFJYVB0dVFkazZ2QlczUQ?oc=5",
+    "source": "제민일보",
+    "published": "2026-12-05T16:56:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "포드"
+    ],
+    "topic": "생산·공장",
+    "domain": "jemin.com",
+    "coverage": 1
+   },
+   {
     "title": "관세는 휴전, 기술은 봉쇄···美中 무역전쟁 자동차로 번졌다",
     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645020",
     "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51YVZJNlhpcDdpeEJYRG81eDdlV2VQT0RJWmdwMFdpWWJZdm5BQi1CRnB0RW9KazY1YUlWQXlJV3NINFZrdkZWclpiX0RCdU05NVdBOEhoLVI3QllWSmxrSWtjQXJyNllaaHc?oc=5",
@@ -67,19 +82,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "seoulfn.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
-    "link": "https://www.hankyung.com/article/202612049392g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZDlCWm5oTVI4UXFaU2JPa0NqS1IwVEpLNjJGNkYyd19YMDVZS2ExcXA0R2tKNjZyclZQM0gyZWM3bm5hOHRvTjFDTUJoQ1Rjd1gtYzA0ckpUZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-05T14:57:31+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -251,7 +253,7 @@
     ],
     "topic": "정책·규제",
     "domain": "wardsauto.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "France to support authorisation of Tesla's assisted driving technology at EU level",
@@ -359,7 +361,7 @@
     ],
     "topic": "실적·판매",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 1
    }
   ]
  },
