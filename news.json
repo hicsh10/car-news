@@ -291,7 +291,7 @@
     "published": "2026-12-04T07:25:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스-벤츠, UAW, 미국 내 중국산 차량 금지 법안 개정",
+    "title_ko": "메르세데스-벤츠 UAW, 중국산 차량 금지 법안 지지",
     "translated": true,
     "summary_ko": "독일 자동차 제조업체인 메르세데스-벤츠와 전미자동차노조는 목요일 국회의원들이 합의에 도달한 후 미국의 중국산 차량 금지를 지지한다고 밝혔습니다.",
     "companies": [
@@ -299,7 +299,11 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "메르세데스-벤츠와 UAW가 미국 내 중국산 차량 금지 법안을 지지했다.",
+     "국회의원들이 합의에 도달한 후 해당 법안에 대한 입장을 밝혔다."
+    ]
    },
    {
     "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
