@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-05T17:09:43.130818+09:00",
+ "updated": "2026-12-05T18:43:17.835929+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
+    "link": "http://www.yeongnam.com/web/view.php?key=20261205024484805",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zWDJiS3BOejE2RldCTEVUZm5QS2ZFT3BsYVVhUE9GUG1JZk5hSTJmOTYySjlPQ1Z3NG9qZDdaNE1xYWVMRFl5SHNETlpNVHZxWDRuU1FMQ3JNN0RVaTdOSnJvcG1jTFBNUnc?oc=5",
+    "source": "영남일보",
+    "published": "2026-12-05T17:59:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "yeongnam.com",
+    "coverage": 1
+   },
+   {
+    "title": "‘레벨4 자율주행차’ 상용화 코앞…사고 책임·보상 주체 ‘불분명’",
+    "link": "https://www.nongmin.com/article/20261201500417",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IQUJVRU5vckZ3aDFFZFIwYnhzUGJFMTg0QUNvSXI3MC0xRjltbFRsWklPMHFkdEk2b0Z6b0xhbFUwU0Z2NjhoTV85TFNIQlFYbkdSUks3eV9sdw?oc=5",
+    "source": "농민신문",
+    "published": "2026-12-05T17:57:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "nongmin.com",
+    "coverage": 1
+   },
+   {
+    "title": "주행 중 멈춘 아이오닉 5…배터리 뜯어보니 심하게 부풀어",
+    "link": "https://m.kpinews.kr/amp/1065600874413308",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIYWY4QWJRZzBpYWtJZUxUeTRRb096WnRYX2FXdU1VbVltUmdNM0tabGY3WERUdVVuZTJYQ2dPYjNaRFFGVWZjTF9fM0ZrZG9uSU9N0gFTQVVfeXFMUEhhZjhBYlFnMGlha0llTFR5NFFvT3padFhfYVd1TVVtWW1SZ00zS1psZjdYRFR1VW5lMlhDZ09iM1pEUUZVZmNMX18zRmtkb25JT00?oc=5",
+    "source": "KPI뉴스",
+    "published": "2026-12-05T17:25:31+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "m.kpinews.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의 위피’ 되나",
+    "link": "https://weekly.khan.co.kr/article/202612051717001",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVmp4WjhYSG9nQXFoYnhVamdQNVUxQ292TktvTzlWRVBsZnJ0MTQyRWhlbTc3R01lWjVZT2Q0UlBXWlJTa3FjWVdXVnA1NkRXdHBBbEhQUThSWWVqN3c?oc=5",
+    "source": "주간경향",
+    "published": "2026-12-05T17:17:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "weekly.khan.co.kr",
+    "coverage": 1
+   },
    {
     "title": "포드, 독일 쾰른 니엘 공장 2028년 6월 완성차 생산 종료",
     "link": "http://www.jemin.com/news/articleView.html?idxno=850119",
@@ -61,64 +115,6 @@
     "coverage": 1
    },
    {
-    "title": "익산서 ‘배터리 열폭주’ 추정 전기차 불… 10시간 만에 완진",
-    "link": "https://www.chosun.com/national/national_general/2026/12/05/KIJRU7OYIJA53DIGAPBE4U7FQQ/",
-    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSmo4QVpFeUNrNWVGYUJCNWptRV9NaGYxcWlaMGRHMzBLbEJCTTc2UFA3T3RBN2JvLTB5MS14V3AwYzVpMl9EV3FYM0wtTU96YzR5YzhWS0hKc0dBTWxDQUkyUVhjZlRZMzEwMWxVNVNsVUhoMkQza3FDSG8yWmRQcVBWQjdpWmFUZ1luS1NNa3M?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-05T13:42:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "아틀라스 들어와서 사람 싹 없어진다?…현대차 회장이 밝힌 ‘사실은’ [이런뉴스]",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730825",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VaHBUcGVIcEhST0dzT3FzX0wwMFBCdnVINlBHdjFJOUE3MUV4RHB2QTZsd2JqanJaRDMycUdzM3F4c2h2Q2tFV2ZSdE9DQkV5dGZDYk8tQUFBUkJjR1VzSHVrSDFMZw?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-05T11:34:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기",
-    "link": "https://theguru.co.kr/news/article.html?no=110647",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
-    "source": "더구루",
-    "published": "2026-12-05T09:29:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"中에 밀릴 순 없다\"…토요타·닛산·혼다 '부품 동맹'",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110646",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xNWQ5cEdpSm1fSy1VZzJ3dFBraFBpamJSREtONV84TzBwdkI2bVNsUTZ4bm9sLUNJdVZacWZJeUJwX1NaNWw5WGlraXE2aDZZM3hxZUc0ZnJxY0JqTThMTE9Zaw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-05T09:27:35+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "도요타",
-     "닛산",
-     "혼다"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
     "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
@@ -134,19 +130,18 @@
     "coverage": 1
    },
    {
-    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
-    "link": "https://www.hankyung.com/article/2026120405761",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-05T06:00:15+09:00",
+    "title": "아틀라스 들어와서 사람 싹 없어진다?…현대차 회장이 밝힌 ‘사실은’ [이런뉴스]",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730825",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VaHBUcGVIcEhST0dzT3FzX0wwMFBCdnVINlBHdjFJOUE3MUV4RHB2QTZsd2JqanJaRDMycUdzM3F4c2h2Q2tFV2ZSdE9DQkV5dGZDYk8tQUFBUkJjR1VzSHVrSDFMZw?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-05T06:01:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라",
      "현대차"
     ],
     "topic": null,
-    "domain": "hankyung.com",
+    "domain": "news.kbs.co.kr",
     "coverage": 1
    }
   ],
@@ -238,6 +233,24 @@
     "coverage": 2
    },
    {
+    "title": "France to support authorisation of Tesla's assisted driving technology at EU level",
+    "link": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T00:09:44+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "프랑스, EU 수준에서 Tesla의 운전 보조 기술 승인 지원",
+    "translated": true,
+    "summary_ko": "프랑스는 12월 15일로 예정된 유럽 연합 국가 회의에서 유럽 연합에서 미국 전기 자동차 제조업체인 Tesla의 운전 보조 시스템을 승인하기 위해 투표할 예정입니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 3
+   },
+   {
     "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
     "link": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tczU5MUdvQVJEMlZCbzBTMTZGallPdHI3Q1JKSHEwbFlyTVNWTUMwaHdCSTBNM1RZTDlBaHdmVnRxeldDVjdTdERaMjZxZlBySEFlX2VvTWZ4WUhHOXRfZ3huNV95Z21SaGFYWWx3OE51cEZacFE?oc=5",
@@ -294,16 +307,16 @@
     "title_ko": "메르세데스-벤츠 UAW, 중국산 차량 금지 법안 지지",
     "translated": true,
     "summary_ko": "독일 자동차 제조업체인 메르세데스-벤츠와 전미자동차노조는 목요일 국회의원들이 합의에 도달한 후 미국의 중국산 차량 금지를 지지한다고 밝혔습니다.",
+    "points": [
+     "메르세데스-벤츠와 UAW가 미국 내 중국산 차량 금지 법안을 지지했다.",
+     "국회의원들이 합의에 도달한 후 해당 법안에 대한 입장을 밝혔다."
+    ],
     "companies": [
      "벤츠"
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 4,
-    "points": [
-     "메르세데스-벤츠와 UAW가 미국 내 중국산 차량 금지 법안을 지지했다.",
-     "국회의원들이 합의에 도달한 후 해당 법안에 대한 입장을 밝혔다."
-    ]
+    "coverage": 4
    },
    {
     "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
@@ -348,28 +361,6 @@
     "topic": "실적·판매",
     "domain": "cnbc.com",
     "coverage": 2
-   },
-   {
-    "title": "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says",
-    "link": "https://www.reuters.com/world/china/stellantis-considering-partnership-with-chinese-automaker-germany-le-monde-says-2026-12-03/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDNDUzZJWVFvcTU5RFhTaUJPa3dnbjlKY1o3M3Vya2pmV2JZUDJtRUtZa1poZXBxalo3UkEzUWdNY2NGcklhckVfRGpFTzVpcENJUkR2NE9VdzAwMlZLZ0UzakpMUUZhRlVMaTluSGNQd01PdnpkNzFLQ1J4UGVySTZBVzdZRnk0c1BZSVE4RTQ4cU5MTDFVNmZoa0RBOUNqT1F5aVZBZF9mWVVjZVp3MDNyRHNWZjlaYVl0U0Jqc2l4eXdpd2c?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-03T18:42:59+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 독일 Opel 공장에 중국 제조사와 협력 검토",
-    "translated": true,
-    "summary_ko": "자동차 제조업체인 Stellantis는 어려움을 겪고 있는 독일의 Opel 공장에서 중국 자동차 제조업체와의 파트너십을 고려하고 있습니다. 이는 스페인과 유럽에서 유사한 발전을 따르는 조치입니다.",
-    "points": [
-     "스텔란티스가 독일 Opel 공장에서 중국 자동차 제조사와 파트너십을 고려하고 있다.",
-     "이 조치는 스페인과 유럽에서 유사한 전략을 따르는 것으로 보인다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 5
    }
   ]
  },
