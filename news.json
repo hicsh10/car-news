@@ -1,21 +1,49 @@
 {
- "updated": "2026-12-06T00:35:05.794994+09:00",
+ "updated": "2026-12-06T01:39:12.372207+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 경제",
-    "link": "https://news.tf.co.kr/read/economy/2397326.htm",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Q1lLQ1BVcXBwdi1KckU2amhSWGdqNk9IaHNCTHkwWndwaWp4VmZnTGRqOGpXY2ZJS2tEZ0pEeGR0S0VYQ3pkdWRNaDlzNmQxcnhUaUdGMnkyUQ?oc=5",
+    "title": "제네시스 인비테이셔널, 2027년 리비에라 시대 마감하나…플로리다 새 둥지 후보",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01088966645675896&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGhRZV9GVXFyR1hhQVBLbk1ZT0xocUpjR2dJeENCcC1zUTZ6TGhtU1lMS2g5SjJxLVNwenllOVJrUjk4bVltT2haNFlqTHpUY2U3SXJTYnhhTGVOci1tS1dtQ0ltWFZHYk4wLXRuZmlZT1JFMUlVWUpBVGlTR2d4Xw?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-06T00:05:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "edaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수",
+    "link": "https://m.tf.co.kr/amp/economy/2397326.htm",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Q1lVSmdObXg3eEJtZDM5WlgxWlBmMW41WHVNRHZqS0QwaFpnWnFNY3R5dlotVlVNMzhhR2habk9wR0tsTnRjQzB4aXR2TzJBZDU2NQ?oc=5",
     "source": "더팩트",
-    "published": "2026-12-06T00:03:01+09:00",
+    "published": "2026-12-06T00:03:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": "정책·규제",
-    "domain": "news.tf.co.kr",
-    "coverage": 2
+    "domain": "m.tf.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "헝가리, 배터리 사업장 80곳 전수조사서 위반 약 300건 적발과 벌금 부과",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120521010584342bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3lfOHBGc21mRUpCNHhIYllyZURtc3BxWks0cUh3OU9vNi1vcno2TFpRNzlaWHJpa01CcHR5b2VLMGlVWERPQUdLMVhIOVp4cGRudDVaVGhfYjJiR2QtaFN3M0UxUVliR05GU1JTNmVmR2hfdWtTZnpHZnR1WERmVnVVNG4?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-05T21:08:20+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
    },
    {
     "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
@@ -56,19 +84,6 @@
     ],
     "topic": null,
     "domain": "weekly.khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
-    "link": "https://www.etnews.com/20261205000100",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TRXZXbFNKQ2VsX2RUUUVtVEpoUnp3NlpnazFsWTJIN0U2MzFCalVUQThIZjFRTEVRUEc3ZHh2VFl6WXZkckgyNXRBOUlDZw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-05T17:09:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "etnews.com",
     "coverage": 1
    },
    {
@@ -128,21 +143,6 @@
     "topic": "생산·공장",
     "domain": "autoview.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
-    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-05T06:51:07+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -157,14 +157,14 @@
     "title_ko": "도지, 2027년 NASCAR 컵 시리즈 복귀와 함께 신 Charger SRT 공개",
     "translated": true,
     "summary_ko": "Dodge는 금요일에 NASCAR 준비 모델을 마무리하며 2027년 자동차 제조업체의 NASCAR 컵 시리즈 복귀를 예고할 Charger SRT를 공개했습니다. Dodge 관계자 및 주요 팀 파트너…",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "speedwaydigest.com",
-    "coverage": 3,
     "points": [
      "도지, 2027년 NASCAR 컵 시리즈 복귀를 기념해 신형 Charger SRT 경주차를 공개했다.",
      "도지 CEO는 가솔린 구동 성능이 회사의 핵심으로 복귀한다고 강조했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "speedwaydigest.com",
+    "coverage": 3
    },
    {
     "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
@@ -340,27 +340,26 @@
     "coverage": 4
    },
    {
-    "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
-    "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXpOR0JzTEpqa09ZZTJndWRQNzF6YUVLaTVLRXVUZVJyLVZnenZJRGV0RE1ocUNaMEdvOHN2a0N3bTcydDFUazVGRVU2NDhteWlpYmpPQnZCaUtmQllJbE9oODE5WkRtTmVXb2oyelk4T1dsZ002dTB0X0xMU2dwdXBPSXZ5LTc5R3RseEV0YW1JdTFXX0ZZMTExZTZXR1RaenYyS3NBWDZZMHBaM29rOUVaS01ZQQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-04T00:44:00+09:00",
+    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T06:36:46+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차, 울산 전기차 공장 준공 연간 20만 대 생산",
+    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
     "translated": true,
-    "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
+    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
     "points": [
-     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
-     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
+     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
+     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
     ],
     "companies": [
-     "현대차",
-     "제네시스"
+     "테슬라"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 5
    }
   ]
  },
