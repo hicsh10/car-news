@@ -1,20 +1,65 @@
 {
- "updated": "2026-12-05T08:45:01.271716+09:00",
+ "updated": "2026-12-05T09:54:37.243291+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차그룹 싱크탱크 “내년 중국과 경쟁 더 심화…글로벌 수요 1.6% 증가 그쳐”",
-    "link": "https://mbiz.heraldcorp.com/article/10959683",
-    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52THVKQU9OcHZwTWIxRzlkQVV0UEVZbldZaHpFM2VhTUdlTDBNVFp5X0lrTEpGVXpZRTdMZ05PczZxcEc5bXIxNzVPXzlJbU9VS1VDTldEYw?oc=5",
-    "source": "헤럴드경제",
-    "published": "2026-12-05T08:00:07+09:00",
+    "title": "\"中에 밀릴 순 없다\"…토요타·닛산·혼다 '부품 동맹'",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110646",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xNWQ5cEdpSm1fSy1VZzJ3dFBraFBpamJSREtONV84TzBwdkI2bVNsUTZ4bm9sLUNJdVZacWZJeUJwX1NaNWw5WGlraXE2aDZZM3hxZUc0ZnJxY0JqTThMTE9Zaw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-05T09:27:35+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "도요타",
+     "닛산",
+     "혼다"
     ],
     "topic": null,
-    "domain": "mbiz.heraldcorp.com",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방]",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730911",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ZVBKaEhSNlNWY2EzOGRKdWRMUi15TE94SVJKRFFLMmdwMTBCTDBmMDRrWlR6WF9KS2ZGSjIyWjlXckFVVnZqWFhyMDBNd1hoZWc3RUJFUjg0UldIN1kwSVkySGdUZw?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-05T09:21:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 산업 경쟁력 강화, 정부가 직접 나선다",
+    "link": "https://kidd.co.kr/news/248387",
+    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Pekd1Wlg1aHFJaDB3aHdGMEJ4MUtqOU9qakQ3SGoyWFJjVk8tRWZlX0lxUUR3V3F1OUNkY1lkV0tGb29K?oc=5",
+    "source": "산업일보",
+    "published": "2026-12-05T09:19:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "kidd.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[정의선의 새로운 도전②] 현대차, 자율주행 추격전…독자 AI로 기술 주도권 승부",
+    "link": "https://www.g-enews.com/article/Industry/2026/12/202612041706137728112616b072_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3NfMk1iZTVkeEcxeXBGTTJUMFhwME5SMlAtbVZCeWltY1Q4Qm1FbHhfZVZKdEFwaVJPVG4xbFZuMGJnTk45ZGcxc25jTXc4NlFNeW5QMllCTWxLZWpWdmNYVnUxZHpoX2FjcHpCcW1XNDAxaE9xSFFTZDlxcHk3dDM2RkF0QQ?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-05T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -73,19 +118,6 @@
     "coverage": 1
    },
    {
-    "title": "[팩트체크] 배터리값 8% 내렸는데 전기차값은 왜 안 내릴까",
-    "link": "https://www.newspim.com/news/view/20261204000344",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14bjJaMExFbTFNZVNfemp4T0xtRThockJSUFZHeDhGbEtENGplbkU2MTVPUTRRSEsyRTY5U1ZtT1ZJNHlSRUE2RllOQk5kcGR3SGtIUUdvN0NRUWFm?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-05T06:01:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
     "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
     "link": "https://www.hankyung.com/article/2026120405761",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
@@ -100,34 +132,6 @@
     "topic": null,
     "domain": "hankyung.com",
     "coverage": 1
-   },
-   {
-    "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
-    "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733770",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CbkZVQklKYU9NT0ZNajgxRWtybF96SDhrOURnSFVpc0ktekt6eHExYWhtYlFVYTRWSWlJemdaUHBZREZ2MG1jZUNUQXNUaFh2d0pPZ1AyWjBEM3VhWGFpRTJnM2ZySTNx?oc=5",
-    "source": "www.ebn.co.kr",
-    "published": "2026-12-05T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "ebn.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美 의회 \"중국車 수입·판매, 최소 2042년까지 금지\" 초당적 추진",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjRJZ1d2dmRuSVI3cEQzQUNZQlM5WGkzR2I2NHU3VGZXam9jZF9waVRzNkg4U3ROVVVSdThkbWdnUUIxX1JDNnRnYW1PT2NZSWluMlEyZzlfSnlqazl2ZEI4MDJocDhPT1V6bTNENHNURUY5Uzk5dHRZdkIwQVd5Yld4SXdUWmgzR1l3LWJwcTFHNXhmblQ3N014TGIxZw?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-04T15:33:45+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
-    "coverage": 4
    },
    {
     "title": "현대차 위기론보다 더 심각한 ‘중국화’",
@@ -276,7 +280,7 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
