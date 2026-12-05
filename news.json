@@ -154,13 +154,17 @@
     "published": "2026-12-06T00:19:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Dodge는 자동차 제조업체가 2027년 NASCAR 컵 시리즈로 복귀함에 따라 새로운 충전기 SRT를 공개했습니다.",
+    "title_ko": "도지, 2027년 NASCAR 컵 시리즈 복귀와 함께 신 Charger SRT 공개",
     "translated": true,
     "summary_ko": "Dodge는 금요일에 NASCAR 준비 모델을 마무리하며 2027년 자동차 제조업체의 NASCAR 컵 시리즈 복귀를 예고할 Charger SRT를 공개했습니다. Dodge 관계자 및 주요 팀 파트너…",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "speedwaydigest.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "도지, 2027년 NASCAR 컵 시리즈 복귀를 기념해 신형 Charger SRT 경주차를 공개했다.",
+     "도지 CEO는 가솔린 구동 성능이 회사의 핵심으로 복귀한다고 강조했다."
+    ]
    },
    {
     "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
