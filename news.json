@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T12:49:47.873085+09:00",
+ "updated": "2026-12-05T13:50:42.340396+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "중국 자동차 2042년까지 미국 판매·생산 전면 금지 추진",
+    "link": "https://www.christiandaily.co.kr/amp/news/168628",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81QVZ4YXNjdmZ1U2QtdUJNVUxNN19lOFRMUHNhdFUxMVVWSzFmd2VXVXoyclNZNFNHY0V1aXFWMDV6RTZkYU1qSjZyRDRWeEVqSDRxNDdzMUpjdVRw0gFcQVVfeXFMTzVBVnhhc2N2ZnVTZC11Qk1VTE03X2U4VExQc2F0VTExVVZLMWZ3ZVdVejJyU1k0U0djRXVpcVYwNXpFNmRhTWpKNnJENFZ4RWpINHE0N3MxSmN1VHA?oc=5",
+    "source": "기독일보",
+    "published": "2026-12-05T10:12:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "christiandaily.co.kr",
+    "coverage": 1
+   },
    {
     "title": "키르기스스탄 중고차 시장, 한국산 자동차 수출의 새로운 기회",
     "link": "https://www.nvp.co.kr/news/articleView.html?idxno=319972",
@@ -86,19 +99,6 @@
     ],
     "topic": "자율주행·SW",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "250만원이냐, 400만원이냐…성패는 세액공제 설계 [전기차 안방 사수③]",
-    "link": "https://www.newsis.com/view/NISX20261203_0003893755",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TjNZZUJzc2RaNHJheXpQX0ZaLXFXSWdBeGh0YjdOVmhJdEtZZGNTOTd2ZVBKNFlxbEtWQXhaT3dOWkNCdjBiTHRZU1JfTzRWbTdEX3Zadk45NlVJTHZSUtIBeEFVX3lxTFBNNmdlTXIwZEFpdG9VNmlwLUgwMWxnRGh4cFFKeFJfdDZLRkI5OXY5XzVfb3YzNHBKUXo2VldKNEtDelpXdTVLVGoyNzZFbnJ2b3NUazVqU3RucTV5RHZ5ekt2c2FLVE5qOUhCUTVDUVNhd3FqeVQ3aQ?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-05T08:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "newsis.com",
     "coverage": 1
    },
    {
@@ -280,27 +280,26 @@
     "coverage": 1
    },
    {
-    "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
-    "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXpOR0JzTEpqa09ZZTJndWRQNzF6YUVLaTVLRXVUZVJyLVZnenZJRGV0RE1ocUNaMEdvOHN2a0N3bTcydDFUazVGRVU2NDhteWlpYmpPQnZCaUtmQllJbE9oODE5WkRtTmVXb2oyelk4T1dsZ002dTB0X0xMU2dwdXBPSXZ5LTc5R3RseEV0YW1JdTFXX0ZZMTExZTZXR1RaenYyS3NBWDZZMHBaM29rOUVaS01ZQQ?oc=5",
+    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
     "source": "Electrek",
-    "published": "2026-12-04T00:44:00+09:00",
+    "published": "2026-12-03T23:35:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차, 울산 전기차 공장 준공 연간 20만 대 생산",
+    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
     "translated": true,
-    "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
+    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
     "points": [
-     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
-     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
+     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
+     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
     ],
     "companies": [
-     "현대차",
-     "제네시스"
+     "현대차"
     ],
-    "topic": "전기차·배터리",
+    "topic": "신차·제품",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
