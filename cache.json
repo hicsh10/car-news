@@ -1,4 +1,14 @@
 {
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY3JycWRVY19QNFVLYXJXcUN1NWg2WEZYM0dzMENHOGhJcHF2M3JvQmNaQWdTRXhHd3NvOE5rVHNQZkpNaTk0Q2VFZnFCb0hwdVhMRXVGY3ZlalhsVG9xVNIBYEFVX3lxTE1fY3JycWRVY19QNFVLYXJXcUN1NWg2WEZYM0dzMENHOGhJcHF2M3JvQmNaQWdTRXhHd3NvOE5rVHNQZkpNaTk0Q2VFZnFCb0hwdVhMRXVGY3ZlalhsVG9xVA?oc=5": {
+"t": "2026-12-05T15:51:41.357264+09:00",
+"v": 2,
+"url": "https://www.yna.co.kr/amp/view/AKR20261205034500073"
+},
+"https://news.google.com/rss/articles/CBMiakFVX3lxTE51YVZJNlhpcDdpeEJYRG81eDdlV2VQT0RJWmdwMFdpWWJZdm5BQi1CRnB0RW9KazY1YUlWQXlJV3NINFZrdkZWclpiX0RCdU05NVdBOEhoLVI3QllWSmxrSWtjQXJyNllaaHc?oc=5": {
+"t": "2026-12-05T15:51:38.204588+09:00",
+"v": 2,
+"url": "https://www.seoulfn.com/news/articleView.html?idxno=645020"
+},
 "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMXZQQXVHSFFDcDRiUzI5M1VXanl4RWJURnU4bmt0ZHFGODR3OENFaGN2c2NJQ0xqRExSTTJCRVl2Zm1qQThRSkRBOVJveWlQTkN4NlpFSzA4TGI1ZC1JajRQLWV3dw?oc=5": {
 "t": "2026-12-05T14:49:28.402888+09:00",
 "v": 2,
@@ -3101,27 +3111,6 @@
 "points": [
 "닛산과 메르세데스-벤츠가 멕시코 공장을 빈패스트에 3억7천만 달러에 매각했다.",
 "빈패스트는 Aguascalientes 공장에서 연간 20만대 차량을 생산할 수 있게 된다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ucWF6aWEyenlSR3VkQkZYeGhxblBsRFNrNzBRektaSi1idlJLQmJGVEdDSk9GUFpEM3U0cGJlWkxLV09maXNlUzZDRnpmT3B4Z1HSAVNBVV95cUxNWE50ZTZiOEl3M2gyc1JUbXN5NHJpeDRzUkh4VTZhX3JJcHd1eUQxYkYtamN4aHhnQlVhWWJfbERTRERfdGdoLU5PSGV4MkxRc3lrdw?oc=5": {
-"t": "2026-12-01T02:53:37.491753+09:00",
-"v": 2,
-"url": "https://www.sedaily.com/article/20120899"
-},
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRGprNDdmVG53VGZHMnE2WGNLT2E0VERhRVZUY2pyT2ZuczNrcFRhY29OWGpOVi1GMGQ2WVBQVlRqSXVTTkx4SjYyUGJHU05FMURMaE5tdHJjVWczMXltQndXN2hqLWpyN28tMHJfdFhMcXc4?oc=5": {
-"t": "2026-12-01T01:51:39.393362+09:00",
-"v": 2,
-"summary_en": "Korean hybrid cars have been caught in the European Union’s import barrier intended to block Chinese hybrid cars. The immediate impact is limited as the alloca",
-"title_ko": "EU 하이브리드 쿼터, 한국 자동차 제조사의 유럽 성장 위협",
-"summary_ko": "한국산 하이브리드차가 중국산 하이브리드차를 막으려는 유럽연합(EU)의 수입장벽에 걸렸다. 즉각적인 영향은 alloca로 제한됩니다.",
-"url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282534",
-"ai": {
-"title": "EU 하이브리드 쿼터, 한국 자동차 수출에 영향",
-"points": [
-"EU가 중국산 하이브리드차 수입 증가에 대응해 잠정 세이프가드 조치를 시행한다.",
-"한국 하이브리드차 수출량은 EU 쿼터 할당량을 초과해 수출 제한 위험에 처했다."
 ],
 "v": 2
 }

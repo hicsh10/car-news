@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-05T14:49:21.245157+09:00",
+ "updated": "2026-12-05T15:51:36.381074+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "관세는 휴전, 기술은 봉쇄···美中 무역전쟁 자동차로 번졌다",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=645020",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51YVZJNlhpcDdpeEJYRG81eDdlV2VQT0RJWmdwMFdpWWJZdm5BQi1CRnB0RW9KazY1YUlWQXlJV3NINFZrdkZWclpiX0RCdU05NVdBOEhoLVI3QllWSmxrSWtjQXJyNllaaHc?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-05T15:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "'경영난' 日혼다, 새 사장에 40대 기술전문가 선임 유력",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261205034500073",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY3JycWRVY19QNFVLYXJXcUN1NWg2WEZYM0dzMENHOGhJcHF2M3JvQmNaQWdTRXhHd3NvOE5rVHNQZkpNaTk0Q2VFZnFCb0hwdVhMRXVGY3ZlalhsVG9xVNIBYEFVX3lxTE1fY3JycWRVY19QNFVLYXJXcUN1NWg2WEZYM0dzMENHOGhJcHF2M3JvQmNaQWdTRXhHd3NvOE5rVHNQZkpNaTk0Q2VFZnFCb0hwdVhMRXVGY3ZlalhsVG9xVA?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-05T14:24:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
    {
     "title": "스텔란티스, 중국 완성차에 유럽 대문 열어… 독일서 중국차 생산",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102817",
@@ -30,19 +58,6 @@
     ],
     "topic": "자율주행·SW",
     "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "키르기스스탄 중고차 시장, 한국산 자동차 수출의 새로운 기회",
-    "link": "https://www.nvp.co.kr/news/articleView.html?idxno=319972",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CakRVQVRFWk5JZENUWnJmNEl1Z1dIWDlnT3JhN0NxQVl0NzJScFphVVNWR1RJRzVDZWdJYXU1UXlyc1hfNkE4bnlqeWI1WGJfOE5JVE4zaEVfMjZLY0g1cEV4SXBQNWs?oc=5",
-    "source": "뉴스비전e",
-    "published": "2026-12-05T10:08:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "nvp.co.kr",
     "coverage": 1
    },
    {
@@ -89,34 +104,6 @@
     "coverage": 1
    },
    {
-    "title": "[정의선의 새로운 도전②] 현대차, 자율주행 추격전…독자 AI로 기술 주도권 승부",
-    "link": "https://www.g-enews.com/article/Industry/2026/12/202612041706137728112616b072_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3NfMk1iZTVkeEcxeXBGTTJUMFhwME5SMlAtbVZCeWltY1Q4Qm1FbHhfZVZKdEFwaVJPVG4xbFZuMGJnTk45ZGcxc25jTXc4NlFNeW5QMllCTWxLZWpWdmNYVnUxZHpoX2FjcHpCcW1XNDAxaE9xSFFTZDlxcHk3dDM2RkF0QQ?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-05T09:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "250만원이냐, 400만원이냐…성패는 세액공제 설계 [전기차 안방 사수③]",
-    "link": "https://www.newsis.com/view/NISX20261203_0003893755",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TjNZZUJzc2RaNHJheXpQX0ZaLXFXSWdBeGh0YjdOVmhJdEtZZGNTOTd2ZVBKNFlxbEtWQXhaT3dOWkNCdjBiTHRZU1JfTzRWbTdEX3Zadk45NlVJTHZSUtIBeEFVX3lxTFBNNmdlTXIwZEFpdG9VNmlwLUgwMWxnRGh4cFFKeFJfdDZLRkI5OXY5XzVfb3YzNHBKUXo2VldKNEtDelpXdTVLVGoyNzZFbnJ2b3NUazVqU3RucTV5RHZ5ekt2c2FLVE5qOUhCUTVDUVNhd3FqeVQ3aQ?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-05T08:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "newsis.com",
-    "coverage": 1
-   },
-   {
     "title": "“연말에 한 대라도 더”… 완성차 5사, 12월 내수방어 총력전",
     "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000002631",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1R0FnRmotLUdMd3ZsLUpxLXFiM0gyajNWbEkwb3B5VzJMZmcwU3lFaE5RVG4zc3lTbVNHaDktZG9nN2RReGlJc3VhcDhYSnVTMnJ0S2FQN1JiN3dzYlJnbUVTdlFXcUQ5bDczN0s4X0NKQ1Uw0gF0QVVfeXFMUHVHQWdGai0tR0x3dmwtSnEtcWIzSDJqM1ZsSTBvcHlXMkxmZzBTeUVoTlFUbjNzeVNtU0doOS1kb2c3ZFF4aUlzdWFwOFhKdVMycnRLYVA3UmI3d3NiUmdtRVN2UVdxRDlsNzM3SzhfQ0pDVTA?oc=5",
@@ -142,6 +129,22 @@
     ],
     "topic": "전기차·배터리",
     "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+    "link": "https://www.hankyung.com/article/2026120405761",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-05T06:00:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라",
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
     "coverage": 1
    }
   ],
