@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:24:32.454616+09:00",
+ "updated": "2026-12-05T12:49:47.873085+09:00",
  "categories": {
   "domestic": [
    {
@@ -115,6 +115,21 @@
     "coverage": 1
    },
    {
+    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
+    "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-05T06:51:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
     "link": "https://m.kpinews.kr/amp/1065562142715231",
     "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90SGVOVnEwSjcta2lfcVU5YnBWdElWYmQ4ZjlCWDFOUl9pRUVZRHNHSC1LeUQ5ZHBCSDN4MFYzc2JON3FGelo3V25IY3Z0Vy1EemRF0gFTQVVfeXFMT3RIZU5WcTBKNy1raV9xVTlicFZ0SVZiZDhmOUJYMU5SX2lFRVlEc0dILUt5RDlkcEJIM3gwVjNzYk43cUZ6WjdXbkhjdnRXLUR6ZEU?oc=5",
@@ -128,22 +143,6 @@
     ],
     "topic": "신차·제품",
     "domain": "m.kpinews.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
-    "link": "https://www.hankyung.com/article/2026120405761",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-05T06:00:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
     "coverage": 1
    }
   ],
