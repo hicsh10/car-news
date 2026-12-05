@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:37:47.010827+09:00",
+ "updated": "2026-12-06T03:37:18.758584+09:00",
  "categories": {
   "domestic": [
    {
@@ -15,6 +15,21 @@
     ],
     "topic": null,
     "domain": "globale.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "제네시스 인비테이셔널, 2027년 리비에라 시대 마감하나…플로리다 새 둥지 후보",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01088966645675896&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGhRZV9GVXFyR1hhQVBLbk1ZT0xocUpjR2dJeENCcC1zUTZ6TGhtU1lMS2g5SjJxLVNwenllOVJrUjk4bVltT2haNFlqTHpUY2U3SXJTYnhhTGVOci1tS1dtQ0ltWFZHYk4wLXRuZmlZT1JFMUlVWUpBVGlTR2d4Xw?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-06T00:05:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "edaily.co.kr",
     "coverage": 1
    },
    {
@@ -69,21 +84,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "nongmin.com",
-    "coverage": 1
-   },
-   {
-    "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의 위피’ 되나",
-    "link": "https://weekly.khan.co.kr/article/202612051717001",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVmp4WjhYSG9nQXFoYnhVamdQNVUxQ292TktvTzlWRVBsZnJ0MTQyRWhlbTc3R01lWjVZT2Q0UlBXWlJTa3FjWVdXVnA1NkRXdHBBbEhQUThSWWVqN3c?oc=5",
-    "source": "주간경향",
-    "published": "2026-12-05T17:17:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "weekly.khan.co.kr",
     "coverage": 1
    },
    {
@@ -184,7 +184,7 @@
     "companies": [],
     "topic": "생산·공장",
     "domain": "compositesworld.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
