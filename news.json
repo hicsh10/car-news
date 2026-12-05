@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:26:28.912611+09:00",
+ "updated": "2026-12-06T08:32:13.401058+09:00",
  "categories": {
   "domestic": [
    {
@@ -19,10 +19,10 @@
    },
    {
     "title": "전기차에 불어온 구독 바람…K배터리 수익 공식 바뀐다",
-    "link": "https://www.bloter.net/news/articleView.html?idxno=680515",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNi14RlN1WEVreFVwanhDblg3TGlFSGtZZjMxVnVGZEtGS1pBMVBGYnp0aXlhaXYtV05rdTF4YndqTUZpdG53RVNEdXBxaWlFZ3pKYU1ubmJCN3RRRThLblBYNW41Yjg20gFsQVVfeXFMTkRzY3ZfWXhWMTF6UGZ6Z3EyZWlxVld6RDBoNEswWERQWUFpc1p5M1dOeHhwMW9kQ1Jibks2ZXZ4NXBPck9VTXNQcUM3Z2ZQVTJzRWF0bEtwSUd6dDBPbE8wcXZHV2tFdVY2SE1k?oc=5",
+    "link": "https://www.bloter.net/news/articleViewAmp.html?idxno=680515",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ec2N2X1l4VjExelBmemdxMmVpcVZXekQwaDRLMFhEUFlBaXNaeTNXTnh4cDFvZENSYm5LNmV2eDVwT3JPVU1zUHFDN2dmUFUyc0VhdGxLcElHenQwT2xPMHF2R1drRXVWNkhNZNIBbEFVX3lxTE5Ec2N2X1l4VjExelBmemdxMmVpcVZXekQwaDRLMFhEUFlBaXNaeTNXTnh4cDFvZENSYm5LNmV2eDVwT3JPVU1zUHFDN2dmUFUyc0VhdGxLcElHenQwT2xPMHF2R1drRXVWNkhNZA?oc=5",
     "source": "블로터",
-    "published": "2026-12-06T07:00:00+09:00",
+    "published": "2026-12-06T07:17:53+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -45,8 +45,8 @@
    },
    {
     "title": "전기차 배터리 신시장 열릴까…차값 40%↓ 구독료는 기름값 수준",
-    "link": "https://www.yna.co.kr/view/AKR20261204171900003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hVFZmMEluakk0SDNvOHVRb2ZpcmkyVFJYOThwVlNQVVJINFNCODFOQlg4cEE3ZXUtbjhTaEx0UmZlMVZIVjFmRGhwRzNyc1dNTzhfSmdIQmNKbjTSAWBBVV95cUxNa2g2aTRPa1c4NVlCYVJnYTJiY3N2OFROenZ6Yy15LUlZNlNJd3ZWYUF6LU03VTgzWWJaalJWM1AzRUQ5Mks1WXdKV3l3UTFVelJCYjBkS0tPOXhHbTVEV0g?oc=5",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261204171900003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSNIBYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSA?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-06T06:03:00+09:00",
     "category": "domestic",
@@ -154,14 +154,14 @@
     "title_ko": "아일랜드, 자동차 CO2 배출 연화 목표 제안",
     "translated": true,
     "summary_ko": "아일랜드는 토요일 영국 자동차 및 부품을 포함한 자동차 제조업체의 신차 CO2 배출 연화 목표를 제안했습니다.",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "reuters.com",
-    "coverage": 2,
     "points": [
      "아일랜드가 영국 자동차 제조사의 신차 CO2 배출 연화 목표를 제안했다.",
      "제안은 'Made in Europe'라는 제목으로 발표되었다."
-    ]
+    ],
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Mercedes reaches labour deal, taking German site closures off the table",
@@ -347,16 +347,16 @@
     "title_ko": "테슬라, 사이버캡 운영 위험 경고",
     "translated": true,
     "summary_ko": "머스크는 테슬라 주주들에게 회사가 사이버캡 무인 차량을 대중에게 판매할 준비가 아직 되어 있지 않다고 말했습니다.",
+    "points": [
+     "머스크, 사이버캡 승객의 비상한 행동 가능성 경고",
+     "사이버캡 소유권 제한 및 규제 장애물 여전히 존재"
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4,
-    "points": [
-     "머스크, 사이버캡 승객의 비상한 행동 가능성 경고",
-     "사이버캡 소유권 제한 및 규제 장애물 여전히 존재"
-    ]
+    "coverage": 4
    }
   ]
  },
