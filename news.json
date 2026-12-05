@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-06T01:39:12.372207+09:00",
+ "updated": "2026-12-06T02:37:47.010827+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "제네시스 인비테이셔널, 2027년 리비에라 시대 마감하나…플로리다 새 둥지 후보",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01088966645675896&mediaCodeNo=257",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGhRZV9GVXFyR1hhQVBLbk1ZT0xocUpjR2dJeENCcC1zUTZ6TGhtU1lMS2g5SjJxLVNwenllOVJrUjk4bVltT2haNFlqTHpUY2U3SXJTYnhhTGVOci1tS1dtQ0ltWFZHYk4wLXRuZmlZT1JFMUlVWUpBVGlTR2d4Xw?oc=5",
-    "source": "이데일리",
-    "published": "2026-12-06T00:05:03+09:00",
+    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
+    "source": "글로벌E",
+    "published": "2026-12-06T01:40:20+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "제네시스"
     ],
     "topic": null,
-    "domain": "edaily.co.kr",
+    "domain": "globale.co.kr",
     "coverage": 1
    },
    {
-    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수",
-    "link": "https://m.tf.co.kr/amp/economy/2397326.htm",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Q1lVSmdObXg3eEJtZDM5WlgxWlBmMW41WHVNRHZqS0QwaFpnWnFNY3R5dlotVlVNMzhhR2habk9wR0tsTnRjQzB4aXR2TzJBZDU2NQ?oc=5",
+    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 경제",
+    "link": "https://news.tf.co.kr/read/economy/2397326.htm",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Q1lLQ1BVcXBwdi1KckU2amhSWGdqNk9IaHNCTHkwWndwaWp4VmZnTGRqOGpXY2ZJS2tEZ0pEeGR0S0VYQ3pkdWRNaDlzNmQxcnhUaUdGMnkyUQ?oc=5",
     "source": "더팩트",
-    "published": "2026-12-06T00:03:00+09:00",
+    "published": "2026-12-06T00:03:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": "정책·규제",
-    "domain": "m.tf.co.kr",
-    "coverage": 3
+    "domain": "news.tf.co.kr",
+    "coverage": 2
    },
    {
     "title": "헝가리, 배터리 사업장 80곳 전수조사서 위반 약 300건 적발과 벌금 부과",
