@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:35:00.748103+09:00",
+ "updated": "2026-12-06T08:26:28.912611+09:00",
  "categories": {
   "domestic": [
    {
@@ -15,7 +15,20 @@
     ],
     "topic": "실적·판매",
     "domain": "hankyung.com",
-    "coverage": 2
+    "coverage": 3
+   },
+   {
+    "title": "전기차에 불어온 구독 바람…K배터리 수익 공식 바뀐다",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=680515",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UNi14RlN1WEVreFVwanhDblg3TGlFSGtZZjMxVnVGZEtGS1pBMVBGYnp0aXlhaXYtV05rdTF4YndqTUZpdG53RVNEdXBxaWlFZ3pKYU1ubmJCN3RRRThLblBYNW41Yjg20gFsQVVfeXFMTkRzY3ZfWXhWMTF6UGZ6Z3EyZWlxVld6RDBoNEswWERQWUFpc1p5M1dOeHhwMW9kQ1Jibks2ZXZ4NXBPck9VTXNQcUM3Z2ZQVTJzRWF0bEtwSUd6dDBPbE8wcXZHV2tFdVY2SE1k?oc=5",
+    "source": "블로터",
+    "published": "2026-12-06T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "bloter.net",
+    "coverage": 1
    },
    {
     "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
@@ -31,22 +44,9 @@
     "coverage": 1
    },
    {
-    "title": "日 전기차 점유율 첫 5% 돌파… 보조금 소진 직전 ‘막차 수요’ 몰려",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026120521371373580c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOblQ1WDdCQlRWRWI2bnhxUFBvdWQtVmZTa1NBanRpRUlEWGdLaUl6ck96NHNsZVhiSmF6M05ZV0RVUldQZTMwQVhlQ25FX1h6MGNuUzFtcW5idHNwTHNpZkFYS1lwcnBPZl9GWUZydTV1OEIxRjRDdGNOa2hUOWkzZ2V3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-06T06:15:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "전기차 배터리 신시장 열릴까…차값 40%↓ 구독료는 기름값 수준",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204171900003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSNIBYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSA?oc=5",
+    "link": "https://www.yna.co.kr/view/AKR20261204171900003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hVFZmMEluakk0SDNvOHVRb2ZpcmkyVFJYOThwVlNQVVJINFNCODFOQlg4cEE3ZXUtbjhTaEx0UmZlMVZIVjFmRGhwRzNyc1dNTzhfSmdIQmNKbjTSAWBBVV95cUxNa2g2aTRPa1c4NVlCYVJnYTJiY3N2OFROenZ6Yy15LUlZNlNJd3ZWYUF6LU03VTgzWWJaalJWM1AzRUQ5Mks1WXdKV3l3UTFVelJCYjBkS0tPOXhHbTVEV0g?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-06T06:03:00+09:00",
     "category": "domestic",
@@ -102,8 +102,8 @@
    },
    {
     "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
+    "link": "http://www.yeongnam.com/web/view.php?key=20261205024484805",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zWDJiS3BOejE2RldCTEVUZm5QS2ZFT3BsYVVhUE9GUG1JZk5hSTJmOTYySjlPQ1Z3NG9qZDdaNE1xYWVMRFl5SHNETlpNVHZxWDRuU1FMQ3JNN0RVaTdOSnJvcG1jTFBNUnc?oc=5",
     "source": "영남일보",
     "published": "2026-12-05T17:59:48+09:00",
     "category": "domestic",
@@ -144,6 +144,22 @@
   ],
   "global": [
    {
+    "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
+    "link": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-06T02:28:26+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "아일랜드, 자동차 CO2 배출에 관한 새로운 제안 'Made in Europe'",
+    "translated": true,
+    "summary_ko": "아일랜드는 토요일 영국 자동차 및 부품을 포함한 자동차 제조업체의 신차 CO2 배출 연화 목표를 제안했습니다.",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
     "title": "Mercedes reaches labour deal, taking German site closures off the table",
     "link": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
@@ -154,16 +170,16 @@
     "title_ko": "메르세데스, 독일 공장 폐쇄 방지 협상 성공",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 MBGn.DE와 노동계 대표는 지난 토요일 몇 주간의 긴장된 협상과 파업 끝에 독일 공장 폐쇄를 방지하기로 합의했다고 밝혔습니다. 거래는…",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 2,
     "points": [
      "메르세데스-벤츠가 독일 공장 폐쇄를 막기 위해 노동계와 협상에 성공했다.",
      "양측은 지난 주말에 긴장된 협상과 파업 끝에 합의에 도달했다."
-    ]
+    ],
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Dodge Unveils New Charger SRT as Automaker Returns to NASCAR Cup Series in 2027",
@@ -184,28 +200,6 @@
     "topic": "신차·제품",
     "domain": "speedwaydigest.com",
     "coverage": 3
-   },
-   {
-    "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
-    "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhUNmpWSXVhVktQbUZ0dGlyaHQzSWM4Q24ybnNBRzVOOHZ0N0E2QmVMSDBudi1aMllzUi1kUEJ3U29CTG81bFZWZFFWeHlLRGRfbGVkbTJjQmJiWjgxMHIwTl9wUFNza1NPMGVMeTZNSl9OODAya2dsNXdPMHREbjJoRnpwb1pyOWE3WlVDZkhvb0g5V2tab1M4QW45RDBmM1dTbWV4eTQ2Q3piQXZwSkRoVlc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-05T06:58:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "세금 공제 종료 후 EV 가격 하락 상위 10개",
-    "translated": true,
-    "summary_ko": "기아차 EV6는 가격을 11.7% 인하해 상위 5위에 올랐다. 기아 EV6 Light RWD Standard Range의 가격은 $42,900에서 $37,900(-$5,000)로 인하되었습니다. 기아의 표준형 EV6는 최대 237마일의 주행 거리를 제공합니다.",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "현대 IONIQ 5가 7,350달러 가격 하락으로 EV 가격 하락 1위를 차지했다.",
-     "혼다 프롤로그가 15.8% 가격 변동으로 2위를 기록하며 7,500달러 절감했다."
-    ]
    },
    {
     "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
@@ -339,26 +333,22 @@
     "coverage": 1
    },
    {
-    "title": "Ford carbon monoxide recall renews safety questions, advocates say",
-    "link": "https://www.reuters.com/legal/litigation/ford-carbon-monoxide-recall-renews-safety-questions-advocates-say-2026-12-03/",
-    "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlFxOGhyckwyYzE3T1JYU0lEbVc2eDdEeWkyR3Bxc0VxV3V3VldBRFd2cXNNV1RZaEFEYVhURjlUUUk0NFZDSmpTVjdpblhxc0RZaFZMUEstVDMwT2ZBNEZPWi1salRlaG81SzFIRHQ2MFhXS2llMm9nanR1SldQWkFub3pFcDVhbUNKQ0pkQnZ1bFlrZFZ2VW0wUnZleEk3QzZzSGhxRGFsX3FqNlNJTHpac3FrajJzWVE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-04T07:36:52+09:00",
+    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T09:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 일산화탄소 결함으로 80만 대 리콜",
+    "title_ko": "Tesla CEO Elon Musk는 Cybercab의 위험에 대해 경고합니다: '택시 생활은 힘든 삶'",
     "translated": true,
-    "summary_ko": "두 명의 사망과 관련된 결함으로 인해 포드 자동차가 약 80만 대의 스포츠 유틸리티 차량을 리콜하면서 회사가 충분히 신속하게 조치를 취했는지에 대한 조사가 다시 시작되었습니다.",
-    "points": [
-     "포드가 일산화탄소 결함으로 80만 대 차량을 리콜했다.",
-     "두 명의 사망 사고와 관련된 결함으로 리콜이 결정되었다."
-    ],
+    "summary_ko": "머스크는 테슬라 주주들에게 회사가 사이버캡 무인 차량을 대중에게 판매할 준비가 아직 되어 있지 않다고 말했습니다.",
     "companies": [
-     "포드"
+     "테슬라"
     ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 4
    }
   ]
  },
