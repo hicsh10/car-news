@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-05T09:54:37.243291+09:00",
+ "updated": "2026-12-05T11:24:32.454616+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "키르기스스탄 중고차 시장, 한국산 자동차 수출의 새로운 기회",
+    "link": "https://www.nvp.co.kr/news/articleView.html?idxno=319972",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CakRVQVRFWk5JZENUWnJmNEl1Z1dIWDlnT3JhN0NxQVl0NzJScFphVVNWR1RJRzVDZWdJYXU1UXlyc1hfNkE4bnlqeWI1WGJfOE5JVE4zaEVfMjZLY0g1cEV4SXBQNWs?oc=5",
+    "source": "뉴스비전e",
+    "published": "2026-12-05T10:08:10+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "nvp.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기",
+    "link": "https://theguru.co.kr/news/article.html?no=110647",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
+    "source": "더구루",
+    "published": "2026-12-05T09:29:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
    {
     "title": "\"中에 밀릴 순 없다\"…토요타·닛산·혼다 '부품 동맹'",
     "link": "https://www.theguru.co.kr/news/article.html?no=110646",
@@ -21,8 +47,8 @@
    },
    {
     "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방]",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730911",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ZVBKaEhSNlNWY2EzOGRKdWRMUi15TE94SVJKRFFLMmdwMTBCTDBmMDRrWlR6WF9KS2ZGSjIyWjlXckFVVnZqWFhyMDBNd1hoZWc3RUJFUjg0UldIN1kwSVkySGdUZw?oc=5",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8730911",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Nm82WjVDblc4alZNUjlHMGY5WmtMVHFvOU41S2ctTDN1R0pFYnA4ak5QYl9CMDJJeGMzWGZLQ1FGdklhMFRPaVRrZWRlQzlRd2dHcGQtdFRtNDQ?oc=5",
     "source": "KBS 뉴스",
     "published": "2026-12-05T09:21:00+09:00",
     "category": "domestic",
@@ -105,19 +131,6 @@
     "coverage": 1
    },
    {
-    "title": "PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7228",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5",
-    "source": "https://www.autoelectronics.co.kr/",
-    "published": "2026-12-05T06:15:58+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "autoelectronics.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
     "link": "https://www.hankyung.com/article/2026120405761",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5",
@@ -132,21 +145,6 @@
     "topic": null,
     "domain": "hankyung.com",
     "coverage": 1
-   },
-   {
-    "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290504.html",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-04T14:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hani.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -155,7 +153,7 @@
     "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
     "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFpBemJ6MzZBS3MtUlJzME5jUjFGNl8zc0hYVEJkOHV1R3RJVG9CaW9LNlpETFp0aThyazNuWGxUc3ZPYWY4ZVU5eGQ5U1dwVTNJeTFmMERTU1dLSlVkUGdmOU43bWV5dW91V3VRM2tKU0xJc2k3b09FLUZsam1zSGQ1V0xaSVdBZXJCZG5TV0x2SjFsblUycGEybWE3UnZCZlF0YVFYeW1WX1RncUhnSWwtSFF2MVB0bzV6cWV3?oc=5",
     "source": "CompositesWorld",
-    "published": "2026-12-05T04:25:30+09:00",
+    "published": "2026-12-05T04:25:45+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "SGL, 독일 자동차업체 위해 오스트리아 복합 부품 생산 능력 확대",
