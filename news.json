@@ -1,19 +1,21 @@
 {
- "updated": "2026-12-05T23:42:20.276902+09:00",
+ "updated": "2026-12-06T00:35:05.794994+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "헝가리, 배터리 사업장 80곳 전수조사서 위반 약 300건 적발과 벌금 부과",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120521010584342bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3lfOHBGc21mRUpCNHhIYllyZURtc3BxWks0cUh3OU9vNi1vcno2TFpRNzlaWHJpa01CcHR5b2VLMGlVWERPQUdLMVhIOVp4cGRudDVaVGhfYjJiR2QtaFN3M0UxUVliR05GU1JTNmVmR2hfdWtTZnpHZnR1WERmVnVVNG4?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-05T21:08:20+09:00",
+    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 경제",
+    "link": "https://news.tf.co.kr/read/economy/2397326.htm",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Q1lLQ1BVcXBwdi1KckU2amhSWGdqNk9IaHNCTHkwWndwaWp4VmZnTGRqOGpXY2ZJS2tEZ0pEeGR0S0VYQ3pkdWRNaDlzNmQxcnhUaUdGMnkyUQ?oc=5",
+    "source": "더팩트",
+    "published": "2026-12-06T00:03:01+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
-    "coverage": 1
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "news.tf.co.kr",
+    "coverage": 2
    },
    {
     "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
@@ -54,6 +56,19 @@
     ],
     "topic": null,
     "domain": "weekly.khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
+    "link": "https://www.etnews.com/20261205000100",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TRXZXbFNKQ2VsX2RUUUVtVEpoUnp3NlpnazFsWTJIN0U2MzFCalVUQThIZjFRTEVRUEc3ZHh2VFl6WXZkckgyNXRBOUlDZw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-05T17:09:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "etnews.com",
     "coverage": 1
    },
    {
@@ -115,21 +130,6 @@
     "coverage": 1
    },
    {
-    "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방]",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8730911",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Nm82WjVDblc4alZNUjlHMGY5WmtMVHFvOU41S2ctTDN1R0pFYnA4ak5QYl9CMDJJeGMzWGZLQ1FGdklhMFRPaVRrZWRlQzlRd2dHcGQtdFRtNDQ?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-05T09:21:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
     "link": "https://www.mt.co.kr/industry/2026/12/04/2026120316582865691",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5",
@@ -146,6 +146,22 @@
    }
   ],
   "global": [
+   {
+    "title": "Dodge Unveils New Charger SRT as Automaker Returns to NASCAR Cup Series in 2027",
+    "link": "https://speedwaydigest.com/index.php/news/nascar-cup-series-news/895894-dodge-unveils-new-charger-srt-as-automaker-returns-to-nascar-cup-series-in-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1dpRTJKQU45NWJ1bUdDc3liaE5XRTU5YTA1eUNjdXg5Uk1YLUk5d2ZjRUl1Zml6c194RU95eXZWSXRXNlNuTjQ3OXl2c2daeUNPRUFkbDA3S2JRV1FJbzRoYmRITG1fcTJJM3oxemVpNzhJNVV5UDhibF9qYUZlVDJIYzd0YXNGRVFPX2k5UkFNRXdaeGRlUFByUjZjcF9yM1E3SEVKbGVCUE1CX25BVDc3UnBNOFRvZU8tYTdBYV9QVG50UDBvZ3NKVUE3RXBhNDJseFNnanNxSFZRZlZCZmUzRWJ2Wmc?oc=5",
+    "source": "Speedway Digest",
+    "published": "2026-12-06T00:19:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Dodge는 자동차 제조업체가 2027년 NASCAR 컵 시리즈로 복귀함에 따라 새로운 충전기 SRT를 공개했습니다.",
+    "translated": true,
+    "summary_ko": "Dodge는 금요일에 NASCAR 준비 모델을 마무리하며 2027년 자동차 제조업체의 NASCAR 컵 시리즈 복귀를 예고할 Charger SRT를 공개했습니다. Dodge 관계자 및 주요 팀 파트너…",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "speedwaydigest.com",
+    "coverage": 3
+   },
    {
     "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
     "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
@@ -231,28 +247,6 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
-    "link": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFAxLVFwWEQ4WGhLb0tOQzBRRzIzWGt3U1NvdkZrNE1HSFk1cV9XT0NJVlBuRmFYMG5XLUtNLWdqQXdIRnN1VTdtQzhSYVlnR29pY3pfdmFuRXJzMTZGTmdzdmxyMm52eUFZWFUxbi1FR240SWJOQjNjN0JaNk5qTnJ2ZWFvX2c3MmVMQ3Y1dDdfMTVWX0tyWThDbXZ1Uzg?oc=5",
-    "source": "WardsAuto",
-    "published": "2026-12-05T01:08:31+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "르노, '메이드 인 유럽' 규제로 유럽 자동차 업계 피해 우려",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 규정 초안의 \"매우 복잡한 텍스트\"로 인해 전기 자동차 판매 성공이 위험에 처할 수 있다고 말했습니다. …",
-    "points": [
-     "르노, '메이드 인 유럽' 규제로 유럽 자동차 제조사 피해 가능성 경고",
-     "전기차 판매 성공에 규정 초안 복잡성으로 인해 위협 가능성 제기"
-    ],
-    "companies": [
-     "르노"
-    ],
-    "topic": "정책·규제",
-    "domain": "wardsauto.com",
     "coverage": 1
    },
    {
@@ -342,26 +336,27 @@
     "coverage": 4
    },
    {
-    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T06:36:46+09:00",
+    "title": "Hyundai's new 'mother' EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+    "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXpOR0JzTEpqa09ZZTJndWRQNzF6YUVLaTVLRXVUZVJyLVZnenZJRGV0RE1ocUNaMEdvOHN2a0N3bTcydDFUazVGRVU2NDhteWlpYmpPQnZCaUtmQllJbE9oODE5WkRtTmVXb2oyelk4T1dsZ002dTB0X0xMU2dwdXBPSXZ5LTc5R3RseEV0YW1JdTFXX0ZZMTExZTZXR1RaenYyS3NBWDZZMHBaM29rOUVaS01ZQQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-04T00:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "테슬라 이사회 의장, SpaceX 합병 합의 못했다고 밝혀",
+    "title_ko": "현대차, 울산 전기차 공장 준공 연간 20만 대 생산",
     "translated": true,
-    "summary_ko": "Tesla의 연례 주주 총회에서 Robyn Denholm 회장은 자동차 제조업체가 SpaceX와 거래에 합의하지 않았다고 말했습니다.",
+    "summary_ko": "현대차는 이미 이 시설에서 EV를 제작하고 있으며, 새로운 풀사이즈 플래그십 SUV인 제네시스 GV90 SUV를 시작으로 2026년 10월 대량 생산이 시작됩니다. 울산 신규 전기차 공장은…",
     "points": [
-     "테슬라 이사회 의장은 SpaceX와의 합병 계약에 합의하지 못했다고 말했다.",
-     "합병 승인을 위해 주주와 규제 당국의 승인 및 주식 찬성률이 필요하다."
+     "현대차가 30년 만에 국내 최초로 울산 전기차 공장 준공 연간 20만 대 생산 시작",
+     "신규 공장은 AI와 로봇을 활용해 글로벌 마더 팩토리로 육성 2026년 10월 GV90 대량 생산 시작"
     ],
     "companies": [
-     "테슬라"
+     "현대차",
+     "제네시스"
     ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 5
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    }
   ]
  },
