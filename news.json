@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-06T04:44:47.058261+09:00",
+ "updated": "2026-12-06T05:38:43.990193+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[K전기차의 대반격①] 메이드인 차이나 '車해전술'…저가형부터 4억대까지 쏟아내",
+    "link": "https://www.newsis.com/view/NISX20261204_0003896278",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQzRHVVc5cWtvYXFCMmFFRXZraUJuZkU4ektES0JNVVEtVnBUVktzQlNWc0p5SldLZl8wUFNabHlhYmF6a0djWXBoS3h2d01URUxZVG1YMFFSRFBCOEZLNNIBeEFVX3lxTE5KLTNVQ01BTXhBYm9tV3Awd0x3ajZwVERKR0R0Q1B5cnJDb2dtbjZrN2ZuVV9Gd09xS240UHpKTTdoX2pWbHNQTlRsczltWmNuWkFVSzcwMkt3RndlcVZoeUlpVGFoNkhJRW4zMHctNmxFY3ZzLVdYSA?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-06T05:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newsis.com",
+    "coverage": 1
+   },
+   {
+    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
+    "source": "글로벌E",
+    "published": "2026-12-06T04:44:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "globale.co.kr",
+    "coverage": 1
+   },
    {
     "title": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권",
     "link": "https://www.g-enews.com/article/Economy/2026/12/2026120521012497209a1f309431_1",
@@ -49,19 +77,6 @@
     "coverage": 2
    },
    {
-    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
-    "source": "영남일보",
-    "published": "2026-12-05T17:59:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "yeongnam.com",
-    "coverage": 1
-   },
-   {
     "title": "‘레벨4 자율주행차’ 상용화 코앞…사고 책임·보상 주체 ‘불분명’",
     "link": "https://www.nongmin.com/article/20261201500417",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IQUJVRU5vckZ3aDFFZFIwYnhzUGJFMTg0QUNvSXI3MC0xRjltbFRsWklPMHFkdEk2b0Z6b0xhbFUwU0Z2NjhoTV85TFNIQlFYbkdSUks3eV9sdw?oc=5",
@@ -72,21 +87,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "nongmin.com",
-    "coverage": 1
-   },
-   {
-    "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의 위피’ 되나",
-    "link": "https://weekly.khan.co.kr/article/202612051717001",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVmp4WjhYSG9nQXFoYnhVamdQNVUxQ292TktvTzlWRVBsZnJ0MTQyRWhlbTc3R01lWjVZT2Q0UlBXWlJTa3FjWVdXVnA1NkRXdHBBbEhQUThSWWVqN3c?oc=5",
-    "source": "주간경향",
-    "published": "2026-12-05T17:17:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "weekly.khan.co.kr",
     "coverage": 1
    },
    {
