@@ -151,13 +151,17 @@
     "published": "2026-12-06T02:28:26+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "아일랜드, 자동차 CO2 배출에 관한 새로운 제안 'Made in Europe'",
+    "title_ko": "아일랜드, 자동차 CO2 배출 연화 목표 제안",
     "translated": true,
     "summary_ko": "아일랜드는 토요일 영국 자동차 및 부품을 포함한 자동차 제조업체의 신차 CO2 배출 연화 목표를 제안했습니다.",
     "companies": [],
     "topic": "신차·제품",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "아일랜드가 영국 자동차 제조사의 신차 CO2 배출 연화 목표를 제안했다.",
+     "제안은 'Made in Europe'라는 제목으로 발표되었다."
+    ]
    },
    {
     "title": "Mercedes reaches labour deal, taking German site closures off the table",
@@ -340,7 +344,7 @@
     "published": "2026-12-04T09:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla CEO Elon Musk는 Cybercab의 위험에 대해 경고합니다: '택시 생활은 힘든 삶'",
+    "title_ko": "테슬라, 사이버캡 운영 위험 경고",
     "translated": true,
     "summary_ko": "머스크는 테슬라 주주들에게 회사가 사이버캡 무인 차량을 대중에게 판매할 준비가 아직 되어 있지 않다고 말했습니다.",
     "companies": [
@@ -348,7 +352,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "머스크, 사이버캡 승객의 비상한 행동 가능성 경고",
+     "사이버캡 소유권 제한 및 규제 장애물 여전히 존재"
+    ]
    }
   ]
  },
