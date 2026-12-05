@@ -1,18 +1,35 @@
 {
- "updated": "2026-12-05T13:50:42.340396+09:00",
+ "updated": "2026-12-05T14:49:21.245157+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "중국 자동차 2042년까지 미국 판매·생산 전면 금지 추진",
-    "link": "https://www.christiandaily.co.kr/amp/news/168628",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81QVZ4YXNjdmZ1U2QtdUJNVUxNN19lOFRMUHNhdFUxMVVWSzFmd2VXVXoyclNZNFNHY0V1aXFWMDV6RTZkYU1qSjZyRDRWeEVqSDRxNDdzMUpjdVRw0gFcQVVfeXFMTzVBVnhhc2N2ZnVTZC11Qk1VTE03X2U4VExQc2F0VTExVVZLMWZ3ZVdVejJyU1k0U0djRXVpcVYwNXpFNmRhTWpKNnJENFZ4RWpINHE0N3MxSmN1VHA?oc=5",
-    "source": "기독일보",
-    "published": "2026-12-05T10:12:21+09:00",
+    "title": "스텔란티스, 중국 완성차에 유럽 대문 열어… 독일서 중국차 생산",
+    "link": "https://www.autoview.co.kr/ko-kr/articles/102817",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SWDc4dU5nTTdXckVzS0FsSGxOQ2IyTm9TelBJYTVTeU9QN0tqbVBvNUx1ZjRPLThmOXRhMXJrUUJxZ1pSdWZZRjVDMXZiOWZNYWM2ZTNhQU51d0FF?oc=5",
+    "source": "오토뷰",
+    "published": "2026-12-05T13:46:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "christiandaily.co.kr",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "autoview.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 새만금에 9조 원 투자…로봇·AI·수소 거점 조성",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8495679",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMXZQQXVHSFFDcDRiUzI5M1VXanl4RWJURnU4bmt0ZHFGODR3OENFaGN2c2NJQ0xqRExSTTJCRVl2Zm1qQThRSkRBOVJveWlQTkN4NlpFSzA4TGI1ZC1JajRQLWV3dw?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-05T11:11:20+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "news.kbs.co.kr",
     "coverage": 1
    },
    {
@@ -59,21 +76,6 @@
     "coverage": 1
    },
    {
-    "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방]",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8730911",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Nm82WjVDblc4alZNUjlHMGY5WmtMVHFvOU41S2ctTDN1R0pFYnA4ak5QYl9CMDJJeGMzWGZLQ1FGdklhMFRPaVRrZWRlQzlRd2dHcGQtdFRtNDQ?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-05T09:21:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "전기차 산업 경쟁력 강화, 정부가 직접 나선다",
     "link": "https://kidd.co.kr/news/248387",
     "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Pekd1Wlg1aHFJaDB3aHdGMEJ4MUtqOU9qakQ3SGoyWFJjVk8tRWZlX0lxUUR3V3F1OUNkY1lkV0tGb29K?oc=5",
@@ -102,6 +104,19 @@
     "coverage": 1
    },
    {
+    "title": "250만원이냐, 400만원이냐…성패는 세액공제 설계 [전기차 안방 사수③]",
+    "link": "https://www.newsis.com/view/NISX20261203_0003893755",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TjNZZUJzc2RaNHJheXpQX0ZaLXFXSWdBeGh0YjdOVmhJdEtZZGNTOTd2ZVBKNFlxbEtWQXhaT3dOWkNCdjBiTHRZU1JfTzRWbTdEX3Zadk45NlVJTHZSUtIBeEFVX3lxTFBNNmdlTXIwZEFpdG9VNmlwLUgwMWxnRGh4cFFKeFJfdDZLRkI5OXY5XzVfb3YzNHBKUXo2VldKNEtDelpXdTVLVGoyNzZFbnJ2b3NUazVqU3RucTV5RHZ5ekt2c2FLVE5qOUhCUTVDUVNhd3FqeVQ3aQ?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-05T08:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "newsis.com",
+    "coverage": 1
+   },
+   {
     "title": "“연말에 한 대라도 더”… 완성차 5사, 12월 내수방어 총력전",
     "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000002631",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1R0FnRmotLUdMd3ZsLUpxLXFiM0gyajNWbEkwb3B5VzJMZmcwU3lFaE5RVG4zc3lTbVNHaDktZG9nN2RReGlJc3VhcDhYSnVTMnJ0S2FQN1JiN3dzYlJnbUVTdlFXcUQ5bDczN0s4X0NKQ1Uw0gF0QVVfeXFMUHVHQWdGai0tR0x3dmwtSnEtcWIzSDJqM1ZsSTBvcHlXMkxmZzBTeUVoTlFUbjNzeVNtU0doOS1kb2c3ZFF4aUlzdWFwOFhKdVMycnRLYVA3UmI3d3NiUmdtRVN2UVdxRDlsNzM3SzhfQ0pDVTA?oc=5",
@@ -127,22 +142,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·GM 공동개발 신차, 2028년 출시 차질 빚나",
-    "link": "https://m.kpinews.kr/amp/1065562142715231",
-    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90SGVOVnEwSjcta2lfcVU5YnBWdElWYmQ4ZjlCWDFOUl9pRUVZRHNHSC1LeUQ5ZHBCSDN4MFYzc2JON3FGelo3V25IY3Z0Vy1EemRF0gFTQVVfeXFMT3RIZU5WcTBKNy1raV9xVTlicFZ0SVZiZDhmOUJYMU5SX2lFRVlEc0dILUt5RDlkcEJIM3gwVjNzYk43cUZ6WjdXbkhjdnRXLUR6ZEU?oc=5",
-    "source": "KPI뉴스",
-    "published": "2026-12-05T06:34:45+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "GM"
-    ],
-    "topic": "신차·제품",
-    "domain": "m.kpinews.kr",
     "coverage": 1
    }
   ],

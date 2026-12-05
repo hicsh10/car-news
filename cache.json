@@ -1,4 +1,14 @@
 {
+"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMXZQQXVHSFFDcDRiUzI5M1VXanl4RWJURnU4bmt0ZHFGODR3OENFaGN2c2NJQ0xqRExSTTJCRVl2Zm1qQThRSkRBOVJveWlQTkN4NlpFSzA4TGI1ZC1JajRQLWV3dw?oc=5": {
+"t": "2026-12-05T14:49:28.402888+09:00",
+"v": 2,
+"url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8495679"
+},
+"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SWDc4dU5nTTdXckVzS0FsSGxOQ2IyTm9TelBJYTVTeU9QN0tqbVBvNUx1ZjRPLThmOXRhMXJrUUJxZ1pSdWZZRjVDMXZiOWZNYWM2ZTNhQU51d0FF?oc=5": {
+"t": "2026-12-05T14:49:23.269652+09:00",
+"v": 2,
+"url": "https://www.autoview.co.kr/ko-kr/articles/102817"
+},
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81QVZ4YXNjdmZ1U2QtdUJNVUxNN19lOFRMUHNhdFUxMVVWSzFmd2VXVXoyclNZNFNHY0V1aXFWMDV6RTZkYU1qSjZyRDRWeEVqSDRxNDdzMUpjdVRw0gFcQVVfeXFMTzVBVnhhc2N2ZnVTZC11Qk1VTE03X2U4VExQc2F0VTExVVZLMWZ3ZVdVejJyU1k0U0djRXVpcVYwNXpFNmRhTWpKNnJENFZ4RWpINHE0N3MxSmN1VHA?oc=5": {
 "t": "2026-12-05T13:50:44.429719+09:00",
 "v": 2,
@@ -3112,30 +3122,6 @@
 "points": [
 "EU가 중국산 하이브리드차 수입 증가에 대응해 잠정 세이프가드 조치를 시행한다.",
 "한국 하이브리드차 수출량은 EU 쿼터 할당량을 초과해 수출 제한 위험에 처했다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXlsQ0NlUERQQWtubzhwWUIyYV8tTGhYbi1SN1FRckNxaXkyTXVSbjA3QlRDaGZkVThBMHRnOHo3SlFVQUd3cVZNcHptS3RJcURzdFdvV25KeEZENDhzUHdsYmw2RlpOUUxFNFNqRzVPMFV3eU5seGNsQVRQSkFieHN6eUllb2VTRFlUd3BQa0tfODFrX1RYREFuQTFuUHF5Ulh0UG5QQ2FmdkZjZXRKVndDdw?oc=5": {
-"t": "2026-12-01T01:51:36.907297+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "폭스바겐은 금융 서비스 부문을 분리해야 한다고 Metzler는 말합니다.",
-"summary_ko": null,
-"url": "https://www.bloomberg.com/news/articles/2026-11-30/volkswagen-should-separate-financial-services-arm-metzler-says"
-},
-"https://news.google.com/rss/articles/CBMid0FVX3lxTE82TjdaN042b1IwR3FSUXRMN0xGd0hZcXZmZkhoUkNmTkZxVkpkMGlISFhwVUFJcUo3Zmhqc1poYWRNekxuVGliTzI5YjN0UVhuTFEzZ1dvNFFVLWpPd2I4MGVpM0JmR2xPcjltZUxTLWFXbWlvM0FB?oc=5": {
-"t": "2026-12-01T01:51:34.383792+09:00",
-"v": 2,
-"summary_en": "The EU’s Euro 7 emissions standard sets limits on EV battery degradation and gives used-car buyers a way to check how much capacity a pack still has.",
-"title_ko": "유럽의 새로운 배출 규정은 EV 배터리에 관해 시사하는 바가 있습니다.",
-"summary_ko": "EU의 유로 7 배기가스 배출 표준은 EV 배터리 성능 저하에 대한 제한을 설정하고 중고차 구매자에게 팩의 용량이 얼마나 남아 있는지 확인할 수 있는 방법을 제공합니다.",
-"url": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
-"ai": {
-"title": "유럽 배출 규제, EV 배터리 성능 제한 강화",
-"points": [
-"유럽 유로 7 배출 규제가 EV 배터리 성능 저하를 제한한다.",
-"중고차 구매자에게 배터리 잔량 확인 방법을 제공한다."
 ],
 "v": 2
 }
