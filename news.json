@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:42:58.962360+09:00",
+ "updated": "2026-12-05T21:46:20.712458+09:00",
  "categories": {
   "domestic": [
    {
@@ -57,21 +57,6 @@
     "coverage": 1
    },
    {
-    "title": "포드, 독일 쾰른 니엘 공장 2028년 6월 완성차 생산 종료",
-    "link": "http://www.jemin.com/news/articleView.html?idxno=850119",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41M1NRSGVMNDVpMTd1V3lReldHRHlEM2libWNBZHFEWjVUM2V6YzJwNC0yLVdoV2xUWWJudWcwSW5EM3NrczJ1MXVCYUVoeTVtMEhWcmMzSGFJYVB0dVFkazZ2QlczUQ?oc=5",
-    "source": "제민일보",
-    "published": "2026-12-05T16:56:59+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "포드"
-    ],
-    "topic": "생산·공장",
-    "domain": "jemin.com",
-    "coverage": 1
-   },
-   {
     "title": "관세는 휴전, 기술은 봉쇄···美中 무역전쟁 자동차로 번졌다",
     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645020",
     "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51YVZJNlhpcDdpeEJYRG81eDdlV2VQT0RJWmdwMFdpWWJZdm5BQi1CRnB0RW9KazY1YUlWQXlJV3NINFZrdkZWclpiX0RCdU05NVdBOEhoLVI3QllWSmxrSWtjQXJyNllaaHc?oc=5",
@@ -82,6 +67,19 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
+    "link": "https://www.hankyung.com/article/202612049392g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZDlCWm5oTVI4UXFaU2JPa0NqS1IwVEpLNjJGNkYyd19YMDVZS2ExcXA0R2tKNjZyclZQM0gyZWM3bm5hOHRvTjFDTUJoQ1Rjd1gtYzA0ckpUZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-05T14:57:31+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -164,6 +162,29 @@
     "companies": [],
     "topic": "생산·공장",
     "domain": "compositesworld.com",
+    "coverage": 1
+   },
+   {
+    "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
+    "link": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXFKUlBUTV9sVDBibHJSWF82Z2xJSkRoeC1OYU1ya2kzSUJ0MUhoSkJWZnQ2b1hxbzdxMFNZVks3dktJM0hZZHlVTHRqLU5oS01IaUo1eVB0Z3NVU05hZGRYTUJJdm1OamctdXd4VHdrVmFVbzVoLWR6a1R4VWJ4dUVCZzNlNXE2UnlLZUJB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-05T03:28:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "5대 장거리 EV, 1회 충전으로 가장 멀리 주행하는 차는?",
+    "translated": true,
+    "summary_ko": "BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7 또는 BYD Seal. 가장 멀리 주행할 수 있는 전기차는?…",
+    "points": [
+     "BMW 신형 i3는 566마일의 WLTP 주행 거리를 제공하며 영국에서 가장 긴 주행 거리를 기록했다.",
+     "Tesla Model 3는 466마일의 WLTP 주행 거리로 테스트 차량 중 두 번째로 긴 주행 거리를 보였다."
+    ],
+    "companies": [
+     "BMW",
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -317,28 +338,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 4
-   },
-   {
-    "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
-    "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm9VRmQyOTZWdmt4aUwzdmFCNm9saDFrcWZnZmFlVjBwbzN1UHFBaUxuOXdUc0xkSmhHc2l6SDBCWnIzNkhnTlJSTFZ0T1BpN1dXa0tCT0ZGVm1HcTJGejNPdkYyVHRaUEJsZ2F0WHliUU9vQUU2X3NBRWdQcTBnU1Uyc0NpZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-03T23:35:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차, 2027년 싼타페 EREV 출시 예정",
-    "translated": true,
-    "summary_ko": "현대차, 내년 첫 주행거리 연장 전기차(EREV) 옵션 탑재한 신형 싼타페 출시…",
-    "points": [
-     "현대차는 2027년 상반기 싼타페 EREV를 자사 최초의 주행거리 확장형 전기차로 출시할 계획이다.",
-     "EREV는 966km 이상 주행 가능하며, 신규 하이니켈 배터리 셀을 사용해 동급 EV의 절반 수준의 배터리 용량으로 전력 성능을 제공할 예정이다."
-    ],
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 1
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
