@@ -150,13 +150,17 @@
     "published": "2026-12-06T21:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "글로벌 경쟁업체들의 가속화로 독일 자동차 제조업체들은 입지를 잃어가고 있습니다.",
+    "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
     "translated": true,
     "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
     "companies": [],
     "topic": null,
     "domain": "dailysabah.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
+     "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
+    ]
    },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
