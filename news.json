@@ -1,20 +1,61 @@
 {
- "updated": "2026-12-06T21:43:41.892657+09:00",
+ "updated": "2026-12-06T22:54:42.862114+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
-    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
-    "source": "글로벌E",
-    "published": "2026-12-06T19:47:56+09:00",
+    "title": "현대차 모셔널, 라스베이거스서 ‘운전자 없는’ 로보택시 상용화",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375730",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xcjB4RUtJUC10VFpyNUh3TjR3MmxaNXM1b281Q0FxVlBEclFOVXBkOGVEb0xvY3RRQ0FzZDdGSVYzM3RpektBT0pHc3lubG0tMDNMQUhadzRrcGZ6Z1VzamtzNFBMV0lacl9KWtIBcEFVX3lxTFA2SjZyWUtWZ3h2UTNCYXpxbldvbzNONmExQkgyZkMwbFlwdFh1UkFpTG1mdDI5YmlkSXFGWnFBYXZSb2g2N1dFS2phRVRvM18wUGhlQ0hHM28wdjFaX1lfN0w0WEhpclZuaFlDZDU4Si0?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-06T22:23:44+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "제네시스"
+     "현대차"
     ],
-    "topic": null,
-    "domain": "globale.co.kr",
+    "topic": "자율주행·SW",
+    "domain": "electimes.com",
+    "coverage": 3
+   },
+   {
+    "title": "아일랜드, EU 신차 CO₂ 감축 목표 90%로 완화 제안",
+    "link": "https://www.esgbusinessreview.kr/news/articleView.html?idxno=7311",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DaUxPcm51ams2cTZfRkJIX1VrRE10ZEpVZ2pQX2Mxa09Kb0dtUm5iYW5NM2xDSWM4NTVoUEhBa01CVHROUmcyWWZyZkhkWDdEc0MwMHc2ZGF1V1BZaVlMSWRGRjRqQzJzejJjdjRaZVk4a2c?oc=5",
+    "source": "ESG비즈니스리뷰",
+    "published": "2026-12-06T22:01:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "esgbusinessreview.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中 체리자동차, \"로봇 산업 구조조정 올 것...車 기업이 강점\"",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49962",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByYkZEQnJuYXJRa3RQN3d6ZGpZRVFQenFraWpxVzVKN2pTVnljdDNhRDdFaFdpb082ejFCYV91YkdDVjl1TDc0dXBDVDJkMVVVRXRhTkFacDhXd3ZXNDVaWFllRHZMZUdhbjllMg?oc=5",
+    "source": "로봇신문",
+    "published": "2026-12-06T21:57:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "체리"
+    ],
+    "topic": "인사·경영",
+    "domain": "irobotnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8731246",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-06T21:09:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "news.kbs.co.kr",
     "coverage": 1
    },
    {
@@ -30,7 +71,7 @@
     ],
     "topic": null,
     "domain": "fnnews.com",
-    "coverage": 22
+    "coverage": 20
    },
    {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
@@ -43,22 +84,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "imnews.imbc.com",
-    "coverage": 1
-   },
-   {
-    "title": "멕시코도 美 자동차 관세 인하 추진…현대차·기아 생산 셈법 복잡",
-    "link": "https://www.etoday.co.kr/news/view/2656924",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rekFUbUZhQkZ3a0h3MkVmZXBiaml4UTZ5WmlMYWQwaDBsMXQ3b3Z5VHJta2NybmJaOEhvUDZMOFl0Qjk2VWVYVWxZMTA4YTRCMUhLdg?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-06T16:34:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "etoday.co.kr",
     "coverage": 1
    },
    {
@@ -77,17 +102,17 @@
     "coverage": 1
    },
    {
-    "title": "로보택시 상용화 앞둔 자동차업계…운영 생태계 구축 시급",
-    "link": "https://www.factinnews.co.kr/news/articleView.html?idxno=301392",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hT2x5UFJidXNhVjdFMk5IU24wNV92b1lBMzZpNjZ5c3hobGE5bVJxS3JiUlE1SEd1MHZhRUg0b1Buc1pVRWQxVjQteUQ1cU81aW1VTnhEZnRGOTBCZTBheHBjNUJmOWc0OExyX3hVY2nSAXRBVV95cUxQT1VFUDBMWmU2czFRdXljTWh6SVRZbHNSUmY2QmxSbks5WmdRMmhSLVQzRzRkOEVEelg5cnFZcnlnRUJBQi1JWTYxRE15Q1NCbndyMGFnMWo5bmFsT3J2NGgtd2JyYXM1U05MOG5sdVdxWVdxUQ?oc=5",
-    "source": "팩트인뉴스",
-    "published": "2026-12-06T15:42:17+09:00",
+    "title": "공항은 왜 자율주행 시험무대가 됐을까",
+    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0030",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85TDZyT2xtaF9mM1VCZkZibk5GQ2JOTnlmUDNpazdxMVRHUlpEeWVJOWxrMDFyeUVTSFQyNkJKLWNzZWVOWDlQa3paTFNQeHVYT0pBNGFlelZ3M2l4dExrRWZlTWFCTmJKNzhxTQ?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-06T15:00:03+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "factinnews.co.kr",
-    "coverage": 4
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 1
    },
    {
     "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
@@ -114,35 +139,25 @@
     "topic": null,
     "domain": "womaneconomy.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "“전기차 배터리 구독해서 쓰세요” … 완성차·배터리·금융업계 신시장 기대",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650043.amp.html",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMtIBgAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMg?oc=5",
-    "source": "뉴데일리 경제",
-    "published": "2026-12-06T11:26:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "biz.newdaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120606223645312bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1N2cHdINW9Sblkwdi1hS2RyWU0xc2dURjZEME5QdkEzNXRJYmNTdGdLeU43UEtnUUd3RmFjZTMwcGR5aUFHM2tTQ0FwbnhQOE1BRS04WlRHWjc2R3JhX0FZeDJ3LV94YWt0QVBhaWl4bEs4Q3ViSUFlWlo3RXVRZndvbXo?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-06T06:28:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "German automakers lose ground as global rivals accelerate",
+    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWV0VFNEQlJuZk55LTV3X2dzVUZvTnRxWnpqWGhSbFFpOXlfV2QyS1VLRVlPSFFMMXhTME5CVjNvOEVjWkRRd3I2VGUzNTFXNjRqSlNqZUtWZEFXRldhcVpwMldzUXpEdHNvUjFQRzR0M0ZOdDQxZTN3b1g4allZNVdKZ09SY0gwcEYyVmI0ZGNrZU50SG0xak40NnVIcE1mYTdyRUl5d9IBrAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN?oc=5",
+    "source": "Daily Sabah",
+    "published": "2026-12-06T21:42:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "글로벌 경쟁업체들의 가속화로 독일 자동차 제조업체들은 입지를 잃어가고 있습니다.",
+    "translated": true,
+    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
+    "companies": [],
+    "topic": null,
+    "domain": "dailysabah.com",
+    "coverage": 2
+   },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
     "link": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
@@ -196,16 +211,16 @@
     "title_ko": "오클랜드 항구, 새로운 전기 트럭 충전소 개장",
     "translated": true,
     "summary_ko": "WattEV는 이번 주 리본 커팅식을 통해 8번째 대형 전기 트럭 충전소의 그랜드 오픈을 축하했습니다.",
+    "points": [
+     "오클랜드 항구에 8번째 전기 트럭 충전소가 개장하고 300대 Tesla 세미 트럭 주문도 확정됐다.",
+     "충전소는 240kW로 최대 25대 트럭을 한 번에 충전하며 30분 이내 충전 시간을 제공한다."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "오클랜드 항구에 8번째 전기 트럭 충전소가 개장하고 300대 Tesla 세미 트럭 주문도 확정됐다.",
-     "충전소는 240kW로 최대 25대 트럭을 한 번에 충전하며 30분 이내 충전 시간을 제공한다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
@@ -336,36 +351,10 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
-    "link": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tczU5MUdvQVJEMlZCbzBTMTZGallPdHI3Q1JKSHEwbFlyTVNWTUMwaHdCSTBNM1RZTDlBaHdmVnRxeldDVjdTdERaMjZxZlBySEFlX2VvTWZ4WUhHOXRfZ3huNV95Z21SaGFYWWx3OE51cEZacFE?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-04T22:44:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW i3, 전기세단 주행거리 테스트에서 414마일 기록",
-    "translated": true,
-    "summary_ko": "BMW i3는 Carwow의 5대 차량 주행거리 테스트에서 414마일을 주행했습니다. Tesla Model 3, Mercedes C-Class, Volkswagen ID.7 및 BYD Seal을 어떻게 비교했는지 알아보세요.",
-    "points": [
-     "BMW i3가 Carwow 주행거리 테스트에서 414마일을 기록했다.",
-     "테슬라 모델3, 메르세데스 C클래스 등 5대 전기세단과 비교했다."
-    ],
-    "companies": [
-     "BMW",
-     "테슬라",
-     "벤츠"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1
    }
   ]
  },
- "errors": [
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
