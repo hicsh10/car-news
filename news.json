@@ -1,21 +1,36 @@
 {
- "updated": "2026-12-06T23:37:32.663897+09:00",
+ "updated": "2026-12-07T00:34:59.075833+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차 모셔널, 라스베이거스서 ‘운전자 없는’ 로보택시 상용화",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375730",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2SjZyWUtWZ3h2UTNCYXpxbldvbzNONmExQkgyZkMwbFlwdFh1UkFpTG1mdDI5YmlkSXFGWnFBYXZSb2g2N1dFS2phRVRvM18wUGhlQ0hHM28wdjFaX1lfN0w0WEhpclZuaFlDZDU4Si3SAXBBVV95cUxQNko2cllLVmd4dlEzQmF6cW5Xb28zTjZhMUJIMmZDMGxZcHRYdVJBaUxtZnQyOWJpZElxRlpxQWF2Um9oNjdXRUtqYUVUbzNfMFBoZUNIRzNvMHYxWl9ZXzdMNFhIaXJWbmhZQ2Q1OEot?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-06T22:28:00+09:00",
+    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
+    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-07T00:14:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "자율주행·SW",
-    "domain": "electimes.com",
-    "coverage": 3
+    "topic": "인사·경영",
+    "domain": "mt.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
+    "source": "글로벌E",
+    "published": "2026-12-06T22:50:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "globale.co.kr",
+    "coverage": 1
    },
    {
     "title": "아일랜드, EU 신차 CO₂ 감축 목표 90%로 완화 제안",
@@ -31,31 +46,16 @@
     "coverage": 1
    },
    {
-    "title": "中 체리자동차, \"로봇 산업 구조조정 올 것...車 기업이 강점\"",
-    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49962",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByYkZEQnJuYXJRa3RQN3d6ZGpZRVFQenFraWpxVzVKN2pTVnljdDNhRDdFaFdpb082ejFCYV91YkdDVjl1TDc0dXBDVDJkMVVVRXRhTkFacDhXd3ZXNDVaWFllRHZMZUdhbjllMg?oc=5",
-    "source": "로봇신문",
-    "published": "2026-12-06T21:57:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "체리"
-    ],
-    "topic": "인사·경영",
-    "domain": "irobotnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8731246",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-06T21:09:00+09:00",
+    "title": "미·중에 수억㎞ 뒤진 자율주행 데이터…‘영끌’로 따라잡을까",
+    "link": "https://www.hani.co.kr/arti/economy/car/1290755.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLcDl4ZERqVFZ5cnR6WUdITGRiQnZ0WFJDLXlWWE5rQmZZODhtTExkRVptM3VuRmJHa0N5SXVpUlhTS2c2aWduajM4VTEwLWtPM1REeVd4OWg2bDdIRWd1Qzln?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-06T18:48:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.kbs.co.kr",
+    "topic": "자율주행·SW",
+    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
@@ -87,19 +87,17 @@
     "coverage": 1
    },
    {
-    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
-    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-06T16:17:15+09:00",
+    "title": "로보택시 상용화 앞둔 자동차업계…운영 생태계 구축 시급",
+    "link": "https://www.factinnews.co.kr/news/articleView.html?idxno=301392",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hT2x5UFJidXNhVjdFMk5IU24wNV92b1lBMzZpNjZ5c3hobGE5bVJxS3JiUlE1SEd1MHZhRUg0b1Buc1pVRWQxVjQteUQ1cU81aW1VTnhEZnRGOTBCZTBheHBjNUJmOWc0OExyX3hVY2nSAXRBVV95cUxQT1VFUDBMWmU2czFRdXljTWh6SVRZbHNSUmY2QmxSbks5WmdRMmhSLVQzRzRkOEVEelg5cnFZcnlnRUJBQi1JWTYxRE15Q1NCbndyMGFnMWo5bmFsT3J2NGgtd2JyYXM1U05MOG5sdVdxWVdxUQ?oc=5",
+    "source": "팩트인뉴스",
+    "published": "2026-12-06T15:42:17+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "mt.co.kr",
-    "coverage": 1
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "factinnews.co.kr",
+    "coverage": 8
    },
    {
     "title": "공항은 왜 자율주행 시험무대가 됐을까",
@@ -144,25 +142,17 @@
   "global": [
    {
     "title": "German automakers lose ground as global rivals accelerate",
-    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWV0VFNEQlJuZk55LTV3X2dzVUZvTnRxWnpqWGhSbFFpOXlfV2QyS1VLRVlPSFFMMXhTME5CVjNvOEVjWkRRd3I2VGUzNTFXNjRqSlNqZUtWZEFXRldhcVpwMldzUXpEdHNvUjFQRzR0M0ZOdDQxZTN3b1g4allZNVdKZ09SY0gwcEYyVmI0ZGNrZU50SG0xak40NnVIcE1mYTdyRUl5d9IBrAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN?oc=5",
+    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate/amp",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN0gGsAUFVX3lxTE5ucGtSTUxCdHRMdHo5a2FBamk1VXFkQ2d6bERIYmdYb0JWdWo2UFpLWUM3LUVHRFBQQzJjYjlQUXdpMnlzWlRPVHVValBraGFKS3NzMl9XVlVRb2JUVzhlelFmemRVNTdEcWxDLWxJNEpfT2xySVFyWVFIaUtaVFdUTV92UkZOQldkYjlKNkExV0ZVVnVPMmxydXlES1hvcmtVVzREWW1SOEpINk0?oc=5",
     "source": "Daily Sabah",
     "published": "2026-12-06T21:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
+    "title_ko": "글로벌 경쟁업체들의 가속화로 독일 자동차 제조업체들은 입지를 잃습니다.",
     "translated": true,
-    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
-    "points": [
-     "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
-     "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "벤츠",
-     "BMW"
-    ],
-    "topic": "실적·판매",
+    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤처지고 있습니다. 다음에 대한 수익…",
+    "companies": [],
+    "topic": null,
     "domain": "dailysabah.com",
     "coverage": 2
    },
@@ -177,14 +167,14 @@
     "title_ko": "뷰익 GL8 ENCASA 하이브리드, 738마력과 250마일 전기 주행 제공",
     "translated": true,
     "summary_ko": "뷰익은 이번 주 중국 오토 광저우에서 올 뉴 GL8 ENCASA 플러그인 하이브리드 미니밴의 주문서를 오픈했습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "뷰익 GL8 ENCASA 플러그인 하이브리드, 738마력과 250마일 전기 주행 거리 제공",
      "가격은 369,900위안부터 시작해 최고급 모델은 469,900위안까지"
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
@@ -248,6 +238,28 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+    "link": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T21:34:09+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국, 테슬라 가속 관련 리콜 청원 거부",
+    "translated": true,
+    "summary_ko": "미국 자동차 안전 규제 당국은 의도하지 않은 가속이 발생할 수 있다는 주장에 대해 약 220만 대의 Tesla 차량에 대한 리콜을 요청하는 청원을 마감했습니다.",
+    "points": [
+     "미국 자동차 안전 당국이 테슬라 220만대 리콜 청원을 거부했다.",
+     "의도치 않은 가속 발생 가능성 주장으로 청원이 제기됐으나 받아들여지지 않았다."
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
     "coverage": 1
    },
    {
@@ -338,24 +350,6 @@
     "topic": "정책·규제",
     "domain": "wardsauto.com",
     "coverage": 1
-   },
-   {
-    "title": "France to support authorisation of Tesla's assisted driving technology at EU level",
-    "link": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T00:09:44+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "프랑스, EU 수준에서 Tesla의 운전 보조 기술 승인 지원",
-    "translated": true,
-    "summary_ko": "프랑스는 12월 15일로 예정된 유럽 연합 국가 회의에서 유럽 연합에서 미국 전기 자동차 제조업체인 Tesla의 운전 보조 시스템을 승인하기 위해 투표할 예정입니다.",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 2
    }
   ]
  },
