@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-07T07:35:27.857540+09:00",
+ "updated": "2026-12-07T08:27:26.151233+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹, 사람 중심 기술 스토리 영상 ‘The Moving Room’ 국내 어워드 2관왕",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-the-moving-room-award-winner",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzEtSXpZVFBSZ29CNllidWE2Q3ltc3dIRGpaWTF6S0FvOXVfb1lPXzJ6QnRldW9xcTFkQlNJY2ZXdGpYSWFZV3F0ZGNtR3kyek1JWXg3T0lXTU94U1hMZk9YeFVyalFadHY0ZW8yclJESUZTRVUzUW9ON0MxaTRCdjFVa243OTFrQUp6S3oydC0wREIw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-07T08:07:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 21
+   },
+   {
+    "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
+    "link": "https://www.dongascience.com/ko/news/81168",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xQ1FKTTh3VElMQVBWZFFfc3kxZWloSVVLMWZyR2lsZkRHTElzZWFsU2VocFlJSVI1RVpqTUg4cWVGQXRMTWctQU5lX1J6cHRwekxzdw?oc=5",
+    "source": "DongA Science",
+    "published": "2026-12-07T08:07:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "dongascience.com",
+    "coverage": 1
+   },
+   {
+    "title": "[원빌딩 시선] 기계식 주차장, 전기차 시대의 새 리스크가 되다",
+    "link": "https://www.newstopkorea.com/ko-kr/articles/49540",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ3JfMEVyTng3b19QTlhDZVdxdHVSbDN5MXNnT0ZnX2lkMDQ3SmxpcUJJZVphOW83b0VDM29MVW9yTElNZnRGRXJRcDNnZGh0R044ckxpd0NLRlZrZXc?oc=5",
+    "source": "뉴스톱",
+    "published": "2026-12-07T06:48:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newstopkorea.com",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 전용이라던 현대차 신공장, 검은 위장막에 엔진을 숨겼나[르포]",
+    "link": "https://www.viva100.com/article/20261206500680",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTnVySlJWcXllU2RXZDJ3SUc1Ukc3amZzd1dCTUZLb3pLTHNaWV9MUmF1OUx6TWd1am8zSVlaZjlkRUZRUVNlSFFtaXBpZDJ3b0xGVVp2blNJZw?oc=5",
+    "source": "브릿지경제",
+    "published": "2026-12-07T06:25:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "viva100.com",
+    "coverage": 1
+   },
    {
     "title": "현대차그룹, 북미 픽업 공략 위해 제네시스 포함 공용 프레임 플랫폼 추진",
     "link": "https://www.g-enews.com/article/Economy/2026/12/2026120706160832562bd56fbc3c_1",
@@ -17,49 +73,6 @@
     "topic": null,
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "中, ‘전기차 배터리 디지털 ID’ 국가표준 의견 수렴 마감… 내년 1월 시행",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026120617130549260c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNG9fdklBMXNHdjM5X3ZScGl4QkRZNmQxRjhuLXhDSTdpNnF2QXpWLWEybGVDTDJwdGxfNTBJWGlpUHB6UWVfMGVCVHlrUGx4Xy1tRmUtSllaWHVWUjA2QkpqaFFwV2o1dDRZelJoZHc0blhBUmpsS2VQaDJrQ2tRek5n?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-07T05:45:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
-    "link": "https://www.news2day.co.kr/article/20261206500048",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEaUxXVFhTOHBYZ0RPbmVlaWZ3S0ZCQUFzakFiWGlIa1FjYnBnWi0tWkl2aHUtYW1uOHo3QUdMRGpTaGQtRWNGRDlDQlEtUWdrZXNuNXVCN0dYVHZ1SkE?oc=5",
-    "source": "뉴스투데이",
-    "published": "2026-12-07T04:01:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "news2day.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
-    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-07T00:14:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "mt.co.kr",
-    "coverage": 3
    },
    {
     "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
@@ -106,19 +119,6 @@
     "coverage": 1
    },
    {
-    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8731246",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-06T21:09:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
     "link": "https://imnews.imbc.com/news/2026/econo/article/6871316_36932.html",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wOWZNQTRZb3pjY2pnalF5bGxsNDFEX2Y0VWJlOEZXcHh6Nm1aNEo0U0FDZFRNblRERkpDQXlsZlFrZXZjb0toeFJyVXNNV1ZiX3ZWajFTdVVpN2I1OVNIc2xBQ1dTN2RuOUV3ZTNobVYzS18z0gF0QVVfeXFMUHpFYTFRdWhnQ1dJdy1TMmlTaTd6dWxPZDdhQlpPQm1ESk12N081NG9udUdyc0dHSURjOV9tOWN6LXFLNE5pQ3R4Ni1ZS1AyRGUwcm9UUDdIRXJZc1VzQlV2V21ZWHgtMjRJajRtV3pEZFNCT3A?oc=5",
@@ -147,6 +147,28 @@
   ],
   "global": [
    {
+    "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
+    "link": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-07T03:41:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "신형 니산 스카이라인 배기음 공개",
+    "translated": true,
+    "summary_ko": "새로운 티저는 12월 데뷔를 앞두고 곧 출시될 세단의 배기 노트를 미리 보여줍니다.",
+    "points": [
+     "신형 니산 스카이라인의 배기음이 스포츠 세단 특유의 감성으로 완성되었다.",
+     "12월 데뷔를 앞두고 차량의 소리가 미리 공개되었다."
+    ],
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
     "title": "German automakers lose ground as global rivals accelerate",
     "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate/amp",
     "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN0gGsAUFVX3lxTE5ucGtSTUxCdHRMdHo5a2FBamk1VXFkQ2d6bERIYmdYb0JWdWo2UFpLWUM3LUVHRFBQQzJjYjlQUXdpMnlzWlRPVHVValBraGFKS3NzMl9XVlVRb2JUVzhlelFmemRVNTdEcWxDLWxJNEpfT2xySVFyWVFIaUtaVFdUTV92UkZOQldkYjlKNkExV0ZVVnVPMmxydXlES1hvcmtVVzREWW1SOEpINk0?oc=5",
@@ -169,48 +191,6 @@
     "topic": "실적·판매",
     "domain": "dailysabah.com",
     "coverage": 3
-   },
-   {
-    "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
-    "link": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-06T21:07:12+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "신형 니산 스카이라인 배기음 공개",
-    "translated": true,
-    "summary_ko": "새로운 티저는 12월 데뷔를 앞두고 곧 출시될 세단의 배기 노트를 미리 보여줍니다.",
-    "points": [
-     "신형 니산 스카이라인의 배기음이 스포츠 세단 특유의 감성으로 완성되었다.",
-     "12월 데뷔를 앞두고 차량의 소리가 미리 공개되었다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
-    "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-06T20:56:02+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "지리, 역사상 가장 효율적인 엔진 개발",
-    "translated": true,
-    "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
-    "points": [
-     "지리, 48.4% 열 효율 달성한 하이브리드 파워트레인 개발했다.",
-     "중국 자동차 기업이 전통적 기술로도 최고 수준 달성했다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "motor1.com",
-    "coverage": 1
    },
    {
     "title": "Xpeng puts a bullish price on its consumer humanoid robots",
@@ -339,6 +319,28 @@
     "topic": null,
     "domain": "reuters.com",
     "coverage": 1
+   },
+   {
+    "title": "Major Stellantis shareholders reiterate support for CEO, Bloomberg reports",
+    "link": "https://www.reuters.com/business/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2QtZHl0QWZJTXpjdkRMT3M5YVVvZnN4VUNvOWlRWXlOZXBORHhHTWMzRjF6eTNIZWdKNlI2TndubzBpNk1GY1JTUEIyd2lFZ0VZU29lUWQxdGdtSTRjc3R4aWgyemxZeld1VWJIX2QtR0p2SDh5djlzdUItYWJnWGlKTVF2WEwyaEJBa1lMa0tqcWYyRWJZU1pjZDQxNmd1MldnUWRWeXoyMnJBLUZVNC1UY04?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T17:55:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis 주주들, CEO 지지 재확인",
+    "translated": true,
+    "summary_ko": "Stellantis의 상위 3대 주주는 금요일 늦게 Bloomberg에 자신들이 지지한다고 말하면서 자동차 제조업체의 CEO에 대한 지지를 거듭 밝혔습니다.",
+    "points": [
+     "Stellantis 상위 3대 주주는 Bloomberg에 CEO 지지를 재확인했다.",
+     "주주들은 자동차 제조업체의 경영 방향에 대한 신뢰를 표명했다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo",
