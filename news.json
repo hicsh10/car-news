@@ -1,18 +1,20 @@
 {
- "updated": "2026-12-06T20:40:03.164189+09:00",
+ "updated": "2026-12-06T21:43:41.892657+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "미·중에 수억㎞ 뒤진 자율주행 데이터…‘영끌’로 따라잡을까",
-    "link": "https://www.hani.co.kr/arti/economy/car/1290755.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLcDl4ZERqVFZ5cnR6WUdITGRiQnZ0WFJDLXlWWE5rQmZZODhtTExkRVptM3VuRmJHa0N5SXVpUlhTS2c2aWduajM4VTEwLWtPM1REeVd4OWg2bDdIRWd1Qzln?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-06T18:48:00+09:00",
+    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
+    "source": "글로벌E",
+    "published": "2026-12-06T19:47:56+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hani.co.kr",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "globale.co.kr",
     "coverage": 1
    },
    {
@@ -28,7 +30,7 @@
     ],
     "topic": null,
     "domain": "fnnews.com",
-    "coverage": 20
+    "coverage": 22
    },
    {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
@@ -85,20 +87,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "factinnews.co.kr",
-    "coverage": 6
-   },
-   {
-    "title": "공항은 왜 자율주행 시험무대가 됐을까",
-    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0030",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85TDZyT2xtaF9mM1VCZkZibk5GQ2JOTnlmUDNpazdxMVRHUlpEeWVJOWxrMDFyeUVTSFQyNkJKLWNzZWVOWDlQa3paTFNQeHVYT0pBNGFlelZ3M2l4dExrRWZlTWFCTmJKNzhxTQ?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-06T15:00:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "news.bizwatch.co.kr",
-    "coverage": 1
+    "coverage": 4
    },
    {
     "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
@@ -124,6 +113,19 @@
     "companies": [],
     "topic": null,
     "domain": "womaneconomy.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "“전기차 배터리 구독해서 쓰세요” … 완성차·배터리·금융업계 신시장 기대",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650043.amp.html",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMtIBgAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMg?oc=5",
+    "source": "뉴데일리 경제",
+    "published": "2026-12-06T11:26:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "biz.newdaily.co.kr",
     "coverage": 1
    },
    {
@@ -162,6 +164,46 @@
     "coverage": 1
    },
    {
+    "title": "Mercedes reaches labour deal, taking German site closures off the table",
+    "link": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-06T02:14:12+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스, 독일 공장 폐쇄 방지 협상 성공",
+    "translated": true,
+    "summary_ko": "메르세데스-벤츠 MBGn.DE와 노동계 대표는 지난 토요일 몇 주간의 긴장된 협상과 파업 끝에 독일 공장 폐쇄를 방지하기로 합의했다고 밝혔습니다. 거래는…",
+    "points": [
+     "메르세데스-벤츠가 독일 공장 폐쇄를 막기 위해 노동계와 협상에 성공했다.",
+     "양측은 지난 주말에 긴장된 협상과 파업 끝에 합의에 도달했다."
+    ],
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+    "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzdsNFJxem5LQ3ZYc0NWRUVreDdreG0tc0I4WWdyMF8yS290Z2RrZ0luVUNPbDZUbS1OSFlRZUdOV3hVQmhfNTJKVWI4X1paSkpnLTNaYkdNMU1jTGZtMVNKcENrcGp0bTV0TUxORFlpQ0pZSG1mRGU0SmRnX3ZoYVg1dXJCUUpGMjRuelRpYTNDZV94VktQT1JOaXduUjAzZnhUeUNSbmkteXM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-05T23:31:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "오클랜드 항구에 새로운 충전소가 생기고 Tesla Semis 300대도 함께 이용 가능",
+    "translated": true,
+    "summary_ko": "WattEV는 이번 주 리본 커팅식을 통해 8번째 대형 전기 트럭 충전소의 그랜드 오픈을 축하했습니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
     "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhUNmpWSXVhVktQbUZ0dGlyaHQzSWM4Q24ybnNBRzVOOHZ0N0E2QmVMSDBudi1aMllzUi1kUEJ3U29CTG81bFZWZFFWeHlLRGRfbGVkbTJjQmJiWjgxMHIwTl9wUFNza1NPMGVMeTZNSl9OODAya2dsNXdPMHREbjJoRnpwb1pyOWE3WlVDZkhvb0g5V2tab1M4QW45RDBmM1dTbWV4eTQ2Q3piQXZwSkRoVlc?oc=5",
@@ -183,26 +225,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
-    "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFpBemJ6MzZBS3MtUlJzME5jUjFGNl8zc0hYVEJkOHV1R3RJVG9CaW9LNlpETFp0aThyazNuWGxUc3ZPYWY4ZVU5eGQ5U1dwVTNJeTFmMERTU1dLSlVkUGdmOU43bWV5dW91V3VRM2tKU0xJc2k3b09FLUZsam1zSGQ1V0xaSVdBZXJCZG5TV0x2SjFsblUycGEybWE3UnZCZlF0YVFYeW1WX1RncUhnSWwtSFF2MVB0bzV6cWV3?oc=5",
-    "source": "CompositesWorld",
-    "published": "2026-12-05T04:25:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "SGL, 독일 자동차업체 위해 오스트리아 복합 부품 생산 능력 확대",
-    "translated": true,
-    "summary_ko": "SGL Carbon은 새로운 프레스 및 사전 성형 라인을 통해 독일 자동차 제조업체의 고급 스포츠카용 복합 부품 생산을 증대하기 위해 오스트리아 현장을 확장했습니다.",
-    "points": [
-     "SGL Carbon, 독일 자동차 제조사를 위해 오스트리아 현장 복합 부품 생산 능력을 확장했다.",
-     "1,500톤 복합 프레스와 자동화 사전 성형 라인 추가로 생산 능력 강화했다."
-    ],
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "compositesworld.com",
-    "coverage": 2
    },
    {
     "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
@@ -334,32 +356,12 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 1
-   },
-   {
-    "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
-    "link": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnprVnlPUDRlcTNwb01LRHJudFBsbDN6YVQ5QWl2X1gyTTVhQWRrUEUyVDRaS05RLTZneG1RWWRnU3JaMGdINkMzckdXaEh1QXhFcmplMjEtVVVDZmdmenhPT0JPMU43Qk1CUnNpZ3BHeW9JMHpxYXJQdUNiakszNWFVc3J1VnhOc0ZxTXVZZUlSWlJfVlBneGozRWlDeDBBNXNlOQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T21:35:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 에너지 자회사 성장에 주가 반등 기대",
-    "translated": true,
-    "summary_ko": "포드 자동차는 지난 1년 동안 어려움을 겪었지만, 에너지 자회사가 성장함에 따라 주가는 이제 반등할 수 있다고 투자 은행은 말했습니다.",
-    "points": [
-     "포드 자동차는 지난 1년간 어려움을 겪었으나 에너지 자회사 성장으로 주가 반등 가능성이 제기되었다.",
-     "모건스탠리가 포드의 재기 가능성을 분석하며 긍정적 전망을 내놓았다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "cnbc.com",
-    "coverage": 2
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
