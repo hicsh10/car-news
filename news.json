@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T03:33:42.627825+09:00",
+ "updated": "2026-12-07T04:42:04.456524+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
-    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
-    "source": "글로벌E",
-    "published": "2026-12-07T01:51:18+09:00",
+    "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
+    "link": "https://www.news2day.co.kr/article/20261206500048",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEaUxXVFhTOHBYZ0RPbmVlaWZ3S0ZCQUFzakFiWGlIa1FjYnBnWi0tWkl2aHUtYW1uOHo3QUdMRGpTaGQtRWNGRDlDQlEtUWdrZXNuNXVCN0dYVHZ1SkE?oc=5",
+    "source": "뉴스투데이",
+    "published": "2026-12-07T04:01:24+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "제네시스"
+     "현대차"
     ],
-    "topic": null,
-    "domain": "globale.co.kr",
+    "topic": "인사·경영",
+    "domain": "news2day.co.kr",
     "coverage": 1
    },
    {
@@ -268,7 +268,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
@@ -315,26 +315,20 @@
     "coverage": 1
    },
    {
-    "title": "Major Stellantis shareholders reiterate support for CEO, Bloomberg reports",
-    "link": "https://www.reuters.com/business/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2QtZHl0QWZJTXpjdkRMT3M5YVVvZnN4VUNvOWlRWXlOZXBORHhHTWMzRjF6eTNIZWdKNlI2TndubzBpNk1GY1JTUEIyd2lFZ0VZU29lUWQxdGdtSTRjc3R4aWgyemxZeld1VWJIX2QtR0p2SDh5djlzdUItYWJnWGlKTVF2WEwyaEJBa1lMa0tqcWYyRWJZU1pjZDQxNmd1MldnUWRWeXoyMnJBLUZVNC1UY04?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T17:55:43+09:00",
+    "title": "Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo",
+    "link": "https://www.caranddriver.com/news/a74616554/dodge-charger-nascar-cup-car-revealed/",
+    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQk45UGJIVnlmTmdobnVCeXZ5MlpJc2hFVE0tc3d3azhMNnAxWnBFaDJFNDdlZkFnd3UzQzRSVmphMkE3RTBlbEtmNGNHRkh0aUdDZzRaN25ONGFIZjdiYThGaVh2QnpRdkJ6ZVB0RmlkM3RGYjZjT2dOWGpzY2p0aUhxXzBmUk9oT2c?oc=5",
+    "source": "Car and Driver",
+    "published": "2026-12-05T11:31:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis 주주들, CEO 지지 재확인",
+    "title_ko": "노출된! Dodge의 Charger NASCAR 컵 자동차에는 거대한 Fratzog 로고가 있습니다",
     "translated": true,
-    "summary_ko": "Stellantis의 상위 3대 주주는 금요일 늦게 Bloomberg에 자신들이 지지한다고 말하면서 자동차 제조업체의 CEO에 대한 지지를 거듭 밝혔습니다.",
-    "points": [
-     "Stellantis 상위 3대 주주는 Bloomberg에 CEO 지지를 재확인했다.",
-     "주주들은 자동차 제조업체의 경영 방향에 대한 신뢰를 표명했다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 2
+    "summary_ko": "Dodge Charger SRT Cup 자동차 한 쌍은 브랜드가 2027 시즌 미국 스톡 자동차 경주의 최고 비행으로 복귀하는 역할을 할 것입니다.",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "caranddriver.com",
+    "coverage": 3
    },
    {
     "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done",
@@ -347,16 +341,16 @@
     "title_ko": "Tesla Cybercab 배송 시작 예정이지만 소프트웨어 완료 전",
     "translated": true,
     "summary_ko": "CEO 엘론 머스크(Elon Musk)에 따르면, 자동차 제조업체는 자동차를 소비자에게 배송하는 데 필요한 소프트웨어를 아직 완성하지 않았습니다.",
+    "points": [
+     "Tesla는 이번 달 말 소수 고객에게 Cybercab을 배송할 예정이다.",
+     "Cybercab 사용 시 소프트웨어 업데이트가 필수적이며 1~2주 후 제공된다."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "실적·판매",
     "domain": "caranddriver.com",
-    "coverage": 1,
-    "points": [
-     "Tesla는 이번 달 말 소수 고객에게 Cybercab을 배송할 예정이다.",
-     "Cybercab 사용 시 소프트웨어 업데이트가 필수적이며 1~2주 후 제공된다."
-    ]
+    "coverage": 1
    }
   ]
  },
