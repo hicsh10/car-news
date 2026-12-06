@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:43:46.997228+09:00",
+ "updated": "2026-12-06T20:40:03.164189+09:00",
  "categories": {
   "domestic": [
    {
@@ -11,21 +11,6 @@
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
-    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290752.html",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybklxSnI0QWU2LUEwZ01FY0R4alNxd2J5TTlrdTQ5RldMRHJicWV6WmJQYjBkTGV0aHVYOHlyMXVhbDBsb1pBVXkzU3pMRnJaaGdKZ0lGd0lyWEZKVEd2OFRNRHEtM20zNlhYT3MxUnRWQQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-06T18:42:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
     "topic": "자율주행·SW",
     "domain": "hani.co.kr",
     "coverage": 1
@@ -43,7 +28,7 @@
     ],
     "topic": null,
     "domain": "fnnews.com",
-    "coverage": 21
+    "coverage": 20
    },
    {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
@@ -75,6 +60,21 @@
     "coverage": 1
    },
    {
+    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
+    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-06T16:17:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "로보택시 상용화 앞둔 자동차업계…운영 생태계 구축 시급",
     "link": "https://www.factinnews.co.kr/news/articleView.html?idxno=301392",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hT2x5UFJidXNhVjdFMk5IU24wNV92b1lBMzZpNjZ5c3hobGE5bVJxS3JiUlE1SEd1MHZhRUg0b1Buc1pVRWQxVjQteUQ1cU81aW1VTnhEZnRGOTBCZTBheHBjNUJmOWc0OExyX3hVY2nSAXRBVV95cUxQT1VFUDBMWmU2czFRdXljTWh6SVRZbHNSUmY2QmxSbks5WmdRMmhSLVQzRzRkOEVEelg5cnFZcnlnRUJBQi1JWTYxRE15Q1NCbndyMGFnMWo5bmFsT3J2NGgtd2JyYXM1U05MOG5sdVdxWVdxUQ?oc=5",
@@ -85,7 +85,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "factinnews.co.kr",
-    "coverage": 7
+    "coverage": 6
    },
    {
     "title": "공항은 왜 자율주행 시험무대가 됐을까",
@@ -162,25 +162,26 @@
     "coverage": 1
    },
    {
-    "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "link": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T21:34:09+09:00",
+    "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+    "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhUNmpWSXVhVktQbUZ0dGlyaHQzSWM4Q24ybnNBRzVOOHZ0N0E2QmVMSDBudi1aMllzUi1kUEJ3U29CTG81bFZWZFFWeHlLRGRfbGVkbTJjQmJiWjgxMHIwTl9wUFNza1NPMGVMeTZNSl9OODAya2dsNXdPMHREbjJoRnpwb1pyOWE3WlVDZkhvb0g5V2tab1M4QW45RDBmM1dTbWV4eTQ2Q3piQXZwSkRoVlc?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-05T06:58:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국, 테슬라 가속 관련 리콜 청원 거부",
+    "title_ko": "세금 공제 종료 후 EV 가격 하락 상위 10개",
     "translated": true,
-    "summary_ko": "미국 자동차 안전 규제 당국은 의도하지 않은 가속이 발생할 수 있다는 주장에 대해 약 220만 대의 Tesla 차량에 대한 리콜을 요청하는 청원을 마감했습니다.",
+    "summary_ko": "기아차 EV6는 가격을 11.7% 인하해 상위 5위에 올랐다. 기아 EV6 Light RWD Standard Range의 가격은 $42,900에서 $37,900(-$5,000)로 인하되었습니다. 기아의 표준형 EV6는 최대 237마일의 주행 거리를 제공합니다.",
     "points": [
-     "미국 자동차 안전 당국이 테슬라 220만대 리콜 청원을 거부했다.",
-     "의도치 않은 가속 발생 가능성 주장으로 청원이 제기됐으나 받아들여지지 않았다."
+     "현대 IONIQ 5가 7,350달러 가격 하락으로 EV 가격 하락 1위를 차지했다.",
+     "혼다 프롤로그가 15.8% 가격 변동으로 2위를 기록하며 7,500달러 절감했다."
     ],
     "companies": [
-     "테슬라"
+     "현대차",
+     "혼다"
     ],
-    "topic": null,
-    "domain": "reuters.com",
+    "topic": "실적·판매",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
