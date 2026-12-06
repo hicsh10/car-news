@@ -178,7 +178,7 @@
     "published": "2026-12-06T21:07:12+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "들어보세요: 새로운 Nissan Skyline은 적절한 스포츠 세단처럼 들립니다.",
+    "title_ko": "신형 니산 스카이라인 배기음 공개",
     "translated": true,
     "summary_ko": "새로운 티저는 12월 데뷔를 앞두고 곧 출시될 세단의 배기 노트를 미리 보여줍니다.",
     "companies": [
@@ -186,7 +186,11 @@
     ],
     "topic": "신차·제품",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "신형 니산 스카이라인의 배기음이 스포츠 세단 특유의 감성으로 완성되었다.",
+     "12월 데뷔를 앞두고 차량의 소리가 미리 공개되었다."
+    ]
    },
    {
     "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
