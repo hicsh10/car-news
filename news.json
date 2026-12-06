@@ -174,13 +174,17 @@
     "published": "2026-12-06T06:02:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "금지된 열매: 뷰익 하이브리드 미니밴, 738마력, 250마일 전기 전용 주행거리 제공",
+    "title_ko": "뷰익 GL8 ENCASA 하이브리드, 738마력과 250마일 전기 주행 제공",
     "translated": true,
     "summary_ko": "뷰익은 이번 주 중국 오토 광저우에서 올 뉴 GL8 ENCASA 플러그인 하이브리드 미니밴의 주문서를 오픈했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "뷰익 GL8 ENCASA 플러그인 하이브리드, 738마력과 250마일 전기 주행 거리 제공",
+     "가격은 369,900위안부터 시작해 최고급 모델은 469,900위안까지"
+    ]
    },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
