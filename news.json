@@ -1,21 +1,35 @@
 {
- "updated": "2026-12-07T05:37:50.476110+09:00",
+ "updated": "2026-12-07T06:36:45.839130+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차그룹 PV5 WAV 영상 ‘더 무빙 룸’, 국내 광고·CSR 어워드 2관왕 달성",
-    "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63377",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IZnI0Nk5oWEZsWGdZOVdLVS1XM3JtZlFkV3hCcGd3dkpDZk1yYjlOUFBQWWV3ZWNHQlVrZ3QxQk9Eb1NoV3lwaVdBSEliNXpqdTFIblRsdXZBeDFlMUdfV0oya0VlREl6YlZjU0YtM3RJOUlrakE?oc=5",
-    "source": "데일리카",
-    "published": "2026-12-07T04:58:21+09:00",
+    "title": "현대차그룹, 북미 픽업 공략 위해 제네시스 포함 공용 프레임 플랫폼 추진",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120706160832562bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWhGQzhnNUNWOUMwbUd4dmlYcFg2U0RfeVg2Ty1Wa2E3eG1KNW5VMDJZdXVyZXctM0lfN2R6Q1AxNlpzVDNVLXY1SV9NMEhyUzFWQk5GN3FhOTBjdWhKMUZhZWFSS0JGNU1UZGk5MW9idkJSeEJWRkVxRjJ2LWZyT01KWDM?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-07T06:20:34+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "현대차그룹",
+     "제네시스"
     ],
     "topic": null,
-    "domain": "dailycar.co.kr",
-    "coverage": 26
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "中, ‘전기차 배터리 디지털 ID’ 국가표준 의견 수렴 마감… 내년 1월 시행",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026120617130549260c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNG9fdklBMXNHdjM5X3ZScGl4QkRZNmQxRjhuLXhDSTdpNnF2QXpWLWEybGVDTDJwdGxfNTBJWGlpUHB6UWVfMGVCVHlrUGx4Xy1tRmUtSllaWHVWUjA2QkpqaFFwV2o1dDRZelJoZHc0blhBUmpsS2VQaDJrQ2tRek5n?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-07T05:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
    },
    {
     "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
@@ -61,6 +75,22 @@
     "coverage": 2
    },
    {
+    "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
+    "link": "https://www.sanupin-news.kr/news/articleView.html?idxno=16318",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UDBra2pxcGt0RHlVWHh2QXpCSjdvRV9IMW9JQV9aZXZhRFVqZlVmYU5BUnFfNGtfaW04Z1dNRTVKMGo0bkVMTm1MVy1qY0sxYnZfbW9oVF9iUGJjdG8ySXN6cURXVkIxaUhwQjNB?oc=5",
+    "source": "산업인뉴스",
+    "published": "2026-12-06T23:44:14+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "현대모비스"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "sanupin-news.kr",
+    "coverage": 1
+   },
+   {
     "title": "11월 신차 등록, 국산 승용차 줄고 수입차 늘었다···테슬라 모델 Y 독주",
     "link": "https://www.finomy.com/news/articleView.html?idxno=268990",
     "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11QUg3VlFPbDhtTk8yY1NXdE1xSWhXUzNwVnpWMzdhalI4ZW12YmlKY0Y3YndITW11ZElNV0dqNWJCUDh5UzVaQmN3TmtvdHl3SFAtRlF5b1JMd3FPQnlRR0c4Y0ZyRXVS0gFrQVVfeXFMUDZkcThfSlhjQ2VBNVJyQnQxM3o2ZzdPVzFaTGpGWFZ0MWN6RVZvX0kxZFVERWRqM3ZFWnJ0SjRMejdmNWdmRzh2SDJyLThHR1lfRXBRbWlhRktkc2QzNTlueVdYSUJHUEo3MW8?oc=5",
@@ -89,19 +119,6 @@
     "coverage": 1
    },
    {
-    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8731246",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-06T21:09:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
     "link": "https://imnews.imbc.com/news/2026/econo/article/6871316_36932.html",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wOWZNQTRZb3pjY2pnalF5bGxsNDFEX2Y0VWJlOEZXcHh6Nm1aNEo0U0FDZFRNblRERkpDQXlsZlFrZXZjb0toeFJyVXNNV1ZiX3ZWajFTdVVpN2I1OVNIc2xBQ1dTN2RuOUV3ZTNobVYzS18z0gF0QVVfeXFMUHpFYTFRdWhnQ1dJdy1TMmlTaTd6dWxPZDdhQlpPQm1ESk12N081NG9udUdyc0dHSURjOV9tOWN6LXFLNE5pQ3R4Ni1ZS1AyRGUwcm9UUDdIRXJZc1VzQlV2V21ZWHgtMjRJajRtV3pEZFNCT3A?oc=5",
@@ -126,19 +143,6 @@
     "topic": "자율주행·SW",
     "domain": "factinnews.co.kr",
     "coverage": 7
-   },
-   {
-    "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
-    "link": "https://zdnet.co.kr/view/?no=20261206142902",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTcFF4RjBaWms5dDdab05tV3Q0Uk1ScFQ5cFlOay1RNXp0ZkRKak5YSWt6T05sdUxsZW54Y2dWaGtwMlJuOVVndS0xMG45UE01eWgwMmRn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-06T14:47:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "zdnet.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -165,6 +169,24 @@
     "topic": "실적·판매",
     "domain": "dailysabah.com",
     "coverage": 3
+   },
+   {
+    "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
+    "link": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-06T21:07:12+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "들어보세요: 새로운 Nissan Skyline은 적절한 스포츠 세단처럼 들립니다.",
+    "translated": true,
+    "summary_ko": "새로운 티저는 12월 데뷔를 앞두고 곧 출시될 세단의 배기 노트를 미리 보여줍니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
@@ -333,28 +355,6 @@
     "topic": "신차·제품",
     "domain": "caranddriver.com",
     "coverage": 3
-   },
-   {
-    "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done",
-    "link": "https://www.caranddriver.com/news/a74615068/tesla-cybercab-delivery-software-issues/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-05T06:36:42+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Tesla Cybercab 배송 시작 예정이지만 소프트웨어 완료 전",
-    "translated": true,
-    "summary_ko": "CEO 엘론 머스크(Elon Musk)에 따르면, 자동차 제조업체는 자동차를 소비자에게 배송하는 데 필요한 소프트웨어를 아직 완성하지 않았습니다.",
-    "points": [
-     "Tesla는 이번 달 말 소수 고객에게 Cybercab을 배송할 예정이다.",
-     "Cybercab 사용 시 소프트웨어 업데이트가 필수적이며 1~2주 후 제공된다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "caranddriver.com",
-    "coverage": 1
    }
   ]
  },
