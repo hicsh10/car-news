@@ -1,9 +1,35 @@
 {
- "updated": "2026-12-06T08:32:13.401058+09:00",
+ "updated": "2026-12-06T09:39:39.584971+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차 싼타페 HEV, 美 판매 신기록…연간 7만대 돌파 눈앞",
+    "title": "車업계 \"로보택시 도입, 국내 산업 생태계 참여 확대해야\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120609073316517",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5M1hOdExIZXFlQ2Uyck9zMVRnSzFMVmdsWWNIaERONl9MTVNMNVJ6bjY1dTRLNFNOSG42TFZyUlRqakh0ejh2TWg5UmhqYmNUVGhZT2VGTFdzSjFiQzlPNllVdHNaejRkRnBVTdIBckFVX3lxTFAtZ3VfMWszcUhGamFjTDZxTXIwWG95Z2M2T2ZZeVhpYkVITmZOXzd0WjJ4ZVpDNWM2NUdKckN1aElySHZJWnd0aFV0MVhMRFZkbFVxTllsX0ZWTGNsZUYzUnl1UXVDekFQUzNYeW9PX3dwQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-06T09:29:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "mt.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
+    "link": "https://www.hankyung.com/article/2026120617177",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWmc5ZGdLSGlYLUNsSnlYMHg3dzdaQk9hYmkwSGpvY2lJTS1zNVdwY3lyU09ubmRvekZpOUxHcWlGV1BUb2kxdkVud1Bpam42Z2MyMU51eWcyQQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-06T09:10:40+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
     "link": "https://www.hankyung.com/article/2026120616407",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dHVUMFVtTjdRUmhya2tDS2RzYmg5cGpEbl82Ml84LVpxS1F3clZxeG1Edmwyay1LSmZGd05ENzllTW1VWGdRMVAzWndmdWYwdzNFQVpEZzRsdw?oc=5",
     "source": "한국경제",
@@ -15,7 +41,7 @@
     ],
     "topic": "실적·판매",
     "domain": "hankyung.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "전기차에 불어온 구독 바람…K배터리 수익 공식 바뀐다",
@@ -31,6 +57,21 @@
     "coverage": 1
    },
    {
+    "title": "현대차 싼타페 하이브리드 미국서 '질주'…연간 최다 판매 경신",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261204173300003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55ZjZ5b1VPUE1xS2lvN3MxQmNrbkpnZDk5ZWFqZjhIWGR5cWlXLTlSSzlsN1RvY2FxMWJ6YzNiT2xwbFRHcjlaMDFudEpGUlQ3Y09pODV5MmtpSlBwa0RuWdIBYEFVX3lxTE55ZjZ5b1VPUE1xS2lvN3MxQmNrbkpnZDk5ZWFqZjhIWGR5cWlXLTlSSzlsN1RvY2FxMWJ6YzNiT2xwbFRHcjlaMDFudEpGUlQ3Y09pODV5MmtpSlBwa0RuWQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-06T07:01:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
+    "coverage": 4
+   },
+   {
     "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
     "link": "https://www.g-enews.com/article/Economy/2026/12/2026120606223645312bd56fbc3c_1",
     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1N2cHdINW9Sblkwdi1hS2RyWU0xc2dURjZEME5QdkEzNXRJYmNTdGdLeU43UEtnUUd3RmFjZTMwcGR5aUFHM2tTQ0FwbnhQOE1BRS04WlRHWjc2R3JhX0FZeDJ3LV94YWt0QVBhaWl4bEs4Q3ViSUFlWlo3RXVRZndvbXo?oc=5",
@@ -41,19 +82,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 배터리 신시장 열릴까…차값 40%↓ 구독료는 기름값 수준",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204171900003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSNIBYEFVX3lxTE1raDZpNE9rVzg1WUJhUmdhMmJjc3Y4VE56dnpjLXktSVk2U0l3dlZhQXotTTdVODNZYlpqUlYzUDNFRDkySzVZd0pXeXdRMVV6UkJiMGRLS085eEdtNURXSA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-06T06:03:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -83,34 +111,6 @@
     ],
     "topic": "실적·판매",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 경제",
-    "link": "https://news.tf.co.kr/read/economy/2397326.htm",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Q1lLQ1BVcXBwdi1KckU2amhSWGdqNk9IaHNCTHkwWndwaWp4VmZnTGRqOGpXY2ZJS2tEZ0pEeGR0S0VYQ3pkdWRNaDlzNmQxcnhUaUdGMnkyUQ?oc=5",
-    "source": "더팩트",
-    "published": "2026-12-06T00:03:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "정책·규제",
-    "domain": "news.tf.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "link": "http://www.yeongnam.com/web/view.php?key=20261205024484805",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zWDJiS3BOejE2RldCTEVUZm5QS2ZFT3BsYVVhUE9GUG1JZk5hSTJmOTYySjlPQ1Z3NG9qZDdaNE1xYWVMRFl5SHNETlpNVHZxWDRuU1FMQ3JNN0RVaTdOSnJvcG1jTFBNUnc?oc=5",
-    "source": "영남일보",
-    "published": "2026-12-05T17:59:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "yeongnam.com",
     "coverage": 1
    },
    {
@@ -204,6 +204,29 @@
     "topic": "신차·제품",
     "domain": "speedwaydigest.com",
     "coverage": 3
+   },
+   {
+    "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+    "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhUNmpWSXVhVktQbUZ0dGlyaHQzSWM4Q24ybnNBRzVOOHZ0N0E2QmVMSDBudi1aMllzUi1kUEJ3U29CTG81bFZWZFFWeHlLRGRfbGVkbTJjQmJiWjgxMHIwTl9wUFNza1NPMGVMeTZNSl9OODAya2dsNXdPMHREbjJoRnpwb1pyOWE3WlVDZkhvb0g5V2tab1M4QW45RDBmM1dTbWV4eTQ2Q3piQXZwSkRoVlc?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-05T06:58:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "세금 공제 종료 후 EV 가격 하락 상위 10개",
+    "translated": true,
+    "summary_ko": "기아차 EV6는 가격을 11.7% 인하해 상위 5위에 올랐다. 기아 EV6 Light RWD Standard Range의 가격은 $42,900에서 $37,900(-$5,000)로 인하되었습니다. 기아의 표준형 EV6는 최대 237마일의 주행 거리를 제공합니다.",
+    "points": [
+     "현대 IONIQ 5가 7,350달러 가격 하락으로 EV 가격 하락 1위를 차지했다.",
+     "혼다 프롤로그가 15.8% 가격 변동으로 2위를 기록하며 7,500달러 절감했다."
+    ],
+    "companies": [
+     "현대차",
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
@@ -335,28 +358,6 @@
     "topic": null,
     "domain": "cnbc.com",
     "coverage": 1
-   },
-   {
-    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T09:38:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 사이버캡 운영 위험 경고",
-    "translated": true,
-    "summary_ko": "머스크는 테슬라 주주들에게 회사가 사이버캡 무인 차량을 대중에게 판매할 준비가 아직 되어 있지 않다고 말했습니다.",
-    "points": [
-     "머스크, 사이버캡 승객의 비상한 행동 가능성 경고",
-     "사이버캡 소유권 제한 및 규제 장애물 여전히 존재"
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 4
    }
   ]
  },
