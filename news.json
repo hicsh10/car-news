@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-07T01:35:35.384329+09:00",
+ "updated": "2026-12-07T02:34:14.713432+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
+    "source": "글로벌E",
+    "published": "2026-12-07T01:51:18+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "globale.co.kr",
+    "coverage": 1
+   },
    {
     "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
     "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
@@ -18,18 +33,34 @@
     "coverage": 2
    },
    {
-    "title": "[세 번째 엔진, 정의선] DDP선언, 제네시스의 출발",
-    "link": "https://www.globale.co.kr/news/articleView.html?idxno=40917",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtTRzVWdU5QSWRzcUcyb2hWZV9iXzBJUkxWdGtiU3R5SERhN0lKX2NlMUV3NFpmUml1d1lKUGVLOGkwQ2NWc2VOUVhTRU5sV3FKYnZnbFRxbGw4SU1qUDEyN3NsOUZxUlpj0gFvQVVfeXFMTkxpMGtwd3dCQUVpWXNfdUV5YVpsTndKWk8zQjQtb2FqVXRyV3FyRnZ3Tms3bHJxbXdaWEZPUklLNlEyN2ZSY3FMS3BubGdwTjg1LUllZnFCWDRuT0lnbjZuUU03MnVmaEtKaHI0Z3pr?oc=5",
-    "source": "글로벌E",
-    "published": "2026-12-06T22:50:24+09:00",
+    "title": "정비망·車금융만으론 한계...기아 유럽전략서 해답 [중국車 공습 ④] 국내 완성차 대응",
+    "link": "https://www.fntimes.com/html/view.php?ud=202612041808132714dd55077bc2_18",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9maGZxcEphbzdSRGNHVV9td0RsWXZqTDBNWmttX0VGSkJjUk11Z25keHRJS0ZrTTZTcUJvRVZzd212aDJJaHlxbHVTeGVxNDBFTVNTc0RjOTY5MkxyRFY3WFJvQmxlcVRtX0ZfN3VYWHZidk1zTFpoUTdlUHc?oc=5",
+    "source": "한국금융신문",
+    "published": "2026-12-07T00:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "제네시스"
+     "기아"
     ],
     "topic": null,
-    "domain": "globale.co.kr",
+    "domain": "fntimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
+    "link": "https://www.sanupin-news.kr/news/articleView.html?idxno=16318",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UDBra2pxcGt0RHlVWHh2QXpCSjdvRV9IMW9JQV9aZXZhRFVqZlVmYU5BUnFfNGtfaW04Z1dNRTVKMGo0bkVMTm1MVy1qY0sxYnZfbW9oVF9iUGJjdG8ySXN6cURXVkIxaUhwQjNB?oc=5",
+    "source": "산업인뉴스",
+    "published": "2026-12-06T23:44:14+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "현대모비스"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "sanupin-news.kr",
     "coverage": 1
    },
    {
@@ -74,21 +105,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹 '더 무빙룸' 국내 광고상 2관왕",
-    "link": "https://www.fnnews.com/news/202612061837324013",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FMzdvUUJwV0p6TUVhcjd2SjZCakUxSndkRHBSbG1tc1FybVZUSkRoaXRfcU03ZklfR3l6SlMtOV9OQUY2ZE1xbVFEMThoYzZlLUJsZk5QNHdwQQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-06T18:37:21+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "fnnews.com",
-    "coverage": 19
-   },
-   {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
     "link": "https://imnews.imbc.com/news/2026/econo/article/6871316_36932.html",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wOWZNQTRZb3pjY2pnalF5bGxsNDFEX2Y0VWJlOEZXcHh6Nm1aNEo0U0FDZFRNblRERkpDQXlsZlFrZXZjb0toeFJyVXNNV1ZiX3ZWajFTdVVpN2I1OVNIc2xBQ1dTN2RuOUV3ZTNobVYzS18z0gF0QVVfeXFMUHpFYTFRdWhnQ1dJdy1TMmlTaTd6dWxPZDdhQlpPQm1ESk12N081NG9udUdyc0dHSURjOV9tOWN6LXFLNE5pQ3R4Ni1ZS1AyRGUwcm9UUDdIRXJZc1VzQlV2V21ZWHgtMjRJajRtV3pEZFNCT3A?oc=5",
@@ -125,19 +141,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "news.bizwatch.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
-    "link": "https://zdnet.co.kr/view/?no=20261206142902",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTcFF4RjBaWms5dDdab05tV3Q0Uk1ScFQ5cFlOay1RNXp0ZkRKak5YSWt6T05sdUxsZW54Y2dWaGtwMlJuOVVndS0xMG45UE01eWgwMmRn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-06T14:47:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "zdnet.co.kr",
     "coverage": 1
    }
   ],
@@ -177,14 +180,14 @@
     "title_ko": "지리, 역사상 가장 효율적인 엔진 개발",
     "translated": true,
     "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
-    "companies": [],
-    "topic": null,
-    "domain": "motor1.com",
-    "coverage": 1,
     "points": [
      "지리, 48.4% 열 효율 달성한 하이브리드 파워트레인 개발했다.",
      "중국 자동차 기업이 전통적 기술로도 최고 수준 달성했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Xpeng puts a bullish price on its consumer humanoid robots",
@@ -197,16 +200,16 @@
     "title_ko": "Xpeng, 휴머노이드 로봇에 낙관적 가격 제시",
     "translated": true,
     "summary_ko": "XPeng 회장 겸 CEO인 He Xiaopeng은 새로운 휴머노이드 로봇의 전망에 대해 낙관적이며 회사의 미래를 예측했습니다.",
+    "points": [
+     "Xpeng은 휴머노이드 로봇을 30만 위안 이상에 판매할 계획이다.",
+     "IRON 로봇은 82개의 자유도와 1,500개 이상의 촉각 감지 지점을 갖췄다."
+    ],
     "companies": [
      "샤오펑"
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "Xpeng은 휴머노이드 로봇을 30만 위안 이상에 판매할 계획이다.",
-     "IRON 로봇은 82개의 자유도와 1,500개 이상의 촉각 감지 지점을 갖췄다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
@@ -315,6 +318,24 @@
     "coverage": 1
    },
    {
+    "title": "Major Stellantis shareholders reiterate support for CEO, Bloomberg reports",
+    "link": "https://www.reuters.com/business/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2QtZHl0QWZJTXpjdkRMT3M5YVVvZnN4VUNvOWlRWXlOZXBORHhHTWMzRjF6eTNIZWdKNlI2TndubzBpNk1GY1JTUEIyd2lFZ0VZU29lUWQxdGdtSTRjc3R4aWgyemxZeld1VWJIX2QtR0p2SDh5djlzdUItYWJnWGlKTVF2WEwyaEJBa1lMa0tqcWYyRWJZU1pjZDQxNmd1MldnUWRWeXoyMnJBLUZVNC1UY04?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-05T17:55:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis의 주요 주주들은 CEO에 대한 지지를 재확인했다고 Bloomberg는 보도했습니다.",
+    "translated": true,
+    "summary_ko": "Stellantis의 상위 3대 주주는 금요일 늦게 Bloomberg에 자신들이 지지한다고 말하면서 자동차 제조업체의 CEO에 대한 지지를 거듭 밝혔습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
     "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
     "link": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
     "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXFKUlBUTV9sVDBibHJSWF82Z2xJSkRoeC1OYU1ya2kzSUJ0MUhoSkJWZnQ2b1hxbzdxMFNZVks3dktJM0hZZHlVTHRqLU5oS01IaUo1eVB0Z3NVU05hZGRYTUJJdm1OamctdXd4VHdrVmFVbzVoLWR6a1R4VWJ4dUVCZzNlNXE2UnlLZUJB?oc=5",
@@ -335,28 +356,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
-    "link": "https://www.reuters.com/business/world-at-work/union-says-wage-agreement-with-volkswagen-unrealistic-this-year-2026-12-04/",
-    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTFfektONkhHS0wzX3pDejBBRDFfSC1heG1ITXo0TURZZFRaOE5IQ0xITVVFVHJwVkwwVHZiYjc2Qy0zcWgzMjhmSDNCTzVFaXkxTGtDZm1pU1BQcUlCSXhmVXdsVHlHb18zc0hmTjBxMmgtaldlU2dURGNUVG00VjV5WnNzdm9Ccm9fV0R4RGlvaXdOcnczZlFXQXFpWnBYMy1CM05lVGhsTEFQREtodUxQa05kblg0dnZtNXZDdw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T01:39:49+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 연말 전 임금 협상 합의 기대 안해",
-    "translated": true,
-    "summary_ko": "독일 IG메탈 노조는 1월 7일 폴크스바겐과 3차 임금협상을 제안하며 연말 이전에는 합의가 이뤄질 것으로 기대하지 않는다며 파업 가능성을 높였다.",
-    "points": [
-     "IG메탈 노조가 폴크스바겐과 3차 임금 협상 제안하며 연말 전 합의 가능성 낮다고 밝혔다.",
-     "노조는 파업 가능성 제기하며 협상 진척 상황에 우려를 표명했다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
     "coverage": 1
    }
   ]
