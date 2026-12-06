@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:34:59.075833+09:00",
+ "updated": "2026-12-07T01:35:35.384329+09:00",
  "categories": {
   "domestic": [
    {
@@ -33,6 +33,21 @@
     "coverage": 1
    },
    {
+    "title": "11월 신차 등록, 국산 승용차 줄고 수입차 늘었다···테슬라 모델 Y 독주",
+    "link": "https://www.finomy.com/news/articleView.html?idxno=268990",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11QUg3VlFPbDhtTk8yY1NXdE1xSWhXUzNwVnpWMzdhalI4ZW12YmlKY0Y3YndITW11ZElNV0dqNWJCUDh5UzVaQmN3TmtvdHl3SFAtRlF5b1JMd3FPQnlRR0c4Y0ZyRXVS0gFrQVVfeXFMUDZkcThfSlhjQ2VBNVJyQnQxM3o2ZzdPVzFaTGpGWFZ0MWN6RVZvX0kxZFVERWRqM3ZFWnJ0SjRMejdmNWdmRzh2SDJyLThHR1lfRXBRbWlhRktkc2QzNTlueVdYSUJHUEo3MW8?oc=5",
+    "source": "현대경제신문",
+    "published": "2026-12-06T22:07:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "신차·제품",
+    "domain": "finomy.com",
+    "coverage": 1
+   },
+   {
     "title": "아일랜드, EU 신차 CO₂ 감축 목표 90%로 완화 제안",
     "link": "https://www.esgbusinessreview.kr/news/articleView.html?idxno=7311",
     "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DaUxPcm51ams2cTZfRkJIX1VrRE10ZEpVZ2pQX2Mxa09Kb0dtUm5iYW5NM2xDSWM4NTVoUEhBa01CVHROUmcyWWZyZkhkWDdEc0MwMHc2ZGF1V1BZaVlMSWRGRjRqQzJzejJjdjRaZVk4a2c?oc=5",
@@ -46,16 +61,16 @@
     "coverage": 1
    },
    {
-    "title": "미·중에 수억㎞ 뒤진 자율주행 데이터…‘영끌’로 따라잡을까",
-    "link": "https://www.hani.co.kr/arti/economy/car/1290755.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLcDl4ZERqVFZ5cnR6WUdITGRiQnZ0WFJDLXlWWE5rQmZZODhtTExkRVptM3VuRmJHa0N5SXVpUlhTS2c2aWduajM4VTEwLWtPM1REeVd4OWg2bDdIRWd1Qzln?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-06T18:48:00+09:00",
+    "title": "차체만 사고 배터리는 구독…중국산 전기차 공세 꺾을까",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8731246",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnRkZnpaYVl3emhaVGFLN3E3UnRGRGN0MllnYWJNTGpKUzdlUEM1VHBRTlZKUnpoa2VfTUs5U242RENicUptWWtsX2dIU2pPaEo1V3Z3NXRLcWM?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-06T21:09:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hani.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "news.kbs.co.kr",
     "coverage": 1
    },
    {
@@ -97,7 +112,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "factinnews.co.kr",
-    "coverage": 8
+    "coverage": 7
    },
    {
     "title": "공항은 왜 자율주행 시험무대가 됐을까",
@@ -124,19 +139,6 @@
     "topic": "정책·규제",
     "domain": "zdnet.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "완성차 업계는 왜 '플라잉카'에 꽂혔나···美·中·日, 같은 하늘 다른 승부수",
-    "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261953",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tRnpTRkdJbjhpNUpWdGRXUk9USm5Cek5SQ2dBQWxlc2ZKV2QtY2o0eVJURTlZaVZVOFNSS2ZkNzRyZkZJN01JdldZZHVucHpNeGZ6WlNzby1tSW1lVDl5NEItWnhXdHZ5bDZwaGh1OXlZeTDSAXdBVV95cUxOZVBXWWlnZDZ6ZmRqUTNKNjMzTHliRmZnWTJKNUh5SEd6NWxuWUNEQTIwVzMwRVJINnF3WVpKbFZDc0ZNSEkwUF9iT21WTWQ3NndmcFFRWTRrRUxsWURLNzFDeWZoanBwazNqNXBDYnhjMmEzZGt2bw?oc=5",
-    "source": "여성경제신문",
-    "published": "2026-12-06T13:58:58+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "womaneconomy.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -151,14 +153,52 @@
     "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
     "translated": true,
     "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤처지고 있습니다. 다음에 대한 수익…",
-    "companies": [],
-    "topic": null,
-    "domain": "dailysabah.com",
-    "coverage": 2,
     "points": [
      "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
      "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
-    ]
+    ],
+    "companies": [
+     "폭스바겐",
+     "벤츠",
+     "BMW"
+    ],
+    "topic": "실적·판매",
+    "domain": "dailysabah.com",
+    "coverage": 2
+   },
+   {
+    "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
+    "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-06T20:56:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "이 중국 자동차 제조업체는 역사상 가장 효율적인 엔진을 만들었습니다.",
+    "translated": true,
+    "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
+    "companies": [],
+    "topic": null,
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+    "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpEUkZfbTJrM3Y0SWJXT2k5OU1ZaFljMS0zeG5tMm1nQ1QwU2dtVEdrMHN5SkZKaDlSSjFfQkxfX1pCaFR2WG9kc245Ul90OGZmRWNtRlhpaUNwdkJuRU0yUEZZQkRHODB4ZlBJSzBzNnQ0bHF3MjgzQ0RaNlVRenVRM1I5VUhWRXQxc2I3ek5GMWRG?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-06T07:16:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Xpeng은 소비자용 휴머노이드 로봇에 낙관적인 가격을 제시합니다.",
+    "translated": true,
+    "summary_ko": "XPeng 회장 겸 CEO인 He Xiaopeng은 새로운 휴머노이드 로봇의 전망에 대해 낙관적이며 회사의 미래를 예측했습니다.",
+    "companies": [
+     "샤오펑"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
@@ -309,50 +349,6 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough",
-    "link": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T01:26:11+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 중국에서 운전 보조 업그레이드 출시",
-    "translated": true,
-    "summary_ko": "Tesla는 금요일에 중국에서 일부 모델을 대상으로 보조 운전 소프트웨어의 업그레이드를 출시할 예정이라고 밝혔습니다. 이는 오랫동안 지연된 노력의 주요 단계입니다.",
-    "points": [
-     "테슬라는 중국에서 일부 모델 대상으로 보조 운전 소프트웨어 업그레이드를 출시할 예정이다.",
-     "이 업그레이드는 오랫동안 지연된 노력의 주요 단계로 간주된다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
-    "link": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFAxLVFwWEQ4WGhLb0tOQzBRRzIzWGt3U1NvdkZrNE1HSFk1cV9XT0NJVlBuRmFYMG5XLUtNLWdqQXdIRnN1VTdtQzhSYVlnR29pY3pfdmFuRXJzMTZGTmdzdmxyMm52eUFZWFUxbi1FR240SWJOQjNjN0JaNk5qTnJ2ZWFvX2c3MmVMQ3Y1dDdfMTVWX0tyWThDbXZ1Uzg?oc=5",
-    "source": "WardsAuto",
-    "published": "2026-12-05T01:08:31+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "르노, '메이드 인 유럽' 규제로 유럽 자동차 업계 피해 우려",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 규정 초안의 \"매우 복잡한 텍스트\"로 인해 전기 자동차 판매 성공이 위험에 처할 수 있다고 말했습니다. …",
-    "points": [
-     "르노, '메이드 인 유럽' 규제로 유럽 자동차 제조사 피해 가능성 경고",
-     "전기차 판매 성공에 규정 초안 복잡성으로 인해 위협 가능성 제기"
-    ],
-    "companies": [
-     "르노"
-    ],
-    "topic": "정책·규제",
-    "domain": "wardsauto.com",
     "coverage": 1
    }
   ]
