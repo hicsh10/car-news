@@ -174,13 +174,17 @@
     "published": "2026-12-06T20:56:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이 중국 자동차 제조업체는 역사상 가장 효율적인 엔진을 만들었습니다.",
+    "title_ko": "지리, 역사상 가장 효율적인 엔진 개발",
     "translated": true,
     "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
     "companies": [],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "지리, 48.4% 열 효율 달성한 하이브리드 파워트레인 개발했다.",
+     "중국 자동차 기업이 전통적 기술로도 최고 수준 달성했다."
+    ]
    },
    {
     "title": "Xpeng puts a bullish price on its consumer humanoid robots",
@@ -190,7 +194,7 @@
     "published": "2026-12-06T07:16:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Xpeng은 소비자용 휴머노이드 로봇에 낙관적인 가격을 제시합니다.",
+    "title_ko": "Xpeng, 휴머노이드 로봇에 낙관적 가격 제시",
     "translated": true,
     "summary_ko": "XPeng 회장 겸 CEO인 He Xiaopeng은 새로운 휴머노이드 로봇의 전망에 대해 낙관적이며 회사의 미래를 예측했습니다.",
     "companies": [
@@ -198,7 +202,11 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Xpeng은 휴머노이드 로봇을 30만 위안 이상에 판매할 계획이다.",
+     "IRON 로봇은 82개의 자유도와 1,500개 이상의 촉각 감지 지점을 갖췄다."
+    ]
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
