@@ -1,11 +1,52 @@
 {
- "updated": "2026-12-06T11:02:05.292479+09:00",
+ "updated": "2026-12-06T12:47:19.509562+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "배터리 떼어내 전기차값 낮춘다…구독제, 새 시장 열까",
+    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323118",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRa285OTZKNWJNdl9UTWp4eVR5ZFljZFBlTmxEdk5rTlA1c0VIZWZUakxYMk1HMW1GZ29SX2s1cjAtRUhTWmZHT1RVbFRnRlBLanB4ZWRGLTFUWjd6WldIaw?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-06T11:33:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newstomato.com",
+    "coverage": 1
+   },
+   {
+    "title": "“전기차 배터리 구독해서 쓰세요” … 완성차·배터리·금융업계 신시장 기대",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650043.amp.html",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMtIBgAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMg?oc=5",
+    "source": "뉴데일리 경제",
+    "published": "2026-12-06T11:26:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "biz.newdaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
+    "link": "https://www.etnews.com/20261206000035",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-06T10:54:39+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "etnews.com",
+    "coverage": 7
+   },
+   {
     "title": "전기차 생산세액공제 지원액 250만·400만원 이견",
-    "link": "https://www.christiandaily.co.kr/news/168682",
-    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LZnpqRWZFZjZtazFMQ25BV3QyTjUzeW1EN2p0RE9jZWFnVTdHbmM3aHl0U1NBbmlKRHZQVjRJajk5QlV4dFNuaHRmOTdwUzAwZ2JkNkljd9IBXEFVX3lxTE4yT1lPcTF6V2oxUkI3RDhSSHFzV3FOTlE3REdVUURZN3lqZDB2Y2hHa1NRczJtRWNFM1N5aF9ZT0lwdnRMblZWWEhGM01lUmx3NnFvOGhCS3ctdmpN?oc=5",
+    "link": "https://www.christiandaily.co.kr/amp/news/168682",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yT1lPcTF6V2oxUkI3RDhSSHFzV3FOTlE3REdVUURZN3lqZDB2Y2hHa1NRczJtRWNFM1N5aF9ZT0lwdnRMblZWWEhGM01lUmx3NnFvOGhCS3ctdmpN0gFcQVVfeXFMTjJPWU9xMXpXajFSQjdEOFJIcXNXcU5OUTdER1VRRFk3eWpkMHZjaEdrU1FzMm1FY0UzU3loX1lPSXB2dExuVlZYSEYzTWVSbHc2cW84aEJLdy12ak0?oc=5",
     "source": "기독일보",
     "published": "2026-12-06T10:39:50+09:00",
     "category": "domestic",
@@ -16,62 +57,60 @@
     "coverage": 1
    },
    {
-    "title": "中 전기차의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치]",
-    "link": "https://www.hankyung.com/article/202612038409i",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiV3k2eEpmNFh6TjBCZFhrSnZBTF96QlhTXzNDRU9aUmJsMjVjMUctNDhUMW9VaVV0Tl91bi1SUGdvWEV1b01uSUtweXAyQVVraW1ISndEOEdLZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-06T09:54:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "CATL"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "車업계 \"로보택시 상용화, 기술보다 '함께 운영할 생태계'가 먼저\"",
-    "link": "https://www.newsis.com/view/NISX20261206_0003897341",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kSG9YNWNsLTZIR2Ytd2tSYmE1VDdWZkNJVndPb3lUdC1GVmg0RW5jWU12M2FBT3dJQkVubEJRRmp3Qk5ITmdSc0hZaUgyTVZCQWRLOEFsZF80clJJRk5TQtIBeEFVX3lxTE41RGdhN0hTSVJvVk5zUWloQ0ZINDFHUGFVWFhNM3NxOXdhM2pBeG5kcWQzSmVuRWNlOEc0Y0JyMmZZTjU4aGtOV3F6cWZuemdJLXJ0aXFCcDJfMWlGYms1eVRCS1IyTVcxRldtbHdud3lJOFpkVk45Mg?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-06T09:44:37+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "newsis.com",
-    "coverage": 2
-   },
-   {
-    "title": "23년만의 가족여행…현대차그룹 '더 무빙 룸' 국내 어워드 2관왕",
-    "link": "https://www.yna.co.kr/view/AKR20261206015600003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FUlhsU1ZQaDVwRTFUNEc2YUgyTXBTNmVpZ1JNZGllQ2hjMG5mZENZZ1pUZjFENUZBX3hZVnRyT0ZTS1NUY19yd0hKRTBfd2c3bk93d2IwWWpaY0nSAWBBVV95cUxPTjJ6azlYUGVsUnk5bHo2T2Y3V3pPYmlKNVVabkdHVkhSTG1BQmNYOUU5YVF5bzI1aElWcHRDYXl5TzNvSWE1YWpJdG9sN3dCOEJlVW9TeDNlSEZCZmZjQWc?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-06T09:39:28+09:00",
+    "title": "현대차그룹, PV5 기술 스토리 영상으로 국내 광고상 2관왕",
+    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120610030369737",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DMkNuWWRGaWExbENPR1R0ejBTdDFrcVN4eGd6eVpYVWkzUktIeW0ybjJ1Zm1iQVZfY1F6a3FiZWNRWEtGQ0lSX0ItM2hlbm1IUVlMbTVha1B0eHpkbHEwTEFfUkFfT3ozc0N1ZtIBckFVX3lxTE01TklnbWVVLVNIcUJZWUdRa1JjS2NFVHBWa1h2ZFpJdUIwRy05N3ZBWkYybWZOeW5Jd2ppNHJjRjQtblVOQzNlVzE2VHd1LUxuVXl5RTQyZWQxYWZrY2I1VHJfTndMeWxCRlJtT3ZiejROdw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-06T10:37:25+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
     "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 16
+    "domain": "mt.co.kr",
+    "coverage": 14
    },
    {
-    "title": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
-    "link": "https://www.hankyung.com/article/2026120616407",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dHVUMFVtTjdRUmhya2tDS2RzYmg5cGpEbl82Ml84LVpxS1F3clZxeG1Edmwyay1LSmZGd05ENzllTW1VWGdRMVAzWndmdWYwdzNFQVpEZzRsdw?oc=5",
+    "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
+    "link": "https://www.hankyung.com/article/202612061819g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS0RHdHZMdm5MRGtWV1BwY3dBNGhUX240U1JNQWJLcUJxZHN2V1JKWG9jSGQtODl3MXZGTEV5UUVRaTBxbk5odjlwdllZRE5ndm9XbWJlQjdDQQ?oc=5",
     "source": "한국경제",
-    "published": "2026-12-06T07:24:59+09:00",
+    "published": "2026-12-06T10:18:46+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "현대차그룹"
     ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 10
+   },
+   {
+    "title": "車업계 \"로보택시 상용화, 기술보다 '함께 운영할 생태계'가 먼저\"",
+    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261206_0003897341",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41RGdhN0hTSVJvVk5zUWloQ0ZINDFHUGFVWFhNM3NxOXdhM2pBeG5kcWQzSmVuRWNlOEc0Y0JyMmZZTjU4aGtOV3F6cWZuemdJLXJ0aXFCcDJfMWlGYms1eVRCS1IyTVcxRldtbHdud3lJOFpkVk45MtIBeEFVX3lxTE41RGdhN0hTSVJvVk5zUWloQ0ZINDFHUGFVWFhNM3NxOXdhM2pBeG5kcWQzSmVuRWNlOEc0Y0JyMmZZTjU4aGtOV3F6cWZuemdJLXJ0aXFCcDJfMWlGYms1eVRCS1IyTVcxRldtbHdud3lJOFpkVk45Mg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-06T09:48:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "mobile.newsis.com",
+    "coverage": 7
+   },
+   {
+    "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
+    "link": "https://www.hankyung.com/article/2026120617177",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWmc5ZGdLSGlYLUNsSnlYMHg3dzdaQk9hYmkwSGpvY2lJTS1zNVdwY3lyU09ubmRvekZpOUxHcWlGV1BUb2kxdkVud1Bpam42Z2MyMU51eWcyQQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-06T09:10:40+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
     "topic": "실적·판매",
     "domain": "hankyung.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
@@ -87,37 +126,6 @@
     "coverage": 1
    },
    {
-    "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전기차의 대반격②]",
-    "link": "https://www.newsis.com/view/NISX20261203_0003895200",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNlU1cXp0UHYyVHZlSUg1VUZqNGRaWVpqbktEOE5ka3RjcHlFcEgyLUtmcUkxYlIwREpOYzRCcThReG53U1g4aVFQS201X2ZWdmwxLVZva1NXbWN0UlNTSNIBeEFVX3lxTFBiNFFJNWgwbXhWN3A0MmNuanpLa3lUVnNLNlF0czgzNGZOQkFDTU1Cc0ROZ09ua0MyMFlGc2lGRmRqdHJKWU1pTWU5QmtrVnZnVHhUdENlbWRIR3czZlhrd1gyamhDQjRIUnNTelBFTHNWMjh0VDhzMA?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-06T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "newsis.com",
-    "coverage": 1
-   },
-   {
-    "title": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120521012497209a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcExDSzZwQmZlam54MlZmdGd5WWxpRWdCT0txNkdTanZkMEprOXpXajZQNTUzbFVraVliSG51X0Fydy1Wak40R1EyaUlfUU5nR0gxcU5ya3RWYUtLWUJmOTdqRHdJZDlmODJRTkNfUGpzYVlXVTdrNTZJeG43WjJOOHFQTmo?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-06T04:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
     "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
     "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
@@ -128,21 +136,6 @@
     "companies": [],
     "topic": null,
     "domain": "yeongnam.com",
-    "coverage": 1
-   },
-   {
-    "title": "스텔란티스, 중국 완성차에 유럽 대문 열어… 독일서 중국차 생산",
-    "link": "https://www.autoview.co.kr/ko-kr/articles/102817",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SWDc4dU5nTTdXckVzS0FsSGxOQ2IyTm9TelBJYTVTeU9QN0tqbVBvNUx1ZjRPLThmOXRhMXJrUUJxZ1pSdWZZRjVDMXZiOWZNYWM2ZTNhQU51d0FF?oc=5",
-    "source": "오토뷰",
-    "published": "2026-12-05T13:46:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "autoview.co.kr",
     "coverage": 1
    }
   ],
@@ -188,26 +181,6 @@
     "topic": "생산·공장",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Dodge Unveils New Charger SRT as Automaker Returns to NASCAR Cup Series in 2027",
-    "link": "https://speedwaydigest.com/index.php/news/nascar-cup-series-news/895894-dodge-unveils-new-charger-srt-as-automaker-returns-to-nascar-cup-series-in-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1dpRTJKQU45NWJ1bUdDc3liaE5XRTU5YTA1eUNjdXg5Uk1YLUk5d2ZjRUl1Zml6c194RU95eXZWSXRXNlNuTjQ3OXl2c2daeUNPRUFkbDA3S2JRV1FJbzRoYmRITG1fcTJJM3oxemVpNzhJNVV5UDhibF9qYUZlVDJIYzd0YXNGRVFPX2k5UkFNRXdaeGRlUFByUjZjcF9yM1E3SEVKbGVCUE1CX25BVDc3UnBNOFRvZU8tYTdBYV9QVG50UDBvZ3NKVUE3RXBhNDJseFNnanNxSFZRZlZCZmUzRWJ2Wmc?oc=5",
-    "source": "Speedway Digest",
-    "published": "2026-12-06T00:19:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "도지, 2027년 NASCAR 컵 시리즈 복귀와 함께 신 Charger SRT 공개",
-    "translated": true,
-    "summary_ko": "Dodge는 금요일에 NASCAR 준비 모델을 마무리하며 2027년 자동차 제조업체의 NASCAR 컵 시리즈 복귀를 예고할 Charger SRT를 공개했습니다. Dodge 관계자 및 주요 팀 파트너…",
-    "points": [
-     "도지, 2027년 NASCAR 컵 시리즈 복귀를 기념해 신형 Charger SRT 경주차를 공개했다.",
-     "도지 CEO는 가솔린 구동 성능이 회사의 핵심으로 복귀한다고 강조했다."
-    ],
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "speedwaydigest.com",
-    "coverage": 3
    },
    {
     "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
@@ -300,6 +273,28 @@
     "coverage": 1
    },
    {
+    "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
+    "link": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFAxLVFwWEQ4WGhLb0tOQzBRRzIzWGt3U1NvdkZrNE1HSFk1cV9XT0NJVlBuRmFYMG5XLUtNLWdqQXdIRnN1VTdtQzhSYVlnR29pY3pfdmFuRXJzMTZGTmdzdmxyMm52eUFZWFUxbi1FR240SWJOQjNjN0JaNk5qTnJ2ZWFvX2c3MmVMQ3Y1dDdfMTVWX0tyWThDbXZ1Uzg?oc=5",
+    "source": "WardsAuto",
+    "published": "2026-12-05T01:08:31+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "르노, '메이드 인 유럽' 규제로 유럽 자동차 업계 피해 우려",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 규정 초안의 \"매우 복잡한 텍스트\"로 인해 전기 자동차 판매 성공이 위험에 처할 수 있다고 말했습니다. …",
+    "points": [
+     "르노, '메이드 인 유럽' 규제로 유럽 자동차 제조사 피해 가능성 경고",
+     "전기차 판매 성공에 규정 초안 복잡성으로 인해 위협 가능성 제기"
+    ],
+    "companies": [
+     "르노"
+    ],
+    "topic": "정책·규제",
+    "domain": "wardsauto.com",
+    "coverage": 1
+   },
+   {
     "title": "France to support authorisation of Tesla's assisted driving technology at EU level",
     "link": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
@@ -361,13 +356,11 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 2
    }
   ]
  },
- "errors": [
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
