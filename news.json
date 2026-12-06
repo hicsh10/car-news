@@ -1,18 +1,44 @@
 {
- "updated": "2026-12-06T14:48:16.407158+09:00",
+ "updated": "2026-12-06T15:50:50.838208+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "배터리 떼어내 전기차값 낮춘다…구독제, 새 시장 열까",
-    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323118",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRa285OTZKNWJNdl9UTWp4eVR5ZFljZFBlTmxEdk5rTlA1c0VIZWZUakxYMk1HMW1GZ29SX2s1cjAtRUhTWmZHT1RVbFRnRlBLanB4ZWRGLTFUWjd6WldIaw?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-06T11:33:43+09:00",
+    "title": "배터리 빌려 쓰는 전기차… 구매 부담 40% 낮춘다",
+    "link": "https://www.newscj.com/news/articleView.html?idxno=3455073",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50VkZzRmVBVlpEX2JsOURGYW1DeVFnU1JicUt5ajVvZ1BMcEpQaU1RaWx3aE1PdDRWQWh5V3l6WmlZRHZKM0dSZElITk8yV3A3ZUxQYVQyXzJHcTcwLU83cDVycU5scUxtN0E?oc=5",
+    "source": "천지일보",
+    "published": "2026-12-06T15:05:16+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "newstomato.com",
+    "domain": "newscj.com",
+    "coverage": 1
+   },
+   {
+    "title": "공항은 왜 자율주행 시험무대가 됐을까",
+    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0030",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85TDZyT2xtaF9mM1VCZkZibk5GQ2JOTnlmUDNpazdxMVRHUlpEeWVJOWxrMDFyeUVTSFQyNkJKLWNzZWVOWDlQa3paTFNQeHVYT0pBNGFlelZ3M2l4dExrRWZlTWFCTmJKNzhxTQ?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-06T15:00:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
+    "link": "https://zdnet.co.kr/view/?no=20261206142902",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTcFF4RjBaWms5dDdab05tV3Q0Uk1ScFQ5cFlOay1RNXp0ZkRKak5YSWt6T05sdUxsZW54Y2dWaGtwMlJuOVVndS0xMG45UE01eWgwMmRn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-06T14:47:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -29,19 +55,19 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
-    "link": "https://www.etnews.com/20261206000035",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-06T10:54:39+09:00",
+    "title": "100만원 꿈꾸던 현대차, 26만원대 '털썩'…로봇랠리 다시 올까[급등주 지금은]",
+    "link": "https://www.newsis.com/view/NISX20261204_0003895844",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcmZBbUxxRENpUG9KTUVSaEFSQkUyR1ozc24wcWFOano0ZDhQRlZURDk4NXMwLXhoSVNoclJJUFV0VUd1SVpveVNIblhhTEpaM09Hc01DVk9iUk94eXFsYdIBeEFVX3lxTFBCTDVrVktHR0kwSjZ4aUtOYkhfelJqUmdCSF9EajZXWkl2N1N1TkRlWlZ4V3gySmZJRzRKeFpNN2xqRUNIbjJqUklrYWlGOGNzeXRWZ0J1NzVZaG8wSzktSzc5dUFHV2R2WHBzV2x2MVQ4MEM4WUVWcQ?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-06T11:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "etnews.com",
-    "coverage": 7
+    "topic": "로봇·모빌리티",
+    "domain": "newsis.com",
+    "coverage": 1
    },
    {
     "title": "전기차 생산세액공제 지원액 250만·400만원 이견",
@@ -69,7 +95,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 15
+    "coverage": 17
    },
    {
     "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
@@ -97,20 +123,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "mobile.newsis.com",
-    "coverage": 7
-   },
-   {
-    "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
-    "link": "https://www.hankyung.com/article/2026120617177",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWmc5ZGdLSGlYLUNsSnlYMHg3dzdaQk9hYmkwSGpvY2lJTS1zNVdwY3lyU09ubmRvekZpOUxHcWlGV1BUb2kxdkVud1Bpam42Z2MyMU51eWcyQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-06T09:10:40+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "hankyung.com",
-    "coverage": 1
+    "coverage": 6
    },
    {
     "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
@@ -123,19 +136,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
-    "source": "영남일보",
-    "published": "2026-12-05T17:59:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "yeongnam.com",
     "coverage": 1
    }
   ],
