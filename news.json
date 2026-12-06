@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:34:14.713432+09:00",
+ "updated": "2026-12-07T03:33:42.627825+09:00",
  "categories": {
   "domestic": [
    {
@@ -15,6 +15,19 @@
     ],
     "topic": null,
     "domain": "globale.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 시대의 그늘… 세계 폐배터리 43% ‘행방 묘연’",
+    "link": "https://www.donga.com/news/It/article/all/20261206/135149949/2",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4OUd5VXIwY1F6M1h6eldWUDhXMWd4SkhrNVFXaHQ1TXVkVk1uSlJfZzlRUFBRcC1VVk4zUXRlclprd3B4WTVFcXFDalloQ0tuYWE4dG5NUHFpd1VfU0x0VTkwOUJ0S3NZTFdsQm42b9IBZkFVX3lxTE5UdmhHRXlfY1IyMFM5VFpRaEVFUjZHekM1VHpjTGViNUVyWjJQQ1pqZVVSTkt4U09zeDJkMF9rVTJSZGQyNlhRUy1ITlpDZjB4YVVPeHRZcUp4dG80QjFHcTcyclFsZw?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-07T00:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "donga.com",
     "coverage": 1
    },
    {
@@ -45,22 +58,6 @@
     ],
     "topic": null,
     "domain": "fntimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
-    "link": "https://www.sanupin-news.kr/news/articleView.html?idxno=16318",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UDBra2pxcGt0RHlVWHh2QXpCSjdvRV9IMW9JQV9aZXZhRFVqZlVmYU5BUnFfNGtfaW04Z1dNRTVKMGo0bkVMTm1MVy1qY0sxYnZfbW9oVF9iUGJjdG8ySXN6cURXVkIxaUhwQjNB?oc=5",
-    "source": "산업인뉴스",
-    "published": "2026-12-06T23:44:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "현대모비스"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "sanupin-news.kr",
     "coverage": 1
    },
    {
@@ -131,16 +128,16 @@
     "coverage": 7
    },
    {
-    "title": "공항은 왜 자율주행 시험무대가 됐을까",
-    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0030",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85TDZyT2xtaF9mM1VCZkZibk5GQ2JOTnlmUDNpazdxMVRHUlpEeWVJOWxrMDFyeUVTSFQyNkJKLWNzZWVOWDlQa3paTFNQeHVYT0pBNGFlelZ3M2l4dExrRWZlTWFCTmJKNzhxTQ?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-06T15:00:03+09:00",
+    "title": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
+    "link": "https://zdnet.co.kr/view/?no=20261206142902",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTcFF4RjBaWms5dDdab05tV3Q0Uk1ScFQ5cFlOay1RNXp0ZkRKak5YSWt6T05sdUxsZW54Y2dWaGtwMlJuOVVndS0xMG45UE01eWgwMmRn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-06T14:47:13+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "news.bizwatch.co.kr",
+    "topic": "정책·규제",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    }
   ],
@@ -328,38 +325,33 @@
     "title_ko": "Stellantis 주주들, CEO 지지 재확인",
     "translated": true,
     "summary_ko": "Stellantis의 상위 3대 주주는 금요일 늦게 Bloomberg에 자신들이 지지한다고 말하면서 자동차 제조업체의 CEO에 대한 지지를 거듭 밝혔습니다.",
+    "points": [
+     "Stellantis 상위 3대 주주는 Bloomberg에 CEO 지지를 재확인했다.",
+     "주주들은 자동차 제조업체의 경영 방향에 대한 신뢰를 표명했다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "Stellantis 상위 3대 주주는 Bloomberg에 CEO 지지를 재확인했다.",
-     "주주들은 자동차 제조업체의 경영 방향에 대한 신뢰를 표명했다."
-    ]
+    "coverage": 2
    },
    {
-    "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
-    "link": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
-    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXFKUlBUTV9sVDBibHJSWF82Z2xJSkRoeC1OYU1ya2kzSUJ0MUhoSkJWZnQ2b1hxbzdxMFNZVks3dktJM0hZZHlVTHRqLU5oS01IaUo1eVB0Z3NVU05hZGRYTUJJdm1OamctdXd4VHdrVmFVbzVoLWR6a1R4VWJ4dUVCZzNlNXE2UnlLZUJB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-05T03:28:00+09:00",
+    "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done",
+    "link": "https://www.caranddriver.com/news/a74615068/tesla-cybercab-delivery-software-issues/",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+    "source": "Car and Driver",
+    "published": "2026-12-05T06:36:42+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "5대 장거리 EV, 1회 충전으로 가장 멀리 주행하는 차는?",
+    "title_ko": "Tesla Cybercab 배송은 이번 달 말에 시작될 예정이지만 아직 완료되지 않은 작업이 하나 있습니다.",
     "translated": true,
-    "summary_ko": "BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7 또는 BYD Seal. 가장 멀리 주행할 수 있는 전기차는?…",
-    "points": [
-     "BMW 신형 i3는 566마일의 WLTP 주행 거리를 제공하며 영국에서 가장 긴 주행 거리를 기록했다.",
-     "Tesla Model 3는 466마일의 WLTP 주행 거리로 테스트 차량 중 두 번째로 긴 주행 거리를 보였다."
-    ],
+    "summary_ko": "CEO 엘론 머스크(Elon Musk)에 따르면, 자동차 제조업체는 자동차를 소비자에게 배송하는 데 필요한 소프트웨어를 아직 완성하지 않았습니다.",
     "companies": [
-     "BMW",
      "테슬라"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
+    "topic": "실적·판매",
+    "domain": "caranddriver.com",
     "coverage": 1
    }
   ]
