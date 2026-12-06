@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-06T17:06:51.756463+09:00",
+ "updated": "2026-12-06T18:42:40.382276+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
+    "link": "https://imnews.imbc.com/news/2026/econo/article/6871316_36932.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wOWZNQTRZb3pjY2pnalF5bGxsNDFEX2Y0VWJlOEZXcHh6Nm1aNEo0U0FDZFRNblRERkpDQXlsZlFrZXZjb0toeFJyVXNNV1ZiX3ZWajFTdVVpN2I1OVNIc2xBQ1dTN2RuOUV3ZTNobVYzS18z0gF0QVVfeXFMUHpFYTFRdWhnQ1dJdy1TMmlTaTd6dWxPZDdhQlpPQm1ESk12N081NG9udUdyc0dHSURjOV9tOWN6LXFLNE5pQ3R4Ni1ZS1AyRGUwcm9UUDdIRXJZc1VzQlV2V21ZWHgtMjRJajRtV3pEZFNCT3A?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-06T17:08:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "imnews.imbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 63세 임금 오를 때 한국지엠 90명 무엇이 갈랐나",
+    "link": "https://www.viva100.com/article/20261206500648",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KZlIyYld6cTE5VHBkNGVoOTBxeEVweG56WmVsS2VJTlhhcjZJdkM3cmZ5LXdhMzlMYU9qVVFtSVFHUXB1WW5XSEVMTGRGOUE0QjRXRzg1djl6QQ?oc=5",
+    "source": "브릿지경제",
+    "published": "2026-12-06T17:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "viva100.com",
+    "coverage": 1
+   },
    {
     "title": "멕시코도 美 자동차 관세 인하 추진…현대차·기아 생산 셈법 복잡",
     "link": "https://www.etoday.co.kr/news/view/2656924",
@@ -29,20 +57,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "factinnews.co.kr",
-    "coverage": 9
-   },
-   {
-    "title": "[인터뷰] 김동경 한국자동차검사정비사업조합연합회 회장 당선인 “정비업계 생존·도약 이끌 것”",
-    "link": "https://www.kgnews.co.kr/news/article.html?no=922537",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oYk5qS0VzR1F2Mi1LR1NhV2hzTzFCTzA0QzJfNFZsNG5id1Z4Z0RLcUx3RFR5OVdjOUtfSUlqcHRpQ0NJazhFZXRCek4ta3RZOXlOSDh5UktVemxwS1VwQnpR?oc=5",
-    "source": "경기신문",
-    "published": "2026-12-06T15:29:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "kgnews.co.kr",
-    "coverage": 1
+    "coverage": 8
    },
    {
     "title": "배터리 빌려 쓰는 전기차… 구매 부담 40% 낮춘다",
@@ -84,31 +99,16 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹 ‘사람 중심 모빌리티’ 국내 광고어워드 2관왕",
-    "link": "https://www.sedaily.com/article/20123202",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nUE9xR056SUI1d1VWSFZMMG1tYUR4amRucXNMWl9GZ2xUblRwRFZSbEViU1NmVmM0RFJoWFdzNVc2TG1XVk5xSUZpUVIyZHJ5d1HSAVNBVV95cUxQXzdSTlhCZXUtODY2OUhWd1UwNFU0NEtfVG5CZ2R6ejlvbTBsbWdaRzcwcWotNnhlZGNRZlNTTEQ3Mk1nOVJFa0VJSGRvZ3hhVFM0RQ?oc=5",
-    "source": "서울경제",
-    "published": "2026-12-06T11:33:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "sedaily.com",
-    "coverage": 5
-   },
-   {
-    "title": "“전기차 배터리 구독해서 쓰세요” … 완성차·배터리·금융업계 신시장 기대",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650043.amp.html",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMtIBgAFBVV95cUxObE5lbW9YTndUbkRtMnFSblpBSGYtMFJodmNFUDJQRG9PZmlhOFBtZlN2TkY0LTBwTXRneWZjSENfalVWbXJsdkVKa3lfY1ZkUFotMjA3eWV5Qi03Q3hNNmNzaDRpYWw4NTZ3bzdFOWpCWnFMV3JaaVRrblRmeC1RMg?oc=5",
-    "source": "뉴데일리 경제",
-    "published": "2026-12-06T11:26:00+09:00",
+    "title": "완성차 업계는 왜 '플라잉카'에 꽂혔나···美·中·日, 같은 하늘 다른 승부수",
+    "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261953",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tRnpTRkdJbjhpNUpWdGRXUk9USm5Cek5SQ2dBQWxlc2ZKV2QtY2o0eVJURTlZaVZVOFNSS2ZkNzRyZkZJN01JdldZZHVucHpNeGZ6WlNzby1tSW1lVDl5NEItWnhXdHZ5bDZwaGh1OXlZeTDSAXdBVV95cUxOZVBXWWlnZDZ6ZmRqUTNKNjMzTHliRmZnWTJKNUh5SEd6NWxuWUNEQTIwVzMwRVJINnF3WVpKbFZDc0ZNSEkwUF9iT21WTWQ3NndmcFFRWTRrRUxsWURLNzFDeWZoanBwazNqNXBDYnhjMmEzZGt2bw?oc=5",
+    "source": "여성경제신문",
+    "published": "2026-12-06T13:58:58+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "biz.newdaily.co.kr",
+    "topic": null,
+    "domain": "womaneconomy.co.kr",
     "coverage": 1
    },
    {
@@ -142,6 +142,24 @@
   ],
   "global": [
    {
+    "title": "Honda weighs flex-fuel hybrid vehicles for India as automaker looks to widen powertrain options",
+    "link": "https://m.economictimes.com/industry/auto/cars-uvs/honda-weighs-flex-fuel-hybrid-vehicles-for-india-as-automaker-looks-to-widen-powertrain-options/articleshow/136496445.cms",
+    "gnews": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOU2lyejZUaG9WajNUS0NlVURwc205cUJEU3U1VVdCV2FFd0NzdFlXbmpEeXNhd012bjhrZTY3S1l0TnduSl9aQlNiWnlRT0dOS1V2RU1URmFvOXM2UWNqRHVKZWNORGNKN2hwb0lKVzhtZTd3YjRqNkdxNXViRkwzU3cxSnR5cDROUm1DS21tMEtBeUhLZGpUUWxCTVhnTE1pWEcxWVYya1Q4ZXFpblI3MXNxcXRSR1VBTW5lSXZMSUNES3dQRWdNTVhPZEg0VzJTeTZyWXNRTlJ2d3ZpZWZPc3FMZmt5c1BjRmlPbm1qLTdsZmRubnZKVDh4VURIYUxfeVHSAYcCQVVfeXFMT09yTHBVMFU1N3dUWWYxRlJEWWx5Uk5kMlQwcXJvek9Wd0ZYc2VMeWRZV2RIVjYwOU56YWI3TkZUMjNtUWFMa0k3aWJwWkFOcU51Rkp3bmlkS0pWdjVYdzFEMzRXQV9WeThvUzh3ajdab21oWjVRMno3YnM1WnpfbFVmWFk0bUhIclBsMXRTdzhKcEd5R3FFblo3N0gtdWIzRm9rU3pROWNGM01QUXlDcXdTaEk3RFo0WVJwQWE2RVVhemxESTdseDB1UXlHQUt5bkwzb19IdVFMMUhsY1FXOGhoc2NpOU5lOHNiazJzVTJzZTVMOHBLWXBVYWZIdUdBUWJhNE5ubEU?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-06T17:56:42+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다는 자동차 제조사가 파워트레인 옵션을 확대하려고 노력함에 따라 인도를 위한 플렉스 연료 하이브리드 차량의 무게를 측정합니다.",
+    "translated": true,
+    "summary_ko": "Honda Cars India는 진화하는 규정과 소비자 수요에 따라 파워트레인 옵션을 확장하기 위해 유연 연료 하이브리드 차량의 도입을 평가하고 있습니다. 현대차는 또한 최근 출시한 첫 번째 전기차인 알파와 함께 배터리 공급 국산화를 모색하고 멀티 파워트레인 전략을 추진하는 등 하이브리드 계획을 가속화하고 있다.",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "m.economictimes.com",
+    "coverage": 1
+   },
+   {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
     "link": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
     "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5",
@@ -162,45 +180,25 @@
     "coverage": 1
    },
    {
-    "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "link": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+    "title": "Mercedes reaches labour deal, taking German site closures off the table",
+    "link": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
     "source": "Reuters",
-    "published": "2026-12-05T21:34:09+09:00",
+    "published": "2026-12-06T02:14:12+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국, 테슬라 가속 관련 리콜 청원 거부",
+    "title_ko": "메르세데스, 독일 공장 폐쇄 방지 협상 성공",
     "translated": true,
-    "summary_ko": "미국 자동차 안전 규제 당국은 의도하지 않은 가속이 발생할 수 있다는 주장에 대해 약 220만 대의 Tesla 차량에 대한 리콜을 요청하는 청원을 마감했습니다.",
+    "summary_ko": "메르세데스-벤츠 MBGn.DE와 노동계 대표는 지난 토요일 몇 주간의 긴장된 협상과 파업 끝에 독일 공장 폐쇄를 방지하기로 합의했다고 밝혔습니다. 거래는…",
+    "points": [
+     "메르세데스-벤츠가 독일 공장 폐쇄를 막기 위해 노동계와 협상에 성공했다.",
+     "양측은 지난 주말에 긴장된 협상과 파업 끝에 합의에 도달했다."
+    ],
     "companies": [
-     "테슬라"
+     "벤츠"
     ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "미국 자동차 안전 당국이 테슬라 220만대 리콜 청원을 거부했다.",
-     "의도치 않은 가속 발생 가능성 주장으로 청원이 제기됐으나 받아들여지지 않았다."
-    ]
-   },
-   {
-    "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
-    "link": "https://www.compositesworld.com/news/sgl-adapts-builds-composite-component-capacity-at-austrian-site-for-german-automaker",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFpBemJ6MzZBS3MtUlJzME5jUjFGNl8zc0hYVEJkOHV1R3RJVG9CaW9LNlpETFp0aThyazNuWGxUc3ZPYWY4ZVU5eGQ5U1dwVTNJeTFmMERTU1dLSlVkUGdmOU43bWV5dW91V3VRM2tKU0xJc2k3b09FLUZsam1zSGQ1V0xaSVdBZXJCZG5TV0x2SjFsblUycGEybWE3UnZCZlF0YVFYeW1WX1RncUhnSWwtSFF2MVB0bzV6cWV3?oc=5",
-    "source": "CompositesWorld",
-    "published": "2026-12-05T04:25:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "SGL, 독일 자동차업체 위해 오스트리아 복합 부품 생산 능력 확대",
-    "translated": true,
-    "summary_ko": "SGL Carbon은 새로운 프레스 및 사전 성형 라인을 통해 독일 자동차 제조업체의 고급 스포츠카용 복합 부품 생산을 증대하기 위해 오스트리아 현장을 확장했습니다.",
-    "points": [
-     "SGL Carbon, 독일 자동차 제조사를 위해 오스트리아 현장 복합 부품 생산 능력을 확장했다.",
-     "1,500톤 복합 프레스와 자동화 사전 성형 라인 추가로 생산 능력 강화했다."
-    ],
-    "companies": [],
     "topic": "생산·공장",
-    "domain": "compositesworld.com",
+    "domain": "reuters.com",
     "coverage": 2
    },
    {
