@@ -344,7 +344,7 @@
     "published": "2026-12-05T06:36:42+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla Cybercab 배송은 이번 달 말에 시작될 예정이지만 아직 완료되지 않은 작업이 하나 있습니다.",
+    "title_ko": "Tesla Cybercab 배송 시작 예정이지만 소프트웨어 완료 전",
     "translated": true,
     "summary_ko": "CEO 엘론 머스크(Elon Musk)에 따르면, 자동차 제조업체는 자동차를 소비자에게 배송하는 데 필요한 소프트웨어를 아직 완성하지 않았습니다.",
     "companies": [
@@ -352,7 +352,11 @@
     ],
     "topic": "실적·판매",
     "domain": "caranddriver.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Tesla는 이번 달 말 소수 고객에게 Cybercab을 배송할 예정이다.",
+     "Cybercab 사용 시 소프트웨어 업데이트가 필수적이며 1~2주 후 제공된다."
+    ]
    }
   ]
  },
