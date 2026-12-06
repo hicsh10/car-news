@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T22:54:42.862114+09:00",
+ "updated": "2026-12-06T23:37:32.663897+09:00",
  "categories": {
   "domestic": [
    {
     "title": "현대차 모셔널, 라스베이거스서 ‘운전자 없는’ 로보택시 상용화",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375730",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xcjB4RUtJUC10VFpyNUh3TjR3MmxaNXM1b281Q0FxVlBEclFOVXBkOGVEb0xvY3RRQ0FzZDdGSVYzM3RpektBT0pHc3lubG0tMDNMQUhadzRrcGZ6Z1VzamtzNFBMV0lacl9KWtIBcEFVX3lxTFA2SjZyWUtWZ3h2UTNCYXpxbldvbzNONmExQkgyZkMwbFlwdFh1UkFpTG1mdDI5YmlkSXFGWnFBYXZSb2g2N1dFS2phRVRvM18wUGhlQ0hHM28wdjFaX1lfN0w0WEhpclZuaFlDZDU4Si0?oc=5",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375730",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2SjZyWUtWZ3h2UTNCYXpxbldvbzNONmExQkgyZkMwbFlwdFh1UkFpTG1mdDI5YmlkSXFGWnFBYXZSb2g2N1dFS2phRVRvM18wUGhlQ0hHM28wdjFaX1lfN0w0WEhpclZuaFlDZDU4Si3SAXBBVV95cUxQNko2cllLVmd4dlEzQmF6cW5Xb28zTjZhMUJIMmZDMGxZcHRYdVJBaUxtZnQyOWJpZElxRlpxQWF2Um9oNjdXRUtqYUVUbzNfMFBoZUNIRzNvMHYxWl9ZXzdMNFhIaXJWbmhZQ2Q1OEot?oc=5",
     "source": "전기신문",
-    "published": "2026-12-06T22:23:44+09:00",
+    "published": "2026-12-06T22:28:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -71,7 +71,7 @@
     ],
     "topic": null,
     "domain": "fnnews.com",
-    "coverage": 20
+    "coverage": 19
    },
    {
     "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
@@ -153,14 +153,34 @@
     "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
     "translated": true,
     "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
-    "companies": [],
-    "topic": null,
-    "domain": "dailysabah.com",
-    "coverage": 2,
     "points": [
      "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
      "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
-    ]
+    ],
+    "companies": [
+     "폭스바겐",
+     "벤츠",
+     "BMW"
+    ],
+    "topic": "실적·판매",
+    "domain": "dailysabah.com",
+    "coverage": 2
+   },
+   {
+    "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+    "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGQtZzNHSlZCSHRaT1IxaGpoS01BT0I3cElRSVJUZmpsU2RXZzNnZTIteGdTbXpOMWxUTmdvaUJMcHBzdEs4enVxeU5SdElsQnlza1JXQU9xaUlwbTZZczRuQzIxNVQ4ZVBZRXJhWU1hcjI0NVoyWUNFTHh0ekZiVjFvWjZGZHBabE1kX3hBMXJsdWVKQWtqcV96TWVYQ0ZSTzdWR2JNSjBfY0tGMlE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-06T06:02:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "금지된 열매: 뷰익 하이브리드 미니밴, 738마력, 250마일 전기 전용 주행거리 제공",
+    "translated": true,
+    "summary_ko": "뷰익은 이번 주 중국 오토 광저우에서 올 뉴 GL8 ENCASA 플러그인 하이브리드 미니밴의 주문서를 오픈했습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
@@ -223,29 +243,6 @@
      "테슬라"
     ],
     "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
-   },
-   {
-    "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
-    "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGhUNmpWSXVhVktQbUZ0dGlyaHQzSWM4Q24ybnNBRzVOOHZ0N0E2QmVMSDBudi1aMllzUi1kUEJ3U29CTG81bFZWZFFWeHlLRGRfbGVkbTJjQmJiWjgxMHIwTl9wUFNza1NPMGVMeTZNSl9OODAya2dsNXdPMHREbjJoRnpwb1pyOWE3WlVDZkhvb0g5V2tab1M4QW45RDBmM1dTbWV4eTQ2Q3piQXZwSkRoVlc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-05T06:58:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "세금 공제 종료 후 EV 가격 하락 상위 10개",
-    "translated": true,
-    "summary_ko": "기아차 EV6는 가격을 11.7% 인하해 상위 5위에 올랐다. 기아 EV6 Light RWD Standard Range의 가격은 $42,900에서 $37,900(-$5,000)로 인하되었습니다. 기아의 표준형 EV6는 최대 237마일의 주행 거리를 제공합니다.",
-    "points": [
-     "현대 IONIQ 5가 7,350달러 가격 하락으로 EV 가격 하락 1위를 차지했다.",
-     "혼다 프롤로그가 15.8% 가격 변동으로 2위를 기록하며 7,500달러 절감했다."
-    ],
-    "companies": [
-     "현대차",
-     "혼다"
-    ],
-    "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
    },

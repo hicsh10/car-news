@@ -1,4 +1,17 @@
 {
+"https://news.google.com/rss/articles/CBMif0FVX3lxTE92OXlOc2M5aWstLXU0bVY1bWV6OXhyQnRUSmxzbktrLTlQeWxOSjlic0FUcXFDSUc4d25tVnA4bGowd2dfUUZJRk94SmlfRlg0akduWWpIYU1OMG9SWEtSbnFVU1dJNGtQQzZwTTVMQ0FGdVFEbGladWdNSDNJcGs?oc=5": {
+"t": "2026-12-06T23:37:40.990979+09:00",
+"v": 2,
+"summary_en": "Musk says a third-party IP bug cut Tesla HW3's memory bandwidth to an eighth of AI4. That's a defect in ~4M cars, and a discount 'yes' won't fix it.",
+"title_ko": "Elon Musk는 수백만 대의 Tesla HW3 자동차에 결함이 있는 칩이 장착되어 배송되었음을 인정했습니다.",
+"summary_ko": "머스크는 타사 IP 버그로 인해 Tesla HW3의 메모리 대역폭이 AI4의 8분의 1로 감소했다고 밝혔습니다. 그것은 약 400만 대의 자동차에 있는 결함이며 할인을 '예'라고 하면 문제가 해결되지 않습니다.",
+"url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+},
+"https://news.google.com/rss/articles/CBMicEFVX3lxTFA2SjZyWUtWZ3h2UTNCYXpxbldvbzNONmExQkgyZkMwbFlwdFh1UkFpTG1mdDI5YmlkSXFGWnFBYXZSb2g2N1dFS2phRVRvM18wUGhlQ0hHM28wdjFaX1lfN0w0WEhpclZuaFlDZDU4Si3SAXBBVV95cUxQNko2cllLVmd4dlEzQmF6cW5Xb28zTjZhMUJIMmZDMGxZcHRYdVJBaUxtZnQyOWJpZElxRlpxQWF2Um9oNjdXRUtqYUVUbzNfMFBoZUNIRzNvMHYxWl9ZXzdMNFhIaXJWbmhZQ2Q1OEot?oc=5": {
+"t": "2026-12-06T23:37:34.409119+09:00",
+"v": 2,
+"url": "https://www.electimes.com/news/articleViewAmp.html?idxno=375730"
+},
 "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ3NkRWdtUS1hb1U3OG9PVkxlTW1tSlhhdGppQkhmRUp4UUtOV0pMaGlDcWphRWh3bzlrclJCMnJLekRJLUJZMmVWYjR2SW1JdjRzdzRVd194bWFfSHRYQk1aUkRORnZNcEJKX204WXJkbGhTUUpWV3hmM2xXci0wVTduTUhnTE4xQThyag?oc=5": {
 "t": "2026-12-06T22:54:58.666549+09:00",
 "v": 2,
@@ -2935,26 +2948,5 @@
 "title_ko": "팩토리얼에너지, 자동차 제조사 공동개발 계약으로 20% 급등 (FAC:NASDAQ)",
 "summary_ko": "팩토리얼 에너지(Factorial Energy)는 미래 자동차 애플리케이션을 위한 솔스티스(Solstice) 전고체 배터리 플랫폼을 발전시키기 위해 익명의 자동차 제조업체와 공동 개발 계약을 체결했다고 밝혔습니다.",
 "url": "https://seekingalpha.com/news/4678206-factorial-energy-surges-20-percent-on-automaker-joint-development-deal"
-},
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHUtb2RzakRJTWNFdTVEYURNVkFMQ29pY09wR2RkcWNSWDZ3TTZPdVFBMVUzZmg4UTAtdXJueHpwSGlSakd4NHM3ZE1tQjBkTzVoVDIzNVZkOWhBZHJFMHIwV3d5Yzh4SHBGaFRXbzZKa2ZsSUNUcWdBMmo3RTEybmo0U1lOT3lvQ0xCdmc0OGpHbDRlR1NiRzdXN25CTTVDcTBpUjlIQ3JWTzRFSmc?oc=5": {
-"t": "2026-12-02T04:42:24.327214+09:00",
-"v": 2,
-"summary_en": "US automaker Ford said on Tuesday it would end auto production at its Niehl factory in Cologne, Germany, by mid-2028, citing high costs, tough competition from China and a regulatory push towards …",
-"title_ko": "헨리 포드(Henry Ford)는 초석을 놓았습니다. 이제 독일 공장이 문을 닫습니다",
-"summary_ko": "미국 자동차 제조사 포드는 높은 비용, 중국과의 치열한 경쟁, 규제 압박 등을 이유로 독일 쾰른에 있는 니엘 공장에서 2028년 중반까지 자동차 생산을 중단할 것이라고 화요일 밝혔다.",
-"url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/",
-"ai": {
-"title": "포드, 독일 공장 2028년 중반까지 운영 중단",
-"points": [
-"포드, 독일 쾰른 니엘 공장 2028년 중반까지 생산 중단 결정",
-"높은 비용과 중국 경쟁, 규제 압박으로 인한 결정"
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE9FcjJKZnV2d09ISUpXdVNMc25jeW5xbkdjeFMyX0ltR3JyeExoRS15MDNxLVdTRnc0TW1mRmlya0ZYZWtJRGVmZWNJRFIyc29CQklXaEVRdDRVM3dTS0RNSlVwNVN4ZzVjUDc2anhSLVlqWTBL?oc=5": {
-"t": "2026-12-02T04:42:21.259850+09:00",
-"v": 2,
-"url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447491"
 }
 }
