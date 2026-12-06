@@ -169,7 +169,7 @@
     "published": "2026-12-05T21:34:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국, 가속 관련 주장으로 테슬라 차량 220만대 리콜 요청 청원 거부",
+    "title_ko": "미국, 테슬라 가속 관련 리콜 청원 거부",
     "translated": true,
     "summary_ko": "미국 자동차 안전 규제 당국은 의도하지 않은 가속이 발생할 수 있다는 주장에 대해 약 220만 대의 Tesla 차량에 대한 리콜을 요청하는 청원을 마감했습니다.",
     "companies": [
@@ -177,7 +177,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 자동차 안전 당국이 테슬라 220만대 리콜 청원을 거부했다.",
+     "의도치 않은 가속 발생 가능성 주장으로 청원이 제기됐으나 받아들여지지 않았다."
+    ]
    },
    {
     "title": "SGL Adapts, Builds Composite Component Capacity at Austrian Site for German Automaker",
