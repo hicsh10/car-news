@@ -193,7 +193,7 @@
     "published": "2026-12-05T23:31:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "오클랜드 항구에 새로운 충전소가 생기고 Tesla Semis 300대도 함께 이용 가능",
+    "title_ko": "오클랜드 항구, 새로운 전기 트럭 충전소 개장",
     "translated": true,
     "summary_ko": "WattEV는 이번 주 리본 커팅식을 통해 8번째 대형 전기 트럭 충전소의 그랜드 오픈을 축하했습니다.",
     "companies": [
@@ -201,7 +201,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "오클랜드 항구에 8번째 전기 트럭 충전소가 개장하고 300대 Tesla 세미 트럭 주문도 확정됐다.",
+     "충전소는 240kW로 최대 25대 트럭을 한 번에 충전하며 30분 이내 충전 시간을 제공한다."
+    ]
    },
    {
     "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
