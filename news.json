@@ -149,7 +149,7 @@
     "published": "2026-12-06T17:56:42+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다는 자동차 제조사가 파워트레인 옵션을 확대하려고 노력함에 따라 인도를 위한 플렉스 연료 하이브리드 차량의 무게를 측정합니다.",
+    "title_ko": "혼다, 인도에 플렉스 연료 하이브리드 차량 도입 검토",
     "translated": true,
     "summary_ko": "Honda Cars India는 진화하는 규정과 소비자 수요에 따라 파워트레인 옵션을 확장하기 위해 유연 연료 하이브리드 차량의 도입을 평가하고 있습니다. 현대차는 또한 최근 출시한 첫 번째 전기차인 알파와 함께 배터리 공급 국산화를 모색하고 멀티 파워트레인 전략을 추진하는 등 하이브리드 계획을 가속화하고 있다.",
     "companies": [
@@ -157,7 +157,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "m.economictimes.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "혼다는 인도에서 플렉스 연료 하이브리드 차량 도입을 평가 중이다.",
+     "혼다는 2030년까지 인도에 10개 이상의 신차를 출시할 계획이다."
+    ]
    },
    {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
