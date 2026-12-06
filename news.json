@@ -1,32 +1,62 @@
 {
- "updated": "2026-12-06T09:39:39.584971+09:00",
+ "updated": "2026-12-06T11:02:05.292479+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "車업계 \"로보택시 도입, 국내 산업 생태계 참여 확대해야\"",
-    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120609073316517",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5M1hOdExIZXFlQ2Uyck9zMVRnSzFMVmdsWWNIaERONl9MTVNMNVJ6bjY1dTRLNFNOSG42TFZyUlRqakh0ejh2TWg5UmhqYmNUVGhZT2VGTFdzSjFiQzlPNllVdHNaejRkRnBVTdIBckFVX3lxTFAtZ3VfMWszcUhGamFjTDZxTXIwWG95Z2M2T2ZZeVhpYkVITmZOXzd0WjJ4ZVpDNWM2NUdKckN1aElySHZJWnd0aFV0MVhMRFZkbFVxTllsX0ZWTGNsZUYzUnl1UXVDekFQUzNYeW9PX3dwQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-06T09:29:04+09:00",
+    "title": "전기차 생산세액공제 지원액 250만·400만원 이견",
+    "link": "https://www.christiandaily.co.kr/news/168682",
+    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LZnpqRWZFZjZtazFMQ25BV3QyTjUzeW1EN2p0RE9jZWFnVTdHbmM3aHl0U1NBbmlKRHZQVjRJajk5QlV4dFNuaHRmOTdwUzAwZ2JkNkljd9IBXEFVX3lxTE4yT1lPcTF6V2oxUkI3RDhSSHFzV3FOTlE3REdVUURZN3lqZDB2Y2hHa1NRczJtRWNFM1N5aF9ZT0lwdnRMblZWWEhGM01lUmx3NnFvOGhCS3ctdmpN?oc=5",
+    "source": "기독일보",
+    "published": "2026-12-06T10:39:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "christiandaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中 전기차의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치]",
+    "link": "https://www.hankyung.com/article/202612038409i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiV3k2eEpmNFh6TjBCZFhrSnZBTF96QlhTXzNDRU9aUmJsMjVjMUctNDhUMW9VaVV0Tl91bi1SUGdvWEV1b01uSUtweXAyQVVraW1ISndEOEdLZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-06T09:54:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "CATL"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "車업계 \"로보택시 상용화, 기술보다 '함께 운영할 생태계'가 먼저\"",
+    "link": "https://www.newsis.com/view/NISX20261206_0003897341",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kSG9YNWNsLTZIR2Ytd2tSYmE1VDdWZkNJVndPb3lUdC1GVmg0RW5jWU12M2FBT3dJQkVubEJRRmp3Qk5ITmdSc0hZaUgyTVZCQWRLOEFsZF80clJJRk5TQtIBeEFVX3lxTE41RGdhN0hTSVJvVk5zUWloQ0ZINDFHUGFVWFhNM3NxOXdhM2pBeG5kcWQzSmVuRWNlOEc0Y0JyMmZZTjU4aGtOV3F6cWZuemdJLXJ0aXFCcDJfMWlGYms1eVRCS1IyTVcxRldtbHdud3lJOFpkVk45Mg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-06T09:44:37+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "mt.co.kr",
-    "coverage": 3
+    "domain": "newsis.com",
+    "coverage": 2
    },
    {
-    "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
-    "link": "https://www.hankyung.com/article/2026120617177",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWmc5ZGdLSGlYLUNsSnlYMHg3dzdaQk9hYmkwSGpvY2lJTS1zNVdwY3lyU09ubmRvekZpOUxHcWlGV1BUb2kxdkVud1Bpam42Z2MyMU51eWcyQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-06T09:10:40+09:00",
+    "title": "23년만의 가족여행…현대차그룹 '더 무빙 룸' 국내 어워드 2관왕",
+    "link": "https://www.yna.co.kr/view/AKR20261206015600003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FUlhsU1ZQaDVwRTFUNEc2YUgyTXBTNmVpZ1JNZGllQ2hjMG5mZENZZ1pUZjFENUZBX3hZVnRyT0ZTS1NUY19yd0hKRTBfd2c3bk93d2IwWWpaY0nSAWBBVV95cUxPTjJ6azlYUGVsUnk5bHo2T2Y3V3pPYmlKNVVabkdHVkhSTG1BQmNYOUU5YVF5bzI1aElWcHRDYXl5TzNvSWE1YWpJdG9sN3dCOEJlVW9TeDNlSEZCZmZjQWc?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-06T09:39:28+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "hankyung.com",
-    "coverage": 1
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 16
    },
    {
     "title": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
@@ -44,34 +74,6 @@
     "coverage": 2
    },
    {
-    "title": "전기차에 불어온 구독 바람…K배터리 수익 공식 바뀐다",
-    "link": "https://www.bloter.net/news/articleViewAmp.html?idxno=680515",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ec2N2X1l4VjExelBmemdxMmVpcVZXekQwaDRLMFhEUFlBaXNaeTNXTnh4cDFvZENSYm5LNmV2eDVwT3JPVU1zUHFDN2dmUFUyc0VhdGxLcElHenQwT2xPMHF2R1drRXVWNkhNZNIBbEFVX3lxTE5Ec2N2X1l4VjExelBmemdxMmVpcVZXekQwaDRLMFhEUFlBaXNaeTNXTnh4cDFvZENSYm5LNmV2eDVwT3JPVU1zUHFDN2dmUFUyc0VhdGxLcElHenQwT2xPMHF2R1drRXVWNkhNZA?oc=5",
-    "source": "블로터",
-    "published": "2026-12-06T07:17:53+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "bloter.net",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 싼타페 하이브리드 미국서 '질주'…연간 최다 판매 경신",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261204173300003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55ZjZ5b1VPUE1xS2lvN3MxQmNrbkpnZDk5ZWFqZjhIWGR5cWlXLTlSSzlsN1RvY2FxMWJ6YzNiT2xwbFRHcjlaMDFudEpGUlQ3Y09pODV5MmtpSlBwa0RuWdIBYEFVX3lxTE55ZjZ5b1VPUE1xS2lvN3MxQmNrbkpnZDk5ZWFqZjhIWGR5cWlXLTlSSzlsN1RvY2FxMWJ6YzNiT2xwbFRHcjlaMDFudEpGUlQ3Y09pODV5MmtpSlBwa0RuWQ?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-06T07:01:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 4
-   },
-   {
     "title": "유럽연합 의장국 아일랜드, 신차 탄소 90% 감축 제안…한국산 부품 현지산 인정 추진",
     "link": "https://www.g-enews.com/article/Economy/2026/12/2026120606223645312bd56fbc3c_1",
     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1N2cHdINW9Sblkwdi1hS2RyWU0xc2dURjZEME5QdkEzNXRJYmNTdGdLeU43UEtnUUd3RmFjZTMwcGR5aUFHM2tTQ0FwbnhQOE1BRS04WlRHWjc2R3JhX0FZeDJ3LV94YWt0QVBhaWl4bEs4Q3ViSUFlWlo3RXVRZndvbXo?oc=5",
@@ -85,14 +87,16 @@
     "coverage": 1
    },
    {
-    "title": "[K전기차의 대반격①] 메이드인 차이나 '車해전술'…저가형부터 4억대까지 쏟아내",
-    "link": "https://www.newsis.com/view/NISX20261204_0003896278",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQzRHVVc5cWtvYXFCMmFFRXZraUJuZkU4ektES0JNVVEtVnBUVktzQlNWc0p5SldLZl8wUFNabHlhYmF6a0djWXBoS3h2d01URUxZVG1YMFFSRFBCOEZLNNIBeEFVX3lxTE5KLTNVQ01BTXhBYm9tV3Awd0x3ajZwVERKR0R0Q1B5cnJDb2dtbjZrN2ZuVV9Gd09xS240UHpKTTdoX2pWbHNQTlRsczltWmNuWkFVSzcwMkt3RndlcVZoeUlpVGFoNkhJRW4zMHctNmxFY3ZzLVdYSA?oc=5",
+    "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전기차의 대반격②]",
+    "link": "https://www.newsis.com/view/NISX20261203_0003895200",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNlU1cXp0UHYyVHZlSUg1VUZqNGRaWVpqbktEOE5ka3RjcHlFcEgyLUtmcUkxYlIwREpOYzRCcThReG53U1g4aVFQS201X2ZWdmwxLVZva1NXbWN0UlNTSNIBeEFVX3lxTFBiNFFJNWgwbXhWN3A0MmNuanpLa3lUVnNLNlF0czgzNGZOQkFDTU1Cc0ROZ09ua0MyMFlGc2lGRmRqdHJKWU1pTWU5QmtrVnZnVHhUdENlbWRIR3czZlhrd1gyamhDQjRIUnNTelBFTHNWMjh0VDhzMA?oc=5",
     "source": "뉴시스",
-    "published": "2026-12-06T05:00:00+09:00",
+    "published": "2026-12-06T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "현대차"
+    ],
     "topic": "전기차·배터리",
     "domain": "newsis.com",
     "coverage": 1
@@ -114,16 +118,16 @@
     "coverage": 1
    },
    {
-    "title": "관세는 휴전, 기술은 봉쇄···美中 무역전쟁 자동차로 번졌다",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=645020",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51YVZJNlhpcDdpeEJYRG81eDdlV2VQT0RJWmdwMFdpWWJZdm5BQi1CRnB0RW9KazY1YUlWQXlJV3NINFZrdkZWclpiX0RCdU05NVdBOEhoLVI3QllWSmxrSWtjQXJyNllaaHc?oc=5",
-    "source": "서울파이낸스",
-    "published": "2026-12-05T15:00:00+09:00",
+    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
+    "link": "https://www.yeongnam.com/web/view.php?key=20261205024484805",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5",
+    "source": "영남일보",
+    "published": "2026-12-05T17:59:48+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "seoulfn.com",
+    "topic": null,
+    "domain": "yeongnam.com",
     "coverage": 1
    },
    {
@@ -361,7 +365,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
