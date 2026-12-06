@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:27:26.151233+09:00",
+ "updated": "2026-12-07T08:31:29.502295+09:00",
  "categories": {
   "domestic": [
    {
@@ -15,7 +15,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 21
+    "coverage": 23
    },
    {
     "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
@@ -31,6 +31,21 @@
     "coverage": 1
    },
    {
+    "title": "[낙인점검-현대차증권] ③저비용 지배력...자리는 그룹이, 자금은 주주가",
+    "link": "https://theviewers.co.kr/View.aspx?No=4342349",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQlYxdGxqUks1MnZHS0pVcTlXck5Gb3p5aTBrX0pMT1JndndVRGJWU3RLUFJMb1ZFMTJ3bEdRYVVhUmxIS3lwLWFBcjdBNzVaeHBsTVlleWI?oc=5",
+    "source": "뷰어스",
+    "published": "2026-12-07T07:01:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "theviewers.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "[원빌딩 시선] 기계식 주차장, 전기차 시대의 새 리스크가 되다",
     "link": "https://www.newstopkorea.com/ko-kr/articles/49540",
     "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ3JfMEVyTng3b19QTlhDZVdxdHVSbDN5MXNnT0ZnX2lkMDQ3SmxpcUJJZVphOW83b0VDM29MVW9yTElNZnRGRXJRcDNnZGh0R044ckxpd0NLRlZrZXc?oc=5",
@@ -41,21 +56,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "newstopkorea.com",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 전용이라던 현대차 신공장, 검은 위장막에 엔진을 숨겼나[르포]",
-    "link": "https://www.viva100.com/article/20261206500680",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTnVySlJWcXllU2RXZDJ3SUc1Ukc3amZzd1dCTUZLb3pLTHNaWV9MUmF1OUx6TWd1am8zSVlaZjlkRUZRUVNlSFFtaXBpZDJ3b0xGVVp2blNJZw?oc=5",
-    "source": "브릿지경제",
-    "published": "2026-12-07T06:25:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "viva100.com",
     "coverage": 1
    },
    {
@@ -193,6 +193,26 @@
     "coverage": 3
    },
    {
+    "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
+    "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-06T20:56:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "지리, 역사상 가장 효율적인 엔진 개발",
+    "translated": true,
+    "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
+    "points": [
+     "지리, 48.4% 열 효율 달성한 하이브리드 파워트레인 개발했다.",
+     "중국 자동차 기업이 전통적 기술로도 최고 수준 달성했다."
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
     "title": "Xpeng puts a bullish price on its consumer humanoid robots",
     "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
     "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpEUkZfbTJrM3Y0SWJXT2k5OU1ZaFljMS0zeG5tMm1nQ1QwU2dtVEdrMHN5SkZKaDlSSjFfQkxfX1pCaFR2WG9kc245Ul90OGZmRWNtRlhpaUNwdkJuRU0yUEZZQkRHODB4ZlBJSzBzNnQ0bHF3MjgzQ0RaNlVRenVRM1I5VUhWRXQxc2I3ek5GMWRG?oc=5",
@@ -319,28 +339,6 @@
     "topic": null,
     "domain": "reuters.com",
     "coverage": 1
-   },
-   {
-    "title": "Major Stellantis shareholders reiterate support for CEO, Bloomberg reports",
-    "link": "https://www.reuters.com/business/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2QtZHl0QWZJTXpjdkRMT3M5YVVvZnN4VUNvOWlRWXlOZXBORHhHTWMzRjF6eTNIZWdKNlI2TndubzBpNk1GY1JTUEIyd2lFZ0VZU29lUWQxdGdtSTRjc3R4aWgyemxZeld1VWJIX2QtR0p2SDh5djlzdUItYWJnWGlKTVF2WEwyaEJBa1lMa0tqcWYyRWJZU1pjZDQxNmd1MldnUWRWeXoyMnJBLUZVNC1UY04?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T17:55:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Stellantis 주주들, CEO 지지 재확인",
-    "translated": true,
-    "summary_ko": "Stellantis의 상위 3대 주주는 금요일 늦게 Bloomberg에 자신들이 지지한다고 말하면서 자동차 제조업체의 CEO에 대한 지지를 거듭 밝혔습니다.",
-    "points": [
-     "Stellantis 상위 3대 주주는 Bloomberg에 CEO 지지를 재확인했다.",
-     "주주들은 자동차 제조업체의 경영 방향에 대한 신뢰를 표명했다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 2
    },
    {
     "title": "Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo",
