@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-07T04:42:04.456524+09:00",
+ "updated": "2026-12-07T05:37:50.476110+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹 PV5 WAV 영상 ‘더 무빙 룸’, 국내 광고·CSR 어워드 2관왕 달성",
+    "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63377",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IZnI0Nk5oWEZsWGdZOVdLVS1XM3JtZlFkV3hCcGd3dkpDZk1yYjlOUFBQWWV3ZWNHQlVrZ3QxQk9Eb1NoV3lwaVdBSEliNXpqdTFIblRsdXZBeDFlMUdfV0oya0VlREl6YlZjU0YtM3RJOUlrakE?oc=5",
+    "source": "데일리카",
+    "published": "2026-12-07T04:58:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "dailycar.co.kr",
+    "coverage": 26
+   },
    {
     "title": "[ESG 리더 증권사④] 현대차증권, 탄소 감축에 선제 투자…기후변화 대응도 금융 본업으로",
     "link": "https://www.news2day.co.kr/article/20261206500048",
@@ -44,21 +59,6 @@
     "topic": "인사·경영",
     "domain": "mt.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "정비망·車금융만으론 한계...기아 유럽전략서 해답 [중국車 공습 ④] 국내 완성차 대응",
-    "link": "https://www.fntimes.com/html/view.php?ud=202612041808132714dd55077bc2_18",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9maGZxcEphbzdSRGNHVV9td0RsWXZqTDBNWmttX0VGSkJjUk11Z25keHRJS0ZrTTZTcUJvRVZzd212aDJJaHlxbHVTeGVxNDBFTVNTc0RjOTY5MkxyRFY3WFJvQmxlcVRtX0ZfN3VYWHZidk1zTFpoUTdlUHc?oc=5",
-    "source": "한국금융신문",
-    "published": "2026-12-07T00:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "fntimes.com",
-    "coverage": 1
    },
    {
     "title": "11월 신차 등록, 국산 승용차 줄고 수입차 늘었다···테슬라 모델 Y 독주",
@@ -164,7 +164,7 @@
     ],
     "topic": "실적·판매",
     "domain": "dailysabah.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
@@ -325,14 +325,14 @@
     "title_ko": "Dodge Charger SRT Cup 차량 공식 데뷔 예정",
     "translated": true,
     "summary_ko": "Dodge Charger SRT Cup 자동차 한 쌍은 브랜드가 2027 시즌 미국 스톡 자동차 경주의 최고 비행으로 복귀하는 역할을 할 것입니다.",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "caranddriver.com",
-    "coverage": 3,
     "points": [
      "Dodge는 2027년 시즌 Kaulig Racing에 두 대의 Charger SRT Cup 차량을 운영할 계획이다.",
      "차량은 2월 Daytona International Speedway에서 공식 트랙 데뷔를 할 예정이다."
-    ]
+    ],
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "caranddriver.com",
+    "coverage": 3
    },
    {
     "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done",
