@@ -150,7 +150,7 @@
     "published": "2026-12-07T19:19:15+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐의 청사진으로 여겨지는 노동 계약으로 메르세데스 주가 상승",
+    "title_ko": "메르세데스, 노동 협약으로 주가 상승",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": "실적·판매",
     "domain": "kfgo.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "메르세데스-벤츠는 노동 협약으로 독일 공장 폐쇄를 막고 주가 상승",
+     "70억 유로 투자로 근로자 주간 근무 시간 2.5시간 추가로 합의"
+    ]
    },
    {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
@@ -169,7 +173,7 @@
     "published": "2026-12-07T17:31:19+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다 주가는 시카마 사장 취임 후 2.9% 상승",
+    "title_ko": "혼다 주가 시카마 사장 선임 소식에 상승",
     "translated": true,
     "summary_ko": "혼다 주가는 일본 2위 자동차 제조사가 회사 베테랑인 마히토 시카마를 선임할 계획이라는 보도 이후 월요일 2.9% 상승했습니다.",
     "companies": [
@@ -177,7 +181,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "혼다 주가 시카마 사장 선임 소식에 2.9% 상승했다.",
+     "시카마는 회사 베테랑 엔지니어로 내부 승진 예정이다."
+    ]
    },
    {
     "title": "Chinese Carmaker GAC to Sell Controlling Stake in Logistics Unit for USD330 Million to Boost Performance",
