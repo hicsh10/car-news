@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T00:53:55.771886+09:00",
+ "updated": "2026-12-08T01:52:41.142646+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활",
+    "link": "https://www.hankyung.com/article/2026120749331",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-08T01:19:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/news/6051677",
@@ -14,19 +27,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 2
-   },
-   {
-    "title": "이녹스리튬, 무역의 날 '700만불 수출탑' 수상",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66463",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWFNJMExfRlYtV1ExeXhLOWtaZk1NNjE4ckJsUTQ4OV9EMlIyX0p2NzNqTUs4RFpqSUd1MEFVRU5ObnFJanQ3bE9QZzB1aWV2ZjA0cmdIT0Jta294eTNyZFdNTUVVdw?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-07T22:35:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "thelec.kr",
-    "coverage": 1
    },
    {
     "title": "출시 5년 만에 '녹슨 캐스퍼'...GGM·현대차 \"조사 중\"",
@@ -72,6 +72,19 @@
     "coverage": 1
    },
    {
+    "title": "서해구 자동차정비업계 한자리에...전문정비사업조합 서해구지회 송년의 밤 개최",
+    "link": "https://www.asn24.com/news/articleView.html?idxno=598352",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTXpKX0hDaWE0c3ZZNXZkOGdROTJCY19Tb1FxYnJoNU85UThHRndWV2QxMVZsOHVUVTZTSzYxRUJsNWdmU001bTJQVG5XSEwySUFyM3hTT3l2akh6TlpDNHo1a3ExOVU?oc=5",
+    "source": "경인신문",
+    "published": "2026-12-07T19:03:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "asn24.com",
+    "coverage": 1
+   },
+   {
     "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
     "link": "https://www.kyeonggi.com/article/20261207580461",
     "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
@@ -85,29 +98,19 @@
     "coverage": 2
    },
    {
-    "title": "12월 첫째 주 신차 견적 국산차 강세…K5·모델Y ‘즉시출고’ 문의 눈길",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120716485746724debea800_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkhYNmVxMlZjQkxmVDlyZUlBYUJJc1dRckg0SU9vdmd6SHktUGU5SE82ckpzN2V3ZG92UURPek5nUkxnNWZOYzJvZkJHY21Ib1dlOHc5aXBCMXBud0tvc3VrZ1V6RnlhY1lBeUhLc25ub0wtX0JxWDRGZjV3X0NHSEhCSQ?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-07T16:53:15+09:00",
+    "title": "코나·스포티지 세대교체… 내년 신차 쏟아내는 현대차·기아",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002805",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4T3drdkZ5ZUdUd0c3LVBpUk04dW02eGh0a0tzdnFCSjFOQjNqdTR3aEtEbW5SSUtUVzRVTEJRT19kODNCWE1fOHFxSDhVUEVfYnR6MU5hRWdXZG5CQ3pyNzQ3ZWdYdzd3U2F1cTVn?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-07T17:44:33+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 2
-   },
-   {
-    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
-    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
-    "source": "임팩트온",
-    "published": "2026-12-07T15:49:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "impacton.net",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "asiatoday.co.kr",
     "coverage": 1
    },
    {
@@ -139,24 +142,77 @@
   ],
   "global": [
    {
-    "title": "Proton e.MAS nears 40k units in 2026, helps propel the national automaker past the 200k mark",
-    "link": "https://newswav.com/article/proton-e-mas-nears-40k-units-in-2026-helps-propel-the-national-automaker-pa-A2612_9tyGNP",
-    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHJBbmtNRU1lbUpQOUNNQ2lWRjZQLTd3RmZIU29hM1VtemxfbFZOZTFubE1JZGZlaC1qYnMwcnZiNTNfSWlGNW03NzhjUlhXUUV1dFlRTmhUcG5mRnJIQWFqb0pRMzBoX1k2UTBlQ0RfdEx5Mi12Q0g3N2NudmVxdmNiWW5iUHZwTk1KNkFGbU9RWkJqcThjWmVIX2Q1alhKbmFVNWR5Z25KUW9yTnBGcUUtSFEyMVk?oc=5",
-    "source": "Newswav",
-    "published": "2026-12-08T00:14:56+09:00",
+    "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
+    "link": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/",
+    "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5",
+    "source": "Charged EVs",
+    "published": "2026-12-08T01:46:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Proton e.MAS, 2026년 4만대 판매 목표 달성 중",
+    "title_ko": "팩토리얼, 전고체 배터리 기술 고도화 위해 글로벌 자동차 제조사와 개발 계약 체결",
     "translated": true,
-    "summary_ko": "프로톤의 전동화 서브 브랜드인 프로톤 e.MAS는 2026년 11월 현재까지 누적 판매량 38,812대를 기록했습니다. 이는 국내 자동차 제조업체의 신에너지 차량(NEV) 라인업이 곧 다가온다는 의미입니다.",
+    "summary_ko": "이번 계약으로 팩토리얼의 파트너 네트워크는 세계 10대 자동차 OEM 중 6개사로 성장했으며, 이는 함께 미국과 유럽 전기 자동차 시장의 약 49%를 차지합니다.공동 개발…",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "chargedevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
+    "link": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmVyM19EZ0dJNUwtWEZVbVd6elNMaEVOQ3A1UGZYaEd1TW1uYUR4eVNYdm9tMDJ4ZHB3dzg2TjBnNm1MaVl3Q1VCTndCSjdkaDk0OE91anNQZ1lBYVF5aXlscUlpYUhEbkw5eFNKSGhqVXVRLW1ENW9OYXo4RFNWWmE0Rng4Zw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-08T00:57:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "SSP 플랫폼을 기반으로 한 폭스바겐의 첫 EV는 결국 골프가 아닐 것이다. 하지만 그 이상의 것이 있다.",
+    "translated": true,
+    "summary_ko": "결국 오랫동안 기다려온 전기 골프가 폭스바겐의 새로운 SSP 플랫폼에서 처음으로 데뷔하는 것은 아닐 것입니다. 폭스바겐 확인…",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
+    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T00:42:06+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스 주가 노동 계약으로 상승",
+    "translated": true,
+    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
+    "points": [
+     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
+     "노동 계약으로 독일 공장 폐쇄를 막았다."
+    ],
+    "companies": [
+     "벤츠",
+     "폭스바겐"
+    ],
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Automaker Saves Seven Figures With IoT Invent Asset Tracking",
+    "link": "https://wiot-group.com/think/en/news/iot-invent-automotive-asset-tracking-seven-figure-savings/",
+    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0VIVFNuU1FGTkE2ZWZUcXZiRTRKdFdzQk54S0VPR0ZIZElLb1dkT3lNR0UySDllc3FnanBONHJWNFViSE1XVkt4Rng0Z2xXZnY5RC1hMzVoNUpSdnFXVk1Hakp2VDhhU2x2d0Etamp2cmNEcEZid0gtM2lZVlFpZVBZSkdUeXI5cEZoUGRWeGJYeFlKVklPdGVtYw?oc=5",
+    "source": "WIoT Group",
+    "published": "2026-12-07T23:04:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "자동차 제조업체는 IoT 발명 자산 추적을 통해 7자리 숫자를 절약했습니다.",
+    "translated": true,
+    "summary_ko": "IoT Invent는 글로벌 자동차 제조업체가 GPS, LTE 및 BLE 자산 추적을 사용하여 적재 캐리어 요구 사항을 26% 줄이고 운송 및 유휴 시간을 절반으로 줄이도록 지원합니다.",
     "companies": [],
     "topic": null,
-    "domain": "newswav.com",
-    "coverage": 1,
-    "points": [
-     "Proton e.MAS는 2026년 11월까지 3만8,812대 판매하며 NEV 목표 4만대에 가까워졌다.",
-     "Proton 전체 판매량은 20만대를 넘어서며 24년 만에 역대 최고 기록을 달성했다."
-    ]
+    "domain": "wiot-group.com",
+    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
@@ -181,52 +237,6 @@
     "coverage": 3
    },
    {
-    "title": "Detroit Automakers Mostly Walk Away From European Market",
-    "link": "https://sg.finance.yahoo.com/news/detroit-automakers-mostly-walk-away-120000985.html",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDJaYzZzbk1zSlBNbmJHaDd3Q0FlQkFXSXlOdVR4VmI0cHZlRFBON3c1SmM1Vk56SG1pSTBtbFpsR2czZVpGQlNVQjdoRzV4Z2Z6NFZqLV9EUjZ5Vkc3NTdONklObmlCZGRQdVY2TTE4WkFXS3VjSkRFWERYVXZOOG9ac0V1Szl3clVndg?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-12-07T21:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "디트로이트 자동차사, 유럽 시장에서 철수 확대",
-    "translated": true,
-    "summary_ko": "디트로이트 자동차 제조사들이 유럽에서 멀어지고 있다. GM은 거의 10년 전에 퇴사했습니다. 포드가 독일의 주요 공장을 폐쇄한다.",
-    "points": [
-     "포드는 2028년 독일 쾰른 공장 폐쇄를 발표하며 2,300명 일자리 감소를 예고했다.",
-     "GM은 2017년 유럽 시장 철수 후 Opel과 Vauxhall을 PSA 그룹에 매각했다."
-    ],
-    "companies": [
-     "포드",
-     "GM"
-    ],
-    "topic": "생산·공장",
-    "domain": "sg.finance.yahoo.com",
-    "coverage": 1
-   },
-   {
-    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
-    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T18:56:16+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스 주가 노동 계약으로 상승",
-    "translated": true,
-    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
-    "points": [
-     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
-     "노동 계약으로 독일 공장 폐쇄를 막았다."
-    ],
-    "companies": [
-     "벤츠",
-     "폭스바겐"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
     "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
@@ -249,26 +259,26 @@
     "coverage": 4
    },
    {
-    "title": "Chinese Carmaker GAC to Sell Controlling Stake in Logistics Unit for USD330 Million to Boost Performance",
-    "link": "https://www.yicaiglobal.com/news/chinese-carmaker-gac-to-sell-controlling-stake-in-logistics-unit-for-usd3299-million-to-boost-performance",
-    "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOay1oMDNsZ3ZvQjA1YzRsVmtDeWdpWDlZTVlKU1Zwa01FdjFzejMzdFhVMTVndlloVFl2dUE1OEpvWmswZThDQVgwT3k2cU96Qjc2b0lOSXhWOVptM2ZsVkZqUWMzVkdoV3NBTFE0NlBjRkNXOEFKMGwzQ1dTd0RjbTNLMnF6OHJVd2x5RnR5OElMRndZaFEtS092ZDE1QlVoNW5ONHA3NEZGWG1ReVhXOGNDNW5CYUpYR21jZndOWHpWRHQ0TkktbTgtc1RLQXlSaDBFVA?oc=5",
-    "source": "Yicai Global",
-    "published": "2026-12-07T16:15:57+09:00",
+    "title": "New GM patent extends winter range by using brakes to heat the cabin",
+    "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlRhRHBhZmozVEhDTlplV1BmN0ptZHBvY0dMTGFETkkzcDFJajFOV0ljVXFIQ3o2TVBwR0wwNjJuLWhuM3l4TE1UVmlMa3JhSUJjcUhhQkpwVkJmdXFNSkdEOVhBWmNJTFRLR2swVmwtdmFvbFBUNWdPOW45Rlh5LTg5LVFJSXVEcTZrVWFodlUxYkNiUmkyeE8zT3NRSXR4OVE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-07T09:45:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GAC, 물류 부문 지분 매각으로 실적 개선 추진",
+    "title_ko": "GM, 브레이크 열로 EV 실내 가열해 주행 거리 확장",
     "translated": true,
-    "summary_ko": "(Yicai) 12월 7일 -- GAC 그룹은 적자 실적을 개선하기 위해 중국 국영 자동차 제조업체의 물류 자회사의 지배 지분을 22억 위안(미화 3억 2990만 달러)에 매각할 계획입니다.",
+    "summary_ko": "전기 자동차는 극한의 추운 날씨에 주행 거리가 감소하는 경향이 있습니다. 그러나 그 손실의 대부분은 자동차 실내를 가열하는 데 소비된 에너지로 인해 발생합니다. General Motors의 새로운 특허는 이러한 현상을 줄여준다고 주장합니다.",
     "points": [
-     "GAC, 물류 자회사 지분 51%를 3억2990만 달러에 매각한다.",
-     "매각으로 모회사 순이익 약 18억 위안 증가할 것으로 예상된다."
+     "GM은 브레이크 폐열을 활용해 EV 실내를 가열해 주행 거리 감소를 줄인다고 주장한다.",
+     "추운 날씨에 전기 히터 작동으로 주행 범위가 30~40% 줄어드는 문제를 해결하려 한다."
     ],
     "companies": [
-     "GAC"
+     "GM"
     ],
-    "topic": "실적·판매",
-    "domain": "yicaiglobal.com",
-    "coverage": 1
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
@@ -288,28 +298,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
-    "link": "https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01Mm50NXI3ZmFnU2lmeEFkV21ZWlNXTGNJanBKWHlYSTRseGRySnRGcmFOTXN5MFFiREFYLWhUODVURjEzbUxuSHVRaUFFcHZJVXF3T3FwYWxKZXVIVzFEOG1IbGRXY3lweE4tRVVBdUstMVNOUTYzWg?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-07T00:04:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스, EV에 화염 효과 적용",
-    "translated": true,
-    "summary_ko": "새로운 특허 출원은 메르세데스가 레이저, 인공 배기 파이프 및 수증기를 사용하여 역화 연소 엔진의 드라마를 재현할 수 있는 방법을 설명합니다.",
-    "points": [
-     "메르세데스가 EV에 화염 효과를 구현하는 방법을 특허로 출원했다.",
-     "레이저와 인공 배기 파이프 등을 활용해 역화 연소 엔진의 시각 효과를 재현한다."
-    ],
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
     "coverage": 1
    },
    {
