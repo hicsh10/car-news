@@ -21,7 +21,15 @@
 "summary_en": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked …",
 "title_ko": "E-quipment 하이라이트: Einride, 레벨 4 자율 스노우 탱크 공개",
 "summary_ko": "Einride AB의 스웨덴 자율주행 전문가들은 완전 자율주행 세미트럭으로 경쟁사에 모습을 드러내는 것에 만족하지 않고 L4 자율주행 추적 트럭 출시와 함께 눈 덮인 슬로프를 목표로 삼았습니다.",
-"url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/"
+"url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+"ai": {
+"title": "Einride, L4 자율 스노우 탱크 출시",
+"points": [
+"Einride, 눈 덮인 경사면을 이동할 수 있는 L4 자율 추적 차량 BV 206 출시",
+"BV 206은 85kWh 배터리로 -40°C까지 작동하며 30분 내 80% 충전 가능"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVra2hOWTRObXJESzNzQ19QTmx1Skp4VkswRzhXZlRQajZLblZZYURCZk90eTJiM0dOZV9Xb3RKX2RsNGVENEVJbkZseTVOd2stRzVDQ1g3TG80T1czSGw4Q0puckQyMVVwMnQ4cTJieTBxV1VNZlZQeGp3V05xLWUwN1FvLWZMT29acEtwTQ?oc=5": {
 "t": "2026-12-07T12:55:20.462072+09:00",
@@ -29,7 +37,8 @@
 "summary_en": "Islam Times - German car manufacturers are falling further behind their international counterparts, an analysis by consultancy EY showed.",
 "title_ko": "보고서: 독일 자동차 제조업체, 3분기 25억 유로 손실 기록",
 "summary_ko": "Islam Times - 컨설팅 회사 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다.",
-"url": "https://www.islamtimes.com/en/news/1316134/report-german-carmakers-post-2-5bln-q3-loss"
+"url": "https://www.islamtimes.com/en/news/1316134/report-german-carmakers-post-2-5bln-q3-loss",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlRhRHBhZmozVEhDTlplV1BmN0ptZHBvY0dMTGFETkkzcDFJajFOV0ljVXFIQ3o2TVBwR0wwNjJuLWhuM3l4TE1UVmlMa3JhSUJjcUhhQkpwVkJmdXFNSkdEOVhBWmNJTFRLR2swVmwtdmFvbFBUNWdPOW45Rlh5LTg5LVFJSXVEcTZrVWFodlUxYkNiUmkyeE8zT3NRSXR4OVE?oc=5": {
 "t": "2026-12-07T12:55:16.794147+09:00",
@@ -37,7 +46,15 @@
 "summary_en": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that …",
 "title_ko": "새로운 GM 특허는 브레이크를 사용하여 실내를 가열함으로써 겨울 주행 가능 거리를 확장합니다.",
 "summary_ko": "전기 자동차는 극한의 추운 날씨에 주행 거리가 감소하는 경향이 있습니다. 그러나 그 손실의 대부분은 자동차 실내를 가열하는 데 소비된 에너지로 인해 발생합니다. General Motors의 새로운 특허는 이러한 현상을 줄여준다고 주장합니다.",
-"url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/"
+"url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+"ai": {
+"title": "GM, 브레이크 열로 EV 실내 가열해 주행 거리 확장",
+"points": [
+"GM은 브레이크 폐열을 활용해 EV 실내를 가열해 주행 거리 감소를 줄인다고 주장한다.",
+"추운 날씨에 전기 히터 작동으로 주행 범위가 30~40% 줄어드는 문제를 해결하려 한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdmZvMWp2YXV2ZERxcFl1UjFObks0UUhIRElIS1Zma1NaLTcxZGdoM212SWpPYVZFeXotN1hLVWVBdFhPQjY0cUJueldaNGR5UVh6RUkxTXc1QXo3UnJyNldDUGdVWDA?oc=5": {
 "t": "2026-12-07T12:55:13.932303+09:00",
@@ -154,7 +171,15 @@
 "summary_en": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
 "title_ko": "태국의 EV 세금 인상으로 인해 가격이 오르기 전에 구매가 급증합니다.",
 "summary_ko": "내년 초 시행되는 세금 변경에 앞서 소비자들이 연소 엔진 모델을 업그레이드하거나 교환하려고 함에 따라 태국의 전기 자동차 판매가 증가하고 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
+"url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+"ai": {
+"title": "태국 EV 세금 인상으로 전기차 구매 급증",
+"points": [
+"태국 소비자들이 내년 초 세금 인상 전에 전기차를 구매하고 있다.",
+"연소 엔진 차량 대신 전기차로 업그레이드하는 추세다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidkFVX3lxTE16TTNUaFc0Y0prcFBkeUdiVTlIakQzTHJkTWw5N3VFSERVdDBweDBSR0l2Z0JSSk5ZSEdsakd5NWt3Z085ZURWMkZ3OHdUYTJmWXNCNFNYOXpETG1uUS1zZVVMUWpHdWh4a0MweHJDVUZNajRueWc?oc=5": {
 "t": "2026-12-07T08:27:37.965993+09:00",
