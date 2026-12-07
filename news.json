@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-07T18:17:48.210789+09:00",
+ "updated": "2026-12-07T19:59:06.182664+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
+    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-07T19:29:40+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "판교 '미래의 길'…경기 자율주행 시대 앞당긴다",
+    "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338789",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMkRBTUtpdE1XMnhrLTZtWkdyV1hSbE4tY3lJYURYZGxpUmhpT1MzWTRlWTdtandXcHlObTdLWjIxNm4yWl9CMHlqaG83c2FXUVEtbVVIcFJrVEN3VkF5UTM4eFNmRHMwVFFkQng1M3A?oc=5",
+    "source": "인천일보",
+    "published": "2026-12-07T19:18:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "incheonilbo.com",
+    "coverage": 1
+   },
    {
     "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
     "link": "https://www.kyeonggi.com/article/20261207580461",
@@ -16,6 +44,21 @@
     "coverage": 2
    },
    {
+    "title": "현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나",
+    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425597",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qdXZnZnNMMVVNczNRT25LSlR4LVJKYVY0TVlGaGVsdWxweHNTcUdDOWpIbS15Q0FsR0RnS1JVVjZ5V01JXzd2eTUxNl9odlJ6LU9GMkg1X2l5UzV0R2IxeWtrcUkxZ3VxY0JNWmpNZFItQWdpaUHSAXZBVV95cUxOanV2Z2ZzTDFVTXMzUU9uS0pUeC1SSmFWNE1ZRmhlbHVscHhzU3FHQzlqSG0teUNBbEdEZ0tSVVY2eVdNSV83dnk1MTZfaHZSei1PRjJINV9peVM1dEdiMXlra3FJMWd1cWNCTVpqTWRSLUFnaWlB?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-07T18:03:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "sisajournal-e.com",
+    "coverage": 1
+   },
+   {
     "title": "경찰, '중국산 부품 국산둔갑 의혹' 현대차 고발건 서초서 배당",
     "link": "https://www.yna.co.kr/view/AKR20261207148800004",
     "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41LWFWbzJZci1PeVRjYzZTSk9FSWRlMnJmRzBJTmNjNlZxLWVmSWJQX0RhRFdhMFhfemRaNFRmdnJFWENnT2lmUnBXM0pWNFhyalg5TmZ6NjJYR0HSAWBBVV95cUxQclRWMkgtX3lKa2tKSjVFdl9DNFlBNllzYTBUcEJoTDBQT2Z6LWw5dkszeWl5WWRNdUFHa0NHSV9YZHFiTmpkUDBJUHpMemk0Ym5tVGV0dUU3M3BrYjhoa1M?oc=5",
@@ -28,7 +71,7 @@
     ],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 8
+    "coverage": 10
    },
    {
     "title": "12월 첫째 주 신차 견적 국산차 강세…K5·모델Y ‘즉시출고’ 문의 눈길",
@@ -42,47 +85,6 @@
     "topic": "실적·판매",
     "domain": "g-enews.com",
     "coverage": 2
-   },
-   {
-    "title": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발",
-    "link": "https://www.segye.com/newsView/20261207504679",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOUhESDVpSnM3dVJaUEtvUWc0OVI3aF9aVnVvTl9SOXFfVm01bDdiaHBreFplYjgtSy0xTUtwc003aXdzVWNkV1JHemRKcDlyZlc5TUVfU1TSAVRBVV95cUxNYV84RUU1VTNreVkxcjl1UHl6Q25uWjlQR1EtaW9sUDRxUmdIUTVlbzdCdEZ2bzZVczlGR2tTM2tITEJVZnZkRGpJeFBOeFBaWlhSOTc?oc=5",
-    "source": "세계일보",
-    "published": "2026-12-07T16:16:50+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "segye.com",
-    "coverage": 3
-   },
-   {
-    "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
-    "link": "https://www.etnews.com/20261207000127",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbDdGSW93VDNJdnlBcEpkSnpPaFJDVWp2X1JhSDUxd3haQXk0eURLSHJucHZBYlI4VXRDVWdyclBoMGZpcTZtR3dMWkJvdw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-07T16:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "etnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "빛초롱축제 보러 갈 때 타볼까? 청계천 자율주행버스 이용팁",
-    "link": "https://mediahub.seoul.go.kr/archives/2020250",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQ1gzeUc2dWNtbDJKeFQyMDlBdjVRRWJJcVYyTVVSbXJxNnpaX3lxUFF5aEcwVmp5aDEtLTZrdGNQZ2d5aDFtbGhoeVMwOGZjU2Jxbms1Zjg?oc=5",
-    "source": "서울특별시",
-    "published": "2026-12-07T14:30:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "mediahub.seoul.go.kr",
-    "coverage": 1
    },
    {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
@@ -136,10 +138,47 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 27
+    "coverage": 22
    }
   ],
   "global": [
+   {
+    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
+    "link": "https://kfgo.com/2026/12/07/mercedes-shares-get-boost-from-labour-deal-seen-as-blueprint-for-vw/",
+    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEt3UGp2RlRmdHAzcGdaQXY5S21vZk93LVZKTjFxZWRMc2x4cG9jYkVHeldqUUJiNlJ5d25kN2FjMW1maERXS3FwUFNCckFudHBVcTdkSkY0Vmp1SFBkcGx1SU5HNGdMYmZ2Nmh2b3VXcVZyUUNqQlktYlFqOE1DcjVxYXVBSDRzeENpS1FvNTBXSjhfN0NtMXhnX3k?oc=5",
+    "source": "The Mighty 790 KFGO",
+    "published": "2026-12-07T19:19:15+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐의 청사진으로 여겨지는 노동 계약으로 메르세데스 주가 상승",
+    "translated": true,
+    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
+    "companies": [
+     "벤츠",
+     "폭스바겐"
+    ],
+    "topic": "실적·판매",
+    "domain": "kfgo.com",
+    "coverage": 2
+   },
+   {
+    "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
+    "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T17:31:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다 주가는 시카마 사장 취임 후 2.9% 상승",
+    "translated": true,
+    "summary_ko": "혼다 주가는 일본 2위 자동차 제조사가 회사 베테랑인 마히토 시카마를 선임할 계획이라는 보도 이후 월요일 2.9% 상승했습니다.",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 4
+   },
    {
     "title": "Chinese Carmaker GAC to Sell Controlling Stake in Logistics Unit for USD330 Million to Boost Performance",
     "link": "https://www.yicaiglobal.com/news/chinese-carmaker-gac-to-sell-controlling-stake-in-logistics-unit-for-usd3299-million-to-boost-performance",
@@ -151,36 +190,16 @@
     "title_ko": "GAC, 물류 부문 지분 매각으로 실적 개선 추진",
     "translated": true,
     "summary_ko": "(Yicai) 12월 7일 -- GAC 그룹은 적자 실적을 개선하기 위해 중국 국영 자동차 제조업체의 물류 자회사의 지배 지분을 22억 위안(미화 3억 2990만 달러)에 매각할 계획입니다.",
+    "points": [
+     "GAC, 물류 자회사 지분 51%를 3억2990만 달러에 매각한다.",
+     "매각으로 모회사 순이익 약 18억 위안 증가할 것으로 예상된다."
+    ],
     "companies": [
      "GAC"
     ],
     "topic": "실적·판매",
     "domain": "yicaiglobal.com",
-    "coverage": 1,
-    "points": [
-     "GAC, 물류 자회사 지분 51%를 3억2990만 달러에 매각한다.",
-     "매각으로 모회사 순이익 약 18억 위안 증가할 것으로 예상된다."
-    ]
-   },
-   {
-    "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
-    "link": "https://www.reuters.com/world/india/indias-ashok-leyland-hikes-commercial-vehicle-prices-by-up-25-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmN4MmZVb0ZmVWVTVHFqR0dDQ19UcmNYUW5JWllUUW11OGhXaG5qVDVjNGFvLXh2OXRtQzgxZzJNLTdfTWJTWHR4T1VIZXdzS1pmR3dLY2FrTUZUUVpKSVZYZXFaUE5pLTYtaVZpZkxGM204bmN2X05oOFo1WHNzVm9KZEhfSGYwd3pTSDdIb3BMWjJ3U25rY3hLMnFicGN3d3FOcG4yVGpRVmluYmc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T16:03:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "인도 Ashok Leyland, 상용차 가격 2.5% 인상",
-    "translated": true,
-    "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "Ashok Leyland이 중형·대형·소형 상용차 가격을 최대 2.5% 인상한다.",
-     "원자재 가격 상승 영향으로 2027년 1월부터 가격 인상이 적용된다."
-    ]
+    "coverage": 1
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
@@ -208,7 +227,7 @@
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-07T08:07:48+09:00",
     "category": "global",
     "lang": "en",
@@ -245,30 +264,6 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 1
-   },
-   {
-    "title": "German automakers lose ground as global rivals accelerate",
-    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWV0VFNEQlJuZk55LTV3X2dzVUZvTnRxWnpqWGhSbFFpOXlfV2QyS1VLRVlPSFFMMXhTME5CVjNvOEVjWkRRd3I2VGUzNTFXNjRqSlNqZUtWZEFXRldhcVpwMldzUXpEdHNvUjFQRzR0M0ZOdDQxZTN3b1g4allZNVdKZ09SY0gwcEYyVmI0ZGNrZU50SG0xak40NnVIcE1mYTdyRUl5d9IBrAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN?oc=5",
-    "source": "Daily Sabah",
-    "published": "2026-12-06T21:42:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
-    "translated": true,
-    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
-    "points": [
-     "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
-     "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "벤츠",
-     "BMW"
-    ],
-    "topic": "실적·판매",
-    "domain": "dailysabah.com",
-    "coverage": 3
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
@@ -330,7 +325,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
