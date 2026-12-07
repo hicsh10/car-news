@@ -150,7 +150,7 @@
     "published": "2026-12-08T02:14:45+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐 아우디, 미국 공장 지원 대가로 독일 공장 생명줄 제공",
+    "title_ko": "폭스바겐 아우디 독일 공장 생산 지속 제안",
     "translated": true,
     "summary_ko": "폭스바겐 아우디는 월요일 폐쇄 위기에 처한 독일 네카줄름 공장에서 계속 생산을 제안했다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐 아우디가 네카줄름 공장 생산 지속을 제안했다.",
+     "미국 공장 지원을 대가로 독일 공장 생존 기회를 제공한다."
+    ]
    },
    {
     "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
