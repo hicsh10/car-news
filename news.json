@@ -150,13 +150,17 @@
     "published": "2026-12-08T03:59:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "지난 1년간 가격 인하폭이 가장 큰 10개 전기차",
+    "title_ko": "지난 1년간 가격 하락폭 가장 큰 10대 전기차",
     "translated": true,
     "summary_ko": "7,500달러 세금 공제는 사라졌지만 일부 전기 자동차는 1년 전보다 수천 달러 저렴해졌습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대 IONIQ 5는 1년간 7,350달러 가격을 낮춰 최대 인센티브와 일치했다.",
+     "혼다 프롤로그는 15.8% 가격 하락으로 2위를 차지하며 경쟁력 강화 중이다."
+    ]
    },
    {
     "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
