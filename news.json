@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-07T11:09:24.985515+09:00",
+ "updated": "2026-12-07T12:55:03.269508+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
+    "link": "https://zdnet.co.kr/view/?no=20261207105224",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFVsS1RwaUVsTzQwTHdVaGRTeDZxa2tEaUxTdlVkVG9VWjlwVmlYbGU3MW8yc29mYV9FYVc3T1NWZ3owNjBMbzlaZjJ3b1dld09fTXVB?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-07T11:20:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
    {
     "title": "[수입차 Pick] BMW, 신형 X5 충돌테스트 만점…토요타, 그림 공모전",
     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212668",
@@ -20,21 +35,21 @@
    },
    {
     "title": "중국차 공세에 독일 제조업 강성노조 시대 저무나",
-    "link": "https://stock.mk.co.kr/news/view/1212428",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BTzZPdWloMXFLZ2lRaDNKRkQ2aTlTTXR5MWFWU3Z2VTBVRlJWT2pPV1c3LW1hWnZHdUk5ODVHWVB6VlhUdkFwb0Zqd0ozbkFFeVE?oc=5",
-    "source": "매일경제 마켓",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261207056600009",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mWUEyLThHaHdLT2JocU85cnFfWE91dmRCYm0wTkJoVXpFODJmeFNqZm50QmFGMjRIZmtKTTdMRk5xWndNY1YxdGZqMHpmWm5XRTJiUG5GckVVSUdpaHdBYtIBYEFVX3lxTE9mWUEyLThHaHdLT2JocU85cnFfWE91dmRCYm0wTkJoVXpFODJmeFNqZm50QmFGMjRIZmtKTTdMRk5xWndNY1YxdGZqMHpmWm5XRTJiUG5GckVVSUdpaHdBYg?oc=5",
+    "source": "연합뉴스",
     "published": "2026-12-07T10:28:41+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "인사·경영",
-    "domain": "stock.mk.co.kr",
+    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
     "title": "자동차 ISC, 현장 맞춤형 미래차·AX 전문인력 양성 체계 구축 박차",
-    "link": "http://www.mtnews.net/news/articleView.html?idxno=26762",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5neWF0Sldab2YzUGI0eWFtU1lmUGJYQlpxMnA1YmY1RFpMMk9uS3plaUVEVTZpeHpFYVBVeF93NnpZa3VBdmtwblFQYTc4UjdBMXpObEJGUmZwOWpaTmpDZ3Z4ekZOQQ?oc=5",
+    "link": "https://www.mtnews.net/news/articleView.html?idxno=26762",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdmZvMWp2YXV2ZERxcFl1UjFObks0UUhIRElIS1Zma1NaLTcxZGdoM212SWpPYVZFeXotN1hLVWVBdFhPQjY0cUJueldaNGR5UVh6RUkxTXc1QXo3UnJyNldDUGdVWDA?oc=5",
     "source": "기계신문",
     "published": "2026-12-07T10:16:49+09:00",
     "category": "domestic",
@@ -43,21 +58,6 @@
     "topic": null,
     "domain": "mtnews.net",
     "coverage": 1
-   },
-   {
-    "title": "현대차그룹·구몬학습, 수소 문학 공모전으로 공공브랜드 대상 수상",
-    "link": "https://www.mt.co.kr/industry/2026/12/07/2026120709322669519",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcW1jOVE1Ti1nR2JHOE1fYUl6MEhsLUxra0J0alc1dmR0VnFIVHhZamxwZHVjZzRRbzZxRmNHeXRnOEptdjMwNjgtd3BQSWdkdGxBbU5NR0NFMDdEYXpXNHRPcHVoQUUzRmdUQ9IBckFVX3lxTE5YbnAySnlmZ0pvQ1FhNU9sdjhaaGdORUE2WmlJM1NScVZQalc1X0NLcFB5Yl9nazRqdGlkc201MWZVbWpqcDVJRWFyQzJOUnQzeWduOHRZM0dFQVdfcWJ3VXY4eWsxVFdnVnVCTjlRY1E5Zw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-07T09:38:42+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 23
    },
    {
     "title": "자동차 산업의 다음 소프트웨어 전환은 '차 밑'에서 일어난다",
@@ -89,6 +89,21 @@
     "coverage": 1
    },
    {
+    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-kumon-public-brand-award",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-07T09:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 28
+   },
+   {
     "title": "현대차·기아, 11월 中 특허 117건 확보…배터리 화재 진압·로봇 기술 '눈길'",
     "link": "https://www.theguru.co.kr/news/article.html?no=110665",
     "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUS2IxaThVNV82ZmctTFdwX2VQZEtFb0NRS2dJVW1ueS1GRHFjN0kxTXFTVElEWVdnQUtaRXB0d0toczhHVXFQVFlHQ0xkNWEtWDNSNEtjZ2taLVB2TE9MMTlsSQ?oc=5",
@@ -118,21 +133,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 사람 중심 기술 스토리 영상 ‘The Moving Room’ 국내 어워드 2관왕",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-the-moving-room-award-winner",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzEtSXpZVFBSZ29CNllidWE2Q3ltc3dIRGpaWTF6S0FvOXVfb1lPXzJ6QnRldW9xcTFkQlNJY2ZXdGpYSWFZV3F0ZGNtR3kyek1JWXg3T0lXTU94U1hMZk9YeFVyalFadHY0ZW8yclJESUZTRVUzUW9ON0MxaTRCdjFVa243OTFrQUp6S3oydC0wREIw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-07T08:07:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 12
-   },
-   {
     "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
     "link": "https://www.dongascience.com/ko/news/81168",
     "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xQ1FKTTh3VElMQVBWZFFfc3kxZWloSVVLMWZyR2lsZkRHTElzZWFsU2VocFlJSVI1RVpqTUg4cWVGQXRMTWctQU5lX1J6cHRwekxzdw?oc=5",
@@ -147,6 +147,72 @@
    }
   ],
   "global": [
+   {
+    "title": "Report: German Carmakers Post €2.5bln Q3 Loss",
+    "link": "https://www.islamtimes.com/en/news/1316134/report-german-carmakers-post-2-5bln-q3-loss",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVra2hOWTRObXJESzNzQ19QTmx1Skp4VkswRzhXZlRQajZLblZZYURCZk90eTJiM0dOZV9Xb3RKX2RsNGVENEVJbkZseTVOd2stRzVDQ1g3TG80T1czSGw4Q0puckQyMVVwMnQ4cTJieTBxV1VNZlZQeGp3V05xLWUwN1FvLWZMT29acEtwTQ?oc=5",
+    "source": "اسلام تايمز",
+    "published": "2026-12-07T12:29:38+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "보고서: 독일 자동차 제조업체, 3분기 25억 유로 손실 기록",
+    "translated": true,
+    "summary_ko": "Islam Times - 컨설팅 회사 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "islamtimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "New GM patent extends winter range by using brakes to heat the cabin",
+    "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlRhRHBhZmozVEhDTlplV1BmN0ptZHBvY0dMTGFETkkzcDFJajFOV0ljVXFIQ3o2TVBwR0wwNjJuLWhuM3l4TE1UVmlMa3JhSUJjcUhhQkpwVkJmdXFNSkdEOVhBWmNJTFRLR2swVmwtdmFvbFBUNWdPOW45Rlh5LTg5LVFJSXVEcTZrVWFodlUxYkNiUmkyeE8zT3NRSXR4OVE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-07T09:45:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "새로운 GM 특허는 브레이크를 사용하여 실내를 가열함으로써 겨울 주행 가능 거리를 확장합니다.",
+    "translated": true,
+    "summary_ko": "전기 자동차는 극한의 추운 날씨에 주행 거리가 감소하는 경향이 있습니다. 그러나 그 손실의 대부분은 자동차 실내를 가열하는 데 소비된 에너지로 인해 발생합니다. General Motors의 새로운 특허는 이러한 현상을 줄여준다고 주장합니다.",
+    "companies": [
+     "GM"
+    ],
+    "topic": "신차·제품",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-07T08:07:48+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "태국의 EV 세금 인상으로 인해 가격이 오르기 전에 구매가 급증합니다.",
+    "translated": true,
+    "summary_ko": "내년 초 시행되는 세금 변경에 앞서 소비자들이 연소 엔진 모델을 업그레이드하거나 교환하려고 함에 따라 태국의 전기 자동차 판매가 증가하고 있습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
+   {
+    "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+    "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGgydW1FRXJVdmpNT2ZocmI2dWt1ZGhYa3llS2c2MmJfMkd2dmVxcF92QzQ0QVRNNGVCUTc3aFVjY1p0VXo4Yy1VOFMtWU1YZUdrOEtJQzdWMVhucjZMd003SkY0c3NtNFBxQVVPYlhwczI3dG1SQmNMbmRVZ0E3dUJWNE1oUktrX1RjaEw0Y2VvdDhPaHN0Mko4bi13dw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-07T08:02:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "E-quipment 하이라이트: Einride, 레벨 4 자율 스노우 탱크 공개",
+    "translated": true,
+    "summary_ko": "Einride AB의 스웨덴 자율주행 전문가들은 완전 자율주행 세미트럭으로 경쟁사에 모습을 드러내는 것에 만족하지 않고 L4 자율주행 추적 트럭 출시와 함께 눈 덮인 슬로프를 목표로 삼았습니다.",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
    {
     "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
     "link": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
@@ -170,30 +236,6 @@
     "coverage": 1
    },
    {
-    "title": "German automakers lose ground as global rivals accelerate",
-    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate/amp",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN0gGsAUFVX3lxTE5ucGtSTUxCdHRMdHo5a2FBamk1VXFkQ2d6bERIYmdYb0JWdWo2UFpLWUM3LUVHRFBQQzJjYjlQUXdpMnlzWlRPVHVValBraGFKS3NzMl9XVlVRb2JUVzhlelFmemRVNTdEcWxDLWxJNEpfT2xySVFyWVFIaUtaVFdUTV92UkZOQldkYjlKNkExV0ZVVnVPMmxydXlES1hvcmtVVzREWW1SOEpINk0?oc=5",
-    "source": "Daily Sabah",
-    "published": "2026-12-06T21:42:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
-    "translated": true,
-    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤처지고 있습니다. 다음에 대한 수익…",
-    "points": [
-     "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
-     "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "벤츠",
-     "BMW"
-    ],
-    "topic": "실적·판매",
-    "domain": "dailysabah.com",
-    "coverage": 3
-   },
-   {
     "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
     "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
     "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
@@ -211,28 +253,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "Xpeng puts a bullish price on its consumer humanoid robots",
-    "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpEUkZfbTJrM3Y0SWJXT2k5OU1ZaFljMS0zeG5tMm1nQ1QwU2dtVEdrMHN5SkZKaDlSSjFfQkxfX1pCaFR2WG9kc245Ul90OGZmRWNtRlhpaUNwdkJuRU0yUEZZQkRHODB4ZlBJSzBzNnQ0bHF3MjgzQ0RaNlVRenVRM1I5VUhWRXQxc2I3ek5GMWRG?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-06T07:16:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Xpeng, 휴머노이드 로봇에 낙관적 가격 제시",
-    "translated": true,
-    "summary_ko": "XPeng 회장 겸 CEO인 He Xiaopeng은 새로운 휴머노이드 로봇의 전망에 대해 낙관적이며 회사의 미래를 예측했습니다.",
-    "points": [
-     "Xpeng은 휴머노이드 로봇을 30만 위안 이상에 판매할 계획이다.",
-     "IRON 로봇은 82개의 자유도와 1,500개 이상의 촉각 감지 지점을 갖췄다."
-    ],
-    "companies": [
-     "샤오펑"
-    ],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -298,28 +318,6 @@
     "coverage": 1
    },
    {
-    "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
-    "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzdsNFJxem5LQ3ZYc0NWRUVreDdreG0tc0I4WWdyMF8yS290Z2RrZ0luVUNPbDZUbS1OSFlRZUdOV3hVQmhfNTJKVWI4X1paSkpnLTNaYkdNMU1jTGZtMVNKcENrcGp0bTV0TUxORFlpQ0pZSG1mRGU0SmRnX3ZoYVg1dXJCUUpGMjRuelRpYTNDZV94VktQT1JOaXduUjAzZnhUeUNSbmkteXM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-05T23:31:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "오클랜드 항구, 새로운 전기 트럭 충전소 개장",
-    "translated": true,
-    "summary_ko": "WattEV는 이번 주 리본 커팅식을 통해 8번째 대형 전기 트럭 충전소의 그랜드 오픈을 축하했습니다.",
-    "points": [
-     "오클랜드 항구에 8번째 전기 트럭 충전소가 개장하고 300대 Tesla 세미 트럭 주문도 확정됐다.",
-     "충전소는 240kW로 최대 25대 트럭을 한 번에 충전하며 30분 이내 충전 시간을 제공한다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
     "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
     "link": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
     "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
@@ -340,26 +338,6 @@
     "topic": null,
     "domain": "reuters.com",
     "coverage": 1
-   },
-   {
-    "title": "Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo",
-    "link": "https://www.caranddriver.com/news/a74616554/dodge-charger-nascar-cup-car-revealed/",
-    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQk45UGJIVnlmTmdobnVCeXZ5MlpJc2hFVE0tc3d3azhMNnAxWnBFaDJFNDdlZkFnd3UzQzRSVmphMkE3RTBlbEtmNGNHRkh0aUdDZzRaN25ONGFIZjdiYThGaVh2QnpRdkJ6ZVB0RmlkM3RGYjZjT2dOWGpzY2p0aUhxXzBmUk9oT2c?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-05T11:31:09+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Dodge Charger SRT Cup 차량 공식 데뷔 예정",
-    "translated": true,
-    "summary_ko": "Dodge Charger SRT Cup 자동차 한 쌍은 브랜드가 2027 시즌 미국 스톡 자동차 경주의 최고 비행으로 복귀하는 역할을 할 것입니다.",
-    "points": [
-     "Dodge는 2027년 시즌 Kaulig Racing에 두 대의 Charger SRT Cup 차량을 운영할 계획이다.",
-     "차량은 2월 Daytona International Speedway에서 공식 트랙 데뷔를 할 예정이다."
-    ],
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "caranddriver.com",
-    "coverage": 2
    }
   ]
  },
