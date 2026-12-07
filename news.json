@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T06:47:04.831273+09:00",
+ "updated": "2026-12-08T07:51:06.378499+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "글로벌 완성차 ‘탈 CCS1’ 가속…韓만 ‘충전 외톨이’ 되나",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375724",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hdWRzdzBjTkYzSDI0b1RaTWFINm45SnNQVU1oRkphYlVQZUZKcDBXUWFDVUpfd1FKM1pjNzdmandTOURvbnVfZWowbDl2UUdSMGFrX0ZMYm1aZjdyY0JHRlRrRFdLRGtJc09oZdIBcEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2c?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-08T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
    {
     "title": "현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증",
     "link": "https://newsfield.net/%ED%98%84%EB%8C%80%EC%B0%A8-%EC%BA%90%EC%8A%A4%ED%8D%BC-%EC%B6%9C%EC%8B%9C-5%EB%85%84-%EB%A7%8C%EC%97%90-%EB%B6%80%EC%8B%9D-%EB%85%BC%EB%9E%80%EC%9C%A0%EB%9F%BD-%EC%88%98%EC%B6%9C%ED%98%95/",
@@ -76,19 +89,6 @@
     "coverage": 2
    },
    {
-    "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
-    "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRnM0S0l3Wl9fS3plMkswWTBxX09oVEt2UTE2ejk5VGFqNGp0NHdoeXdBemdUbHljWFZVM3gyUW9jQW5NS25SaF9Qak9NakVGNHJQc0tBSzFMb3pIaFE5MTh5MHNFVGtJ?oc=5",
-    "source": "농축유통신문",
-    "published": "2026-12-08T00:50:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "amnews.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/news/6051677",
     "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rdjdnQzRRZ05pMnZSV2ZraUlsTDQyZXd5aF9NeXRjcm1JV2pzTW9mdVJTWFZlYnRYVFcwaWpVWXVSQkdiXzlTVzRHLWw?oc=5",
@@ -102,30 +102,30 @@
     "coverage": 2
    },
    {
-    "title": "서해구 자동차정비업계 한자리에...전문정비사업조합 서해구지회 송년의 밤 개최",
-    "link": "https://www.asn24.com/news/articleView.html?idxno=598352",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTXpKX0hDaWE0c3ZZNXZkOGdROTJCY19Tb1FxYnJoNU85UThHRndWV2QxMVZsOHVUVTZTSzYxRUJsNWdmU001bTJQVG5XSEwySUFyM3hTT3l2akh6TlpDNHo1a3ExOVU?oc=5",
-    "source": "경인신문",
-    "published": "2026-12-07T19:03:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "asn24.com",
-    "coverage": 1
-   },
-   {
-    "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
-    "link": "https://www.etnews.com/20261207000127",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbDdGSW93VDNJdnlBcEpkSnpPaFJDVWp2X1JhSDUxd3haQXk0eURLSHJucHZBYlI4VXRDVWdyclBoMGZpcTZtR3dMWkJvdw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-07T16:00:00+09:00",
+    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-07T19:32:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "etnews.com",
+    "domain": "hani.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
+    "link": "https://www.kyeonggi.com/article/20261207580461",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
+    "source": "경기일보",
+    "published": "2026-12-07T18:14:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "kyeonggi.com",
+    "coverage": 2
    },
    {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
@@ -143,6 +143,42 @@
   ],
   "global": [
    {
+    "title": "Honda names new president as automaker looks to rebuild profitability, reset strategy",
+    "link": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy",
+    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkx5RzBKQ1BVUDNlLVo0ZGdZd3A1UlFOdlI0VE5jMkkxSld0TG1FdkFfRGZKdjFkU096Rm5KOUU5U1pqVjFkSWZ2eDFVLTBFcDRKS0FXcWZaS1FPazRueFVZdENrcGk5a2ZBdGhXVC11SzhtQ3dfR0JXMVU5VGFDMWRaTWM5ODdrTXNIQUoyM2VNQ3B0NXFJTXBIcW9RT2JBY3lzbDBheHVNMmRkNmFTLWN2RUlzQTlM?oc=5",
+    "source": "Car Dealership Guy News",
+    "published": "2026-12-08T07:33:57+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다는 자동차 제조사가 수익성을 회복하고 전략을 재설정하면서 새 사장을 임명했습니다.",
+    "translated": true,
+    "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
+    "companies": [
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "news.dealershipguy.com",
+    "coverage": 1
+   },
+   {
+    "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+    "link": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T05:30:30+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Tesla는 Cybercab을 증명해야 한다는 압력에 직면해 있으며 SpaceX 거래가 무너진 후 Optimus는 계획을 세웠습니다.",
+    "translated": true,
+    "summary_ko": "Tesla와 SpaceX의 합병 협상이 예기치 않게 결렬되면서 EV 제조업체는 다음과 같은 비용이 많이 들고 입증되지 않은 기술에 대한 고위험 베팅을 정당화해야 한다는 압력을 가중시켰습니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
     "link": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EVlNJaGlST1JqN0pWRmx1eVdWaVUtQXI5VzJ4aDQ2WWxHOE5HcmF5RUd5UHpYb28zZk41TkZJS1pqUFR3bTVoMUdtZi05bndNUE9ZcDZ0UGozX1hFNHREczB5UV8tMjFJMW41d0RaS1JLTUtudl90bGoxLXM?oc=5",
@@ -153,14 +189,16 @@
     "title_ko": "지난 1년간 가격 하락폭 가장 큰 10대 전기차",
     "translated": true,
     "summary_ko": "7,500달러 세금 공제는 사라졌지만 일부 전기 자동차는 1년 전보다 수천 달러 저렴해졌습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "현대 IONIQ 5는 1년간 7,350달러 가격을 낮춰 최대 인센티브와 일치했다.",
      "혼다 프롤로그는 15.8% 가격 하락으로 2위를 차지하며 경쟁력 강화 중이다."
-    ]
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
@@ -190,7 +228,7 @@
     "link": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/",
     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5",
     "source": "Charged EVs",
-    "published": "2026-12-08T01:46:43+09:00",
+    "published": "2026-12-08T01:56:58+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "팩토리얼, 글로벌 자동차 제조사와 전고체 배터리 공동 개발 계약 체결",
@@ -249,26 +287,6 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Automaker Saves Seven Figures With IoT Invent Asset Tracking",
-    "link": "https://wiot-group.com/think/en/news/iot-invent-automotive-asset-tracking-seven-figure-savings/",
-    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0VIVFNuU1FGTkE2ZWZUcXZiRTRKdFdzQk54S0VPR0ZIZElLb1dkT3lNR0UySDllc3FnanBONHJWNFViSE1XVkt4Rng0Z2xXZnY5RC1hMzVoNUpSdnFXVk1Hakp2VDhhU2x2d0Etamp2cmNEcEZid0gtM2lZVlFpZVBZSkdUeXI5cEZoUGRWeGJYeFlKVklPdGVtYw?oc=5",
-    "source": "WIoT Group",
-    "published": "2026-12-07T23:04:37+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "자동차 제조사, IoT 기술로 7자리 절약",
-    "translated": true,
-    "summary_ko": "IoT Invent는 글로벌 자동차 제조업체가 GPS, LTE 및 BLE 자산 추적을 사용하여 적재 캐리어 요구 사항을 26% 줄이고 운송 및 유휴 시간을 절반으로 줄이도록 지원합니다.",
-    "points": [
-     "자동차 제조사는 IoT 기술을 통해 특수 로드 캐리어 풀을 26% 줄여 7자리 절감 효과를 얻었다.",
-     "xTag LTE BLE, xAnchor, rtls 클라우드 기술을 결합해 자산 추적 시스템을 신속하게 구축했다."
-    ],
-    "companies": [],
-    "topic": null,
-    "domain": "wiot-group.com",
-    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
@@ -335,26 +353,6 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
-    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
-    "source": "Bloomberg",
-    "published": "2026-12-07T08:07:48+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "태국 EV 세금 인상으로 전기차 구매 급증",
-    "translated": true,
-    "summary_ko": "내년 초 시행되는 세금 변경에 앞서 소비자들이 연소 엔진 모델을 업그레이드하거나 교환하려고 함에 따라 태국의 전기 자동차 판매가 증가하고 있습니다.",
-    "points": [
-     "태국 소비자들이 내년 초 세금 인상 전에 전기차를 구매하고 있다.",
-     "연소 엔진 차량 대신 전기차로 업그레이드하는 추세다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
-    "coverage": 1
    }
   ]
  },
