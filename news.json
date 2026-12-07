@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:53:22.771059+09:00",
+ "updated": "2026-12-07T23:19:11.128238+09:00",
  "categories": {
   "domestic": [
    {
@@ -29,6 +29,19 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 2
+   },
+   {
+    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-07T19:32:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hani.co.kr",
+    "coverage": 1
    },
    {
     "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
@@ -72,36 +85,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나",
-    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425597",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qdXZnZnNMMVVNczNRT25LSlR4LVJKYVY0TVlGaGVsdWxweHNTcUdDOWpIbS15Q0FsR0RnS1JVVjZ5V01JXzd2eTUxNl9odlJ6LU9GMkg1X2l5UzV0R2IxeWtrcUkxZ3VxY0JNWmpNZFItQWdpaUHSAXZBVV95cUxOanV2Z2ZzTDFVTXMzUU9uS0pUeC1SSmFWNE1ZRmhlbHVscHhzU3FHQzlqSG0teUNBbEdEZ0tSVVY2eVdNSV83dnk1MTZfaHZSei1PRjJINV9peVM1dEdiMXlra3FJMWd1cWNCTVpqTWRSLUFnaWlB?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-07T18:03:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "경찰, '중국산 부품 국산둔갑 의혹' 현대차 고발건 서초서 배당",
-    "link": "https://www.yna.co.kr/view/AKR20261207148800004",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41LWFWbzJZci1PeVRjYzZTSk9FSWRlMnJmRzBJTmNjNlZxLWVmSWJQX0RhRFdhMFhfemRaNFRmdnJFWENnT2lmUnBXM0pWNFhyalg5TmZ6NjJYR0HSAWBBVV95cUxQclRWMkgtX3lKa2tKSjVFdl9DNFlBNllzYTBUcEJoTDBQT2Z6LWw5dkszeWl5WWRNdUFHa0NHSV9YZHFiTmpkUDBJUHpMemk0Ym5tVGV0dUU3M3BrYjhoa1M?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-07T17:31:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 12
-   },
-   {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
     "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5",
@@ -139,9 +122,42 @@
     "topic": "자율주행·SW",
     "domain": "hellot.net",
     "coverage": 1
+   },
+   {
+    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-kumon-public-brand-award",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-07T09:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 17
    }
   ],
   "global": [
+   {
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-07T22:09:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스 직원은 독일 공장을 계속 운영하기 위해 추가 급여 없이 더 많은 일을 하기로 합의했습니다.",
+    "translated": true,
+    "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "생산·공장",
+    "domain": "cnbc.com",
+    "coverage": 3
+   },
    {
     "title": "Detroit Automakers Mostly Walk Away From European Market",
     "link": "https://sg.finance.yahoo.com/news/detroit-automakers-mostly-walk-away-120000985.html",
@@ -153,36 +169,35 @@
     "title_ko": "디트로이트 자동차사, 유럽 시장에서 철수 확대",
     "translated": true,
     "summary_ko": "디트로이트 자동차 제조사들이 유럽에서 멀어지고 있다. GM은 거의 10년 전에 퇴사했습니다. 포드가 독일의 주요 공장을 폐쇄한다.",
-    "companies": [],
-    "topic": null,
-    "domain": "sg.finance.yahoo.com",
-    "coverage": 1,
     "points": [
      "포드는 2028년 독일 쾰른 공장 폐쇄를 발표하며 2,300명 일자리 감소를 예고했다.",
      "GM은 2017년 유럽 시장 철수 후 Opel과 Vauxhall을 PSA 그룹에 매각했다."
-    ]
+    ],
+    "companies": [
+     "포드",
+     "GM"
+    ],
+    "topic": "생산·공장",
+    "domain": "sg.finance.yahoo.com",
+    "coverage": 1
    },
    {
     "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
-    "link": "https://kfgo.com/2026/12/07/mercedes-shares-get-boost-from-labour-deal-seen-as-blueprint-for-vw/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEt3UGp2RlRmdHAzcGdaQXY5S21vZk93LVZKTjFxZWRMc2x4cG9jYkVHeldqUUJiNlJ5d25kN2FjMW1maERXS3FwUFNCckFudHBVcTdkSkY0Vmp1SFBkcGx1SU5HNGdMYmZ2Nmh2b3VXcVZyUUNqQlktYlFqOE1DcjVxYXVBSDRzeENpS1FvNTBXSjhfN0NtMXhnX3k?oc=5",
-    "source": "The Mighty 790 KFGO",
-    "published": "2026-12-07T19:19:15+09:00",
+    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T18:56:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스, 노동 협약으로 주가 상승",
+    "title_ko": "폭스바겐의 청사진으로 여겨지는 노동 계약으로 메르세데스 주가 상승",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
-    "points": [
-     "메르세데스-벤츠는 노동 협약으로 독일 공장 폐쇄를 막고 주가 상승",
-     "70억 유로 투자로 근로자 주간 근무 시간 2.5시간 추가로 합의"
-    ],
     "companies": [
      "벤츠",
      "폭스바겐"
     ],
-    "topic": "생산·공장",
-    "domain": "kfgo.com",
+    "topic": "실적·판매",
+    "domain": "reuters.com",
     "coverage": 2
    },
    {
@@ -212,7 +227,7 @@
     "link": "https://www.yicaiglobal.com/news/chinese-carmaker-gac-to-sell-controlling-stake-in-logistics-unit-for-usd3299-million-to-boost-performance",
     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOay1oMDNsZ3ZvQjA1YzRsVmtDeWdpWDlZTVlKU1Zwa01FdjFzejMzdFhVMTVndlloVFl2dUE1OEpvWmswZThDQVgwT3k2cU96Qjc2b0lOSXhWOVptM2ZsVkZqUWMzVkdoV3NBTFE0NlBjRkNXOEFKMGwzQ1dTd0RjbTNLMnF6OHJVd2x5RnR5OElMRndZaFEtS092ZDE1QlVoNW5ONHA3NEZGWG1ReVhXOGNDNW5CYUpYR21jZndOWHpWRHQ0TkktbTgtc1RLQXlSaDBFVA?oc=5",
     "source": "Yicai Global",
-    "published": "2026-12-07T16:35:03+09:00",
+    "published": "2026-12-07T16:15:57+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "GAC, 물류 부문 지분 매각으로 실적 개선 추진",
@@ -227,26 +242,6 @@
     ],
     "topic": "실적·판매",
     "domain": "yicaiglobal.com",
-    "coverage": 1
-   },
-   {
-    "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
-    "link": "https://www.reuters.com/world/india/indias-ashok-leyland-hikes-commercial-vehicle-prices-by-up-25-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmN4MmZVb0ZmVWVTVHFqR0dDQ19UcmNYUW5JWllUUW11OGhXaG5qVDVjNGFvLXh2OXRtQzgxZzJNLTdfTWJTWHR4T1VIZXdzS1pmR3dLY2FrTUZUUVpKSVZYZXFaUE5pLTYtaVZpZkxGM204bmN2X05oOFo1WHNzVm9KZEhfSGYwd3pTSDdIb3BMWjJ3U25rY3hLMnFicGN3d3FOcG4yVGpRVmluYmc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T16:03:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "인도 Ashok Leyland, 상용차 가격 2.5% 인상",
-    "translated": true,
-    "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
-    "points": [
-     "Ashok Leyland이 중형·대형·소형 상용차 가격을 최대 2.5% 인상한다.",
-     "원자재 가격 상승 영향으로 2027년 1월부터 가격 인상이 적용된다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
     "coverage": 1
    },
    {
@@ -275,7 +270,7 @@
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-07T08:07:48+09:00",
     "category": "global",
     "lang": "en",
@@ -353,7 +348,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 2
    }
   ]
  },
