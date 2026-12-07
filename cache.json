@@ -1,4 +1,25 @@
 {
+"https://news.google.com/rss/articles/CBMiakFVX3lxTE0taGFJcEVKaWNsbDNYS0dUYnBVZDBZVU9IdThneGQ2Qk9YSkxmMUdjVjU4Wms5eDN1c2tiWGtEM3pPNjVRWmhycWRfTzhjZjAzWU51MjFOaUw2WnVJd0Y5MGowQjNRanBjNlE?oc=5": {
+"t": "2026-12-07T14:03:57.949691+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "잊혀진 이탈리아 자동차 제조업체가 새로운 스포츠카로 돌아왔습니다.",
+"summary_ko": null,
+"url": "https://www.motor1.com/news/798458/new-italian-sports-car/"
+},
+"https://news.google.com/rss/articles/CBMieEFVX3lxTE01Mm50NXI3ZmFnU2lmeEFkV21ZWlNXTGNJanBKWHlYSTRseGRySnRGcmFOTXN5MFFiREFYLWhUODVURjEzbUxuSHVRaUFFcHZJVXF3T3FwYWxKZXVIVzFEOG1IbGRXY3lweE4tRVVBdUstMVNOUTYzWg?oc=5": {
+"t": "2026-12-07T14:03:55.528133+09:00",
+"v": 2,
+"summary_en": "A new patent application describes how Mercedes could use lasers, artificial exhaust pipes and water vapor to recreate the drama of a backfiring combustion engine.",
+"title_ko": "메르세데스는 EV가 화염을 쏘기를 원합니다. 가스가 필요하지 않습니다",
+"summary_ko": "새로운 특허 출원은 메르세데스가 레이저, 인공 배기 파이프 및 수증기를 사용하여 역화 연소 엔진의 드라마를 재현할 수 있는 방법을 설명합니다.",
+"url": "https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/"
+},
+"https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5": {
+"t": "2026-12-07T14:03:47.398823+09:00",
+"v": 2,
+"url": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592"
+},
 "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2h0THBOVDZ6cmxVbkJsbjhIS01XUGdQc1JlNU1ZZW94SnV2WXlRS3pBVEhPVzVxLWMweTdCQ2lIaG0xOXM5Q3BsSUoxVUxNOUNVR2pkUGg1d1k3WlRqNEs1VTNQMjM0S1NkdndUNXNsRmtYUVVEUTZVdFRCZnlIUUNR?oc=5": {
 "t": "2026-12-07T12:55:30.601876+09:00",
 "v": 2,
@@ -2957,53 +2978,5 @@
 "title_ko": "포드, 독일 익스플로러, 카프리 생산 중단으로 22억 달러 손실",
 "summary_ko": null,
 "url": "https://www.autonews.com/ford/ane-ford-2-billion-cost-to-end-cologne-output-1201/"
-},
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5": {
-"t": "2026-12-03T00:08:17.351414+09:00",
-"v": 2,
-"summary_en": "Tesla's China-made electric vehicle sales fell 1.1% in November from a year earlier, industry data showed on Wednesday. Deliveries of Model 3 and Model Y vehicles made at …",
-"title_ko": "테슬라, 11월 중국산 전기차 판매량 전년 동기 대비 1.1% 감소",
-"summary_ko": "수요일 업계 자료에 따르면 테슬라의 중국산 전기차 판매량은 11월 전년 동기 대비 1.1% 감소했다. Model 3 및 Model Y 차량 인도…",
-"url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-"ai": {
-"title": "테슬라 중국산 전기차 11월 판매량 1.1% 감소",
-"points": [
-"테슬라 중국산 전기차 11월 판매량이 전년 동기 대비 1.1% 줄었다.",
-"Model 3 및 Model Y 차량이 인도되며 판매에 영향을 미쳤다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2tjajE4dWtiZTUxY2RFemxiVjh0aEMzRFNDNkZfek1vVTRVUk9hVVVGYzVLUUpHdzhIdVhsaWpuM3pkbE9tUkhMMmxYUnBrc2lwaDB5NTM3MjV4RFlOQlN3cjdYZ0V6NUFoNjhKa0RmTDNMYkc3VjdkSkE4aXFoSnVOYjdDdUlsTmFxREtwSlQ5ZXFJeVE?oc=5": {
-"t": "2026-12-03T00:08:14.232271+09:00",
-"v": 2,
-"summary_en": "Honda Motor Co. plans to export its new India-made electric sport utility vehicle to Europe and Asia, including its home market of Japan, as the carmaker expands the country’s role in its global …",
-"title_ko": "혼다, 인도산 전기 SUV 유럽·아시아에 수출 계획",
-"summary_ko": "혼다 자동차(Honda Motor Co.)는 글로벌 시장에서 인도의 역할을 확대함에 따라 새로운 인도산 전기 스포츠 유틸리티 차량을 자국 시장인 일본을 포함해 유럽과 아시아로 수출할 계획입니다.",
-"url": "https://www.autonews.com/manufacturing/ane-honda-0-alpha-ev-india-exports-europe-asia-1202/",
-"ai": {
-"title": "혼다, 인도산 전기 SUV 유럽·아시아 수출 계획",
-"points": [
-"혼다, 인도산 전기 SUV를 유럽과 아시아로 수출할 계획이다.",
-"인도의 글로벌 역할 확대에 따라 수출 전략을 강화한다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5": {
-"t": "2026-12-03T00:08:11.631258+09:00",
-"v": 2,
-"summary_en": "Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs, it said on …",
-"title_ko": "포드, 약 100년 만에 독일 내 자동차 생산 중단",
-"summary_ko": "포드는 2028년 중반 독일에서 자동차 생산을 중단하고 약 2,300개의 일자리를 잃을 것이라고 밝혔다.",
-"url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
-"ai": {
-"title": "포드, 독일 자동차 생산 2028년 중단",
-"points": [
-"포드가 2028년 중반 독일 자동차 생산을 중단한다.",
-"약 2,300개의 일자리가 줄어든다."
-],
-"v": 2
-}
 }
 }

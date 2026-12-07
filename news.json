@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-07T12:55:03.269508+09:00",
+ "updated": "2026-12-07T14:03:45.787885+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
+    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-07T12:02:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "sisajournal-e.com",
+    "coverage": 1
+   },
    {
     "title": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
     "link": "https://zdnet.co.kr/view/?no=20261207105224",
@@ -15,22 +28,6 @@
     ],
     "topic": "자율주행·SW",
     "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[수입차 Pick] BMW, 신형 X5 충돌테스트 만점…토요타, 그림 공모전",
-    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212668",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01NmFBTlNKQmNCQXZua2pPYzZpdWNYRkNhT201d1Y0S09jOGFVdGhldS12UXBrRGlnMkhhWnl0X2Y5XzhwdzhKSXpwOXRFaVM5NlF3M3h0NmxtbE93N0ZaRnFVVnF1VTkzWmpV?oc=5",
-    "source": "라이센스뉴스",
-    "published": "2026-12-07T11:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BMW",
-     "도요타"
-    ],
-    "topic": null,
-    "domain": "lcnews.co.kr",
     "coverage": 1
    },
    {
@@ -101,7 +98,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 28
+    "coverage": 30
    },
    {
     "title": "현대차·기아, 11월 中 특허 117건 확보…배터리 화재 진압·로봇 기술 '눈길'",
@@ -174,16 +171,16 @@
     "title_ko": "GM, 브레이크 열로 EV 실내 가열해 주행 거리 확장",
     "translated": true,
     "summary_ko": "전기 자동차는 극한의 추운 날씨에 주행 거리가 감소하는 경향이 있습니다. 그러나 그 손실의 대부분은 자동차 실내를 가열하는 데 소비된 에너지로 인해 발생합니다. General Motors의 새로운 특허는 이러한 현상을 줄여준다고 주장합니다.",
-    "companies": [
-     "GM"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "GM은 브레이크 폐열을 활용해 EV 실내를 가열해 주행 거리 감소를 줄인다고 주장한다.",
      "추운 날씨에 전기 히터 작동으로 주행 범위가 30~40% 줄어드는 문제를 해결하려 한다."
-    ]
+    ],
+    "companies": [
+     "GM"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
@@ -196,34 +193,14 @@
     "title_ko": "태국 EV 세금 인상으로 전기차 구매 급증",
     "translated": true,
     "summary_ko": "내년 초 시행되는 세금 변경에 앞서 소비자들이 연소 엔진 모델을 업그레이드하거나 교환하려고 함에 따라 태국의 전기 자동차 판매가 증가하고 있습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "bloomberg.com",
-    "coverage": 1,
     "points": [
      "태국 소비자들이 내년 초 세금 인상 전에 전기차를 구매하고 있다.",
      "연소 엔진 차량 대신 전기차로 업그레이드하는 추세다."
-    ]
-   },
-   {
-    "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
-    "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGgydW1FRXJVdmpNT2ZocmI2dWt1ZGhYa3llS2c2MmJfMkd2dmVxcF92QzQ0QVRNNGVCUTc3aFVjY1p0VXo4Yy1VOFMtWU1YZUdrOEtJQzdWMVhucjZMd003SkY0c3NtNFBxQVVPYlhwczI3dG1SQmNMbmRVZ0E3dUJWNE1oUktrX1RjaEw0Y2VvdDhPaHN0Mko4bi13dw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-07T08:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Einride, L4 자율 스노우 탱크 출시",
-    "translated": true,
-    "summary_ko": "Einride AB의 스웨덴 자율주행 전문가들은 완전 자율주행 세미트럭으로 경쟁사에 모습을 드러내는 것에 만족하지 않고 L4 자율주행 추적 트럭 출시와 함께 눈 덮인 슬로프를 목표로 삼았습니다.",
+    ],
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "Einride, 눈 덮인 경사면을 이동할 수 있는 L4 자율 추적 차량 BV 206 출시",
-     "BV 206은 85kWh 배터리로 -40°C까지 작동하며 30분 내 80% 충전 가능"
-    ]
+    "topic": "전기차·배터리",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
     "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
@@ -248,23 +225,40 @@
     "coverage": 1
    },
    {
-    "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
-    "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
+    "title": "November Winners And Losers: Honda Sales Grow While Mazda Stumbles",
+    "link": "https://www.motor1.com/news/817834/november-2026-sales-results-winners-losers/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazNTcWJfM3dWSFpVOGJ1d3dmaXl2QzJ0bzhlbEpDZFBwd0E2MGExbFlaZndrVkgyUjEzWlE3ZENqQ1REUmw5SWd1N2pjc3QwbTJpVGxBWW41RTBHNm9uSzJyNEVJOEMxT25mN1hjU1l4WWhKRFoxdEtvNWxIdFpVNzBqSzI?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-06T20:56:02+09:00",
+    "published": "2026-12-07T03:35:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "지리, 역사상 가장 효율적인 엔진 개발",
+    "title_ko": "11월의 승자와 패자: Honda 판매는 성장하는 반면 Mazda는 비틀거립니다.",
     "translated": true,
-    "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
-    "points": [
-     "지리, 48.4% 열 효율 달성한 하이브리드 파워트레인 개발했다.",
-     "중국 자동차 기업이 전통적 기술로도 최고 수준 달성했다."
+    "summary_ko": "혼다의 하이브리드 판매는 올해 9.6% 증가했습니다. 전체 브랜드 판매는 11월에 6.1% 증가했으며 2026년에는 5.2% 증가했습니다. CR-V는 여전히 혼다의 베스트셀러 모델입니다.",
+    "companies": [
+     "혼다",
+     "마쓰다"
     ],
-    "companies": [],
-    "topic": "전기차·배터리",
+    "topic": "실적·판매",
     "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+    "link": "https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01Mm50NXI3ZmFnU2lmeEFkV21ZWlNXTGNJanBKWHlYSTRseGRySnRGcmFOTXN5MFFiREFYLWhUODVURjEzbUxuSHVRaUFFcHZJVXF3T3FwYWxKZXVIVzFEOG1IbGRXY3lweE4tRVVBdUstMVNOUTYzWg?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-07T00:04:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스는 EV가 화염을 쏘기를 원합니다. 가스가 필요하지 않습니다",
+    "translated": true,
+    "summary_ko": "새로운 특허 출원은 메르세데스가 레이저, 인공 배기 파이프 및 수증기를 사용하여 역화 연소 엔진의 드라마를 재현할 수 있는 방법을 설명합니다.",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
     "coverage": 1
    },
    {
