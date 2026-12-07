@@ -1,34 +1,74 @@
 {
- "updated": "2026-12-07T16:10:11.224338+09:00",
+ "updated": "2026-12-07T18:17:48.210789+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
-    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
-    "source": "임팩트온",
-    "published": "2026-12-07T15:49:03+09:00",
+    "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
+    "link": "https://www.kyeonggi.com/article/20261207580461",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
+    "source": "경기일보",
+    "published": "2026-12-07T18:14:47+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "impacton.net",
-    "coverage": 1
+    "topic": null,
+    "domain": "kyeonggi.com",
+    "coverage": 2
    },
    {
-    "title": "중국산 테슬라 모델Y, 기아 쏘렌토 추월…수입차 첫 연간 1위 '초읽기'",
-    "link": "https://www.newspim.com/news/view/20261207000801",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43a2tIaVc1LTZybUJENjFmejdwSEV3VDFaRHk4WHgtMlUteFNHMnd4QTRBZElOUGNGdTQ1YkNETy1EUmpnLTJmSG5SUmRObXV5Tk9DOHFwWHJMakxW?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-07T14:58:00+09:00",
+    "title": "경찰, '중국산 부품 국산둔갑 의혹' 현대차 고발건 서초서 배당",
+    "link": "https://www.yna.co.kr/view/AKR20261207148800004",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41LWFWbzJZci1PeVRjYzZTSk9FSWRlMnJmRzBJTmNjNlZxLWVmSWJQX0RhRFdhMFhfemRaNFRmdnJFWENnT2lmUnBXM0pWNFhyalg5TmZ6NjJYR0HSAWBBVV95cUxQclRWMkgtX3lKa2tKSjVFdl9DNFlBNllzYTBUcEJoTDBQT2Z6LWw5dkszeWl5WWRNdUFHa0NHSV9YZHFiTmpkUDBJUHpMemk0Ym5tVGV0dUU3M3BrYjhoa1M?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-07T17:31:51+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라",
-     "기아"
+     "현대차"
     ],
     "topic": null,
-    "domain": "newspim.com",
+    "domain": "yna.co.kr",
+    "coverage": 8
+   },
+   {
+    "title": "12월 첫째 주 신차 견적 국산차 강세…K5·모델Y ‘즉시출고’ 문의 눈길",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120716485746724debea800_1",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkhYNmVxMlZjQkxmVDlyZUlBYUJJc1dRckg0SU9vdmd6SHktUGU5SE82ckpzN2V3ZG92UURPek5nUkxnNWZOYzJvZkJHY21Ib1dlOHc5aXBCMXBud0tvc3VrZ1V6RnlhY1lBeUhLc25ub0wtX0JxWDRGZjV3X0NHSEhCSQ?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-07T16:53:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 2
+   },
+   {
+    "title": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발",
+    "link": "https://www.segye.com/newsView/20261207504679",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOUhESDVpSnM3dVJaUEtvUWc0OVI3aF9aVnVvTl9SOXFfVm01bDdiaHBreFplYjgtSy0xTUtwc003aXdzVWNkV1JHemRKcDlyZlc5TUVfU1TSAVRBVV95cUxNYV84RUU1VTNreVkxcjl1UHl6Q25uWjlQR1EtaW9sUDRxUmdIUTVlbzdCdEZ2bzZVczlGR2tTM2tITEJVZnZkRGpJeFBOeFBaWlhSOTc?oc=5",
+    "source": "세계일보",
+    "published": "2026-12-07T16:16:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "segye.com",
+    "coverage": 3
+   },
+   {
+    "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
+    "link": "https://www.etnews.com/20261207000127",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbDdGSW93VDNJdnlBcEpkSnpPaFJDVWp2X1JhSDUxd3haQXk0eURLSHJucHZBYlI4VXRDVWdyclBoMGZpcTZtR3dMWkJvdw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-07T16:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "etnews.com",
     "coverage": 1
    },
    {
@@ -45,39 +85,6 @@
     "coverage": 1
    },
    {
-    "title": "中, 전기차 넘어 하이브리드까지 진출···현대차·기아 '최후 방어선' 정조준",
-    "link": "https://www.newspim.com/news/view/20261207000649",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wMlVSOVZPQkdla2xkOG1TSVpJV0dKWUxES2lHXzM1SDdUeDFxZXN6bmNURC1McVMzNjBCRUhnWkhHbDZ6OS1xbUlSSFpONndLQ0t4VWZKY2I5ZUpf?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-07T14:19:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
-    "title": "中 BYD, 테슬라 넘었다…글로벌 전기차 1위 폭스바겐 턱밑 추격",
-    "link": "https://www.ikbc.co.kr/article/view/kbc202612070041",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xcTlHT2VjWnFNZ3RfT3FfMVBxZWJqOEVxQUlZNTA1RkNDN3dkbC1FZGJiOGxwRURjUFI0SURzZHNUZWF3a3R1Qlgta3FON2hkY3ppU3hZMFoxMWdKZFByZw?oc=5",
-    "source": "KBC광주방송",
-    "published": "2026-12-07T14:02:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD",
-     "테슬라",
-     "폭스바겐"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "ikbc.co.kr",
-    "coverage": 3
-   },
-   {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
     "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5",
@@ -88,21 +95,6 @@
     "companies": [],
     "topic": null,
     "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
-    "link": "https://zdnet.co.kr/view/?no=20261207105224",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFVsS1RwaUVsTzQwTHdVaGRTeDZxa2tEaUxTdlVkVG9VWjlwVmlYbGU3MW8yc29mYV9FYVc3T1NWZ3owNjBMbzlaZjJ3b1dld09fTXVB?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-07T11:20:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -144,24 +136,42 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 28
+    "coverage": 27
    }
   ],
   "global": [
    {
-    "title": "Report: German Carmakers Post €2.5bln Q3 Loss",
-    "link": "https://www.islamtimes.com/en/news/1316134/report-german-carmakers-post-2-5bln-q3-loss",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVra2hOWTRObXJESzNzQ19QTmx1Skp4VkswRzhXZlRQajZLblZZYURCZk90eTJiM0dOZV9Xb3RKX2RsNGVENEVJbkZseTVOd2stRzVDQ1g3TG80T1czSGw4Q0puckQyMVVwMnQ4cTJieTBxV1VNZlZQeGp3V05xLWUwN1FvLWZMT29acEtwTQ?oc=5",
-    "source": "اسلام تايمز",
-    "published": "2026-12-07T12:29:38+09:00",
+    "title": "Chinese Carmaker GAC to Sell Controlling Stake in Logistics Unit for USD330 Million to Boost Performance",
+    "link": "https://www.yicaiglobal.com/news/chinese-carmaker-gac-to-sell-controlling-stake-in-logistics-unit-for-usd3299-million-to-boost-performance",
+    "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOay1oMDNsZ3ZvQjA1YzRsVmtDeWdpWDlZTVlKU1Zwa01FdjFzejMzdFhVMTVndlloVFl2dUE1OEpvWmswZThDQVgwT3k2cU96Qjc2b0lOSXhWOVptM2ZsVkZqUWMzVkdoV3NBTFE0NlBjRkNXOEFKMGwzQ1dTd0RjbTNLMnF6OHJVd2x5RnR5OElMRndZaFEtS092ZDE1QlVoNW5ONHA3NEZGWG1ReVhXOGNDNW5CYUpYR21jZndOWHpWRHQ0TkktbTgtc1RLQXlSaDBFVA?oc=5",
+    "source": "Yicai Global",
+    "published": "2026-12-07T16:35:03+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "보고서: 독일 자동차 제조업체, 3분기 25억 유로 손실 기록",
+    "title_ko": "중국 자동차 제조업체 GAC, 실적 향상을 위해 물류 부문의 지배 지분을 3억 3천만 달러에 매각",
     "translated": true,
-    "summary_ko": "Islam Times - 컨설팅 회사 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다.",
+    "summary_ko": "(Yicai) 12월 7일 -- GAC 그룹은 적자 실적을 개선하기 위해 중국 국영 자동차 제조업체의 물류 자회사의 지배 지분을 22억 위안(미화 3억 2990만 달러)에 매각할 계획입니다.",
+    "companies": [
+     "GAC"
+    ],
+    "topic": "실적·판매",
+    "domain": "yicaiglobal.com",
+    "coverage": 1
+   },
+   {
+    "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
+    "link": "https://www.reuters.com/world/india/indias-ashok-leyland-hikes-commercial-vehicle-prices-by-up-25-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmN4MmZVb0ZmVWVTVHFqR0dDQ19UcmNYUW5JWllUUW11OGhXaG5qVDVjNGFvLXh2OXRtQzgxZzJNLTdfTWJTWHR4T1VIZXdzS1pmR3dLY2FrTUZUUVpKSVZYZXFaUE5pLTYtaVZpZkxGM204bmN2X05oOFo1WHNzVm9KZEhfSGYwd3pTSDdIb3BMWjJ3U25rY3hLMnFicGN3d3FOcG4yVGpRVmluYmc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T16:03:07+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "인도 Ashok Leyland, 상용차 가격 최대 2.5% 인상",
+    "translated": true,
+    "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
     "companies": [],
-    "topic": null,
-    "domain": "islamtimes.com",
+    "topic": "실적·판매",
+    "domain": "reuters.com",
     "coverage": 1
    },
    {
@@ -184,13 +194,13 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-07T08:07:48+09:00",
     "category": "global",
     "lang": "en",
@@ -204,51 +214,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan",
-    "link": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-07T03:41:02+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "신형 니산 스카이라인 배기음 공개",
-    "translated": true,
-    "summary_ko": "새로운 티저는 12월 데뷔를 앞두고 곧 출시될 세단의 배기 노트를 미리 보여줍니다.",
-    "points": [
-     "신형 니산 스카이라인의 배기음이 스포츠 세단 특유의 감성으로 완성되었다.",
-     "12월 데뷔를 앞두고 차량의 소리가 미리 공개되었다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "November Winners And Losers: Honda Sales Grow While Mazda Stumbles",
-    "link": "https://www.motor1.com/news/817834/november-2026-sales-results-winners-losers/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazNTcWJfM3dWSFpVOGJ1d3dmaXl2QzJ0bzhlbEpDZFBwd0E2MGExbFlaZndrVkgyUjEzWlE3ZENqQ1REUmw5SWd1N2pjc3QwbTJpVGxBWW41RTBHNm9uSzJyNEVJOEMxT25mN1hjU1l4WWhKRFoxdEtvNWxIdFpVNzBqSzI?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-07T03:35:21+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다 판매 성장세 지속 Mazda 부진 지속",
-    "translated": true,
-    "summary_ko": "혼다의 하이브리드 판매는 올해 9.6% 증가했습니다. 전체 브랜드 판매는 11월에 6.1% 증가했으며 2026년에는 5.2% 증가했습니다. CR-V는 여전히 혼다의 베스트셀러 모델입니다.",
-    "points": [
-     "혼다 하이브리드 판매 올해 9.6% 증가했다.",
-     "혼다 전체 브랜드 판매 11월 6.1% 증가했다."
-    ],
-    "companies": [
-     "혼다",
-     "마쓰다"
-    ],
-    "topic": "실적·판매",
-    "domain": "motor1.com",
     "coverage": 1
    },
    {
@@ -272,6 +237,30 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 1
+   },
+   {
+    "title": "German automakers lose ground as global rivals accelerate",
+    "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWV0VFNEQlJuZk55LTV3X2dzVUZvTnRxWnpqWGhSbFFpOXlfV2QyS1VLRVlPSFFMMXhTME5CVjNvOEVjWkRRd3I2VGUzNTFXNjRqSlNqZUtWZEFXRldhcVpwMldzUXpEdHNvUjFQRzR0M0ZOdDQxZTN3b1g4allZNVdKZ09SY0gwcEYyVmI0ZGNrZU50SG0xak40NnVIcE1mYTdyRUl5d9IBrAFBVV95cUxObnBrUk1MQnR0THR6OWthQWppNVVxZENnemxESGJnWG9CVnVqNlBaS1lDNy1FR0RQUEMyY2I5UFF3aTJ5c1pUT1R1VWpQa2hhSktzczJfV1ZVUW9iVFc4ZXpRZnpkVTU3RHFsQy1sSTRKX09scklRcllRSGlLWlRXVE1fdlJGTkJXZGI5SjZBMVdGVVZ1TzJscnV5REtYb3JrVVc0RFltUjhKSDZN?oc=5",
+    "source": "Daily Sabah",
+    "published": "2026-12-06T21:42:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "독일 자동차 업체, 글로벌 경쟁에 뒤처지며 매출 감소",
+    "translated": true,
+    "summary_ko": "컨설팅업체 EY의 분석에 따르면 독일 자동차 제조업체는 국제 자동차 제조업체에 비해 더욱 뒤쳐지고 있습니다. 다음에 대한 수익…",
+    "points": [
+     "폭스바겐, 메르세데스-벤츠, BMW는 3분기 매출 5.8% 감소하며 손실을 기록했다.",
+     "세계 19대 자동차 회사 매출은 2.2% 증가해 기록적인 수준을 달성했다."
+    ],
+    "companies": [
+     "폭스바겐",
+     "벤츠",
+     "BMW"
+    ],
+    "topic": "실적·판매",
+    "domain": "dailysabah.com",
+    "coverage": 3
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
@@ -333,7 +322,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
@@ -359,16 +348,7 @@
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
