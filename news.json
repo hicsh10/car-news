@@ -146,13 +146,17 @@
     "published": "2026-12-08T00:14:56+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Proton e.MAS는 2026년에 40,000대에 가까워져 국내 자동차 제조업체가 200,000대를 넘도록 추진하는 데 도움이 됩니다.",
+    "title_ko": "Proton e.MAS, 2026년 4만대 판매 목표 달성 중",
     "translated": true,
     "summary_ko": "프로톤의 전동화 서브 브랜드인 프로톤 e.MAS는 2026년 11월 현재까지 누적 판매량 38,812대를 기록했습니다. 이는 국내 자동차 제조업체의 신에너지 차량(NEV) 라인업이 곧 다가온다는 의미입니다.",
     "companies": [],
     "topic": null,
     "domain": "newswav.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Proton e.MAS는 2026년 11월까지 3만8,812대 판매하며 NEV 목표 4만대에 가까워졌다.",
+     "Proton 전체 판매량은 20만대를 넘어서며 24년 만에 역대 최고 기록을 달성했다."
+    ]
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
