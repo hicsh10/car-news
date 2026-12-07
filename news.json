@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-08T07:51:06.378499+09:00",
+ "updated": "2026-12-08T08:40:12.001323+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "[미국 특징주] 테슬라, 배터리 증산 시급한데 생산 수장 퇴사",
+    "link": "https://www.newspim.com/news/view/20261208000091",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRWMtRVdZakRIODhGWkRtNnBGYm9IOHVuOHdyWlpyODlKblBvNHY4MFRueUYyai0wV2pvR29SNjFkUHJ6ZXNIc25YZGhrNHNWbWpZRHZQdWdyRFVy?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-08T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "수출로 버틴 K자동차, 내년엔 생산마저 뒷걸음질…400만대 수성 '비상'",
+    "link": "https://www.fnnews.com/news/202612080812272326",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zb2ctZVU2dFdlTHdKSTUtRXFsSmdmVi1MRk5CeE5talVBWGloTDUxZE1tUDB4Rmdwb2xnZmwtZFdnb09HMFhRNHZ1SFF3dHNQSVJacDc3VHFSdw?oc=5",
+    "source": "파이낸셜뉴스",
+    "published": "2026-12-08T08:29:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "fnnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "인지컨트롤스 \"사업 경쟁력 강화·시장 소통 확대로 내년 성장 지속\"",
+    "link": "https://www.newsis.com/view/NISX20261208_0003899567",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbkJlODc0UkRZNnJjekhpY1IzejVVSmlTU0tTbEFCbEVaTzBQQUZnNjhfSW9ibERaaXhMZEdwdHpvaGpYTkR6Z2dTSUsxUEQtWjNaVTRiaEpiZmZGQUlPbtIBeEFVX3lxTFA1aUZUc3BrT1VocmNIMEZ5VUN2d29NRVZpS25mb093VW5fTVJKNEdhQmphQlp4eXRkVVFBZjBwYTBEZTQ5OHc5VFFPWUg2SW56UWlFaTYyMlRyLWxyWkhoZzB4SnRfNFRpQlV0MkhXNlBPMGRlNzhJYg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-08T08:27:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "newsis.com",
+    "coverage": 1
+   },
+   {
+    "title": "헝가리 환경장관, 배터리 산단 용수량 비판…삼성SDI 여름 식수 50% 감축 사례",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026120807344742212bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzQxWllkT2doY29aVnN6TlpwRHJDMFRlUlNScmFjUnRfN1FTZmdkTE1ZempNczBjOGdoeXdPVzFfMkxBMHZ0TjUxbFRkaG16X29RWmpVR2dUeVNWWW9BSFR6ckhZOUs4MmV3eHNVM0oxeGdZVHNvcUlHdTN2X2xPTUZ3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-08T07:40:17+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "삼성SDI"
+    ],
+    "topic": "인사·경영",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
     "title": "글로벌 완성차 ‘탈 CCS1’ 가속…韓만 ‘충전 외톨이’ 되나",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375724",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hdWRzdzBjTkYzSDI0b1RaTWFINm45SnNQVU1oRkphYlVQZUZKcDBXUWFDVUpfd1FKM1pjNzdmandTOURvbnVfZWowbDl2UUdSMGFrX0ZMYm1aZjdyY0JHRlRrRFdLRGtJc09oZdIBcEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2c?oc=5",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375724",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2fSAXBBVV95cUxOMDlLWE9qNENkb2lHOUFRSDg4NjN4NWNZY0dBeGZTTTNZM3RDUjlnRnpza2oyLVVpTFhpYm16dWFncmh3VFQ0MDE1bXJIckVDajl4dXAxekdrUVNYWEIzZ0o3M1pnUmpTR0JYQlVQaTNn?oc=5",
     "source": "전기신문",
-    "published": "2026-12-08T07:00:00+09:00",
+    "published": "2026-12-08T07:05:06+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -28,19 +84,6 @@
     ],
     "topic": "실적·판매",
     "domain": "newsfield.net",
-    "coverage": 1
-   },
-   {
-    "title": "똑똑해진 자동차, 가난해지는 정비공장 [미래차 시대의 그늘①]",
-    "link": "https://www.dailian.co.kr/news/view/1724246/%EB%98%91%EB%98%91%ED%95%B4%EC%A7%84-%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B0%80%EB%82%9C%ED%95%B4%EC%A7%80%EB%8A%94-%EC%A0%95%EB%B9%84%EA%B3%B5%EC%9E%A5-2026",
-    "gnews": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTEU4S083R09CWmJGV2Uxb2EyWjcycG4xbHJxaUpXOG9CWWl4TnZlUW1fZEtuZWdNdTZTa1o0WWJfTDVib0Zsa01oZUp5cFRmM09NUTJaa2pWNUx6bHNJQ1NRX1lXbWNhaHkzNjVuR25BWm9VOU5TN3RoWVFtUEFWenNZbmYwc3BaYVdBQjFoMkJoelJ0cU5FN0RtR08zN21YWlF5ZXFVdXI0d181OVZxbTEwSDFzOXRDZjlUR2JJQU1FN28yeUZOeDN2NE9pTmxIWGhuei16b3h3RmhReE1IclBzbnp1YXNQX2VqOVBmUnJ0b3ZhT0xkdGRmbmtSN1BOWjBKMmQyY05GeW1oQzJEcUVsTzJVSF9nNUlKQUQ3Nlh3Zw?oc=5",
-    "source": "데일리안",
-    "published": "2026-12-08T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "dailian.co.kr",
     "coverage": 1
    },
    {
@@ -86,7 +129,7 @@
     ],
     "topic": "생산·공장",
     "domain": "yna.co.kr",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -100,45 +143,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 2
-   },
-   {
-    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
-    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-07T19:32:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
-    "link": "https://www.kyeonggi.com/article/20261207580461",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
-    "source": "경기일보",
-    "published": "2026-12-07T18:14:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "kyeonggi.com",
-    "coverage": 2
-   },
-   {
-    "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
-    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-07T12:02:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "sisajournal-e.com",
-    "coverage": 1
    }
   ],
   "global": [
@@ -153,16 +157,16 @@
     "title_ko": "혼다, 수익성 회복을 위한 새 사장 임명",
     "translated": true,
     "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
+    "points": [
+     "혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
+     "시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
+    ],
     "companies": [
      "혼다"
     ],
     "topic": "실적·판매",
     "domain": "news.dealershipguy.com",
-    "coverage": 1,
-    "points": [
-     "혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
-     "시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
@@ -175,16 +179,16 @@
     "title_ko": "테슬라, 스페이스X 합병 무산 후 기술 투자 압력 증가",
     "translated": true,
     "summary_ko": "Tesla와 SpaceX의 합병 협상이 예기치 않게 결렬되면서 EV 제조업체는 다음과 같은 비용이 많이 들고 입증되지 않은 기술에 대한 고위험 베팅을 정당화해야 한다는 압력을 가중시켰습니다.",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2,
     "points": [
      "테슬라가 고위험 투자로 인한 압력을 받고 있다.",
      "Cybercab 기술의 실용성 입증이 시급하다."
-    ]
+    ],
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
