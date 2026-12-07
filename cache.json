@@ -21,7 +21,15 @@
 "summary_en": "Mahito Shikama, 49, will be the youngest president in Honda’s recent history. (3 min. read)",
 "title_ko": "혼다는 자동차 제조사가 수익성을 회복하고 전략을 재설정하면서 새 사장을 임명했습니다.",
 "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
-"url": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy"
+"url": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy",
+"ai": {
+"title": "혼다, 수익성 회복을 위한 새 사장 임명",
+"points": [
+"혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
+"시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hdWRzdzBjTkYzSDI0b1RaTWFINm45SnNQVU1oRkphYlVQZUZKcDBXUWFDVUpfd1FKM1pjNzdmandTOURvbnVfZWowbDl2UUdSMGFrX0ZMYm1aZjdyY0JHRlRrRFdLRGtJc09oZdIBcEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2c?oc=5": {
 "t": "2026-12-08T07:51:08.091977+09:00",
@@ -50,7 +58,15 @@
 "summary_en": "The unexpected collapse of Tesla's merger talks with SpaceX heaps pressure on the EV maker to justify its high-stakes bets on costly, unproven technologies like …",
 "title_ko": "Tesla는 Cybercab을 증명해야 한다는 압력에 직면해 있으며 SpaceX 거래가 무너진 후 Optimus는 계획을 세웠습니다.",
 "summary_ko": "Tesla와 SpaceX의 합병 협상이 예기치 않게 결렬되면서 EV 제조업체는 다음과 같은 비용이 많이 들고 입증되지 않은 기술에 대한 고위험 베팅을 정당화해야 한다는 압력을 가중시켰습니다.",
-"url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/"
+"url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+"ai": {
+"title": "테슬라, 스페이스X 합병 무산 후 기술 투자 압력 증가",
+"points": [
+"테슬라가 고위험 투자로 인한 압력을 받고 있다.",
+"Cybercab 기술의 실용성 입증이 시급하다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EVlNJaGlST1JqN0pWRmx1eVdWaVUtQXI5VzJ4aDQ2WWxHOE5HcmF5RUd5UHpYb28zZk41TkZJS1pqUFR3bTVoMUdtZi05bndNUE9ZcDZ0UGozX1hFNHREczB5UV8tMjFJMW41d0RaS1JLTUtudl90bGoxLXM?oc=5": {
 "t": "2026-12-08T06:47:15.353858+09:00",

@@ -150,7 +150,7 @@
     "published": "2026-12-08T07:33:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다는 자동차 제조사가 수익성을 회복하고 전략을 재설정하면서 새 사장을 임명했습니다.",
+    "title_ko": "혼다, 수익성 회복을 위한 새 사장 임명",
     "translated": true,
     "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
     "companies": [
@@ -158,7 +158,11 @@
     ],
     "topic": "실적·판매",
     "domain": "news.dealershipguy.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
+     "시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
+    ]
    },
    {
     "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
@@ -168,7 +172,7 @@
     "published": "2026-12-08T05:30:30+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla는 Cybercab을 증명해야 한다는 압력에 직면해 있으며 SpaceX 거래가 무너진 후 Optimus는 계획을 세웠습니다.",
+    "title_ko": "테슬라, 스페이스X 합병 무산 후 기술 투자 압력 증가",
     "translated": true,
     "summary_ko": "Tesla와 SpaceX의 합병 협상이 예기치 않게 결렬되면서 EV 제조업체는 다음과 같은 비용이 많이 들고 입증되지 않은 기술에 대한 고위험 베팅을 정당화해야 한다는 압력을 가중시켰습니다.",
     "companies": [
@@ -176,7 +180,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "테슬라가 고위험 투자로 인한 압력을 받고 있다.",
+     "Cybercab 기술의 실용성 입증이 시급하다."
+    ]
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
