@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-08T05:25:04.864538+09:00",
+ "updated": "2026-12-08T06:47:04.831273+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증",
+    "link": "https://newsfield.net/%ED%98%84%EB%8C%80%EC%B0%A8-%EC%BA%90%EC%8A%A4%ED%8D%BC-%EC%B6%9C%EC%8B%9C-5%EB%85%84-%EB%A7%8C%EC%97%90-%EB%B6%80%EC%8B%9D-%EB%85%BC%EB%9E%80%EC%9C%A0%EB%9F%BD-%EC%88%98%EC%B6%9C%ED%98%95/",
+    "gnews": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRUtEXy1zdmlJZ3E3c19LQzgzaHd5YWF4R2NDalZIeTVoMHpvSzl0R0NCTUFKOE5mbXVKN1hVQlNxTjFvYWVwUTBheVl6a2xVQ2FLR0xYbWE3ZC1fd3Z3MzdJOWxROEJydldEQzh2dEhjVGtlZGZPN09EbUQ0NkpUX3VkUy1ma1BEODl3SGV2RmtfMFZhTVFhRXdobzdMWHhqYURCMEtISF9hSHNLT28wVmxRS19TdThFZkRhLVZyWDVROUZrcXNRYlBtNUFDTjNwSTZFSTNpQWF3YmJnbWRhVHdWeW5hSVpRSXllTl85MUd3Skp0TWhSWlJFUWlqZGNWVUFEb0t5aWQzUW1IcklHNjBxZDhtUG51SlFRSkpBbWdfWFlBMzFlVVVqdnF1b1dlVjBtdzNB?oc=5",
+    "source": "뉴스필드",
+    "published": "2026-12-08T06:42:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "newsfield.net",
+    "coverage": 1
+   },
+   {
+    "title": "똑똑해진 자동차, 가난해지는 정비공장 [미래차 시대의 그늘①]",
+    "link": "https://www.dailian.co.kr/news/view/1724246/%EB%98%91%EB%98%91%ED%95%B4%EC%A7%84-%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B0%80%EB%82%9C%ED%95%B4%EC%A7%80%EB%8A%94-%EC%A0%95%EB%B9%84%EA%B3%B5%EC%9E%A5-2026",
+    "gnews": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTEU4S083R09CWmJGV2Uxb2EyWjcycG4xbHJxaUpXOG9CWWl4TnZlUW1fZEtuZWdNdTZTa1o0WWJfTDVib0Zsa01oZUp5cFRmM09NUTJaa2pWNUx6bHNJQ1NRX1lXbWNhaHkzNjVuR25BWm9VOU5TN3RoWVFtUEFWenNZbmYwc3BaYVdBQjFoMkJoelJ0cU5FN0RtR08zN21YWlF5ZXFVdXI0d181OVZxbTEwSDFzOXRDZjlUR2JJQU1FN28yeUZOeDN2NE9pTmxIWGhuei16b3h3RmhReE1IclBzbnp1YXNQX2VqOVBmUnJ0b3ZhT0xkdGRmbmtSN1BOWjBKMmQyY05GeW1oQzJEcUVsTzJVSF9nNUlKQUQ3Nlh3Zw?oc=5",
+    "source": "데일리안",
+    "published": "2026-12-08T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "dailian.co.kr",
+    "coverage": 1
+   },
    {
     "title": "기아 전기 밴 PV7, 미국 관세 부담에 일반 판매 접고 유럽·캐나다 공략",
     "link": "https://www.g-enews.com/article/World/2026/12/202612072003419922bd56fbc3c_1",
@@ -45,7 +73,7 @@
     ],
     "topic": "생산·공장",
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
@@ -74,21 +102,6 @@
     "coverage": 2
    },
    {
-    "title": "’중국산 부품 국산둔갑 의혹’ 현대차 고발건 서초서 배당",
-    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207210928KoH",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xQ0lwdER6bnBxcXJuOXZWNkk2cUE2WGMzZVJuT0lBOWNraWxuM1VGSEd6ZmhQZHptYkNVNTZ4ekJiSm1nSm9JNjNqamRTSXA1ekwxSzhrb09ibkxtQ0NhYTk4cjdNSmc?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-07T21:09:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 9
-   },
-   {
     "title": "서해구 자동차정비업계 한자리에...전문정비사업조합 서해구지회 송년의 밤 개최",
     "link": "https://www.asn24.com/news/articleView.html?idxno=598352",
     "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTXpKX0hDaWE0c3ZZNXZkOGdROTJCY19Tb1FxYnJoNU85UThHRndWV2QxMVZsOHVUVTZTSzYxRUJsNWdmU001bTJQVG5XSEwySUFyM3hTT3l2akh6TlpDNHo1a3ExOVU?oc=5",
@@ -100,19 +113,6 @@
     "topic": null,
     "domain": "asn24.com",
     "coverage": 1
-   },
-   {
-    "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
-    "link": "https://www.kyeonggi.com/article/20261207580461",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
-    "source": "경기일보",
-    "published": "2026-12-07T18:14:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "kyeonggi.com",
-    "coverage": 2
    },
    {
     "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
@@ -142,6 +142,22 @@
    }
   ],
   "global": [
+   {
+    "title": "These 10 EVs have had the biggest price cuts over the past year",
+    "link": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EVlNJaGlST1JqN0pWRmx1eVdWaVUtQXI5VzJ4aDQ2WWxHOE5HcmF5RUd5UHpYb28zZk41TkZJS1pqUFR3bTVoMUdtZi05bndNUE9ZcDZ0UGozX1hFNHREczB5UV8tMjFJMW41d0RaS1JLTUtudl90bGoxLXM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-08T03:59:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "지난 1년간 가격 인하폭이 가장 큰 10개 전기차",
+    "translated": true,
+    "summary_ko": "7,500달러 세금 공제는 사라졌지만 일부 전기 자동차는 1년 전보다 수천 달러 저렴해졌습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
    {
     "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
     "link": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
@@ -334,26 +350,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
-    "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGQtZzNHSlZCSHRaT1IxaGpoS01BT0I3cElRSVJUZmpsU2RXZzNnZTIteGdTbXpOMWxUTmdvaUJMcHBzdEs4enVxeU5SdElsQnlza1JXQU9xaUlwbTZZczRuQzIxNVQ4ZVBZRXJhWU1hcjI0NVoyWUNFTHh0ekZiVjFvWjZGZHBabE1kX3hBMXJsdWVKQWtqcV96TWVYQ0ZSTzdWR2JNSjBfY0tGMlE?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-06T06:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "뷰익 GL8 ENCASA 하이브리드, 738마력과 250마일 전기 주행 제공",
-    "translated": true,
-    "summary_ko": "뷰익은 이번 주 중국 오토 광저우에서 올 뉴 GL8 ENCASA 플러그인 하이브리드 미니밴의 주문서를 오픈했습니다.",
-    "points": [
-     "뷰익 GL8 ENCASA 플러그인 하이브리드, 738마력과 250마일 전기 주행 거리 제공",
-     "가격은 369,900위안부터 시작해 최고급 모델은 469,900위안까지"
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    }
   ]
