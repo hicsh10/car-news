@@ -148,7 +148,7 @@
     "published": "2026-12-07T22:09:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스 직원은 독일 공장을 계속 운영하기 위해 추가 급여 없이 더 많은 일을 하기로 합의했습니다.",
+    "title_ko": "메르세데스 직원, 추가 근무로 독일 공장 운영 유지",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
     "companies": [
@@ -156,7 +156,11 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
+     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
+    ]
    },
    {
     "title": "Detroit Automakers Mostly Walk Away From European Market",
@@ -189,7 +193,7 @@
     "published": "2026-12-07T18:56:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐의 청사진으로 여겨지는 노동 계약으로 메르세데스 주가 상승",
+    "title_ko": "메르세데스 주가 노동 계약으로 상승",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
     "companies": [
@@ -198,7 +202,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
+     "노동 계약으로 독일 공장 폐쇄를 막았다."
+    ]
    },
    {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
