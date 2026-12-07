@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:40:12.001323+09:00",
+ "updated": "2026-12-08T08:46:56.876421+09:00",
  "categories": {
   "domestic": [
    {
@@ -44,21 +44,6 @@
     "coverage": 1
    },
    {
-    "title": "헝가리 환경장관, 배터리 산단 용수량 비판…삼성SDI 여름 식수 50% 감축 사례",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026120807344742212bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzQxWllkT2doY29aVnN6TlpwRHJDMFRlUlNScmFjUnRfN1FTZmdkTE1ZempNczBjOGdoeXdPVzFfMkxBMHZ0TjUxbFRkaG16X29RWmpVR2dUeVNWWW9BSFR6ckhZOUs4MmV3eHNVM0oxeGdZVHNvcUlHdTN2X2xPTUZ3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-08T07:40:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "삼성SDI"
-    ],
-    "topic": "인사·경영",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "글로벌 완성차 ‘탈 CCS1’ 가속…韓만 ‘충전 외톨이’ 되나",
     "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375724",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2fSAXBBVV95cUxOMDlLWE9qNENkb2lHOUFRSDg4NjN4NWNZY0dBeGZTTTNZM3RDUjlnRnpza2oyLVVpTFhpYm16dWFncmh3VFQ0MDE1bXJIckVDajl4dXAxekdrUVNYWEIzZ0o3M1pnUmpTR0JYQlVQaTNn?oc=5",
@@ -84,6 +69,19 @@
     ],
     "topic": "실적·판매",
     "domain": "newsfield.net",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 구입 문턱 낮추는 '배터리 구독제' 시범 도입…국내 셀 업계 '기대 반 우려 반'",
+    "link": "https://www.newsis.com/view/NISX20261207_0003899163",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdlI0QkZpbzh1ZGFKOThsc0dCZ3hMUndmdnN6NWs4eXR1Tm9BUWh5Z19BWTRHeWxaUnBDUUZybEN5TFhOYlU3LW9BZ2xSRkVQQ3NLWXNWMUVwN29xOXRnOdIBeEFVX3lxTFBGTkxnYXZJNURWSC1Celk4VDBpMFpGcHhmZ290N201NTF2ZFVVVGduV1F5am00QUdzOW1kd2UwNmhUbmhIZ0JIRVNPRVdreUpENUprTWF0WUUxQ2NZSTFSa2ZPNmV0TW5OZFNIR25zQ2ZFT29UbU80SA?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-08T05:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newsis.com",
     "coverage": 1
    },
    {
@@ -188,7 +186,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
