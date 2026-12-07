@@ -149,13 +149,17 @@
     "published": "2026-12-08T01:46:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "팩토리얼, 전고체 배터리 기술 고도화 위해 글로벌 자동차 제조사와 개발 계약 체결",
+    "title_ko": "팩토리얼, 글로벌 자동차 제조사와 전고체 배터리 공동 개발 계약 체결",
     "translated": true,
     "summary_ko": "이번 계약으로 팩토리얼의 파트너 네트워크는 세계 10대 자동차 OEM 중 6개사로 성장했으며, 이는 함께 미국과 유럽 전기 자동차 시장의 약 49%를 차지합니다.공동 개발…",
     "companies": [],
     "topic": "실적·판매",
     "domain": "chargedevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "팩토리얼은 톱 10 자동차 제조사와 전고체 배터리 공동 개발 계약을 체결했다.",
+     "솔스티스 배터리가 차량 배터리 팩 통합 가능성을 공동 평가할 예정이다."
+    ]
    },
    {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
@@ -165,7 +169,7 @@
     "published": "2026-12-08T00:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "SSP 플랫폼을 기반으로 한 폭스바겐의 첫 EV는 결국 골프가 아닐 것이다. 하지만 그 이상의 것이 있다.",
+    "title_ko": "폭스바겐, 순수 전기 골프 개발 중단",
     "translated": true,
     "summary_ko": "결국 오랫동안 기다려온 전기 골프가 폭스바겐의 새로운 SSP 플랫폼에서 처음으로 데뷔하는 것은 아닐 것입니다. 폭스바겐 확인…",
     "companies": [
@@ -173,7 +177,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐은 순수 전기 골프 개발을 중단하고 가솔린 버전 9세대 개발에 착수했다.",
+     "CEA 전자 아키텍처 도입을 검토하며, 유럽 모델에 사용 가능성을 인정했다."
+    ]
    },
    {
     "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
@@ -206,13 +214,17 @@
     "published": "2026-12-07T23:04:37+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체는 IoT 발명 자산 추적을 통해 7자리 숫자를 절약했습니다.",
+    "title_ko": "자동차 제조사, IoT 기술로 7자리 절약",
     "translated": true,
     "summary_ko": "IoT Invent는 글로벌 자동차 제조업체가 GPS, LTE 및 BLE 자산 추적을 사용하여 적재 캐리어 요구 사항을 26% 줄이고 운송 및 유휴 시간을 절반으로 줄이도록 지원합니다.",
     "companies": [],
     "topic": null,
     "domain": "wiot-group.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "자동차 제조사는 IoT 기술을 통해 특수 로드 캐리어 풀을 26% 줄여 7자리 절감 효과를 얻었다.",
+     "xTag LTE BLE, xAnchor, rtls 클라우드 기술을 결합해 자산 추적 시스템을 신속하게 구축했다."
+    ]
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",

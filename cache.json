@@ -13,7 +13,15 @@
 "summary_en": "IoT Invent helps a global automaker cut load carrier requirements by 26% and halve transit and idle times using GPS, LTE and BLE asset tracking.",
 "title_ko": "자동차 제조업체는 IoT 발명 자산 추적을 통해 7자리 숫자를 절약했습니다.",
 "summary_ko": "IoT Invent는 글로벌 자동차 제조업체가 GPS, LTE 및 BLE 자산 추적을 사용하여 적재 캐리어 요구 사항을 26% 줄이고 운송 및 유휴 시간을 절반으로 줄이도록 지원합니다.",
-"url": "https://wiot-group.com/think/en/news/iot-invent-automotive-asset-tracking-seven-figure-savings/"
+"url": "https://wiot-group.com/think/en/news/iot-invent-automotive-asset-tracking-seven-figure-savings/",
+"ai": {
+"title": "자동차 제조사, IoT 기술로 7자리 절약",
+"points": [
+"자동차 제조사는 IoT 기술을 통해 특수 로드 캐리어 풀을 26% 줄여 7자리 절감 효과를 얻었다.",
+"xTag LTE BLE, xAnchor, rtls 클라우드 기술을 결합해 자산 추적 시스템을 신속하게 구축했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5": {
 "t": "2026-12-08T01:52:54.249136+09:00",
@@ -21,7 +29,15 @@
 "summary_en": "Agreement grows Factorial's partner network to 6 of the world's top 10 automotive OEMs, together representing approximately 49% of the electric vehicle market in the US and Europe.Joint development …",
 "title_ko": "팩토리얼, 전고체 배터리 기술 고도화 위해 글로벌 자동차 제조사와 개발 계약 체결",
 "summary_ko": "이번 계약으로 팩토리얼의 파트너 네트워크는 세계 10대 자동차 OEM 중 6개사로 성장했으며, 이는 함께 미국과 유럽 전기 자동차 시장의 약 49%를 차지합니다.공동 개발…",
-"url": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/"
+"url": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/",
+"ai": {
+"title": "팩토리얼, 글로벌 자동차 제조사와 전고체 배터리 공동 개발 계약 체결",
+"points": [
+"팩토리얼은 톱 10 자동차 제조사와 전고체 배터리 공동 개발 계약을 체결했다.",
+"솔스티스 배터리가 차량 배터리 팩 통합 가능성을 공동 평가할 예정이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmVyM19EZ0dJNUwtWEZVbVd6elNMaEVOQ3A1UGZYaEd1TW1uYUR4eVNYdm9tMDJ4ZHB3dzg2TjBnNm1MaVl3Q1VCTndCSjdkaDk0OE91anNQZ1lBYVF5aXlscUlpYUhEbkw5eFNKSGhqVXVRLW1ENW9OYXo4RFNWWmE0Rng4Zw?oc=5": {
 "t": "2026-12-08T01:52:50.704167+09:00",
@@ -29,7 +45,15 @@
 "summary_en": "The long-awaited electric Golf will not be the first to debut on Volkswagen’s new SSP platform after all. VW confirmed …",
 "title_ko": "SSP 플랫폼을 기반으로 한 폭스바겐의 첫 EV는 결국 골프가 아닐 것이다. 하지만 그 이상의 것이 있다.",
 "summary_ko": "결국 오랫동안 기다려온 전기 골프가 폭스바겐의 새로운 SSP 플랫폼에서 처음으로 데뷔하는 것은 아닐 것입니다. 폭스바겐 확인…",
-"url": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/"
+"url": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
+"ai": {
+"title": "폭스바겐, 순수 전기 골프 개발 중단",
+"points": [
+"폭스바겐은 순수 전기 골프 개발을 중단하고 가솔린 버전 9세대 개발에 착수했다.",
+"CEA 전자 아키텍처 도입을 검토하며, 유럽 모델에 사용 가능성을 인정했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4T3drdkZ5ZUdUd0c3LVBpUk04dW02eGh0a0tzdnFCSjFOQjNqdTR3aEtEbW5SSUtUVzRVTEJRT19kODNCWE1fOHFxSDhVUEVfYnR6MU5hRWdXZG5CQ3pyNzQ3ZWdYdzd3U2F1cTVn?oc=5": {
 "t": "2026-12-08T01:52:47.482977+09:00",
