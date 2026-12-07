@@ -1,18 +1,35 @@
 {
- "updated": "2026-12-08T02:53:20.209478+09:00",
+ "updated": "2026-12-08T03:54:03.038316+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활",
-    "link": "https://www.hankyung.com/article/2026120749331",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-08T01:19:00+09:00",
+    "title": "BMW 3년간 AI에 2억 유로 투입…유럽 완성차, 중국과 신차개발 속도 경쟁",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120718132912812bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2lUVkhrR0wtS0g0R0I0bHpISDI4OGJwM3JNYUh4ZkkwZmtzTWU2eUEtQmhubl9ObE1kSzRBMUNRanAwVkp2ZFNJM2xpd0R0b1pjNEw3NDBTd0I0M2dEQ3lsbVJVeHdlYlBKV0llaWxmVWctM2JCRlRHUUJKUkoyQ2ZGY18?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-08T03:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "아우디, 미국 공장 승인…'폐쇄 위기' 독일 공장도 살리기로",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261208001900082",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hX3FDamJDOTZCR1FjZlJJMkt0MjE5M1M5b0hVSEFjbUdFT3U4aUNKV1FmTVBZbTR6aVZKaWpHQklPNmludVhnZDU2dkJZZllGUnZ2NENsYndRVndwQVNCVNIBYEFVX3lxTE1hX3FDamJDOTZCR1FjZlJJMkt0MjE5M1M5b0hVSEFjbUdFT3U4aUNKV1FmTVBZbTR6aVZKaWpHQklPNmludVhnZDU2dkJZZllGUnZ2NENsYndRVndwQVNCVA?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-08T01:24:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "아우디"
+    ],
+    "topic": "생산·공장",
+    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -42,18 +59,33 @@
     "coverage": 1
    },
    {
-    "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
-    "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-07T19:29:40+09:00",
+    "title": "’중국산 부품 국산둔갑 의혹’ 현대차 고발건 서초서 배당",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207210928KoH",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xQ0lwdER6bnBxcXJuOXZWNkk2cUE2WGMzZVJuT0lBOWNraWxuM1VGSEd6ZmhQZHptYkNVNTZ4ekJiSm1nSm9JNjNqamRTSXA1ekwxSzhrb09ibkxtQ0NhYTk4cjdNSmc?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-07T21:09:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "인사·경영",
-    "domain": "mt.co.kr",
+    "topic": null,
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 9
+   },
+   {
+    "title": "'카니발의 새로운 변신' 기아, 공간 키운 '하이루프' 신규 투입",
+    "link": "https://auto.danawa.com/news/6022632",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSZ0llZ0Z6M1VzYTAweGpNOVp4c2dxRVBIeFZFMUktdHhjUjdoVXlscVd0X1Fmc0k4WFpRR1QtTHlnZnJQMjFXMUFDT1Y?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-07T20:34:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
@@ -70,35 +102,17 @@
     "coverage": 2
    },
    {
-    "title": "코나·스포티지 세대교체… 내년 신차 쏟아내는 현대차·기아",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002805",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4T3drdkZ5ZUdUd0c3LVBpUk04dW02eGh0a0tzdnFCSjFOQjNqdTR3aEtEbW5SSUtUVzRVTEJRT19kODNCWE1fOHFxSDhVUEVfYnR6MU5hRWdXZG5CQ3pyNzQ3ZWdYdzd3U2F1cTVn?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-07T17:44:33+09:00",
+    "title": "[ET시론]전기차 다음의 경쟁 한국은 지금 무엇에 투자할 것인가",
+    "link": "https://www.etnews.com/20261207000127",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbDdGSW93VDNJdnlBcEpkSnpPaFJDVWp2X1JhSDUxd3haQXk0eURLSHJucHZBYlI4VXRDVWdyclBoMGZpcTZtR3dMWkJvdw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-07T16:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "asiatoday.co.kr",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "etnews.com",
     "coverage": 1
-   },
-   {
-    "title": "경찰, '중국산 부품 국산둔갑 의혹' 현대차 고발건 서초서 배당",
-    "link": "https://www.yna.co.kr/view/AKR20261207148800004",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41LWFWbzJZci1PeVRjYzZTSk9FSWRlMnJmRzBJTmNjNlZxLWVmSWJQX0RhRFdhMFhfemRaNFRmdnJFWENnT2lmUnBXM0pWNFhyalg5TmZ6NjJYR0HSAWBBVV95cUxQclRWMkgtX3lKa2tKSjVFdl9DNFlBNllzYTBUcEJoTDBQT2Z6LWw5dkszeWl5WWRNdUFHa0NHSV9YZHFiTmpkUDBJUHpMemk0Ym5tVGV0dUU3M3BrYjhoa1M?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-07T17:31:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 11
    },
    {
     "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
@@ -125,22 +139,28 @@
     "topic": null,
     "domain": "sisajournal-e.com",
     "coverage": 1
-   },
-   {
-    "title": "중국차 공세에 독일 제조업 강성노조 시대 저무나",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261207056600009",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mWUEyLThHaHdLT2JocU85cnFfWE91dmRCYm0wTkJoVXpFODJmeFNqZm50QmFGMjRIZmtKTTdMRk5xWndNY1YxdGZqMHpmWm5XRTJiUG5GckVVSUdpaHdBYtIBYEFVX3lxTE9mWUEyLThHaHdLT2JocU85cnFfWE91dmRCYm0wTkJoVXpFODJmeFNqZm50QmFGMjRIZmtKTTdMRk5xWndNY1YxdGZqMHpmWm5XRTJiUG5GckVVSUdpaHdBYg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-07T10:28:41+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "yna.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
+    "link": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWE0QmtweGVlbXZ6R2R6anZ0YnRkUkljcVZTTGI1Vk5pak9pTlhTNVJmM29COFFLQjNxSGpkUkcwU0h6UHJ0M2gyYUdLTTZDRm9MWmtrS3RDZlo3NEYxaUlwbFIzcE1Ib0wwZzd5cENndENZU3BQZ3RwVnEtTGtqaGhFMm1fclZrMk1sdVNQVVYxdHhBLWVFMEhxUVNGWnhuX2RNekQtamREckRndzlZ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T02:14:45+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 아우디, 미국 공장 지원 대가로 독일 공장 생명줄 제공",
+    "translated": true,
+    "summary_ko": "폭스바겐 아우디는 월요일 폐쇄 위기에 처한 독일 네카줄름 공장에서 계속 생산을 제안했다.",
+    "companies": [
+     "폭스바겐",
+     "아우디"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
    {
     "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
     "link": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/",
@@ -207,6 +227,26 @@
     "coverage": 2
    },
    {
+    "title": "Automaker Saves Seven Figures With IoT Invent Asset Tracking",
+    "link": "https://wiot-group.com/think/en/news/iot-invent-automotive-asset-tracking-seven-figure-savings/",
+    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0VIVFNuU1FGTkE2ZWZUcXZiRTRKdFdzQk54S0VPR0ZIZElLb1dkT3lNR0UySDllc3FnanBONHJWNFViSE1XVkt4Rng0Z2xXZnY5RC1hMzVoNUpSdnFXVk1Hakp2VDhhU2x2d0Etamp2cmNEcEZid0gtM2lZVlFpZVBZSkdUeXI5cEZoUGRWeGJYeFlKVklPdGVtYw?oc=5",
+    "source": "WIoT Group",
+    "published": "2026-12-07T23:04:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "자동차 제조사, IoT 기술로 7자리 절약",
+    "translated": true,
+    "summary_ko": "IoT Invent는 글로벌 자동차 제조업체가 GPS, LTE 및 BLE 자산 추적을 사용하여 적재 캐리어 요구 사항을 26% 줄이고 운송 및 유휴 시간을 절반으로 줄이도록 지원합니다.",
+    "points": [
+     "자동차 제조사는 IoT 기술을 통해 특수 로드 캐리어 풀을 26% 줄여 7자리 절감 효과를 얻었다.",
+     "xTag LTE BLE, xAnchor, rtls 클라우드 기술을 결합해 자산 추적 시스템을 신속하게 구축했다."
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "wiot-group.com",
+    "coverage": 1
+   },
+   {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
@@ -226,27 +266,7 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 3
-   },
-   {
-    "title": "Commentary: Detroit automakers, facing sales decline, aim to reprise ‘arsenal of democracy’ role",
-    "link": "https://michiganadvance.com/2026/12/07/detroit-automakers-facing-sales-decline-aim-to-reprise-arsenal-of-democracy-role/",
-    "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1VHcV9YWVQ3anQyQW8tVVJ5SnB6QklFYXVGN2xLRldSMFAwU3hXbGpiRGdZczlBMzE4X2JzMnl6dksydWI0NHpEdUVEODBBYTJMNDhaLUpKSWZqeFVrOWxPdkpWUUhRQ3dIWVNOR1l5XzZkbmtLTGw3bkZTMTQ4LWtEdnFCWWRxM19LZlUzWlpsMk5nTUhnSXdJWm80TE5iOGwzYlZlVDVoaEE3TENzVllKOUJVdzBNNnNyWQ?oc=5",
-    "source": "Michigan Advance",
-    "published": "2026-12-07T22:06:16+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "디트로이트 자동차 회사, 전쟁 물자 생산 재개",
-    "translated": true,
-    "summary_ko": "미국이 제2차 세계대전에 참전할 준비를 하고 있을 때, 프랭클린 루즈벨트 대통령은 자신의 유명한 노변 담화 중 하나에서 미국이 나치를 물리치기 위해 \"민주주의의 위대한 무기고\"가 되어야 한다고 말했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "michiganadvance.com",
-    "coverage": 1,
-    "points": [
-     "포드와 GM이 국방부와 군용 차량 및 드론 제작 협의 중이다.",
-     "자동차 산업은 국방 분야로 다각화하며 수익을 확대하고 있다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
@@ -269,26 +289,6 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 4
-   },
-   {
-    "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
-    "link": "https://www.reuters.com/world/india/indias-ashok-leyland-hikes-commercial-vehicle-prices-by-up-25-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmN4MmZVb0ZmVWVTVHFqR0dDQ19UcmNYUW5JWllUUW11OGhXaG5qVDVjNGFvLXh2OXRtQzgxZzJNLTdfTWJTWHR4T1VIZXdzS1pmR3dLY2FrTUZUUVpKSVZYZXFaUE5pLTYtaVZpZkxGM204bmN2X05oOFo1WHNzVm9KZEhfSGYwd3pTSDdIb3BMWjJ3U25rY3hLMnFicGN3d3FOcG4yVGpRVmluYmc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T16:03:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "인도 Ashok Leyland, 상용차 가격 2.5% 인상",
-    "translated": true,
-    "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
-    "points": [
-     "Ashok Leyland이 중형·대형·소형 상용차 가격을 최대 2.5% 인상한다.",
-     "원자재 가격 상승 영향으로 2027년 1월부터 가격 인상이 적용된다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
