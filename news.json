@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-07T14:03:45.787885+09:00",
+ "updated": "2026-12-07T16:10:11.224338+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
+    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
+    "source": "임팩트온",
+    "published": "2026-12-07T15:49:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "impacton.net",
+    "coverage": 1
+   },
+   {
+    "title": "중국산 테슬라 모델Y, 기아 쏘렌토 추월…수입차 첫 연간 1위 '초읽기'",
+    "link": "https://www.newspim.com/news/view/20261207000801",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43a2tIaVc1LTZybUJENjFmejdwSEV3VDFaRHk4WHgtMlUteFNHMnd4QTRBZElOUGNGdTQ1YkNETy1EUmpnLTJmSG5SUmRObXV5Tk9DOHFwWHJMakxW?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-07T14:58:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "빛초롱축제 보러 갈 때 타볼까? 청계천 자율주행버스 이용팁",
+    "link": "https://mediahub.seoul.go.kr/archives/2020250",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQ1gzeUc2dWNtbDJKeFQyMDlBdjVRRWJJcVYyTVVSbXJxNnpaX3lxUFF5aEcwVmp5aDEtLTZrdGNQZ2d5aDFtbGhoeVMwOGZjU2Jxbms1Zjg?oc=5",
+    "source": "서울특별시",
+    "published": "2026-12-07T14:30:09+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "mediahub.seoul.go.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中, 전기차 넘어 하이브리드까지 진출···현대차·기아 '최후 방어선' 정조준",
+    "link": "https://www.newspim.com/news/view/20261207000649",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wMlVSOVZPQkdla2xkOG1TSVpJV0dKWUxES2lHXzM1SDdUeDFxZXN6bmNURC1McVMzNjBCRUhnWkhHbDZ6OS1xbUlSSFpONndLQ0t4VWZKY2I5ZUpf?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-07T14:19:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 1
+   },
+   {
+    "title": "中 BYD, 테슬라 넘었다…글로벌 전기차 1위 폭스바겐 턱밑 추격",
+    "link": "https://www.ikbc.co.kr/article/view/kbc202612070041",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xcTlHT2VjWnFNZ3RfT3FfMVBxZWJqOEVxQUlZNTA1RkNDN3dkbC1FZGJiOGxwRURjUFI0SURzZHNUZWF3a3R1Qlgta3FON2hkY3ppU3hZMFoxMWdKZFByZw?oc=5",
+    "source": "KBC광주방송",
+    "published": "2026-12-07T14:02:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD",
+     "테슬라",
+     "폭스바겐"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "ikbc.co.kr",
+    "coverage": 3
+   },
    {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
     "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
@@ -44,19 +119,6 @@
     "coverage": 1
    },
    {
-    "title": "자동차 ISC, 현장 맞춤형 미래차·AX 전문인력 양성 체계 구축 박차",
-    "link": "https://www.mtnews.net/news/articleView.html?idxno=26762",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdmZvMWp2YXV2ZERxcFl1UjFObks0UUhIRElIS1Zma1NaLTcxZGdoM212SWpPYVZFeXotN1hLVWVBdFhPQjY0cUJueldaNGR5UVh6RUkxTXc1QXo3UnJyNldDUGdVWDA?oc=5",
-    "source": "기계신문",
-    "published": "2026-12-07T10:16:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "mtnews.net",
-    "coverage": 1
-   },
-   {
     "title": "자동차 산업의 다음 소프트웨어 전환은 '차 밑'에서 일어난다",
     "link": "https://www.hellot.net/news/article.html?no=116940",
     "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JWFFyNlVNQUUyZkVFaElTYmo2U09yR1hSTjJtRjBIZ2pqRkdOcWg1TVpMLWt1MC1SQ0NxUEktQkEtY0EyTWg1RnpkZ2ZWcEpwY21ELVp4TDZPRFN1dGtZ?oc=5",
@@ -67,22 +129,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "hellot.net",
-    "coverage": 1
-   },
-   {
-    "title": "BYD 독주 견제나선 현대차, 캄보디아서 신차 3종 공개… 프리미엄 승부수",
-    "link": "https://www.dongponews.net/news/articleView.html?idxno=62122",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rZlFtY3lwbXdXa0ctYW9Gb3VNaXQ2dV9IcU5ENnRPcHY2bWZHQjdzdjRhc0NWTVBzU2xmMlJMZFNLcXpYN1JZX1o5NDZMSjBrZ3Jra29oUEZqRjN4VFpWUnBybEVvUmUySnlKeQ?oc=5",
-    "source": "재외동포신문",
-    "published": "2026-12-07T09:31:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD",
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "dongponews.net",
     "coverage": 1
    },
    {
@@ -98,49 +144,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 30
-   },
-   {
-    "title": "현대차·기아, 11월 中 특허 117건 확보…배터리 화재 진압·로봇 기술 '눈길'",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110665",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUS2IxaThVNV82ZmctTFdwX2VQZEtFb0NRS2dJVW1ueS1GRHFjN0kxTXFTVElEWVdnQUtaRXB0d0toczhHVXFQVFlHQ0xkNWEtWDNSNEtjZ2taLVB2TE9MMTlsSQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-07T08:55:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[인터뷰] 민경덕 교수 \"전기차 너무 서둘러…엔진 생태계 이미 붕괴 중\"",
-    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448244",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MX1hFTFl3MllYVHJrRnRsN1RvYU5HeURNbWJzTjJHTHE5RzBSOVNIU1VIRmE4RjB5b0tpZmNJYnZKblQtZ09iX1V6MW9kVzJWQmxrMG9uMkVLRzVSd0FsNkxmZ0FTOHBvempIejdBN3FCeFhZ?oc=5",
-    "source": "연합인포맥스",
-    "published": "2026-12-07T08:38:32+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.einfomax.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
-    "link": "https://www.dongascience.com/ko/news/81168",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xQ1FKTTh3VElMQVBWZFFfc3kxZWloSVVLMWZyR2lsZkRHTElzZWFsU2VocFlJSVI1RVpqTUg4cWVGQXRMTWctQU5lX1J6cHRwekxzdw?oc=5",
-    "source": "DongA Science",
-    "published": "2026-12-07T08:07:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "dongascience.com",
-    "coverage": 1
+    "coverage": 28
    }
   ],
   "global": [
@@ -235,17 +239,17 @@
     "title_ko": "혼다 판매 성장세 지속 Mazda 부진 지속",
     "translated": true,
     "summary_ko": "혼다의 하이브리드 판매는 올해 9.6% 증가했습니다. 전체 브랜드 판매는 11월에 6.1% 증가했으며 2026년에는 5.2% 증가했습니다. CR-V는 여전히 혼다의 베스트셀러 모델입니다.",
+    "points": [
+     "혼다 하이브리드 판매 올해 9.6% 증가했다.",
+     "혼다 전체 브랜드 판매 11월 6.1% 증가했다."
+    ],
     "companies": [
      "혼다",
      "마쓰다"
     ],
     "topic": "실적·판매",
     "domain": "motor1.com",
-    "coverage": 1,
-    "points": [
-     "혼다 하이브리드 판매 올해 9.6% 증가했다.",
-     "혼다 전체 브랜드 판매 11월 6.1% 증가했다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
@@ -258,16 +262,16 @@
     "title_ko": "메르세데스, EV에 화염 효과 적용",
     "translated": true,
     "summary_ko": "새로운 특허 출원은 메르세데스가 레이저, 인공 배기 파이프 및 수증기를 사용하여 역화 연소 엔진의 드라마를 재현할 수 있는 방법을 설명합니다.",
+    "points": [
+     "메르세데스가 EV에 화염 효과를 구현하는 방법을 특허로 출원했다.",
+     "레이저와 인공 배기 파이프 등을 활용해 역화 연소 엔진의 시각 효과를 재현한다."
+    ],
     "companies": [
      "벤츠"
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "메르세데스가 EV에 화염 효과를 구현하는 방법을 특허로 출원했다.",
-     "레이저와 인공 배기 파이프 등을 활용해 역화 연소 엔진의 시각 효과를 재현한다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
@@ -355,7 +359,16 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
