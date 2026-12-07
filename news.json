@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-08T03:54:03.038316+09:00",
+ "updated": "2026-12-08T05:25:04.864538+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "기아 전기 밴 PV7, 미국 관세 부담에 일반 판매 접고 유럽·캐나다 공략",
+    "link": "https://www.g-enews.com/article/World/2026/12/202612072003419922bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlBRY0owMnhVQTBGTXEzWFNaaXY5a0lvdWRkOHotNHlnZ0tMQTBCY0Z6SzQtVEVNUUhnaDRHS2lndGl0TENnY1FmS0NhS1IxVFB6MVczdU4xak9TUVMyVzMxT0lNa2lWaEJYMkxVME85MGVreUdJeXFTVXViNzNySg?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-08T03:55:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
    {
     "title": "BMW 3년간 AI에 2억 유로 투입…유럽 완성차, 중국과 신차개발 속도 경쟁",
     "link": "https://www.g-enews.com/article/Economy/2026/12/2026120718132912812bd56fbc3c_1",
@@ -33,6 +48,19 @@
     "coverage": 1
    },
    {
+    "title": "대동, 자율주행 로봇·드론 기술 과수농업으로 확장",
+    "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76028",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRnM0S0l3Wl9fS3plMkswWTBxX09oVEt2UTE2ejk5VGFqNGp0NHdoeXdBemdUbHljWFZVM3gyUW9jQW5NS25SaF9Qak9NakVGNHJQc0tBSzFMb3pIaFE5MTh5MHNFVGtJ?oc=5",
+    "source": "농축유통신문",
+    "published": "2026-12-08T00:50:25+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "amnews.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/news/6051677",
     "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rdjdnQzRRZ05pMnZSV2ZraUlsTDQyZXd5aF9NeXRjcm1JV2pzTW9mdVJTWFZlYnRYVFcwaWpVWXVSQkdiXzlTVzRHLWw?oc=5",
@@ -44,19 +72,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 2
-   },
-   {
-    "title": "이녹스리튬, 무역의 날 '700만불 수출탑' 수상",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66463",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWFNJMExfRlYtV1ExeXhLOWtaZk1NNjE4ckJsUTQ4OV9EMlIyX0p2NzNqTUs4RFpqSUd1MEFVRU5ObnFJanQ3bE9QZzB1aWV2ZjA0cmdIT0Jta294eTNyZFdNTUVVdw?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-07T22:35:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "thelec.kr",
-    "coverage": 1
    },
    {
     "title": "’중국산 부품 국산둔갑 의혹’ 현대차 고발건 서초서 배당",
@@ -74,18 +89,16 @@
     "coverage": 9
    },
    {
-    "title": "'카니발의 새로운 변신' 기아, 공간 키운 '하이루프' 신규 투입",
-    "link": "https://auto.danawa.com/news/6022632",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSZ0llZ0Z6M1VzYTAweGpNOVp4c2dxRVBIeFZFMUktdHhjUjdoVXlscVd0X1Fmc0k4WFpRR1QtTHlnZnJQMjFXMUFDT1Y?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-07T20:34:27+09:00",
+    "title": "서해구 자동차정비업계 한자리에...전문정비사업조합 서해구지회 송년의 밤 개최",
+    "link": "https://www.asn24.com/news/articleView.html?idxno=598352",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QTXpKX0hDaWE0c3ZZNXZkOGdROTJCY19Tb1FxYnJoNU85UThHRndWV2QxMVZsOHVUVTZTSzYxRUJsNWdmU001bTJQVG5XSEwySUFyM3hTT3l2akh6TlpDNHo1a3ExOVU?oc=5",
+    "source": "경인신문",
+    "published": "2026-12-07T19:03:30+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "기아"
-    ],
+    "companies": [],
     "topic": null,
-    "domain": "auto.danawa.com",
+    "domain": "asn24.com",
     "coverage": 1
    },
    {
@@ -115,19 +128,6 @@
     "coverage": 1
    },
    {
-    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
-    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
-    "source": "임팩트온",
-    "published": "2026-12-07T15:49:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "impacton.net",
-    "coverage": 1
-   },
-   {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
     "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425592",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RWVyN2V2YWVWM3R3M0c2ZnU3U19JQzRzOGZSVS1RTFdreXUyQjQtdTVRdzEwRjdOUnozeFFnQXRCQktjRWtoeVZuQnU0Smd5V1FubDk3Tml5N1dkSU1QaU1UX3RWdWRISFJtaURrNkNFVF9fLUHSAXZBVV95cUxPeUVlcjdldmFlVjN0dzNHNmZ1N1NfSUM0czhmUlUtUUxXa3l1MkI0LXU1UXcxMEY3TlJ6M3hRZ0F0QkJLY0VraHlWbkJ1NEpneVdRbmw5N05peTdXZElNUGlNVF90VnVkSEhSbWlEazZDRVRfXy1B?oc=5",
@@ -153,17 +153,17 @@
     "title_ko": "폭스바겐 아우디 독일 공장 생산 지속 제안",
     "translated": true,
     "summary_ko": "폭스바겐 아우디는 월요일 폐쇄 위기에 처한 독일 네카줄름 공장에서 계속 생산을 제안했다.",
+    "points": [
+     "폭스바겐 아우디가 네카줄름 공장 생산 지속을 제안했다.",
+     "미국 공장 지원을 대가로 독일 공장 생존 기회를 제공한다."
+    ],
     "companies": [
      "폭스바겐",
      "아우디"
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "폭스바겐 아우디가 네카줄름 공장 생산 지속을 제안했다.",
-     "미국 공장 지원을 대가로 독일 공장 생존 기회를 제공한다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
