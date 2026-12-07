@@ -1,61 +1,120 @@
 {
- "updated": "2026-12-07T09:40:01.097257+09:00",
+ "updated": "2026-12-07T11:09:24.985515+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "넥센타이어, 현대차와 AI 소음 예측 기술 개발…신형 투싼 적용",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOFBHLWg3UU5OX09HaWItVGxLd0VvZERaN3ZncURwSG5ZTFJvUDdhNEMzYk1iQ25veklrSU8ta1QzSkxUdVJEaXp6OE95amFtR0lXUEpFMlZzRkJLQS12UUlWaHQ5T0M4VmQwVNIBckFVX3lxTE9XVmE4ck1XRGg3TGg5dzd0UjVmbFpRTi16MFFjNEFWcXVkaVRoaWJFcEEyQjhsS1lhMXFpaGlqZzBqQnRmZTkxWlJpTThwUC1ucEhxRHgzMk42VllxdHlYcFhMaWRWajdiSWVaaWk2NjVNdw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOFBHLWg3UU5OX09HaWItVGxLd0VvZERaN3ZncURwSG5ZTFJvUDdhNEMzYk1iQ25veklrSU8ta1QzSkxUdVJEaXp6OE95amFtR0lXUEpFMlZzRkJLQS12UUlWaHQ5T0M4VmQwVNIBckFVX3lxTE9XVmE4ck1XRGg3TGg5dzd0UjVmbFpRTi16MFFjNEFWcXVkaVRoaWJFcEEyQjhsS1lhMXFpaGlqZzBqQnRmZTkxWlJpTThwUC1ucEhxRHgzMk42VllxdHlYcFhMaWRWajdiSWVaaWk2NjVNdw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-07T09:33:13+09:00",
+    "title": "[수입차 Pick] BMW, 신형 X5 충돌테스트 만점…토요타, 그림 공모전",
+    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212668",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01NmFBTlNKQmNCQXZua2pPYzZpdWNYRkNhT201d1Y0S09jOGFVdGhldS12UXBrRGlnMkhhWnl0X2Y5XzhwdzhKSXpwOXRFaVM5NlF3M3h0NmxtbE93N0ZaRnFVVnF1VTkzWmpV?oc=5",
+    "source": "라이센스뉴스",
+    "published": "2026-12-07T11:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
+     "BMW",
+     "도요타"
+    ],
+    "topic": null,
+    "domain": "lcnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "중국차 공세에 독일 제조업 강성노조 시대 저무나",
+    "link": "https://stock.mk.co.kr/news/view/1212428",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BTzZPdWloMXFLZ2lRaDNKRkQ2aTlTTXR5MWFWU3Z2VTBVRlJWT2pPV1c3LW1hWnZHdUk5ODVHWVB6VlhUdkFwb0Zqd0ozbkFFeVE?oc=5",
+    "source": "매일경제 마켓",
+    "published": "2026-12-07T10:28:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "stock.mk.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자동차 ISC, 현장 맞춤형 미래차·AX 전문인력 양성 체계 구축 박차",
+    "link": "http://www.mtnews.net/news/articleView.html?idxno=26762",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5neWF0Sldab2YzUGI0eWFtU1lmUGJYQlpxMnA1YmY1RFpMMk9uS3plaUVEVTZpeHpFYVBVeF93NnpZa3VBdmtwblFQYTc4UjdBMXpObEJGUmZwOWpaTmpDZ3Z4ekZOQQ?oc=5",
+    "source": "기계신문",
+    "published": "2026-12-07T10:16:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "mtnews.net",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹·구몬학습, 수소 문학 공모전으로 공공브랜드 대상 수상",
+    "link": "https://www.mt.co.kr/industry/2026/12/07/2026120709322669519",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lcW1jOVE1Ti1nR2JHOE1fYUl6MEhsLUxra0J0alc1dmR0VnFIVHhZamxwZHVjZzRRbzZxRmNHeXRnOEptdjMwNjgtd3BQSWdkdGxBbU5NR0NFMDdEYXpXNHRPcHVoQUUzRmdUQ9IBckFVX3lxTE5YbnAySnlmZ0pvQ1FhNU9sdjhaaGdORUE2WmlJM1NScVZQalc1X0NLcFB5Yl9nazRqdGlkc201MWZVbWpqcDVJRWFyQzJOUnQzeWduOHRZM0dFQVdfcWJ3VXY4eWsxVFdnVnVCTjlRY1E5Zw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-07T09:38:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 23
+   },
+   {
+    "title": "자동차 산업의 다음 소프트웨어 전환은 '차 밑'에서 일어난다",
+    "link": "https://www.hellot.net/news/article.html?no=116940",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JWFFyNlVNQUUyZkVFaElTYmo2U09yR1hSTjJtRjBIZ2pqRkdOcWg1TVpMLWt1MC1SQ0NxUEktQkEtY0EyTWg1RnpkZ2ZWcEpwY21ELVp4TDZPRFN1dGtZ?oc=5",
+    "source": "헬로티",
+    "published": "2026-12-07T09:32:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hellot.net",
+    "coverage": 1
+   },
+   {
+    "title": "BYD 독주 견제나선 현대차, 캄보디아서 신차 3종 공개… 프리미엄 승부수",
+    "link": "https://www.dongponews.net/news/articleView.html?idxno=62122",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rZlFtY3lwbXdXa0ctYW9Gb3VNaXQ2dV9IcU5ENnRPcHY2bWZHQjdzdjRhc0NWTVBzU2xmMlJMZFNLcXpYN1JZX1o5NDZMSjBrZ3Jra29oUEZqRjN4VFpWUnBybEVvUmUySnlKeQ?oc=5",
+    "source": "재외동포신문",
+    "published": "2026-12-07T09:31:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD",
      "현대차"
     ],
-    "topic": "자율주행·SW",
-    "domain": "news.google.com",
-    "coverage": 2
+    "topic": "신차·제품",
+    "domain": "dongponews.net",
+    "coverage": 1
    },
    {
-    "title": "12월 1주차 신차 견적 쏘렌토 1위… K5·테슬라 Model Y 즉시출고 비중 높아",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R05GOHY4bE82bkc3N2k4UzVESk9vRWtWM3lzbzFUcjRlN0VPMkQwVGxsa3k4a3Zfdnh0cmdJZy1jN2pGRE43azlqQTFCZG5YTHBwTUl1aWtrcmFlUms0M19ndDdmWGZRS204R3RDbGx2U3M?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R05GOHY4bE82bkc3N2k4UzVESk9vRWtWM3lzbzFUcjRlN0VPMkQwVGxsa3k4a3Zfdnh0cmdJZy1jN2pGRE43azlqQTFCZG5YTHBwTUl1aWtrcmFlUms0M19ndDdmWGZRS204R3RDbGx2U3M?oc=5",
-    "source": "스페셜타임스",
-    "published": "2026-12-07T08:41:11+09:00",
+    "title": "현대차·기아, 11월 中 특허 117건 확보…배터리 화재 진압·로봇 기술 '눈길'",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110665",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUS2IxaThVNV82ZmctTFdwX2VQZEtFb0NRS2dJVW1ueS1GRHFjN0kxTXFTVElEWVdnQUtaRXB0d0toczhHVXFQVFlHQ0xkNWEtWDNSNEtjZ2taLVB2TE9MMTlsSQ?oc=5",
+    "source": "더구루",
+    "published": "2026-12-07T08:55:17+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라"
+     "현대차",
+     "기아"
     ],
-    "topic": "실적·판매",
-    "domain": "news.google.com",
-    "coverage": 2
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
    },
    {
-    "title": "전기차보다 오래 사는 배터리…데이터센터·공장서 '제2의 수명'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-07T08:35:46+09:00",
+    "title": "[인터뷰] 민경덕 교수 \"전기차 너무 서둘러…엔진 생태계 이미 붕괴 중\"",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448244",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MX1hFTFl3MllYVHJrRnRsN1RvYU5HeURNbWJzTjJHTHE5RzBSOVNIU1VIRmE4RjB5b0tpZmNJYnZKblQtZ09iX1V6MW9kVzJWQmxrMG9uMkVLRzVSd0FsNkxmZ0FTOHBvempIejdBN3FCeFhZ?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-07T08:38:32+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"중국산 없이 가격 못 맞춘다\"…공개 반발에 정부 '발끈'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-07T08:30:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
+    "domain": "news.einfomax.co.kr",
     "coverage": 1
    },
    {
@@ -71,7 +130,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 17
+    "coverage": 12
    },
    {
     "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
@@ -85,61 +144,6 @@
     "topic": "전기차·배터리",
     "domain": "dongascience.com",
     "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 북미 픽업 공략 위해 제네시스 포함 공용 프레임 플랫폼 추진",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120706160832562bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWhGQzhnNUNWOUMwbUd4dmlYcFg2U0RfeVg2Ty1Wa2E3eG1KNW5VMDJZdXVyZXctM0lfN2R6Q1AxNlpzVDNVLXY1SV9NMEhyUzFWQk5GN3FhOTBjdWhKMUZhZWFSS0JGNU1UZGk5MW9idkJSeEJWRkVxRjJ2LWZyT01KWDM?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-07T06:20:34+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹",
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "아일랜드, EU 신차 CO₂ 감축 목표 90%로 완화 제안",
-    "link": "https://www.esgbusinessreview.kr/news/articleView.html?idxno=7311",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DaUxPcm51ams2cTZfRkJIX1VrRE10ZEpVZ2pQX2Mxa09Kb0dtUm5iYW5NM2xDSWM4NTVoUEhBa01CVHROUmcyWWZyZkhkWDdEc0MwMHc2ZGF1V1BZaVlMSWRGRjRqQzJzejJjdjRaZVk4a2c?oc=5",
-    "source": "ESG비즈니스리뷰",
-    "published": "2026-12-06T22:01:54+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "esgbusinessreview.kr",
-    "coverage": 1
-   },
-   {
-    "title": "100년 자동차 기업들 줄초상‥한국 제조업 덮친 SDV 충격 [분석 이 뉴스]",
-    "link": "https://imnews.imbc.com/news/2026/econo/article/6871316_36932.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wOWZNQTRZb3pjY2pnalF5bGxsNDFEX2Y0VWJlOEZXcHh6Nm1aNEo0U0FDZFRNblRERkpDQXlsZlFrZXZjb0toeFJyVXNNV1ZiX3ZWajFTdVVpN2I1OVNIc2xBQ1dTN2RuOUV3ZTNobVYzS18z0gF0QVVfeXFMUHpFYTFRdWhnQ1dJdy1TMmlTaTd6dWxPZDdhQlpPQm1ESk12N081NG9udUdyc0dHSURjOV9tOWN6LXFLNE5pQ3R4Ni1ZS1AyRGUwcm9UUDdIRXJZc1VzQlV2V21ZWHgtMjRJajRtV3pEZFNCT3A?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-06T17:08:28+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "imnews.imbc.com",
-    "coverage": 1
-   },
-   {
-    "title": "로보택시 상용화 앞둔 자동차업계…운영 생태계 구축 시급",
-    "link": "https://www.factinnews.co.kr/news/articleView.html?idxno=301392",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hT2x5UFJidXNhVjdFMk5IU24wNV92b1lBMzZpNjZ5c3hobGE5bVJxS3JiUlE1SEd1MHZhRUg0b1Buc1pVRWQxVjQteUQ1cU81aW1VTnhEZnRGOTBCZTBheHBjNUJmOWc0OExyX3hVY2nSAXRBVV95cUxQT1VFUDBMWmU2czFRdXljTWh6SVRZbHNSUmY2QmxSbks5WmdRMmhSLVQzRzRkOEVEelg5cnFZcnlnRUJBQi1JWTYxRE15Q1NCbndyMGFnMWo5bmFsT3J2NGgtd2JyYXM1U05MOG5sdVdxWVdxUQ?oc=5",
-    "source": "팩트인뉴스",
-    "published": "2026-12-06T15:42:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "factinnews.co.kr",
-    "coverage": 7
    }
   ],
   "global": [
@@ -355,7 +359,7 @@
     "companies": [],
     "topic": "신차·제품",
     "domain": "caranddriver.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
