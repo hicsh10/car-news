@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-07T20:53:32.704040+09:00",
+ "updated": "2026-12-07T21:53:22.771059+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "출시 5년 만에 '녹슨 캐스퍼'...GGM·현대차 \"조사 중\"",
+    "link": "https://www.ikbc.co.kr/article/view/kbc202612070081",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTV9sZzhIRjhIMWhqQVVObHBNM3E2SXl4akVjOExZcmNmSG11UGJHejhEQ2FMRTBQX01RV3d1N0VJSk1NWVFQZi1rdmhkRkF0MzJuRlJWNG10WERLa09FYw?oc=5",
+    "source": "KBC광주방송",
+    "published": "2026-12-07T21:12:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "신차·제품",
+    "domain": "ikbc.co.kr",
+    "coverage": 1
+   },
    {
     "title": "다나와 자동차 : 자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/newcar/record",
@@ -16,19 +31,6 @@
     "coverage": 2
    },
    {
-    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
-    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-07T19:32:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
     "link": "https://www.mt.co.kr/industry/2026/12/06/2026120615555023819",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
@@ -41,6 +43,32 @@
     ],
     "topic": "인사·경영",
     "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "대주중공업, 캄보디아 전기자동차 산업 전환 지원 나선다",
+    "link": "https://www.kyeonggi.com/article/20261207580461",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tWE94bXRma3hySExVSlkwZjVWeFRTa25ydFNlOWFCODI4M3dMSFViUG9aRVpSd2NnNTQ1X2hvXzN2VXpScW4xdmYwaGJicDVCSUtmX1lVN2dSb1k?oc=5",
+    "source": "경기일보",
+    "published": "2026-12-07T18:14:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "kyeonggi.com",
+    "coverage": 2
+   },
+   {
+    "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활",
+    "link": "https://www.hankyung.com/article/2026120749331",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-07T18:09:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -71,20 +99,7 @@
     ],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 11
-   },
-   {
-    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
-    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
-    "source": "임팩트온",
-    "published": "2026-12-07T15:49:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "impacton.net",
-    "coverage": 1
+    "coverage": 12
    },
    {
     "title": "덩치 커지는 중국차···수입차 딜러들 새 판 짠다",
@@ -124,24 +139,25 @@
     "topic": "자율주행·SW",
     "domain": "hellot.net",
     "coverage": 1
-   },
-   {
-    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-kumon-public-brand-award",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-07T09:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 22
    }
   ],
   "global": [
+   {
+    "title": "Detroit Automakers Mostly Walk Away From European Market",
+    "link": "https://sg.finance.yahoo.com/news/detroit-automakers-mostly-walk-away-120000985.html",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDJaYzZzbk1zSlBNbmJHaDd3Q0FlQkFXSXlOdVR4VmI0cHZlRFBON3c1SmM1Vk56SG1pSTBtbFpsR2czZVpGQlNVQjdoRzV4Z2Z6NFZqLV9EUjZ5Vkc3NTdONklObmlCZGRQdVY2TTE4WkFXS3VjSkRFWERYVXZOOG9ac0V1Szl3clVndg?oc=5",
+    "source": "Yahoo Finance Singapore",
+    "published": "2026-12-07T21:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "디트로이트 자동차 제조사들은 대부분 유럽 시장에서 멀어진다",
+    "translated": true,
+    "summary_ko": "디트로이트 자동차 제조사들이 유럽에서 멀어지고 있다. GM은 거의 10년 전에 퇴사했습니다. 포드가 독일의 주요 공장을 폐쇄한다.",
+    "companies": [],
+    "topic": null,
+    "domain": "sg.finance.yahoo.com",
+    "coverage": 1
+   },
    {
     "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
     "link": "https://kfgo.com/2026/12/07/mercedes-shares-get-boost-from-labour-deal-seen-as-blueprint-for-vw/",
@@ -210,6 +226,26 @@
     "coverage": 1
    },
    {
+    "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
+    "link": "https://www.reuters.com/world/india/indias-ashok-leyland-hikes-commercial-vehicle-prices-by-up-25-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmN4MmZVb0ZmVWVTVHFqR0dDQ19UcmNYUW5JWllUUW11OGhXaG5qVDVjNGFvLXh2OXRtQzgxZzJNLTdfTWJTWHR4T1VIZXdzS1pmR3dLY2FrTUZUUVpKSVZYZXFaUE5pLTYtaVZpZkxGM204bmN2X05oOFo1WHNzVm9KZEhfSGYwd3pTSDdIb3BMWjJ3U25rY3hLMnFicGN3d3FOcG4yVGpRVmluYmc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T16:03:07+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "인도 Ashok Leyland, 상용차 가격 2.5% 인상",
+    "translated": true,
+    "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
+    "points": [
+     "Ashok Leyland이 중형·대형·소형 상용차 가격을 최대 2.5% 인상한다.",
+     "원자재 가격 상승 영향으로 2027년 1월부터 가격 인상이 적용된다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
     "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlRhRHBhZmozVEhDTlplV1BmN0ptZHBvY0dMTGFETkkzcDFJajFOV0ljVXFIQ3o2TVBwR0wwNjJuLWhuM3l4TE1UVmlMa3JhSUJjcUhhQkpwVkJmdXFNSkdEOVhBWmNJTFRLR2swVmwtdmFvbFBUNWdPOW45Rlh5LTg5LVFJSXVEcTZrVWFodlUxYkNiUmkyeE8zT3NRSXR4OVE?oc=5",
@@ -249,26 +285,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
-    "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGgydW1FRXJVdmpNT2ZocmI2dWt1ZGhYa3llS2c2MmJfMkd2dmVxcF92QzQ0QVRNNGVCUTc3aFVjY1p0VXo4Yy1VOFMtWU1YZUdrOEtJQzdWMVhucjZMd003SkY0c3NtNFBxQVVPYlhwczI3dG1SQmNMbmRVZ0E3dUJWNE1oUktrX1RjaEw0Y2VvdDhPaHN0Mko4bi13dw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-07T08:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Einride, L4 자율 스노우 탱크 출시",
-    "translated": true,
-    "summary_ko": "Einride AB의 스웨덴 자율주행 전문가들은 완전 자율주행 세미트럭으로 경쟁사에 모습을 드러내는 것에 만족하지 않고 L4 자율주행 추적 트럭 출시와 함께 눈 덮인 슬로프를 목표로 삼았습니다.",
-    "points": [
-     "Einride, 눈 덮인 경사면을 이동할 수 있는 L4 자율 추적 차량 BV 206 출시",
-     "BV 206은 85kWh 배터리로 -40°C까지 작동하며 30분 내 80% 충전 가능"
-    ],
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -332,28 +348,6 @@
      "벤츠"
     ],
     "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-    "link": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-05T21:34:09+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국, 테슬라 가속 관련 리콜 청원 거부",
-    "translated": true,
-    "summary_ko": "미국 자동차 안전 규제 당국은 의도하지 않은 가속이 발생할 수 있다는 주장에 대해 약 220만 대의 Tesla 차량에 대한 리콜을 요청하는 청원을 마감했습니다.",
-    "points": [
-     "미국 자동차 안전 당국이 테슬라 220만대 리콜 청원을 거부했다.",
-     "의도치 않은 가속 발생 가능성 주장으로 청원이 제기됐으나 받아들여지지 않았다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": null,
     "domain": "reuters.com",
     "coverage": 1
    }
