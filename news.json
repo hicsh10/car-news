@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T23:19:11.128238+09:00",
+ "updated": "2026-12-08T00:53:55.771886+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/6051677",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rdjdnQzRRZ05pMnZSV2ZraUlsTDQyZXd5aF9NeXRjcm1JV2pzTW9mdVJTWFZlYnRYVFcwaWpVWXVSQkdiXzlTVzRHLWw?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-07T23:03:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 2
+   },
+   {
+    "title": "이녹스리튬, 무역의 날 '700만불 수출탑' 수상",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66463",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWFNJMExfRlYtV1ExeXhLOWtaZk1NNjE4ckJsUTQ4OV9EMlIyX0p2NzNqTUs4RFpqSUd1MEFVRU5ObnFJanQ3bE9QZzB1aWV2ZjA0cmdIT0Jta294eTNyZFdNTUVVdw?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-07T22:35:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
    {
     "title": "출시 5년 만에 '녹슨 캐스퍼'...GGM·현대차 \"조사 중\"",
     "link": "https://www.ikbc.co.kr/article/view/kbc202612070081",
@@ -16,19 +42,6 @@
     "topic": "신차·제품",
     "domain": "ikbc.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "다나와 자동차 : 자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/newcar/record",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HVVZocW1oUHdsVzI0NHpGWDFIUldqUTRJY1JiYzZvbENtUWtUQUNlS1Vaby1CdlBfN013MXpCc2l0c1pUclk0SF9vQkRwQQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-07T20:32:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 2
    },
    {
     "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
@@ -72,16 +85,29 @@
     "coverage": 2
    },
    {
-    "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활",
-    "link": "https://www.hankyung.com/article/2026120749331",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjaE5GRkQzVFN2UXN6ZEtBU1NLdFJ2VjlUZ0dkbnd4ajVfenhGeXIzYXF2bkI2R3NCdUVtM2Q4X1dtUGlxOEs3ZnREbzRZMTVua0dpejlEQVFwZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-07T18:09:46+09:00",
+    "title": "12월 첫째 주 신차 견적 국산차 강세…K5·모델Y ‘즉시출고’ 문의 눈길",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120716485746724debea800_1",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkhYNmVxMlZjQkxmVDlyZUlBYUJJc1dRckg0SU9vdmd6SHktUGU5SE82ckpzN2V3ZG92UURPek5nUkxnNWZOYzJvZkJHY21Ib1dlOHc5aXBCMXBud0tvc3VrZ1V6RnlhY1lBeUhLc25ub0wtX0JxWDRGZjV3X0NHSEhCSQ?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-07T16:53:15+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 2
+   },
+   {
+    "title": "EU 자동차 탄소규제 완화·한국산 부품 인정 절충안…9일 협상 분수령",
+    "link": "https://www.impacton.net/news/articleView.html?idxno=31009",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15NnRLcDlJbWVzb1ZJLUNTM1ZfNm8wcHdTcDJpT2FVcDhvcTN1WERCNHRwX01fWUVidTZlUlpxeTNDOXIwQVBSNEJLRlhIWDVyLW5razhKdHpuT1d0NmpnS1Q1UlZyQ3dYcWc?oc=5",
+    "source": "임팩트온",
+    "published": "2026-12-07T15:49:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "impacton.net",
     "coverage": 1
    },
    {
@@ -109,37 +135,25 @@
     "topic": "인사·경영",
     "domain": "yna.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "자동차 산업의 다음 소프트웨어 전환은 '차 밑'에서 일어난다",
-    "link": "https://www.hellot.net/news/article.html?no=116940",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JWFFyNlVNQUUyZkVFaElTYmo2U09yR1hSTjJtRjBIZ2pqRkdOcWg1TVpMLWt1MC1SQ0NxUEktQkEtY0EyTWg1RnpkZ2ZWcEpwY21ELVp4TDZPRFN1dGtZ?oc=5",
-    "source": "헬로티",
-    "published": "2026-12-07T09:32:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hellot.net",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-kumon-public-brand-award",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-07T09:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 17
    }
   ],
   "global": [
+   {
+    "title": "Proton e.MAS nears 40k units in 2026, helps propel the national automaker past the 200k mark",
+    "link": "https://newswav.com/article/proton-e-mas-nears-40k-units-in-2026-helps-propel-the-national-automaker-pa-A2612_9tyGNP",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHJBbmtNRU1lbUpQOUNNQ2lWRjZQLTd3RmZIU29hM1VtemxfbFZOZTFubE1JZGZlaC1qYnMwcnZiNTNfSWlGNW03NzhjUlhXUUV1dFlRTmhUcG5mRnJIQWFqb0pRMzBoX1k2UTBlQ0RfdEx5Mi12Q0g3N2NudmVxdmNiWW5iUHZwTk1KNkFGbU9RWkJqcThjWmVIX2Q1alhKbmFVNWR5Z25KUW9yTnBGcUUtSFEyMVk?oc=5",
+    "source": "Newswav",
+    "published": "2026-12-08T00:14:56+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Proton e.MAS는 2026년에 40,000대에 가까워져 국내 자동차 제조업체가 200,000대를 넘도록 추진하는 데 도움이 됩니다.",
+    "translated": true,
+    "summary_ko": "프로톤의 전동화 서브 브랜드인 프로톤 e.MAS는 2026년 11월 현재까지 누적 판매량 38,812대를 기록했습니다. 이는 국내 자동차 제조업체의 신에너지 차량(NEV) 라인업이 곧 다가온다는 의미입니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "newswav.com",
+    "coverage": 1
+   },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
@@ -151,16 +165,16 @@
     "title_ko": "메르세데스 직원, 추가 근무로 독일 공장 운영 유지",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
+    "points": [
+     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
+     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
+    ],
     "companies": [
      "벤츠"
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 3,
-    "points": [
-     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
-     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
-    ]
+    "coverage": 3
    },
    {
     "title": "Detroit Automakers Mostly Walk Away From European Market",
@@ -196,17 +210,17 @@
     "title_ko": "메르세데스 주가 노동 계약으로 상승",
     "translated": true,
     "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
+    "points": [
+     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
+     "노동 계약으로 독일 공장 폐쇄를 막았다."
+    ],
     "companies": [
      "벤츠",
      "폭스바겐"
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
-     "노동 계약으로 독일 공장 폐쇄를 막았다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
@@ -253,28 +267,6 @@
     "coverage": 1
    },
    {
-    "title": "New GM patent extends winter range by using brakes to heat the cabin",
-    "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlRhRHBhZmozVEhDTlplV1BmN0ptZHBvY0dMTGFETkkzcDFJajFOV0ljVXFIQ3o2TVBwR0wwNjJuLWhuM3l4TE1UVmlMa3JhSUJjcUhhQkpwVkJmdXFNSkdEOVhBWmNJTFRLR2swVmwtdmFvbFBUNWdPOW45Rlh5LTg5LVFJSXVEcTZrVWFodlUxYkNiUmkyeE8zT3NRSXR4OVE?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-07T09:45:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "GM, 브레이크 열로 EV 실내 가열해 주행 거리 확장",
-    "translated": true,
-    "summary_ko": "전기 자동차는 극한의 추운 날씨에 주행 거리가 감소하는 경향이 있습니다. 그러나 그 손실의 대부분은 자동차 실내를 가열하는 데 소비된 에너지로 인해 발생합니다. General Motors의 새로운 특허는 이러한 현상을 줄여준다고 주장합니다.",
-    "points": [
-     "GM은 브레이크 폐열을 활용해 EV 실내를 가열해 주행 거리 감소를 줄인다고 주장한다.",
-     "추운 날씨에 전기 히터 작동으로 주행 범위가 30~40% 줄어드는 문제를 해결하려 한다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
     "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0RiTHF3ZDc3NXU0cXQ1YkhtOEJfVUlfLXczYlBRUWlRLUEweEQ1clRDSGRTVkluRWVpeXFoUVZraTUyc1R6SUJWTTR1Q3BMRTBIRTVnNm9xOTBjYTRTSnJ4X0JCVEU5dzFEbjFjd2NkLXZmUU95cnFZYnRfdEFZYkh2TmowR3g0ZWhXZDNDS2hSUjZPenJ4aFk3aTVESW1TSTM2VGxqU292b3BXaVhPZA?oc=5",
@@ -317,6 +309,26 @@
     "coverage": 1
    },
    {
+    "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+    "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGQtZzNHSlZCSHRaT1IxaGpoS01BT0I3cElRSVJUZmpsU2RXZzNnZTIteGdTbXpOMWxUTmdvaUJMcHBzdEs4enVxeU5SdElsQnlza1JXQU9xaUlwbTZZczRuQzIxNVQ4ZVBZRXJhWU1hcjI0NVoyWUNFTHh0ekZiVjFvWjZGZHBabE1kX3hBMXJsdWVKQWtqcV96TWVYQ0ZSTzdWR2JNSjBfY0tGMlE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-06T06:02:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "뷰익 GL8 ENCASA 하이브리드, 738마력과 250마일 전기 주행 제공",
+    "translated": true,
+    "summary_ko": "뷰익은 이번 주 중국 오토 광저우에서 올 뉴 GL8 ENCASA 플러그인 하이브리드 미니밴의 주문서를 오픈했습니다.",
+    "points": [
+     "뷰익 GL8 ENCASA 플러그인 하이브리드, 738마력과 250마일 전기 주행 거리 제공",
+     "가격은 369,900위안부터 시작해 최고급 모델은 469,900위안까지"
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'",
     "link": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
     "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5",
@@ -335,28 +347,6 @@
     "topic": "신차·제품",
     "domain": "reuters.com",
     "coverage": 1
-   },
-   {
-    "title": "Mercedes reaches labour deal, taking German site closures off the table",
-    "link": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
-    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-06T02:14:12+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스, 독일 공장 폐쇄 방지 협상 성공",
-    "translated": true,
-    "summary_ko": "메르세데스-벤츠 MBGn.DE와 노동계 대표는 지난 토요일 몇 주간의 긴장된 협상과 파업 끝에 독일 공장 폐쇄를 방지하기로 합의했다고 밝혔습니다. 거래는…",
-    "points": [
-     "메르세데스-벤츠가 독일 공장 폐쇄를 막기 위해 노동계와 협상에 성공했다.",
-     "양측은 지난 주말에 긴장된 협상과 파업 끝에 합의에 도달했다."
-    ],
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 2
    }
   ]
  },
