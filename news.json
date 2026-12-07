@@ -148,7 +148,7 @@
     "published": "2026-12-07T16:35:03+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 제조업체 GAC, 실적 향상을 위해 물류 부문의 지배 지분을 3억 3천만 달러에 매각",
+    "title_ko": "GAC, 물류 부문 지분 매각으로 실적 개선 추진",
     "translated": true,
     "summary_ko": "(Yicai) 12월 7일 -- GAC 그룹은 적자 실적을 개선하기 위해 중국 국영 자동차 제조업체의 물류 자회사의 지배 지분을 22억 위안(미화 3억 2990만 달러)에 매각할 계획입니다.",
     "companies": [
@@ -156,7 +156,11 @@
     ],
     "topic": "실적·판매",
     "domain": "yicaiglobal.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "GAC, 물류 자회사 지분 51%를 3억2990만 달러에 매각한다.",
+     "매각으로 모회사 순이익 약 18억 위안 증가할 것으로 예상된다."
+    ]
    },
    {
     "title": "India's Ashok Leyland hikes commercial vehicle prices by up to 2.5%",
@@ -166,13 +170,17 @@
     "published": "2026-12-07T16:03:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "인도 Ashok Leyland, 상용차 가격 최대 2.5% 인상",
+    "title_ko": "인도 Ashok Leyland, 상용차 가격 2.5% 인상",
     "translated": true,
     "summary_ko": "Ashok Leyland는 중형, 대형, 소형 상용차 가격을 최대 2.5% 인상할 예정입니다. 이번 인상은 원자재 가격 상승 영향을 반영해 2027년 1월부터 적용된다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Ashok Leyland이 중형·대형·소형 상용차 가격을 최대 2.5% 인상한다.",
+     "원자재 가격 상승 영향으로 2027년 1월부터 가격 인상이 적용된다."
+    ]
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
