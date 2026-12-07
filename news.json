@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-07T08:31:29.502295+09:00",
+ "updated": "2026-12-07T09:40:01.097257+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "넥센타이어, 현대차와 AI 소음 예측 기술 개발…신형 투싼 적용",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOFBHLWg3UU5OX09HaWItVGxLd0VvZERaN3ZncURwSG5ZTFJvUDdhNEMzYk1iQ25veklrSU8ta1QzSkxUdVJEaXp6OE95amFtR0lXUEpFMlZzRkJLQS12UUlWaHQ5T0M4VmQwVNIBckFVX3lxTE9XVmE4ck1XRGg3TGg5dzd0UjVmbFpRTi16MFFjNEFWcXVkaVRoaWJFcEEyQjhsS1lhMXFpaGlqZzBqQnRmZTkxWlJpTThwUC1ucEhxRHgzMk42VllxdHlYcFhMaWRWajdiSWVaaWk2NjVNdw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOFBHLWg3UU5OX09HaWItVGxLd0VvZERaN3ZncURwSG5ZTFJvUDdhNEMzYk1iQ25veklrSU8ta1QzSkxUdVJEaXp6OE95amFtR0lXUEpFMlZzRkJLQS12UUlWaHQ5T0M4VmQwVNIBckFVX3lxTE9XVmE4ck1XRGg3TGg5dzd0UjVmbFpRTi16MFFjNEFWcXVkaVRoaWJFcEEyQjhsS1lhMXFpaGlqZzBqQnRmZTkxWlJpTThwUC1ucEhxRHgzMk42VllxdHlYcFhMaWRWajdiSWVaaWk2NjVNdw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-07T09:33:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "news.google.com",
+    "coverage": 2
+   },
+   {
+    "title": "12월 1주차 신차 견적 쏘렌토 1위… K5·테슬라 Model Y 즉시출고 비중 높아",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R05GOHY4bE82bkc3N2k4UzVESk9vRWtWM3lzbzFUcjRlN0VPMkQwVGxsa3k4a3Zfdnh0cmdJZy1jN2pGRE43azlqQTFCZG5YTHBwTUl1aWtrcmFlUms0M19ndDdmWGZRS204R3RDbGx2U3M?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R05GOHY4bE82bkc3N2k4UzVESk9vRWtWM3lzbzFUcjRlN0VPMkQwVGxsa3k4a3Zfdnh0cmdJZy1jN2pGRE43azlqQTFCZG5YTHBwTUl1aWtrcmFlUms0M19ndDdmWGZRS204R3RDbGx2U3M?oc=5",
+    "source": "스페셜타임스",
+    "published": "2026-12-07T08:41:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "news.google.com",
+    "coverage": 2
+   },
+   {
+    "title": "전기차보다 오래 사는 배터리…데이터센터·공장서 '제2의 수명'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-07T08:35:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"중국산 없이 가격 못 맞춘다\"…공개 반발에 정부 '발끈'",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-07T08:30:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
    {
     "title": "현대차그룹, 사람 중심 기술 스토리 영상 ‘The Moving Room’ 국내 어워드 2관왕",
     "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-the-moving-room-award-winner",
@@ -15,7 +71,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 23
+    "coverage": 17
    },
    {
     "title": "전세계 폐배터리 43% '실종'…韓 1인당 발생량 세계 평균 2배",
@@ -28,34 +84,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "dongascience.com",
-    "coverage": 1
-   },
-   {
-    "title": "[낙인점검-현대차증권] ③저비용 지배력...자리는 그룹이, 자금은 주주가",
-    "link": "https://theviewers.co.kr/View.aspx?No=4342349",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQlYxdGxqUks1MnZHS0pVcTlXck5Gb3p5aTBrX0pMT1JndndVRGJWU3RLUFJMb1ZFMTJ3bEdRYVVhUmxIS3lwLWFBcjdBNzVaeHBsTVlleWI?oc=5",
-    "source": "뷰어스",
-    "published": "2026-12-07T07:01:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "theviewers.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[원빌딩 시선] 기계식 주차장, 전기차 시대의 새 리스크가 되다",
-    "link": "https://www.newstopkorea.com/ko-kr/articles/49540",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ3JfMEVyTng3b19QTlhDZVdxdHVSbDN5MXNnT0ZnX2lkMDQ3SmxpcUJJZVphOW83b0VDM29MVW9yTElNZnRGRXJRcDNnZGh0R044ckxpd0NLRlZrZXc?oc=5",
-    "source": "뉴스톱",
-    "published": "2026-12-07T06:48:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newstopkorea.com",
     "coverage": 1
    },
    {
@@ -72,37 +100,6 @@
     ],
     "topic": null,
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
-    "link": "https://www.sanupin-news.kr/news/articleView.html?idxno=16318",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UDBra2pxcGt0RHlVWHh2QXpCSjdvRV9IMW9JQV9aZXZhRFVqZlVmYU5BUnFfNGtfaW04Z1dNRTVKMGo0bkVMTm1MVy1qY0sxYnZfbW9oVF9iUGJjdG8ySXN6cURXVkIxaUhwQjNB?oc=5",
-    "source": "산업인뉴스",
-    "published": "2026-12-06T23:44:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "현대모비스"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "sanupin-news.kr",
-    "coverage": 1
-   },
-   {
-    "title": "11월 신차 등록, 국산 승용차 줄고 수입차 늘었다···테슬라 모델 Y 독주",
-    "link": "https://www.finomy.com/news/articleView.html?idxno=268990",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11QUg3VlFPbDhtTk8yY1NXdE1xSWhXUzNwVnpWMzdhalI4ZW12YmlKY0Y3YndITW11ZElNV0dqNWJCUDh5UzVaQmN3TmtvdHl3SFAtRlF5b1JMd3FPQnlRR0c4Y0ZyRXVS0gFrQVVfeXFMUDZkcThfSlhjQ2VBNVJyQnQxM3o2ZzdPVzFaTGpGWFZ0MWN6RVZvX0kxZFVERWRqM3ZFWnJ0SjRMejdmNWdmRzh2SDJyLThHR1lfRXBRbWlhRktkc2QzNTlueVdYSUJHUEo3MW8?oc=5",
-    "source": "현대경제신문",
-    "published": "2026-12-06T22:07:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "신차·제품",
-    "domain": "finomy.com",
     "coverage": 1
    },
    {

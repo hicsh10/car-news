@@ -1,4 +1,40 @@
 {
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE1YZVkxYzlkcEU4WEVHR1loS0FGT0hXTGk2NVhwYThYMlNGTlFQek1DOHlnc3Rmb3hiNE1RaGlaNllaaXJRbTVtdHY0bzA1WWhKbFNpNDRyU29IRVIwVjhHTmpuWVRaMU1uUndJYVdfeUZZM3BDdXZDVFZB?oc=5": {
+"t": "2026-12-07T09:40:20.677837+09:00",
+"v": 2,
+"summary_en": "Tesla is emailing owners a $99 Starlink Mini offer for SpaceX, but the $99 price was already public. Owners mostly get one free month of Roam.",
+"title_ko": "Tesla는 이제 $99 Mini 거래를 통해 SpaceX의 Starlink를 소유자에게 판매합니다.",
+"summary_ko": "Tesla는 소유자에게 SpaceX에 대한 99달러 Starlink Mini 제안을 이메일로 보내고 있지만 99달러 가격은 이미 공개되었습니다. 소유자는 대부분 Roam을 한 달 동안 무료로 사용할 수 있습니다.",
+"url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/"
+},
+"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RLXpsLVVlR1VNdGZWVm9SVlZPa3VEajVkeUpsQUNPWVFOOUVWWDZZV25DYWI3NEktdV9NWEZScHdrZ3pmWkl5LVVSUS1OTU9SdDlES0t6M2JNdkFNUnZj?oc=5": {
+"t": "2026-12-07T09:40:17.454933+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "르노 SA (RENA.PA)",
+"summary_ko": null,
+"url": null
+},
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOFBHLWg3UU5OX09HaWItVGxLd0VvZERaN3ZncURwSG5ZTFJvUDdhNEMzYk1iQ25veklrSU8ta1QzSkxUdVJEaXp6OE95amFtR0lXUEpFMlZzRkJLQS12UUlWaHQ5T0M4VmQwVNIBckFVX3lxTE9XVmE4ck1XRGg3TGg5dzd0UjVmbFpRTi16MFFjNEFWcXVkaVRoaWJFcEEyQjhsS1lhMXFpaGlqZzBqQnRmZTkxWlJpTThwUC1ucEhxRHgzMk42VllxdHlYcFhMaWRWajdiSWVaaWk2NjVNdw?oc=5": {
+"t": "2026-12-07T09:40:14.333802+09:00",
+"v": 2,
+"url": null
+},
+"https://news.google.com/rss/articles/CBMic0FVX3lxTE92R05GOHY4bE82bkc3N2k4UzVESk9vRWtWM3lzbzFUcjRlN0VPMkQwVGxsa3k4a3Zfdnh0cmdJZy1jN2pGRE43azlqQTFCZG5YTHBwTUl1aWtrcmFlUms0M19ndDdmWGZRS204R3RDbGx2U3M?oc=5": {
+"t": "2026-12-07T09:40:12.953796+09:00",
+"v": 2,
+"url": null
+},
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSGZGM2VZcjhtTEtvMi1PR0FEVUNRVFpWeHp3VENXT3djMFJxRGR1Z1FIYVBPXzgzTFNfTnVaLVNkdGZRWXNXUEd6azN3bFFpYTNaOHRLQmZjdw?oc=5": {
+"t": "2026-12-07T09:40:11.439211+09:00",
+"v": 2,
+"url": null
+},
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5": {
+"t": "2026-12-07T09:40:02.814530+09:00",
+"v": 2,
+"url": null
+},
 "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQlYxdGxqUks1MnZHS0pVcTlXck5Gb3p5aTBrX0pMT1JndndVRGJWU3RLUFJMb1ZFMTJ3bEdRYVVhUmxIS3lwLWFBcjdBNzVaeHBsTVlleWI?oc=5": {
 "t": "2026-12-07T08:31:31.345587+09:00",
 "v": 2,
@@ -2980,46 +3016,5 @@
 "t": "2026-12-02T19:19:13.880789+09:00",
 "v": 2,
 "url": "https://www.hani.co.kr/arti/economy/car/1290232.html"
-},
-"https://news.google.com/rss/articles/CBMif0FVX3lxTE44OEVLd21vTnR1cHVKaVM3OEVUbEJCLTNOM3ZWalg0allkMG1VQTNBdmg0YWJmWHFCQ1NwdjlEZGhBS0FIZ1VOSERCR29jQi12dHF2TXZTdDc0Rk42dno5b0NlWHZONElUREJwOXpxdDhfcTdjR1M1RDByN1ZqdzjSAZMBQVVfeXFMTlcwVFZHODRpNWxYa3g3Vmg2QnNzd3pzWTZ0S3FLMXVMSjFGSnB1S2l0UzNCRld1Ul9MQnNtSzB4RW1IUmdZX0ZtMGl3N200dUgzYTlKZjgzVDdvTXRqNWpNbW10Qy1ONXEyNWFweHllUUlpU25rd2VJWTJLS3RKajd2RlNhLU5jbVlRZlZvVzdOeUNV?oc=5": {
-"t": "2026-12-02T19:19:12.721835+09:00",
-"v": 2,
-"url": "https://biz.chosun.com/industry/car/2026/12/02/YBTCVNC7ZZHHHMK7BUALD5WUNI/"
-},
-"https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5": {
-"t": "2026-12-02T19:19:11.518601+09:00",
-"v": 2,
-"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977008"
-},
-"https://news.google.com/rss/articles/CBMibkFVX3lxTFBNdmZNQnRnZE9XSGpnUi0tRWNCTDZSb2R4aFBUUjV0cDdDbE9lNnNlZmZBeFh0UHhlZHpHUzdtbUhjVlZuX1BLR0hEOW5KcjVtOWtFa2l3Mlgtd2ZsWDA3a3R3dS0wTF9fQnlQSjZn?oc=5": {
-"t": "2026-12-02T19:19:10.345160+09:00",
-"v": 2,
-"url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000904"
-},
-"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMWJDYzNQeDFyMGdjcUdHcWI2bHJ0QlphcEkzektaaktBbjloQ1lEZGplNXUzNXMzZldHNTduSG53bWdvc2t3a3c4bkt0SU52eEo5QU91ZWFyM3F4aDhtelFB?oc=5": {
-"t": "2026-12-02T19:19:06.727176+09:00",
-"v": 2,
-"url": "https://www.hani.co.kr/arti/economy/car/1290235.html"
-},
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWVYb0ZPQ3V2NEpMR05rTWN3OGY0N0l0anJOc1ktRlJkZktERWRTbEZpdFRiR3ZsZldKTklPWlpralhlYUs2MTkzOVNGZFFFX1NjMjRVZFVJV0Y4cmlmNUtCdEFtS0YzUVBlWTI4a1JBa3l4aUlObVRZRzYzMm9UNFA1UzdNZmpVNk9LdnBVM3hqaXM5cVZpQWdfaVRFbU5HMFRXVVpFOWs2bWc?oc=5": {
-"t": "2026-12-02T16:02:25.326984+09:00",
-"v": 2,
-"summary_en": "BYD Co. posted the highest monthly sales in two years, as overseas demand for its affordable electric cars continues to offset a struggling Chinese market.",
-"title_ko": "BYD 월별 매출은 수출 급증으로 2년 만에 최고치로 증가",
-"summary_ko": "BYD(비야디)가 저렴한 전기차에 대한 해외 수요가 어려움을 겪고 있는 중국 시장을 계속 상쇄하면서 2년 만에 월간 최고 매출을 기록했다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-01/byd-monthly-sales-rise-to-two-year-high-as-exports-surge",
-"ai": {
-"title": "BYD, 수출 급증으로 2년 만에 최고 매출 기록",
-"points": [
-"BYD가 수출 증가로 2년 만에 월간 최고 매출 달성했다.",
-"해외 수요 확대가 중국 내 저렴한 전기차 수요 부족을 상쇄했다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE55ZEtXbC1jNzI1RmhtWUxBa2VFeWZsNkh5b0lLSGR5TnMxeXFhVlY5OVVBTGViQkI0dkJWODFuUlVnNnFTYm1rNXVSZ2szYThpSFZ1XzZ5N3FBQQ?oc=5": {
-"t": "2026-12-02T16:02:21.689649+09:00",
-"v": 2,
-"url": "https://www.hankyung.com/article/202612024933g"
 }
 }
