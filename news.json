@@ -150,13 +150,17 @@
     "published": "2026-12-07T21:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "디트로이트 자동차 제조사들은 대부분 유럽 시장에서 멀어진다",
+    "title_ko": "디트로이트 자동차사, 유럽 시장에서 철수 확대",
     "translated": true,
     "summary_ko": "디트로이트 자동차 제조사들이 유럽에서 멀어지고 있다. GM은 거의 10년 전에 퇴사했습니다. 포드가 독일의 주요 공장을 폐쇄한다.",
     "companies": [],
     "topic": null,
     "domain": "sg.finance.yahoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드는 2028년 독일 쾰른 공장 폐쇄를 발표하며 2,300명 일자리 감소를 예고했다.",
+     "GM은 2017년 유럽 시장 철수 후 Opel과 Vauxhall을 PSA 그룹에 매각했다."
+    ]
    },
    {
     "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",

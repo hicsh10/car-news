@@ -29,7 +29,15 @@
 "summary_en": "Detroit automakers are moving away from Europe. GM exited almost a decade ago. Ford is closing a major plant in Germany.",
 "title_ko": "디트로이트 자동차 제조사들은 대부분 유럽 시장에서 멀어진다",
 "summary_ko": "디트로이트 자동차 제조사들이 유럽에서 멀어지고 있다. GM은 거의 10년 전에 퇴사했습니다. 포드가 독일의 주요 공장을 폐쇄한다.",
-"url": "https://sg.finance.yahoo.com/news/detroit-automakers-mostly-walk-away-120000985.html"
+"url": "https://sg.finance.yahoo.com/news/detroit-automakers-mostly-walk-away-120000985.html",
+"ai": {
+"title": "디트로이트 자동차사, 유럽 시장에서 철수 확대",
+"points": [
+"포드는 2028년 독일 쾰른 공장 폐쇄를 발표하며 2,300명 일자리 감소를 예고했다.",
+"GM은 2017년 유럽 시장 철수 후 Opel과 Vauxhall을 PSA 그룹에 매각했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTV9sZzhIRjhIMWhqQVVObHBNM3E2SXl4akVjOExZcmNmSG11UGJHejhEQ2FMRTBQX01RV3d1N0VJSk1NWVFQZi1rdmhkRkF0MzJuRlJWNG10WERLa09FYw?oc=5": {
 "t": "2026-12-07T21:53:29.855767+09:00",
