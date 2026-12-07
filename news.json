@@ -236,13 +236,17 @@
     "published": "2026-12-07T22:06:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "논평: 판매 감소에 직면한 디트로이트 자동차 제조업체, '민주주의 무기고' 역할 재현 목표",
+    "title_ko": "디트로이트 자동차 회사, 전쟁 물자 생산 재개",
     "translated": true,
     "summary_ko": "미국이 제2차 세계대전에 참전할 준비를 하고 있을 때, 프랭클린 루즈벨트 대통령은 자신의 유명한 노변 담화 중 하나에서 미국이 나치를 물리치기 위해 \"민주주의의 위대한 무기고\"가 되어야 한다고 말했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "michiganadvance.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드와 GM이 국방부와 군용 차량 및 드론 제작 협의 중이다.",
+     "자동차 산업은 국방 분야로 다각화하며 수익을 확대하고 있다."
+    ]
    },
    {
     "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
