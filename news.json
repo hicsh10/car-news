@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T17:23:20.459004+09:00",
+ "updated": "2026-12-08T18:57:10.863040+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
+    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nR2VzaE5aVjQwUWRkUWV3SGh6MGxRcVJha2k2Rk1tblBOTzBSTzZjWVl6a2l0Z3phd2U0Y2QyS3NDTHVLMXZ0QnhuTUJWTng0MmNDUWlvWEVoUjlUUHpqNXJGSGl5cldKZTViQUZJQdIBc0FVX3lxTE94QkpsVkdtTFdsVV83SUUyS2ljdEpCWlBlX3FTRS1aTzJKemdET3JMcVZzSE1Ya3RFbVpfeTBPTHI4VUNiWG4yQnZac3Z0ZElPazVQU202LXVJVW4yT2JVem0zN2tCVThLZUphcTRGbHBGcWM?oc=5",
+    "source": "뉴스웍스",
+    "published": "2026-12-08T18:23:18+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "newsworks.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "인천 자동차 부품업계, 현장 기피·처우 미흡에 신규 인력난",
+    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327478",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQXdxeWNKazRvQ1JrN0NnM1NqTkVOWG5QRGFoSFpncmsyam5PMTJ0SWFwUXVZM2JFaUE3dS1wcGE2ODBlYWF2Qzl2dUNNTmYxRjhtTGo3TXJPdnM0QnA1MThIV3dZV2RuWGNIOFNOLXA?oc=5",
+    "source": "인천투데이",
+    "published": "2026-12-08T17:32:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "incheontoday.com",
+    "coverage": 1
+   },
    {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
     "link": "https://www.m-economynews.com/news/article.html?no=74149",
@@ -13,34 +39,21 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "m-economynews.com",
-    "coverage": 1
+    "coverage": 3
    },
    {
-    "title": "정부, 무인 자율주행 상용화 속도 낸다…실증도시 확대·서비스 사업자 제도화 추진",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43090",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PZlRaMVp5OVRDb01XaDMyVXhQMTZFLTB4Q18yRk9HRE13dktCaTJDTXAyWUcyRWhyTzZnd2JRenpSOGgzTnFxXzB1aENtRjVmWFpIZ0RWTWozMEVBMmEycGZjbHBmWkE?oc=5",
-    "source": "인공지능신문",
-    "published": "2026-12-08T16:48:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "aitimes.kr",
-    "coverage": 5
-   },
-   {
-    "title": "지커, 韓 '전략 시장' 낙점…'테크 럭셔리' 앞세워 내년 신차 3종",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2028545",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56ZnpoN0s4SFlBOWcwXzQ2eGg2Q3NFbmVlRUh3cXpyYkRYNjlnb3hvS1NDTm9TblNVd3VGU0lZTlZoWDFSWHVETngxcGRDZE5waUN1WDMyWFVQU2kyRXBudHVWelo?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-08T16:14:48+09:00",
+    "title": "\"운용사 책임 80%\"…현대차증권, 헤리티지펀드 건 2심도 이겨",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305716",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xQ0x4OFRIZGhaZ01QbUYxREQxdlk0VWZrbVJhWVZpUDNZSHU5RjdCdWtqaGVjMUx3OHNnQXZiNDRUVEc2LUdHTTdnZEtzQlEzUjVZSzY4MXI1RWs2WF9EUXg5OXl6Njh6Y3I2Z1ItcGNZTWdn?oc=5",
+    "source": "파이낸셜포스트",
+    "published": "2026-12-08T16:41:39+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "지리"
+     "현대차"
     ],
-    "topic": "신차·제품",
-    "domain": "m-i.kr",
+    "topic": null,
+    "domain": "financialpost.co.kr",
     "coverage": 1
    },
    {
@@ -98,51 +111,53 @@
     "coverage": 1
    },
    {
-    "title": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만대 사수 관건",
-    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205910",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pLTFoMWRiSTZVaXhPd2RiVkRuT2pSQ3Z5V0dMdm5fN3RJSHNCSUI2M29wblJIMy1MV0Vqc3NUMGJ4VW9ZQWl0QXNzNFUxSWFGUDZhRTNFRTd3RGVDM1VyTkJPY0s2X1JYejFYbkNzV2hNZw?oc=5",
-    "source": "에너지데일리",
-    "published": "2026-12-08T13:30:33+09:00",
+    "title": "수출 비중 절반 넘긴 제네시스…\"'고성능 마그마' 해외서 통했다\"",
+    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261208_0003900088",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnX9IBeEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnXw?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-08T11:38:56+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "제네시스"
+    ],
     "topic": "실적·판매",
-    "domain": "energydaily.co.kr",
-    "coverage": 1
+    "domain": "mobile.newsis.com",
+    "coverage": 2
    },
    {
-    "title": "[2026 자동차결산④] 수입차시장 성장 주역 '테슬라'가 흔든 판도",
-    "link": "https://m.newsprime.co.kr/section_view.html?no=758209&menu=1",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zUEdZWFgzRTd0Wi1FNUdsUzJ1N1RSTjZKY1g5ZFV0RW83OVhuSm91eGFLYmVCMEl6dExhYXNFakVCdDR2bmE0czRpaDRVZTZxQ1lWdkVacmpmQV9mWTlCOVdxOFZUQ2RqRThuSw?oc=5",
-    "source": "프라임경제",
-    "published": "2026-12-08T11:16:24+09:00",
+    "title": "기아, K-DEX 2026 방산전시회 참가",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-08T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라"
+     "기아"
     ],
     "topic": null,
-    "domain": "m.newsprime.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[자동차업계 동향] 기아ㆍKGMㆍ한국타이어 (12.08)",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804922",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5OGs0c3BrNEV0NFozR3dJZHlZNEtRZDFuTmtTOXRfdWp0a1ZELXl0cXppUkZSMEpiNEJ4OXdVUkF5aEpKLVJFdW91VGVaRmdwM1owajk0U0NBSERjVENRY2RhUzRrU0FLcEJFQVNR?oc=5",
-    "source": "위클리오늘",
-    "published": "2026-12-08T10:37:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "KGM"
-    ],
-    "topic": null,
-    "domain": "weeklytoday.com",
-    "coverage": 1
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 8
    }
   ],
   "global": [
+   {
+    "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
+    "link": "https://autonews.gasgoo.com/articles/news/automaker-recalls-nearly-800000-vehicles-is-the-chinese-market-affected-2130189441859518464",
+    "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hXZjR6QmR2OGlwNWtaNVFVT2w4TjRDVTZZZWFqWUJCdWxkRlF6Q29TZmcybEZmbE5jQlBtNzQ0cU1FdHlCMTdtdVZ1SElfUWFmZm1KelR0UVdoZWZvNHY3eG9XdG9tVUFIZzNoNUNKb1pYNENTb21qT3JXZFUyZFhUZG1xVERMRkVVLTBrZE5xNzdFWGNiTkhWR3BsVUJzYnBOQXBEZ3c0a29UcHBIN0FEU294dnBBN1lWRU9uTHdHSVpqTkVvZ0dXelR0dw?oc=5",
+    "source": "Gasgoo",
+    "published": "2026-12-08T15:35:14+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "자동차 제조사, 약 80만 대의 차량 리콜: 중국 시장도 영향을 받나요?",
+    "translated": true,
+    "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "autonews.gasgoo.com",
+    "coverage": 2
+   },
    {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
     "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
@@ -163,7 +178,29 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 5
+    "coverage": 7
+   },
+   {
+    "title": "Honda names new president as automaker looks to rebuild profitability, reset strategy",
+    "link": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy",
+    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkx5RzBKQ1BVUDNlLVo0ZGdZd3A1UlFOdlI0VE5jMkkxSld0TG1FdkFfRGZKdjFkU096Rm5KOUU5U1pqVjFkSWZ2eDFVLTBFcDRKS0FXcWZaS1FPazRueFVZdENrcGk5a2ZBdGhXVC11SzhtQ3dfR0JXMVU5VGFDMWRaTWM5ODdrTXNIQUoyM2VNQ3B0NXFJTXBIcW9RT2JBY3lzbDBheHVNMmRkNmFTLWN2RUlzQTlM?oc=5",
+    "source": "Car Dealership Guy News",
+    "published": "2026-12-08T07:33:57+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 수익성 회복을 위한 새 사장 임명",
+    "translated": true,
+    "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
+    "points": [
+     "혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
+     "시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "news.dealershipguy.com",
+    "coverage": 1
    },
    {
     "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
@@ -210,51 +247,6 @@
     "coverage": 1
    },
    {
-    "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
-    "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBlV0hMalhLdHAzcjQyM2FoM21aRVVYTi15LVgxVjR4TkplYVMza1JwaHBscG9EMFJUSVhfVkVaVVdwTW1pOHhmcmxhbUp4RVZVNjJ1Sk0xSDBuMDdWS2xsU2FpLUNzVXNPZzMxR2tERm9hX3ZORnNtZGZHSnQ0ak9wSTlOSXdUM20wUGlQNHVpaWFRc0lLSjhB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-08T02:47:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
-    "translated": true,
-    "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
-     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
-    ]
-   },
-   {
-    "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
-    "link": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWE0QmtweGVlbXZ6R2R6anZ0YnRkUkljcVZTTGI1Vk5pak9pTlhTNVJmM29COFFLQjNxSGpkUkcwU0h6UHJ0M2gyYUdLTTZDRm9MWmtrS3RDZlo3NEYxaUlwbFIzcE1Ib0wwZzd5cENndENZU3BQZ3RwVnEtTGtqaGhFMm1fclZrMk1sdVNQVVYxdHhBLWVFMEhxUVNGWnhuX2RNekQtamREckRndzlZ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T02:14:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐 아우디 독일 공장 생산 지속 제안",
-    "translated": true,
-    "summary_ko": "폭스바겐 아우디는 월요일 폐쇄 위기에 처한 독일 네카줄름 공장에서 계속 생산을 제안했다.",
-    "points": [
-     "폭스바겐 아우디가 네카줄름 공장 생산 지속을 제안했다.",
-     "미국 공장 지원을 대가로 독일 공장 생존 기회를 제공한다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "아우디"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
     "link": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmVyM19EZ0dJNUwtWEZVbVd6elNMaEVOQ3A1UGZYaEd1TW1uYUR4eVNYdm9tMDJ4ZHB3dzg2TjBnNm1MaVl3Q1VCTndCSjdkaDk0OE91anNQZ1lBYVF5aXlscUlpYUhEbkw5eFNKSGhqVXVRLW1ENW9OYXo4RFNWWmE0Rng4Zw?oc=5",
@@ -297,7 +289,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
@@ -341,7 +333,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 4
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
@@ -367,10 +359,7 @@
    }
   ]
  },
- "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests",
-  "automaker OR carmaker: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
