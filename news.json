@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-09T05:44:15.247667+09:00",
+ "updated": "2026-12-09T06:43:05.913724+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "인도 전기차, ‘신차 점유율 첫 10%’ 돌파… 올해 판매량 50% 급증",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026120822150714030c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVBjMV9EZnNjNEM1aHFUMFNjX2ZHWGhSSVZXWkN4Q2xqcDVYdDBNd2M3TWRQRzN2RUJKb0VMNHZyV00zYTBkRm1kZVB1aGFKSEZQN0hJa3d5cldkQzRlYjdZMG1oMWZsODJ0TGNsR0NIN2lmWmNROUFUaEpveHhLTGF3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-09T06:25:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "EU 배터리 여권 시행 앞두고…정부, 집행위와 주요 규제 쟁점 논의",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375829",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SM1cxbWtrM2VzYkFFLWpoSVpDdjdKLUVRd1FTR0Zla2QxVndjWGg0M0gtRUNrZE1BaXhlYkpJUWFNb1NFY3Jid2szZmU0OC1mMUl5V0czR01PSkttTVRwcHJua2swaURsUTBKSdIBcEFVX3lxTE1ERVZobDRxeFNVN2NmaHIxQll4akt3R0Nrc2g1NGZFR3didzlnQzAxbV9saU1lMHN5UjY0ODJaTGJKT2h2eUxVeHdGMlpJLWI2MnMyVWZseURWaFRNUmk4MENqVWRXYnNDUXFBb2FJak8?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-09T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "레벨4 경험 있는 현대차, 광주 자율주행 평가 ‘고배’…왜? [오토노머스 크로니클]",
+    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612081625396920494",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVX0hZZzJublV3Z2wzSUlNS0FvT0JJalF4S2hLczZGTjY3c0tUdDVudllfeG0wVjg2cXVUdzZidkQtbjNCaEZidnBhdFZyRjlPRVRQN0dINnFIdlh3cDg2dTF5Y1J1Y1JBTldMZHdMbTQzdnc?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-09T05:40:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "m.dnews.co.kr",
+    "coverage": 1
+   },
    {
     "title": "정의선 회장 공들이는 인도 시장…현대차·기아 판매 12.5% 늘었다",
     "link": "https://www.mt.co.kr/industry/2026/12/09/2026120815351568681",
@@ -32,22 +73,6 @@
     "coverage": 2
    },
    {
-    "title": "현대차·기아, '전고체 배터리 음극재' 美 특허 3년 만에 꿰찼다",
-    "link": "https://www.creditnews.kr/news/articleView.html?idxno=33510",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BX0VGcjJiVGNVNDllZ0VVZF8yaWFPMlRzNDhTemgzTFhVRl9mNUVDaWV1LWwwYWRPTEtiXzZ1RkgwRzdOQVhPNG56dGd5b3E5N1Rya18tdHlLNHpyMXNYeXI1Vm4wWkVQSmJR?oc=5",
-    "source": "한국신용신문",
-    "published": "2026-12-09T03:31:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "creditnews.kr",
-    "coverage": 1
-   },
-   {
     "title": "中 전기차 공세-美 관세에 치인 獨 자동차 업계 ‘고강도 위기경영’",
     "link": "https://www.donga.com/news/Economy/article/all/20261208/135164556/2",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pekF5aXZlWTBFczJCQzZrWW5XSVlGSkFDR1dyR2tJRURRNjVGc2hqVlI3eUZ3ZXAzZFYtQ28yb0FnMWd5SmthSmFac0NXanhyd29kbGx3Y2hTN1hVT0xRTzNIWE1obWlGY1N2YzlIdDBRT3JCQVHSAWZBVV95cUxQNVFWcWxzWEFKVm80SHhvTlgtbmwtRmViNEZMaTBMMlNGYWVrOUhhQXkweGg3YkY5VUtYYzFCWlFNM09Ucm5mLXI0Z20wX3NsSUFJMEcwcGNLZ0lXWTRNNmVPNzJTUUE?oc=5",
@@ -59,19 +84,6 @@
     "topic": "정책·규제",
     "domain": "donga.com",
     "coverage": 1
-   },
-   {
-    "title": "엄기천 배터리협회장, 국산 소재 사용에 추가 보조금 제안",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66553",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUejI1b1Z1dnpZZFdmUHRQN0Z1a3JKSW1mbHNYWWt0Nk8zcTlKWUg2ODFsTElNMjJDMG9sTWo2WDJhRmdZTDVPck5GR1Y1REdsRi1YbGlFWV9XdVl1LW9zcUJZS21idw?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-08T21:41:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "thelec.kr",
-    "coverage": 2
    },
    {
     "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 공개",
@@ -86,32 +98,21 @@
     ],
     "topic": "신차·제품",
     "domain": "autodaily.co.kr",
-    "coverage": 11
+    "coverage": 10
    },
    {
-    "title": "'신차 리스·장기렌트' 원하는 조건으로 계약…탐즈, '차똑' 출시",
-    "link": "https://www.mt.co.kr/future/2026/12/08/2026120810315996270",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82eHpNQkVWLWItVUxiR3A0d21SV1dYX1pvV1J2MFBsTXJxT0NTd1pmQTFoWUVJci13bURfbkx4Y0ZOaThqcGZuMTJSaUI4dllMUHY2c1ZYREg1SUNXRDF6d0g5dUtpeTZtRHfSAW9BVV95cUxQYzZ1bGJaU0lVQnhySHdxZW9qWm5XaXRzZUZuZm1qVU5ya0RKVmdoVU9mTGFHNmJaLTd1QWYzQ1BxU0RBSl9EVDU5OHN3VnVwZ2xmeVpjT2ZueFpUQWI3Z01uLTFwb01JcnpPeS1uYlE?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-08T20:00:00+09:00",
+    "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
+    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrbGwtN3BUOFlSaUpvY1NmT2ZjSk5NeWZBcDQ0bUQ3NjdrblJzUDNJTmx2V3ZYcV9CeG9GR3JoOVRMQ2JBSmExV290TllKZjJjdGh6NG9CZFNWX0NHUDFacFZ6OGtvWDRhamdUc1hqd3lMWVdXOEY40gF0QVVfeXFMTVFndWdTSGI5bVVoXzloYWtKTG1yRDRvYVBfalhZbmNDMERUcE01Ml9IRWRwSmszOXAxVXk5bWRrVngxOEZVb0NtLTltVURGTklFbk5KRmdoZmI5dXBCd1h3WWVzUGRrRW9vSE54Ri1fUkFLN3U?oc=5",
+    "source": "OhmyNews",
+    "published": "2026-12-08T18:53:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
-    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nR2VzaE5aVjQwUWRkUWV3SGh6MGxRcVJha2k2Rk1tblBOTzBSTzZjWVl6a2l0Z3phd2U0Y2QyS3NDTHVLMXZ0QnhuTUJWTng0MmNDUWlvWEVoUjlUUHpqNXJGSGl5cldKZTViQUZJQdIBc0FVX3lxTE94QkpsVkdtTFdsVV83SUUyS2ljdEpCWlBlX3FTRS1aTzJKemdET3JMcVZzSE1Ya3RFbVpfeTBPTHI4VUNiWG4yQnZac3Z0ZElPazVQU202LXVJVW4yT2JVem0zN2tCVThLZUphcTRGbHBGcWM?oc=5",
-    "source": "뉴스웍스",
-    "published": "2026-12-08T18:23:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "newsworks.co.kr",
+    "companies": [
+     "지리"
+    ],
+    "topic": "신차·제품",
+    "domain": "ohmynews.com",
     "coverage": 1
    },
    {
@@ -143,29 +144,6 @@
   ],
   "global": [
    {
-    "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/byd-vs-tesla-which-ev-automaker-giant-stock-is-a-better-buy-for-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUFXejNjX2RsLUNDNl94YWxtaVpQOEtuc2tnZXVLa1hUOXZTeXoyaUxfSGc1OHNBRi03ZDBJYnA4OE9KU1BQR2pGbVNRajJHLVRHR3ZnZXd4ZThDdU9ESWZaTWdBZDVBV1BaNExkRy1UTzJvdi1KMy1ON3dILTdBaHRwUmxVdW9ndm1OOWRCcjdINkp3MlEyd3IwTXpPWmh2eUt3WXlqcVp3YW5LR2UzTGhySVBRcWhWaURFelZR?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-12-09T04:19:23+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD와 테슬라, 2027년 주식 투자 비교",
-    "translated": true,
-    "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
-    "points": [
-     "BYD는 자체 배터리 생산으로 차량 구성 요소 통제권을 확보했다.",
-     "2026년 매출은 전년 대비 4.5% 감소했으나 순이익은 47억 달러로 유지했다."
-    ],
-    "companies": [
-     "BYD",
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "fool.com",
-    "coverage": 1
-   },
-   {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
     "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUNZSnRiRGd6d1oycHVSSVU2SmR5ek5nUXk0Z3V2Z3hVRlRoTExfVEZJd29TOU15OGJzazVTRWRLUWJXd0FVZkw4SlBSVlFsYkRDckxDaTdQYnJxZVppcFo5cU5tb00yNzJTXzNxNDVEemk3d3R4ZUs2eTY3NWhNM3VydXplM1VnemY1WHZWeUJtMkt5cm9LRkFyUWEzTzZjV2FuMHA2b0FKUEJoS1dhNlNBdVZNOXl0VTdWcVA3NGE4QQ?oc=5",
@@ -185,7 +163,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -280,6 +258,29 @@
     "coverage": 1
    },
    {
+    "title": "Audi approves U.S. plant, offers Neckarsulm factory a lifeline tied to cost cuts",
+    "link": "https://www.autonews.com/volkswagen/audi/ane-audi-neckarsulm-reprieve-us-plant-deal-1207/",
+    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUpFVXhGUW12dk1IaE95SWNWb25OcjJTaDloYVREN3lOR2lWc0p0aDBwRGhfbFhPRlNHUDFxXzI0Y2FkdmVHZnlGOWd6aldMQXZlSDVuYm8zR3VOcGlOUG1vYlBvRHZTZEFsaWJFV3VKVTBua19ybS1DT2lwejdOcHh5NUx2QTJKQzVuVDhqblF1bEU?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-08T02:22:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "아우디, 미국 공장 승인 및 넥카줄름 공장 생산 약속",
+    "translated": true,
+    "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
+    "points": [
+     "아우디 감독위원회가 조지아에 위치한 미국 공장을 승인했다.",
+     "폭스바겐 그룹의 최종 승인을 기다리는 넥카줄름 공장에 장기 생산 약속을 했다."
+    ],
+    "companies": [
+     "아우디",
+     "폭스바겐"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 2
+   },
+   {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
     "link": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmVyM19EZ0dJNUwtWEZVbVd6elNMaEVOQ3A1UGZYaEd1TW1uYUR4eVNYdm9tMDJ4ZHB3dzg2TjBnNm1MaVl3Q1VCTndCSjdkaDk0OE91anNQZ1lBYVF5aXlscUlpYUhEbkw5eFNKSGhqVXVRLW1ENW9OYXo4RFNWWmE0Rng4Zw?oc=5",
@@ -370,7 +371,14 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
