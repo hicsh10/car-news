@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:42:54.339026+09:00",
+ "updated": "2026-12-09T08:47:25.025982+09:00",
  "categories": {
   "domestic": [
    {
@@ -31,6 +31,21 @@
     "coverage": 1
    },
    {
+    "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니]",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733709",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Y3Mxemw5bEhTVzNRRG1GQkFVTjVoZGpKeldkbFlqZm5MT3VsQVhGTEVPVnVWNDFPQnJTUF9ialE0djYtT3ppVnBjTHhmUWdJR21FcHoxQVdoX1ZkSGVYdXpSeVdxdw?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-09T06:58:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
     "title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubXhwU3dQanhwbjVlT3lNTVFiYlhORFNLNGxDTnJzVXNvdDhlcjlxNWk4WUlCRFFYWEJLd2dwZVJORlRlamx4QWpkOUotNlNnd0diZ3praDd3YWU3OXhlQnYxRU1qTVg2TUplR004SjA?oc=5",
@@ -54,21 +69,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "레벨4 경험 있는 현대차, 광주 자율주행 평가 ‘고배’…왜? [오토노머스 크로니클]",
-    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612081625396920494",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVX0hZZzJublV3Z2wzSUlNS0FvT0JJalF4S2hLczZGTjY3c0tUdDVudllfeG0wVjg2cXVUdzZidkQtbjNCaEZidnBhdFZyRjlPRVRQN0dINnFIdlh3cDg2dTF5Y1J1Y1JBTldMZHdMbTQzdnc?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-09T05:40:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "m.dnews.co.kr",
     "coverage": 1
    },
    {
@@ -126,7 +126,7 @@
     ],
     "topic": "신차·제품",
     "domain": "autodaily.co.kr",
-    "coverage": 10
+    "coverage": 9
    },
    {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
@@ -154,16 +154,16 @@
     "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
     "translated": true,
     "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
+    "points": [
+     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
+     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
+    ],
     "companies": [
      "GM"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 1,
-    "points": [
-     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
-     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
-    ]
+    "coverage": 1
    },
    {
     "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
