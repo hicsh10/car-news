@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-08T19:51:41.858769+09:00",
+ "updated": "2026-12-08T20:50:26.130159+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[단독] 자율주행 트레일러 첫 상업 운행",
+    "link": "https://www.hankyung.com/article/2026120874911",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVzJ6cHpFOU44bUVBZFhpNHZmaUhNSXo2N1NzRUZfOFB4OGEwLXpwVGcxMlhfSnZlX2lZX3lIMEFkRnN1T2tudXVMUTRTeDhpMkY5Wnl4NmJoZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-08T19:53:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 협력사 `원산지 둔갑` 의혹…현대차 경영진 등 고발 당해",
+    "link": "https://mobile.busan.com/view/bstoday/view.php?code=2026120817534902462",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vRm9LT3A2NzBVcU15dTA2T254RUwxTE5hVkNuMG9ScEstdEVNS0dXYlF1eFA0emdMNXUzOE0yVlBnNHJqaHZvMktnRjQtX0N5TFlSSWZwRHBrc0xsRU14VmZvZlZablpFOV9HM0NQa3U3NF83bUliUTdxMA?oc=5",
+    "source": "부산일보",
+    "published": "2026-12-08T19:36:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "mobile.busan.com",
+    "coverage": 1
+   },
    {
     "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905999",
@@ -16,16 +44,16 @@
     "coverage": 1
    },
    {
-    "title": "자율주행 트레일러 첫 상업 운행…롯데, 울산~인천항 800㎞ 투입",
-    "link": "https://www.hankyung.com/article/2026120874911",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVzJ6cHpFOU44bUVBZFhpNHZmaUhNSXo2N1NzRUZfOFB4OGEwLXpwVGcxMlhfSnZlX2lZX3lIMEFkRnN1T2tudXVMUTRTeDhpMkY5Wnl4NmJoZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-08T18:03:19+09:00",
+    "title": "하남 수입차 팝업스토어 전시 차량, 중학생 운전 중 인근 음식점으로 돌진",
+    "link": "https://www.kyeonggi.com/article/20261208580480",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GVUZaeTZ5ZTIweGJCWXBtNmZmU0VNWnlRbGNsaC1JaGRWSUpiU2pLYmpwWnRKOFZ0a0h2TWx3U1IxSjl0ZXFkQktMcFlhUXlGbXlwWlpGSmVSbDQ?oc=5",
+    "source": "경기일보",
+    "published": "2026-12-08T17:34:47+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hankyung.com",
+    "topic": null,
+    "domain": "kyeonggi.com",
     "coverage": 1
    },
    {
@@ -42,21 +70,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹 방산 기술 K-DEX서 총집결… 현대로템 궤도형 무인로봇 첫선",
-    "link": "https://www.hankookilbo.com/news/article/amp/A2026120814420001202",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91TnJsckFvdnctNG1zSHQwSV90cnNlWWx5QVg5aGNUa0ZRUDNuTEpPN0Q5SnZscVpMTUdENVJERnMtVHVvdnVtSktBWGwzQjNLZTN1ZWtUcE1NcVozTF9NTVlSY0s0ZHlIM3ZHSVRNejdQRHPSAXNBVV95cUxPdU5ybHJBb3Z3LTRtc0h0MElfdHJzZVlseUFYOWhjVGtGUVAzbkxKTzdEOUp2bHFaTE1HRDVSREZzLVR1b3Z1bUpLQVhsM0IzS2UzdWVrVHBNTXFaM0xfTU1ZUmNLNGR5SDN2R0lUTXo3UERz?oc=5",
-    "source": "한국일보",
-    "published": "2026-12-08T17:11:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hankookilbo.com",
-    "coverage": 2
-   },
-   {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
     "link": "https://www.m-economynews.com/news/article.html?no=74149",
     "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90RVFFNXFpZm9jLVZIbGRCV1RXTmJaa1c4RkkyT0Iya3JqQnRVNVFmb1VPVzBXbE1SeUJOekNkdVB1UVI2Y0p4cDdidVpHS28ydnRnNXhmcWVIVUxOaUphakc5RE9QaGc?oc=5",
@@ -70,18 +83,18 @@
     "coverage": 3
    },
    {
-    "title": "인니 자동차 시장 올해 19.7% 성장했는데..현대차는 오히려 역성장 허덕",
-    "link": "https://www.fnnews.com/news/202612081611241442",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xZWREQ3l6NEZiWmgwY3pRRHdrZWhWaGFrTmVGM09xSUZTT0p0LUxueEswN1BrajNOckliVjdKVDh2TXQ5WHFNbkxPbDVVYTFGWGt3VFJ2d0p1QQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-08T16:30:24+09:00",
+    "title": "\"운용사 책임 80%\"…현대차증권, 헤리티지펀드 건 2심도 이겨",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305716",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xQ0x4OFRIZGhaZ01QbUYxREQxdlk0VWZrbVJhWVZpUDNZSHU5RjdCdWtqaGVjMUx3OHNnQXZiNDRUVEc2LUdHTTdnZEtzQlEzUjVZSzY4MXI1RWs2WF9EUXg5OXl6Njh6Y3I2Z1ItcGNZTWdn?oc=5",
+    "source": "파이낸셜포스트",
+    "published": "2026-12-08T16:41:39+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "fnnews.com",
+    "domain": "financialpost.co.kr",
     "coverage": 1
    },
    {
@@ -96,19 +109,6 @@
     "topic": "생산·공장",
     "domain": "chosun.com",
     "coverage": 1
-   },
-   {
-    "title": "LG전자, 인도 전장 사업 본격화…글로벌 완성차 TCU 수주",
-    "link": "https://www.etnews.com/20261208000274",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CM1h5R3JmNjBmangxS1pmd0VOZzAtY3hqWkdiUHRqcEJRaDRXRk5EOTNJb0RmckVEcU5NTkxReXBnaTJaR242SXFWN0ZlQQ?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-08T16:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "etnews.com",
-    "coverage": 3
    },
    {
     "title": "일반차도 전기차도 주의! 충전구역 주차, 이것만은 지키세요",
@@ -204,7 +204,7 @@
     ],
     "topic": "실적·판매",
     "domain": "news.dealershipguy.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
@@ -337,7 +337,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
