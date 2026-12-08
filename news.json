@@ -1,26 +1,41 @@
 {
- "updated": "2026-12-08T09:48:08.350815+09:00",
+ "updated": "2026-12-08T11:14:03.964994+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "해외 생산 늘리는 車업계…내년 국내 생산 405만대·수출 275만대 전망",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002953",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aTm8ybEhNMWVsaEhsMGpvM2JzazJxYnZKbTdEdUctTXUxMHA5V2Nac25WZzBTT1pObllvTkc5WEVFYWFaNDZGZ1F4N3NvbUNiM2RsRzByRkRLengyUjdneWZVU2pKZEd4Tm45My1n?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-08T09:35:26+09:00",
+    "title": "사천소방서, 전기차 폐배터리 화재 예방 안전수칙 안내 - FPN-소방방재신문",
+    "link": "http://www.fpn119.co.kr/260579",
+    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0VU80bXU3d2cwdzh5SGNqYUhINWJ5XzV5NEhjMWY1V1RFRDV5eTF4N2ZreWFucXVqQ3lIdVpGcERiYmlP?oc=5",
+    "source": "FPN-소방방재신문",
+    "published": "2026-12-08T10:36:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "asiatoday.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "fpn119.co.kr",
     "coverage": 1
    },
    {
-    "title": "농한기 트랙터 배터리로 전력망 지원…양방향 충전설비 성능 확보",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375788",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzLU1yZTBGSTh4QjVCWVAzc2VXcTdsOEFoNjV1UlVrRnJPNlM5S3NOTmlZZTEzcE0zWHFRZ3EtN05lUWlfNlk1b3lVOU5WZjROZ2UyZ09zMjRqTlpDNldtbnNWOU1JYVFQRGMwMdIBcEFVX3lxTE1DXzM0UzRlNHlCT0RHOHh6eTY5b2JCQzlmRUlwbFg4WENTNDdpVDU3LUlfeUVGbW4wcEpvUnVabng4UkM3MTFDVWNxU3FpS01QX2psblBudVB1V3I1b2hYQU1USlNvYTRVQTZCQ1BMd3o?oc=5",
+    "title": "기아, 국제지상군 방위산업전서 타스만 기반 특수차 4종 선보여",
+    "link": "https://www.khan.co.kr/article/202612081030001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tREwwaEdtR1RXTDJLelNTanFmSnBJeG1TYTI3N1RIN0hRTXQ4bmY1YmVqcjRaVW5MSGZaQU1iMzNYdV92MExTLVQxNjk4ZVhpR0JsclY1NFVxdw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-08T10:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "khan.co.kr",
+    "coverage": 8
+   },
+   {
+    "title": "배터리 갈아 끼우는 트랙터·물류로봇, 내년 현장 실증 나선다",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375787",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hY1g1SEJwTkYwSkduRVZId1Z6SDJqN19rY3RwT0M3QnNDTUdpQWxQSDhPcW5kdnJZQ0wwYTdCRWdLUDJYUDJTdENTYURubGM2Qm02dFpRUXJCWTlQZzJUdm40VDZDN1hKSTZ2c1lVdmLSAXBBVV95cUxOYWNYNUhCcE5GMEpHbkVWSHdWekgyajdfa2N0cE9DN0JzQ01HaUFsUEg4T3FuZHZyWUNMMGE3QkVnS1AyWFAyU3RDU2FEbmxjNkJtNnRaUVFyQlk5UGcyVHZuNFQ2QzdYSkk2dnNZVXZi?oc=5",
     "source": "전기신문",
-    "published": "2026-12-08T09:25:43+09:00",
+    "published": "2026-12-08T09:58:53+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -29,31 +44,47 @@
     "coverage": 1
    },
    {
-    "title": "기아, 타스만 기반 특수차 3종 첫 공개…군용 모빌리티 강화",
-    "link": "https://zdnet.co.kr/view/?no=20261208091852",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CWnRLeFdjTUZsOGM5ZE1uTG90cUZPMl9JVGE5NjZvYjcxUlBiVk5QUjFRMXhUVVRXMi1ZZVRycURuTDY2eUU4WXJuaHV4TkZ4aXp1dzJn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-08T09:18:52+09:00",
+    "title": "[수입차 Pick] 아우디, 디자인 경쟁력 인정받아…만트럭, 신차 구매 지원",
+    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212708",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11VmVWUDVtMHFPQUs5TEhwWGVxdlluYzJQUDhFbjdYMTBYSkxPbWM0VFFyNi1xVE1teVFUbVluWVlGZGhKdjVCVWJpTTJVQnhvUDZWTU5wUlhRMHVZSFFFekZLdW02a0ZxQ0JR?oc=5",
+    "source": "라이센스뉴스",
+    "published": "2026-12-08T09:50:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "아우디"
     ],
     "topic": "신차·제품",
-    "domain": "zdnet.co.kr",
-    "coverage": 10
+    "domain": "lcnews.co.kr",
+    "coverage": 1
    },
    {
-    "title": "타타대우모빌리티, 'Tech Festa 2026' 성료…전동화·AI·자율주행 협력 확대",
-    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323922",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Jbm53STlMUEl0cmVQS1l1dV9SZlI4cWpPRHdHSDBiblZ2NWhjZHBwUHlSeVdkalVWX3F1ZWkzckdNTnJVNjF0aWF4cnJGd3ctSmw5WjJWUkRUazVWem1OUlJWU2I1Y3NvY1Fj?oc=5",
-    "source": "물류신문",
-    "published": "2026-12-08T09:15:06+09:00",
+    "title": "테슬라, 벤츠 판매량 두 배로 따돌려...수입차 시장 ‘전기차 대세’ 굳혔다",
+    "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55648",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMFlpYWNFZWNTeHdON1BMZ2k1OW1CSDJjTXp6M3RJRklkdFhRNjMzYUEtM2NWVnh2VDcwQjdNdlZKZktnX2pScDdycnZ0Z29WZUtlUXFCVklFQW9WTVgyb2RfMDBWaWZIZnpfNWtxSEg?oc=5",
+    "source": "코리아리포트",
+    "published": "2026-12-08T09:41:09+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라",
+     "벤츠"
+    ],
+    "topic": "실적·판매",
+    "domain": "koreareport.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "해외 생산 늘리는 車업계…내년 국내 생산 405만대·수출 275만대 전망",
+    "link": "http://www.asiatoday.co.kr/kn/view.php?key=20261208010002953",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tVDRRWFV1eDdjR2tscjlCcTlITjdobktSSWpFU3JvTlJFcXRqQ1hsdHZJNFB2TGVkcmVDaVF6c3VRTXNCdzQxY0lFa0RoRE5feVh1ZmR5MERzVktIOV9vS0g5b1Qya3EyQlRQRg?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-08T09:35:26+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "klnews.co.kr",
+    "topic": "실적·판매",
+    "domain": "asiatoday.co.kr",
     "coverage": 1
    },
    {
@@ -80,66 +111,54 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
-    "title": "글로벌 완성차 ‘탈 CCS1’ 가속…韓만 ‘충전 외톨이’ 되나",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375724",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wOUtYT2o0Q2RvaUc5QVFIODg2M3g1Y1ljR0F4ZlNNM1kzdENSOWdGenNrajItVWlMWGlibXp1YWdyaHdUVDQwMTVtckhyRUNqOXh1cDF6R2tRU1hYQjNnSjczWmdSalNHQlhCVVBpM2fSAXBBVV95cUxOMDlLWE9qNENkb2lHOUFRSDg4NjN4NWNZY0dBeGZTTTNZM3RDUjlnRnpza2oyLVVpTFhpYm16dWFncmh3VFQ0MDE1bXJIckVDajl4dXAxekdrUVNYWEIzZ0o3M1pnUmpTR0JYQlVQaTNn?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-08T07:05:06+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아 전기 밴 PV7, 미국 관세 부담에 일반 판매 접고 유럽·캐나다 공략",
-    "link": "https://www.g-enews.com/article/World/2026/12/202612072003419922bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlBRY0owMnhVQTBGTXEzWFNaaXY5a0lvdWRkOHotNHlnZ0tMQTBCY0Z6SzQtVEVNUUhnaDRHS2lndGl0TENnY1FmS0NhS1IxVFB6MVczdU4xak9TUVMyVzMxT0lNa2lWaEJYMkxVME85MGVreUdJeXFTVXViNzNySg?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-08T03:55:00+09:00",
+    "title": "기아, K-DEX 2026 방산전시회 참가",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-08T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "기아"
     ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "BMW 3년간 AI에 2억 유로 투입…유럽 완성차, 중국과 신차개발 속도 경쟁",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/2026120718132912812bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2lUVkhrR0wtS0g0R0I0bHpISDI4OGJwM3JNYUh4ZkkwZmtzTWU2eUEtQmhubl9ObE1kSzRBMUNRanAwVkp2ZFNJM2xpd0R0b1pjNEw3NDBTd0I0M2dEQ3lsbVJVeHdlYlBKV0llaWxmVWctM2JCRlRHUUJKUkoyQ2ZGY18?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-08T03:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "g-enews.com",
-    "coverage": 1
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 10
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/5952524",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zZDRIaEFycVRRTEwwa3AtRlFOYlNxQy1la2VUY1YzX0Q0alBBYzNXU0ZWSjRfTlJ5MWtYNHJrakRPYmJhTnR4UEpzVXo?oc=5",
+    "link": "https://auto.danawa.com/news/5754547",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KUGR2TmdfVERidDhkZlUtR1NKSWVqQURLRlNiQ1R3VTVJbFVpeEh4YW5jTXRDcW1GNVRDWkkycDR4Y1FTQ2V1QnEwUVg?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-08T02:26:24+09:00",
+    "published": "2026-12-08T03:37:55+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
-    "coverage": 2
+    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
+    "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-08T10:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "AI 데이터 센터가 공급을 흡수함에 따라 자동차 제조업체는 또 다른 칩 부족에 대비합니다.",
+    "translated": true,
+    "summary_ko": "많은 자동차 거대 기업은 전염병 관련 위기 이후에도 여전히 반도체에 대한 깊은 공급망이 부족합니다.",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "wsj.com",
+    "coverage": 1
+   },
    {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
     "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
@@ -218,26 +237,6 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
-    "link": "https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/",
-    "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2ZWNy1tSmplbERsRXhmb3ZLM3FRRmc2MXptQjkxTTdNOWdOODQ0dU8xUzIwY21LS0ZST3Z1c0pOWHF3VlNZWkFqYk1pb3BLLThFMThSTjFYMUNJZEd3NFlWMUN6UF83VFRzNGJhM3Q4U19NRVFJUkQwS3BtN1pOeS1tSlBPOTFrekFzTHJKWWtpbzBBdDZocTFVNm95aHhNaE9VSzFqamZBWmRkT1k4NDR5SEJ0anI0NzhzNWlmOXoxamtwWkNneFlMZV8xTmxtMC1McA?oc=5",
-    "source": "Charged EVs",
-    "published": "2026-12-08T01:56:58+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "팩토리얼, 글로벌 자동차 제조사와 전고체 배터리 공동 개발 계약 체결",
-    "translated": true,
-    "summary_ko": "이번 계약으로 팩토리얼의 파트너 네트워크는 세계 10대 자동차 OEM 중 6개사로 성장했으며, 이는 함께 미국과 유럽 전기 자동차 시장의 약 49%를 차지합니다.공동 개발…",
-    "points": [
-     "팩토리얼은 톱 10 자동차 제조사와 전고체 배터리 공동 개발 계약을 체결했다.",
-     "솔스티스 배터리가 차량 배터리 팩 통합 가능성을 공동 평가할 예정이다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "chargedevs.com",
     "coverage": 1
    },
    {
