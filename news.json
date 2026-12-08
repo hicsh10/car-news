@@ -1,18 +1,49 @@
 {
- "updated": "2026-12-08T20:50:26.130159+09:00",
+ "updated": "2026-12-08T21:58:13.805323+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[단독] 자율주행 트레일러 첫 상업 운행",
-    "link": "https://www.hankyung.com/article/2026120874911",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVzJ6cHpFOU44bUVBZFhpNHZmaUhNSXo2N1NzRUZfOFB4OGEwLXpwVGcxMlhfSnZlX2lZX3lIMEFkRnN1T2tudXVMUTRTeDhpMkY5Wnl4NmJoZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-08T19:53:00+09:00",
+    "title": "현대차·기아 급여 1억원대…정년 65세 입법에 인건비 부담",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9845",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZE1wcGlNbVBiXzFfWFdyZFBGWUpicl9ZRWNiYkZvcy1DZGtwU1VjWEd2aGcyUThBOFZXaUg4STJoZG1yRnptQTkzZHFiVm9vTkpaLWNkSzBBQTczNjQ4UFhxNF9RdEU?oc=5",
+    "source": "자본시장뉴스",
+    "published": "2026-12-08T21:30:26+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "jabon.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 최초 공개",
+    "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602864",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVQwWDNOalMxNF9zeUlrWUR1anVLTnJLVTB5RGJ0WjNZTEl2Q0t3dFBiQkE2MUd1OXdnT1dwek9nWVJUV1J6NGtXdkQtWk9vM0trcWtiTklFY3g5eGhUalJwOUplRzJXYWxrWU1vaw?oc=5",
+    "source": "엠투데이",
+    "published": "2026-12-08T20:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "autodaily.co.kr",
+    "coverage": 11
+   },
+   {
+    "title": "“통과된 생산세액공제는 면피용”…배터리 업계, 생산세액공제 보완 촉구",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375832",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53TGdZTnJPczQxeFFpTTl5M1E1UlNfdVZKS2kwVUVqT09aOEVFUG5OODZRaFJXUHRBOVZRZ25BSzBDRU5rdjJCNlNGMnRVVTNGRlBBZkduYWN4cjBXUmhxZ0NWOS1ZalItbXpJLW00Rm7SAXBBVV95cUxOd0xnWU5yT3M0MXhRaU05eTNRNVJTX3VWSktpMFVFak9PWjhFRVBuTjg2UWhSV1B0QTlWUWduQUswQ0VOa3YyQjZTRjJ0VVUzRkZQQWZHbmFjeHIwV1JocWdDVjktWWpSLW16SS1tNEZu?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-08T19:50:09+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hankyung.com",
+    "topic": "정책·규제",
+    "domain": "electimes.com",
     "coverage": 1
    },
    {
@@ -44,16 +75,16 @@
     "coverage": 1
    },
    {
-    "title": "하남 수입차 팝업스토어 전시 차량, 중학생 운전 중 인근 음식점으로 돌진",
-    "link": "https://www.kyeonggi.com/article/20261208580480",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GVUZaeTZ5ZTIweGJCWXBtNmZmU0VNWnlRbGNsaC1JaGRWSUpiU2pLYmpwWnRKOFZ0a0h2TWx3U1IxSjl0ZXFkQktMcFlhUXlGbXlwWlpGSmVSbDQ?oc=5",
-    "source": "경기일보",
-    "published": "2026-12-08T17:34:47+09:00",
+    "title": "차 바꿀까?…내년 신차부터 보세요",
+    "link": "https://biz.sbs.co.kr/amp/article/20000351545",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wa1BZNExYNk16Yk83MTd6Qmczbm41cXRkOVFfeURPM0owRGNEcGJDdjZoS2pQaklGVWZPQVZjNUtFRVpzWjFkZXZjbkE3Um9VRnoyNkszNDTSAVhBVV95cUxOcGtQWTRMWDZNemJPNzE3ekJnM25uNXF0ZDlRX3lETzNKMERjRHBiQ3Y2aEtqUGpJRlVmT0FWYzVLRUVac1oxZGV2Y25BN1JvVUZ6MjZLMzQ0?oc=5",
+    "source": "SBS Biz",
+    "published": "2026-12-08T17:51:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "kyeonggi.com",
+    "topic": "신차·제품",
+    "domain": "biz.sbs.co.kr",
     "coverage": 1
    },
    {
@@ -83,21 +114,6 @@
     "coverage": 3
    },
    {
-    "title": "\"운용사 책임 80%\"…현대차증권, 헤리티지펀드 건 2심도 이겨",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305716",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xQ0x4OFRIZGhaZ01QbUYxREQxdlk0VWZrbVJhWVZpUDNZSHU5RjdCdWtqaGVjMUx3OHNnQXZiNDRUVEc2LUdHTTdnZEtzQlEzUjVZSzY4MXI1RWs2WF9EUXg5OXl6Njh6Y3I2Z1ItcGNZTWdn?oc=5",
-    "source": "파이낸셜포스트",
-    "published": "2026-12-08T16:41:39+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "financialpost.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "차 팔러 갔다가 차 만들어 온다? 세계의 자동차 공장 된 중국",
     "link": "https://www.chosun.com/kid/kid_nie/2026/12/08/EGXIXF7ZHJAG7HWGGTNIOLCOZI/",
     "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRnljX2NPeU5VZTVmVXNXVnZMSmZTazdTbGl5U0ZyNDgyTnp6Y0l5b0pXNlBHZnE0TTdrcFZZdUctTGhMRXNQLVh2cmVGZkNLTDNRdEhqSkI3TnEyODNURlh5VjZNTkJjQzFEZ3NobEt5MFREcVRJdWZWT1VGUQ?oc=5",
@@ -122,21 +138,6 @@
     "topic": "전기차·배터리",
     "domain": "mediahub.seoul.go.kr",
     "coverage": 1
-   },
-   {
-    "title": "기아, K-DEX 2026 방산전시회 참가",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-08T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 8
    }
   ],
   "global": [
@@ -185,28 +186,6 @@
     "coverage": 7
    },
    {
-    "title": "Honda names new president as automaker looks to rebuild profitability, reset strategy",
-    "link": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy",
-    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkx5RzBKQ1BVUDNlLVo0ZGdZd3A1UlFOdlI0VE5jMkkxSld0TG1FdkFfRGZKdjFkU096Rm5KOUU5U1pqVjFkSWZ2eDFVLTBFcDRKS0FXcWZaS1FPazRueFVZdENrcGk5a2ZBdGhXVC11SzhtQ3dfR0JXMVU5VGFDMWRaTWM5ODdrTXNIQUoyM2VNQ3B0NXFJTXBIcW9RT2JBY3lzbDBheHVNMmRkNmFTLWN2RUlzQTlM?oc=5",
-    "source": "Car Dealership Guy News",
-    "published": "2026-12-08T07:33:57+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 수익성 회복을 위한 새 사장 임명",
-    "translated": true,
-    "summary_ko": "시카마 마히토(49)가 혼다 역사상 최연소 사장이 된다. (3분 읽기)",
-    "points": [
-     "혼다, 수익성 개선과 전략 재설정을 위해 마히토 시카마를 새 사장으로 임명했다.",
-     "시카마 사장은 자율주행 및 첨단 기술 개발을 주도한 엔지니어로 49세로 최연소 사장이다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "실적·판매",
-    "domain": "news.dealershipguy.com",
-    "coverage": 1
-   },
-   {
     "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
     "link": "https://www.reuters.com/world/asia-pacific/byd-sign-protocol-brazil-battery-plant-minas-gerais-incoming-secretary-says-2026-12-07/",
     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmdiUS1jQWhZUkNYdE5PdUdIZ1BYZXNtdmdacl9tZ0UzMzV2VEZjWFVjUkNPczVRWDJFbllfdVdYenBkdHVXRVdBeFNSa3FWRXgya0k1YUlxc2gtejdidVptN0dySjFpTE9HcW5Qeko0aklhVUt3QmJhU1NLN2U0aFg2T3ZpR2RYdG5LTTZHd0d3ZVNCRS1Obm5MN3U1UFVOanZBclJRMmt1aFNKa0hmX1pYN3RNQmk1VUd6RkVBb3AyLU4wemxiMGR3?oc=5",
@@ -249,6 +228,24 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
+   },
+   {
+    "title": "Audi approves U.S. plant, offers Neckarsulm factory a lifeline tied to cost cuts",
+    "link": "https://www.autonews.com/volkswagen/audi/ane-audi-neckarsulm-reprieve-us-plant-deal-1207/",
+    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUpFVXhGUW12dk1IaE95SWNWb25OcjJTaDloYVREN3lOR2lWc0p0aDBwRGhfbFhPRlNHUDFxXzI0Y2FkdmVHZnlGOWd6aldMQXZlSDVuYm8zR3VOcGlOUG1vYlBvRHZTZEFsaWJFV3VKVTBua19ybS1DT2lwejdOcHh5NUx2QTJKQzVuVDhqblF1bEU?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-08T02:22:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "아우디, 미국 공장 승인, 넥카줄름 공장에 비용 절감과 연계된 생명선 제공",
+    "translated": true,
+    "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
+    "companies": [
+     "아우디"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 2
    },
    {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
@@ -322,7 +319,7 @@
     "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
     "source": "Reuters",
-    "published": "2026-12-07T17:31:19+09:00",
+    "published": "2026-12-07T10:47:13+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "혼다 주가 시카마 사장 선임 소식에 상승",
