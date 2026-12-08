@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-08T13:55:03.244643+09:00",
+ "updated": "2026-12-08T14:51:05.591315+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "기아, 美 고객 만족도 '새 역사' 썼다…JD파워 판매 조사 첫 1위",
+    "link": "https://theguru.co.kr/mobile/article.html?no=110765",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfQjVLTEtjeDlYa0VqMjV2R1pNMzl3cXpsNkZ1aXhJblpNOFAwY0c1ckVyU1RadzllM1ZkQmEwZnpXT0J6ekx2UEpRZWtZQ1poRzNjWXlzZEJEUFBNVThoXw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-08T14:42:29+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
    {
     "title": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만대 사수 관건",
     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205910",
@@ -54,7 +69,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "mt.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "수출 비중 절반 넘긴 제네시스…\"'고성능 마그마' 해외서 통했다\"",
@@ -125,20 +140,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 9
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/5754547",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KUGR2TmdfVERidDhkZlUtR1NKSWVqQURLRlNiQ1R3VTVJbFVpeEh4YW5jTXRDcW1GNVRDWkkycDR4Y1FTQ2V1QnEwUVg?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-08T03:37:55+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
+    "coverage": 10
    }
   ],
   "global": [
@@ -147,7 +149,7 @@
     "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
     "source": "WSJ",
-    "published": "2026-12-08T10:02:15+09:00",
+    "published": "2026-12-08T10:00:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "자동차 제조사, 칩 부족에 또다른 위기 대비",
