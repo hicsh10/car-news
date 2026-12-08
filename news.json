@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:57:10.863040+09:00",
+ "updated": "2026-12-08T19:51:41.858769+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,6 +16,19 @@
     "coverage": 1
    },
    {
+    "title": "자율주행 트레일러 첫 상업 운행…롯데, 울산~인천항 800㎞ 투입",
+    "link": "https://www.hankyung.com/article/2026120874911",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVzJ6cHpFOU44bUVBZFhpNHZmaUhNSXo2N1NzRUZfOFB4OGEwLXpwVGcxMlhfSnZlX2lZX3lIMEFkRnN1T2tudXVMUTRTeDhpMkY5Wnl4NmJoZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-08T18:03:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
     "title": "인천 자동차 부품업계, 현장 기피·처우 미흡에 신규 인력난",
     "link": "https://www.incheontoday.com/news/articleView.html?idxno=327478",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQXdxeWNKazRvQ1JrN0NnM1NqTkVOWG5QRGFoSFpncmsyam5PMTJ0SWFwUXVZM2JFaUE3dS1wcGE2ODBlYWF2Qzl2dUNNTmYxRjhtTGo3TXJPdnM0QnA1MThIV3dZV2RuWGNIOFNOLXA?oc=5",
@@ -27,6 +40,21 @@
     "topic": null,
     "domain": "incheontoday.com",
     "coverage": 1
+   },
+   {
+    "title": "현대차그룹 방산 기술 K-DEX서 총집결… 현대로템 궤도형 무인로봇 첫선",
+    "link": "https://www.hankookilbo.com/news/article/amp/A2026120814420001202",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91TnJsckFvdnctNG1zSHQwSV90cnNlWWx5QVg5aGNUa0ZRUDNuTEpPN0Q5SnZscVpMTUdENVJERnMtVHVvdnVtSktBWGwzQjNLZTN1ZWtUcE1NcVozTF9NTVlSY0s0ZHlIM3ZHSVRNejdQRHPSAXNBVV95cUxPdU5ybHJBb3Z3LTRtc0h0MElfdHJzZVlseUFYOWhjVGtGUVAzbkxKTzdEOUp2bHFaTE1HRDVSREZzLVR1b3Z1bUpLQVhsM0IzS2UzdWVrVHBNTXFaM0xfTU1ZUmNLNGR5SDN2R0lUTXo3UERz?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-08T17:11:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hankookilbo.com",
+    "coverage": 2
    },
    {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
@@ -42,18 +70,18 @@
     "coverage": 3
    },
    {
-    "title": "\"운용사 책임 80%\"…현대차증권, 헤리티지펀드 건 2심도 이겨",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305716",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xQ0x4OFRIZGhaZ01QbUYxREQxdlk0VWZrbVJhWVZpUDNZSHU5RjdCdWtqaGVjMUx3OHNnQXZiNDRUVEc2LUdHTTdnZEtzQlEzUjVZSzY4MXI1RWs2WF9EUXg5OXl6Njh6Y3I2Z1ItcGNZTWdn?oc=5",
-    "source": "파이낸셜포스트",
-    "published": "2026-12-08T16:41:39+09:00",
+    "title": "인니 자동차 시장 올해 19.7% 성장했는데..현대차는 오히려 역성장 허덕",
+    "link": "https://www.fnnews.com/news/202612081611241442",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xZWREQ3l6NEZiWmgwY3pRRHdrZWhWaGFrTmVGM09xSUZTT0p0LUxueEswN1BrajNOckliVjdKVDh2TXQ5WHFNbkxPbDVVYTFGWGt3VFJ2d0p1QQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "published": "2026-12-08T16:30:24+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "financialpost.co.kr",
+    "domain": "fnnews.com",
     "coverage": 1
    },
    {
@@ -96,36 +124,6 @@
     "coverage": 1
    },
    {
-    "title": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66517",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVDBfNHowYkMydFJ1TWt3bGpGSWxHU3RnZzAwMGZLN3FyY0RBTnZzRTdWMU42cUx1eG9SaXRtUEF5NEN1ZEFRblo2Ql9TeExvU3dSVXdYQTJwd0xTYUxYdEQ0ZVRYUQ?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-08T15:30:12+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "LG엔솔"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "thelec.kr",
-    "coverage": 1
-   },
-   {
-    "title": "수출 비중 절반 넘긴 제네시스…\"'고성능 마그마' 해외서 통했다\"",
-    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261208_0003900088",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnX9IBeEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnXw?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-08T11:38:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "실적·판매",
-    "domain": "mobile.newsis.com",
-    "coverage": 2
-   },
-   {
     "title": "기아, K-DEX 2026 방산전시회 참가",
     "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
     "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
@@ -153,14 +151,16 @@
     "title_ko": "포드, 전 세계 80만 대 차량 리콜 발표",
     "translated": true,
     "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "autonews.gasgoo.com",
-    "coverage": 2,
     "points": [
      "포드가 전 세계 80만 대 차량을 리콜하며 촉매 변환기 균열로 일산화탄소 누출 위험 발생",
      "미국 내 70만 대와 캐나다 등 다른 지역 9만 대가 영향을 받고 복구 솔루션은 2027년 8월에 제공 예정"
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "autonews.gasgoo.com",
+    "coverage": 2
    },
    {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
@@ -204,7 +204,7 @@
     ],
     "topic": "실적·판매",
     "domain": "news.dealershipguy.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
@@ -337,7 +337,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
