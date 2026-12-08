@@ -1,20 +1,33 @@
 {
- "updated": "2026-12-09T07:46:23.641066+09:00",
+ "updated": "2026-12-09T08:42:54.339026+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니]",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733709",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Y3Mxemw5bEhTVzNRRG1GQkFVTjVoZGpKeldkbFlqZm5MT3VsQVhGTEVPVnVWNDFPQnJTUF9ialE0djYtT3ppVnBjTHhmUWdJR21FcHoxQVdoX1ZkSGVYdXpSeVdxdw?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-09T06:58:00+09:00",
+    "title": "[2027 EV]① 현대차, 가격인하 여건 속 '신차 부족' 과제 풀까",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=680780",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfODVhQjNTcVpGVXZEclVXUGJxSU5pQU9oUlpzQ3JXQ3lrRUttX2pQOGJDU2Jjb1pkTy1FQ2FSMGlLSGZIaTlFTjBZbUQ0eE8wMnFuS2lkREtqUENrd0hsU2hDalVobE1O0gFsQVVfeXFMT3FjRFozdTZkYUNWc3N2VWFua0w4Tkc1VWhLSnNfTGRBdzg3OHp0blV3YVpkeGhaU2dibU9jQThreUpFdURnSXczaV9LMnVMWFFzRlFjbGQtWm92bXB1U2hUZjR6bnJwejFjU3dZ?oc=5",
+    "source": "블로터",
+    "published": "2026-12-09T08:23:57+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
+    "topic": "실적·판매",
+    "domain": "bloter.net",
+    "coverage": 1
+   },
+   {
+    "title": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야",
+    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205944",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCR3VJNHpVbXk0ck03SnVySVZWeXpya0UyRUFnRTczM2o4WG9PUUtady1CQ1g1MjlsMEhrV0pMZXVqRjRPLUFQTHNKVlM4aFJMbWpEQllsRjJvTUR1RTNLR1JkSEJya1ptNGNrb0pQbTVRQQ?oc=5",
+    "source": "에너지데일리",
+    "published": "2026-12-09T08:12:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "energydaily.co.kr",
     "coverage": 1
    },
    {
@@ -31,16 +44,16 @@
     "coverage": 1
    },
    {
-    "title": "EU 배터리 여권 시행 앞두고…정부, 집행위와 주요 규제 쟁점 논의",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375829",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SM1cxbWtrM2VzYkFFLWpoSVpDdjdKLUVRd1FTR0Zla2QxVndjWGg0M0gtRUNrZE1BaXhlYkpJUWFNb1NFY3Jid2szZmU0OC1mMUl5V0czR01PSkttTVRwcHJua2swaURsUTBKSdIBcEFVX3lxTE1ERVZobDRxeFNVN2NmaHIxQll4akt3R0Nrc2g1NGZFR3didzlnQzAxbV9saU1lMHN5UjY0ODJaTGJKT2h2eUxVeHdGMlpJLWI2MnMyVWZseURWaFRNUmk4MENqVWRXYnNDUXFBb2FJak8?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-09T06:00:00+09:00",
+    "title": "인도 전기차, ‘신차 점유율 첫 10%’ 돌파… 올해 판매량 50% 급증",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026120822150714030c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVBjMV9EZnNjNEM1aHFUMFNjX2ZHWGhSSVZXWkN4Q2xqcDVYdDBNd2M3TWRQRzN2RUJKb0VMNHZyV00zYTBkRm1kZVB1aGFKSEZQN0hJa3d5cldkQzRlYjdZMG1oMWZsODJ0TGNsR0NIN2lmWmNROUFUaEpveHhLTGF3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-09T06:25:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "electimes.com",
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -85,7 +98,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "autoelectronics.co.kr",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "中 전기차 공세-美 관세에 치인 獨 자동차 업계 ‘고강도 위기경영’",
@@ -116,19 +129,6 @@
     "coverage": 10
    },
    {
-    "title": "인천 자동차 부품업계, 현장 기피·처우 미흡에 신규 인력난",
-    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327478",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQXdxeWNKazRvQ1JrN0NnM1NqTkVOWG5QRGFoSFpncmsyam5PMTJ0SWFwUXVZM2JFaUE3dS1wcGE2ODBlYWF2Qzl2dUNNTmYxRjhtTGo3TXJPdnM0QnA1MThIV3dZV2RuWGNIOFNOLXA?oc=5",
-    "source": "인천투데이",
-    "published": "2026-12-08T17:32:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "incheontoday.com",
-    "coverage": 1
-   },
-   {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
     "link": "https://www.m-economynews.com/news/article.html?no=74149",
     "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90RVFFNXFpZm9jLVZIbGRCV1RXTmJaa1c4RkkyT0Iya3JqQnRVNVFmb1VPVzBXbE1SeUJOekNkdVB1UVI2Y0p4cDdidVpHS28ydnRnNXhmcWVIVUxOaUphakc5RE9QaGc?oc=5",
@@ -139,10 +139,28 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "m-economynews.com",
-    "coverage": 1
+    "coverage": 4
    }
   ],
   "global": [
+   {
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T08:18:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "GM CEO 메리 바라(Mary Barra)는 은퇴를 무시하고 당장 떠날 계획은 없다고 말했다.",
+    "translated": true,
+    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
+    "companies": [
+     "GM"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
    {
     "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
     "link": "https://www.nasdaq.com/articles/byd-vs-tesla-which-ev-automaker-giant-stock-better-buy-2027",
@@ -154,17 +172,17 @@
     "title_ko": "BYD vs. Tesla 주식 2027년 비교",
     "translated": true,
     "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
+    "points": [
+     "Tesla는 성장 중이지만 BYD의 수익은 감소 중이다.",
+     "두 회사 주식은 큰 차이로 거래되고 있다."
+    ],
     "companies": [
      "BYD",
      "테슬라"
     ],
     "topic": "전기차·배터리",
     "domain": "nasdaq.com",
-    "coverage": 1,
-    "points": [
-     "Tesla는 성장 중이지만 BYD의 수익은 감소 중이다.",
-     "두 회사 주식은 큰 차이로 거래되고 있다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -199,16 +217,16 @@
     "title_ko": "포드, 2명 사망 리콜 소송에 직면",
     "translated": true,
     "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "autonews.com",
-    "coverage": 2,
     "points": [
      "포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
      "이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": "실적·판매",
+    "domain": "autonews.com",
+    "coverage": 3
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -259,25 +277,25 @@
     "coverage": 1
    },
    {
-    "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
-    "link": "https://autonews.gasgoo.com/articles/news/automaker-recalls-nearly-800000-vehicles-is-the-chinese-market-affected-2130189441859518464",
-    "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hXZjR6QmR2OGlwNWtaNVFVT2w4TjRDVTZZZWFqWUJCdWxkRlF6Q29TZmcybEZmbE5jQlBtNzQ0cU1FdHlCMTdtdVZ1SElfUWFmZm1KelR0UVdoZWZvNHY3eG9XdG9tVUFIZzNoNUNKb1pYNENTb21qT3JXZFUyZFhUZG1xVERMRkVVLTBrZE5xNzdFWGNiTkhWR3BsVUJzYnBOQXBEZ3c0a29UcHBIN0FEU294dnBBN1lWRU9uTHdHSVpqTkVvZ0dXelR0dw?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-08T15:35:14+09:00",
+    "title": "Renault India hikes vehicle prices by up to 3.5%",
+    "link": "https://www.reuters.com/world/india/renault-india-hikes-vehicle-prices-by-up-35-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGRhRUtnMTliZ2drWUllQ3JIbFJWTXdwekN6aDMyVF9rSDZZSGxnZWdGb2tsb0RkUUNKb0VZU1BuY2tGYndMdVVMbHlwQXBvUmprdV85YWVqZkJ6NUU4NVpwbk8xQ1dRajh1bnVhZGo5UVo3SUMyRFlDSGdkMEdVZ29aMjVTNVRwSHJlRm13OURiMHJUYVE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T19:51:48+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 전 세계 80만 대 차량 리콜 발표",
+    "title_ko": "르노인디아, 차량 가격 최대 3.5% 인상",
     "translated": true,
-    "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
+    "summary_ko": "프랑스 자동차 제조사 르노(Renault)의 인도 지사는 2027년 1월부터 차량 범위 전체에 걸쳐 가격을 최대 3.5% 인상하여 증가하는 투입량과 ...",
     "points": [
-     "포드가 전 세계 80만 대 차량을 리콜하며 촉매 변환기 균열로 일산화탄소 누출 위험 발생",
-     "미국 내 70만 대와 캐나다 등 다른 지역 9만 대가 영향을 받고 복구 솔루션은 2027년 8월에 제공 예정"
+     "르노인디아는 2027년 1월부터 차량 전체 가격을 최대 3.5% 인상한다.",
+     "인상 이유는 원자재 가격 상승과 생산비 증가 때문이다."
     ],
     "companies": [
-     "포드"
+     "르노"
     ],
-    "topic": null,
-    "domain": "autonews.gasgoo.com",
+    "topic": "실적·판매",
+    "domain": "reuters.com",
     "coverage": 2
    },
    {
@@ -303,79 +321,53 @@
     "coverage": 1
    },
    {
-    "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
-    "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBlV0hMalhLdHAzcjQyM2FoM21aRVVYTi15LVgxVjR4TkplYVMza1JwaHBscG9EMFJUSVhfVkVaVVdwTW1pOHhmcmxhbUp4RVZVNjJ1Sk0xSDBuMDdWS2xsU2FpLUNzVXNPZzMxR2tERm9hX3ZORnNtZGZHSnQ0ak9wSTlOSXdUM20wUGlQNHVpaWFRc0lLSjhB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-08T02:47:00+09:00",
+    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
+    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T00:42:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
+    "title_ko": "메르세데스 주가 노동 계약으로 상승",
     "translated": true,
-    "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
+    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
     "points": [
-     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
-     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
+     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
+     "노동 계약으로 독일 공장 폐쇄를 막았다."
     ],
     "companies": [
-     "BMW",
-     "루시드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
-   },
-   {
-    "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
-    "link": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmVyM19EZ0dJNUwtWEZVbVd6elNMaEVOQ3A1UGZYaEd1TW1uYUR4eVNYdm9tMDJ4ZHB3dzg2TjBnNm1MaVl3Q1VCTndCSjdkaDk0OE91anNQZ1lBYVF5aXlscUlpYUhEbkw5eFNKSGhqVXVRLW1ENW9OYXo4RFNWWmE0Rng4Zw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-08T00:57:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 순수 전기 골프 개발 중단",
-    "translated": true,
-    "summary_ko": "결국 오랫동안 기다려온 전기 골프가 폭스바겐의 새로운 SSP 플랫폼에서 처음으로 데뷔하는 것은 아닐 것입니다. 폭스바겐 확인…",
-    "points": [
-     "폭스바겐은 순수 전기 골프 개발을 중단하고 가솔린 버전 9세대 개발에 착수했다.",
-     "CEA 전자 아키텍처 도입을 검토하며, 유럽 모델에 사용 가능성을 인정했다."
-    ],
-    "companies": [
+     "벤츠",
      "폭스바겐"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 3
    },
    {
-    "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
-    "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-07T23:30:00+09:00",
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-07T22:09:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "도요타 파이낸셜 서비스 CEO 하게이 은퇴, 베델 3번째 CEO로 취임",
+    "title_ko": "메르세데스 직원, 추가 근무로 독일 공장 운영 유지",
     "translated": true,
-    "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
+    "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
     "points": [
-     "도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
-     "텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
+     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
+     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
     ],
     "companies": [
-     "도요타"
+     "벤츠"
     ],
-    "topic": "인사·경영",
-    "domain": "autonews.com",
-    "coverage": 1
+    "topic": "생산·공장",
+    "domain": "cnbc.com",
+    "coverage": 2
    }
   ]
  },
- "errors": [
-  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests",
-  "automaker OR carmaker site:reuters.com: HTTP Error 429: Too Many Requests",
-  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
