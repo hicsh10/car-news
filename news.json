@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T04:56:07.278000+09:00",
+ "updated": "2026-12-09T05:44:15.247667+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "정의선 회장 공들이는 인도 시장…현대차·기아 판매 12.5% 늘었다",
+    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120815351568681",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSmdWdDJfZWZOZmNTT3AtdnJIc25DZkEyRTlJX2ZudkJNcnNRT01tUldrVHhSa0JZUlBUZkVvbVNqY0JrN0g4QzhZTGNfMDJ1WjFJYnlGOUxIN29aTHlqMXhFVVRPcmpBZERHQtIBckFVX3lxTFBOdnhNbnBOZEFMU1Z0RXNXVUpNTFlqYlpZcFppQkVjOGwwbnBwLUtZNTVaNU5vS20yR0cySkRpbnBpSzZsZF9sM2h5MDZDc3FiSmVFS2JwemlUYm5TdTdmV1JrU1F2bW93RzkxMHpnelB6Zw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-09T05:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
    {
     "title": "에이스웍스, 전기차 BMS 검증 기술 ‘국가핵심기술’ 판정",
     "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7235",
@@ -70,7 +86,7 @@
     ],
     "topic": "신차·제품",
     "domain": "autodaily.co.kr",
-    "coverage": 10
+    "coverage": 11
    },
    {
     "title": "'신차 리스·장기렌트' 원하는 조건으로 계약…탐즈, '차똑' 출시",
@@ -123,21 +139,6 @@
     "topic": "자율주행·SW",
     "domain": "m-economynews.com",
     "coverage": 4
-   },
-   {
-    "title": "기아, K-DEX 2026 방산전시회 참가",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-08T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 7
    }
   ],
   "global": [
@@ -152,17 +153,17 @@
     "title_ko": "BYD와 테슬라, 2027년 주식 투자 비교",
     "translated": true,
     "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
+    "points": [
+     "BYD는 자체 배터리 생산으로 차량 구성 요소 통제권을 확보했다.",
+     "2026년 매출은 전년 대비 4.5% 감소했으나 순이익은 47억 달러로 유지했다."
+    ],
     "companies": [
      "BYD",
      "테슬라"
     ],
     "topic": "전기차·배터리",
     "domain": "fool.com",
-    "coverage": 1,
-    "points": [
-     "BYD는 자체 배터리 생산으로 차량 구성 요소 통제권을 확보했다.",
-     "2026년 매출은 전년 대비 4.5% 감소했으나 순이익은 47억 달러로 유지했다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -184,7 +185,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -321,7 +322,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
@@ -334,16 +335,16 @@
     "title_ko": "도요타 파이낸셜 서비스 CEO 하게이 은퇴, 베델 3번째 CEO로 취임",
     "translated": true,
     "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
+    "points": [
+     "도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
+     "텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
+    ],
     "companies": [
      "도요타"
     ],
     "topic": "인사·경영",
     "domain": "autonews.com",
-    "coverage": 1,
-    "points": [
-     "도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
-     "텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
