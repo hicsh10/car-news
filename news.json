@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-09T03:45:24.287725+09:00",
+ "updated": "2026-12-09T04:56:07.278000+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "에이스웍스, 전기차 BMS 검증 기술 ‘국가핵심기술’ 판정",
+    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7235",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waHMzY3BRWGM5OFJIWkN1OVN1OHpnaTdOaE1hMFFGdXREQU9BdXZjdHVoV0NmRENxZGxCTDFyeld1dEJUanpWb2FLeTVZQkt4TmtFZk81RmZOWHNQVFZGeF9uWTRLMlZWdUlaNjFETEVSWFN4?oc=5",
+    "source": "https://www.autoelectronics.co.kr/",
+    "published": "2026-12-09T04:09:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "autoelectronics.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차·기아, '전고체 배터리 음극재' 美 특허 3년 만에 꿰찼다",
+    "link": "https://www.creditnews.kr/news/articleView.html?idxno=33510",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BX0VGcjJiVGNVNDllZ0VVZF8yaWFPMlRzNDhTemgzTFhVRl9mNUVDaWV1LWwwYWRPTEtiXzZ1RkgwRzdOQVhPNG56dGd5b3E5N1Rya18tdHlLNHpyMXNYeXI1Vm4wWkVQSmJR?oc=5",
+    "source": "한국신용신문",
+    "published": "2026-12-09T03:31:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "creditnews.kr",
+    "coverage": 1
+   },
    {
     "title": "中 전기차 공세-美 관세에 치인 獨 자동차 업계 ‘고강도 위기경영’",
     "link": "https://www.donga.com/news/Economy/article/all/20261208/135164556/2",
@@ -27,22 +56,6 @@
     "topic": "정책·규제",
     "domain": "thelec.kr",
     "coverage": 2
-   },
-   {
-    "title": "현대차·기아 급여 1억원대…정년 65세 입법에 인건비 부담",
-    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9845",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZE1wcGlNbVBiXzFfWFdyZFBGWUpicl9ZRWNiYkZvcy1DZGtwU1VjWEd2aGcyUThBOFZXaUg4STJoZG1yRnptQTkzZHFiVm9vTkpaLWNkSzBBQTczNjQ4UFhxNF9RdEU?oc=5",
-    "source": "자본시장뉴스",
-    "published": "2026-12-08T21:30:26+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "jabon.co.kr",
-    "coverage": 1
    },
    {
     "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 공개",
@@ -71,19 +84,6 @@
     "topic": "실적·판매",
     "domain": "mt.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "“통과된 생산세액공제는 면피용”…배터리 업계, 생산세액공제 보완 촉구",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375832",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53TGdZTnJPczQxeFFpTTl5M1E1UlNfdVZKS2kwVUVqT09aOEVFUG5OODZRaFJXUHRBOVZRZ25BSzBDRU5rdjJCNlNGMnRVVTNGRlBBZkduYWN4cjBXUmhxZ0NWOS1ZalItbXpJLW00Rm7SAXBBVV95cUxOd0xnWU5yT3M0MXhRaU05eTNRNVJTX3VWSktpMFVFak9PWjhFRVBuTjg2UWhSV1B0QTlWUWduQUswQ0VOa3YyQjZTRjJ0VVUzRkZQQWZHbmFjeHIwV1JocWdDVjktWWpSLW16SS1tNEZu?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-08T19:50:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electimes.com",
-    "coverage": 1
    },
    {
     "title": "잘나가는 수출·말라가는 내수…韓 완성차, 내년이 갈림길?",
@@ -142,11 +142,30 @@
   ],
   "global": [
    {
+    "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/08/byd-vs-tesla-which-ev-automaker-giant-stock-is-a-better-buy-for-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUFXejNjX2RsLUNDNl94YWxtaVpQOEtuc2tnZXVLa1hUOXZTeXoyaUxfSGc1OHNBRi03ZDBJYnA4OE9KU1BQR2pGbVNRajJHLVRHR3ZnZXd4ZThDdU9ESWZaTWdBZDVBV1BaNExkRy1UTzJvdi1KMy1ON3dILTdBaHRwUmxVdW9ndm1OOWRCcjdINkp3MlEyd3IwTXpPWmh2eUt3WXlqcVp3YW5LR2UzTGhySVBRcWhWaURFelZR?oc=5",
+    "source": "The Motley Fool",
+    "published": "2026-12-09T04:19:23+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD vs. Tesla: 2027년에는 어떤 EV 자동차 제조업체 거대 주식이 더 나은 구매입니까?",
+    "translated": true,
+    "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
+    "companies": [
+     "BYD",
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "fool.com",
+    "coverage": 1
+   },
+   {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
     "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUNZSnRiRGd6d1oycHVSSVU2SmR5ek5nUXk0Z3V2Z3hVRlRoTExfVEZJd29TOU15OGJzazVTRWRLUWJXd0FVZkw4SlBSVlFsYkRDckxDaTdQYnJxZVppcFo5cU5tb00yNzJTXzNxNDVEemk3d3R4ZUs2eTY3NWhNM3VydXplM1VnemY1WHZWeUJtMkt5cm9LRkFyUWEzTzZjV2FuMHA2b0FKUEJoS1dhNlNBdVZNOXl0VTdWcVA3NGE4QQ?oc=5",
     "source": "Reuters",
-    "published": "2026-12-09T02:43:09+09:00",
+    "published": "2026-12-09T03:05:48+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "스텔란티스 주가 2021년 창립 후 최저 가격 기록",
@@ -234,50 +253,6 @@
     "coverage": 2
    },
    {
-    "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
-    "link": "https://autonews.gasgoo.com/articles/news/automaker-recalls-nearly-800000-vehicles-is-the-chinese-market-affected-2130189441859518464",
-    "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hXZjR6QmR2OGlwNWtaNVFVT2w4TjRDVTZZZWFqWUJCdWxkRlF6Q29TZmcybEZmbE5jQlBtNzQ0cU1FdHlCMTdtdVZ1SElfUWFmZm1KelR0UVdoZWZvNHY3eG9XdG9tVUFIZzNoNUNKb1pYNENTb21qT3JXZFUyZFhUZG1xVERMRkVVLTBrZE5xNzdFWGNiTkhWR3BsVUJzYnBOQXBEZ3c0a29UcHBIN0FEU294dnBBN1lWRU9uTHdHSVpqTkVvZ0dXelR0dw?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-08T15:35:14+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 전 세계 80만 대 차량 리콜 발표",
-    "translated": true,
-    "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
-    "points": [
-     "포드가 전 세계 80만 대 차량을 리콜하며 촉매 변환기 균열로 일산화탄소 누출 위험 발생",
-     "미국 내 70만 대와 캐나다 등 다른 지역 9만 대가 영향을 받고 복구 솔루션은 2027년 8월에 제공 예정"
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "autonews.gasgoo.com",
-    "coverage": 2
-   },
-   {
-    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-08T08:33:35+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 성장 동력 찾기 압력에 직면",
-    "translated": true,
-    "summary_ko": "적어도 현재로서는 SpaceX 합병이 불가능해짐에 따라 Tesla 투자자들은 Elon Musk의 자동차 제조업체를 구매해야 할 다른 이유가 필요합니다.",
-    "points": [
-     "테슬라 주가 7주 전보다 낮아지며 성장 둔화 우려",
-     "Optimus 로봇과 Cybercab 수익 기여 비중 언급되나 실현 여부 미지수"
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 7
-   },
-   {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
     "link": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EVlNJaGlST1JqN0pWRmx1eVdWaVUtQXI5VzJ4aDQ2WWxHOE5HcmF5RUd5UHpYb28zZk41TkZJS1pqUFR3bTVoMUdtZi05bndNUE9ZcDZ0UGozX1hFNHREczB5UV8tMjFJMW41d0RaS1JLTUtudl90bGoxLXM?oc=5",
@@ -343,6 +318,24 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
+    "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-07T23:30:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "도요타 파이낸셜 서비스(Toyota Financial Services) CEO 알렉 하게이(Alec Hagey)가 은퇴한다. 텔리스 베델, 12개월 만에 3번째 CEO로 취임",
+    "translated": true,
+    "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "인사·경영",
+    "domain": "autonews.com",
+    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
