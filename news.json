@@ -149,7 +149,7 @@
     "published": "2026-12-09T04:19:23+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD vs. Tesla: 2027년에는 어떤 EV 자동차 제조업체 거대 주식이 더 나은 구매입니까?",
+    "title_ko": "BYD와 테슬라, 2027년 주식 투자 비교",
     "translated": true,
     "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
     "companies": [
@@ -158,7 +158,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "fool.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 자체 배터리 생산으로 차량 구성 요소 통제권을 확보했다.",
+     "2026년 매출은 전년 대비 4.5% 감소했으나 순이익은 47억 달러로 유지했다."
+    ]
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -327,7 +331,7 @@
     "published": "2026-12-07T23:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "도요타 파이낸셜 서비스(Toyota Financial Services) CEO 알렉 하게이(Alec Hagey)가 은퇴한다. 텔리스 베델, 12개월 만에 3번째 CEO로 취임",
+    "title_ko": "도요타 파이낸셜 서비스 CEO 하게이 은퇴, 베델 3번째 CEO로 취임",
     "translated": true,
     "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
     "companies": [
@@ -335,7 +339,11 @@
     ],
     "topic": "인사·경영",
     "domain": "autonews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
+     "텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
+    ]
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
