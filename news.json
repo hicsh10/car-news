@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-08T14:51:05.591315+09:00",
+ "updated": "2026-12-08T15:56:30.687293+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아, 美 고객 만족도 '새 역사' 썼다…JD파워 판매 조사 첫 1위",
-    "link": "https://theguru.co.kr/mobile/article.html?no=110765",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfQjVLTEtjeDlYa0VqMjV2R1pNMzl3cXpsNkZ1aXhJblpNOFAwY0c1ckVyU1RadzllM1ZkQmEwZnpXT0J6ekx2UEpRZWtZQ1poRzNjWXlzZEJEUFBNVThoXw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-08T14:42:29+09:00",
+    "title": "일반차도 전기차도 주의! 충전구역 주차, 이것만은 지키세요",
+    "link": "https://mediahub.seoul.go.kr/archives/2020258",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFaVc1WmJOQmcxNWFHc2FRMGlTdXdwTDFteVdwSE9CX0d5LVN6MFQ1QlBieU83SHVMbDlvc2hMdDdGc01BMFh0R005eTlJcTQ4cnFjOXhGZzM?oc=5",
+    "source": "서울특별시",
+    "published": "2026-12-08T15:35:58+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "mediahub.seoul.go.kr",
+    "coverage": 1
+   },
+   {
+    "title": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66517",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVDBfNHowYkMydFJ1TWt3bGpGSWxHU3RnZzAwMGZLN3FyY0RBTnZzRTdWMU42cUx1eG9SaXRtUEF5NEN1ZEFRblo2Ql9TeExvU3dSVXdYQTJwd0xTYUxYdEQ0ZVRYUQ?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-08T15:30:12+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "LG엔솔"
     ],
-    "topic": "실적·판매",
-    "domain": "theguru.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 5272억 넣은 고려아연 지분 5%, 대법원서 운명 갈린다",
+    "link": "https://bizhankook.com/articles/hyundai-korea-zinc-supreme-court.html",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Talc3bThTa0VkYktmTDg0alhxeExYSEotbWZ5Rmc1UjNvSDM3ZVFTQ2FNX0RJel90ZEJQeHNsM2ZudE1NTW5yQzVJVTZhQmt4N2F4blM1cHJrMWhxNTlVOXU3OTVfLUZjRVVLNVVxZFM3NGZwbFBSRg?oc=5",
+    "source": "비즈한국",
+    "published": "2026-12-08T14:42:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "bizhankook.com",
     "coverage": 1
    },
    {
@@ -31,19 +59,6 @@
     "coverage": 1
    },
    {
-    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
-    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-08T12:32:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "[차차차] 기술 혁신부터 고객 경험까지…자동차업계, 미래 경쟁력 확보 총력",
     "link": "https://www.koreapost.co.kr/news/articleView.html?idxno=90584",
     "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBRzh6YWVYM1gyWXBQRzFrZHk1SC1saUpLQkNPSTJWYXIyYktQbEpuMHpSeU5iUEdrT3Mxa3FXcGRBbjMwbk9FbzJZRlc5VHFGZkZWUmlSR3dxWVlaakRDRVowbFFDWEhDeXA0SFFR?oc=5",
@@ -55,21 +70,6 @@
     "topic": null,
     "domain": "koreapost.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "中지커, 한국서 전기차 넘어 PHEV까지…내년 신차 3종 출시",
-    "link": "https://www.mt.co.kr/industry/2026/12/08/2026120811124416913",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX242MkJpU0pQVTNxaHhlNVNDSTFhMERiSnlabkVfdkhwX3JiclhRX1Q5NUx2VWVON3pEd0piQ0FBc3EwNXZKZnZ0SHlmSjczbk9EdzRieURIcFFWMHBycjZKYzctTTI1TTE3RtIBckFVX3lxTE45ZDF4ZVAydnJjZnV3X2oyUU4zd05BYnZjaHlIN3ZmekpJUkd6aF9iYUZCcGVTWmZNV2hpZE01dWtjeFdYanUxcEtYT1N1dzM3dVJDUEwxSGgwdTBiOFdJTk5SczQ2VXN4RVBXcHhPZGhZQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-08T11:43:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "지리"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 2
    },
    {
     "title": "수출 비중 절반 넘긴 제네시스…\"'고성능 마그마' 해외서 통했다\"",
@@ -115,16 +115,19 @@
     "coverage": 1
    },
    {
-    "title": "배터리 갈아 끼우는 트랙터·물류로봇, 내년 현장 실증 나선다",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375787",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hY1g1SEJwTkYwSkduRVZId1Z6SDJqN19rY3RwT0M3QnNDTUdpQWxQSDhPcW5kdnJZQ0wwYTdCRWdLUDJYUDJTdENTYURubGM2Qm02dFpRUXJCWTlQZzJUdm40VDZDN1hKSTZ2c1lVdmLSAXBBVV95cUxOYWNYNUhCcE5GMEpHbkVWSHdWekgyajdfa2N0cE9DN0JzQ01HaUFsUEg4T3FuZHZyWUNMMGE3QkVnS1AyWFAyU3RDU2FEbmxjNkJtNnRaUVFyQlk5UGcyVHZuNFQ2QzdYSkk2dnNZVXZi?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-08T09:58:53+09:00",
+    "title": "테슬라, 벤츠 판매량 두 배로 따돌려...수입차 시장 ‘전기차 대세’ 굳혔다",
+    "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55648",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMFlpYWNFZWNTeHdON1BMZ2k1OW1CSDJjTXp6M3RJRklkdFhRNjMzYUEtM2NWVnh2VDcwQjdNdlZKZktnX2pScDdycnZ0Z29WZUtlUXFCVklFQW9WTVgyb2RfMDBWaWZIZnpfNWtxSEg?oc=5",
+    "source": "코리아리포트",
+    "published": "2026-12-08T09:41:09+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electimes.com",
+    "companies": [
+     "테슬라",
+     "벤츠"
+    ],
+    "topic": "실적·판매",
+    "domain": "koreareport.co.kr",
     "coverage": 1
    },
    {
@@ -324,7 +327,7 @@
     "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
     "source": "Reuters",
-    "published": "2026-12-07T10:34:00+09:00",
+    "published": "2026-12-07T17:31:19+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "혼다 주가 시카마 사장 선임 소식에 상승",
