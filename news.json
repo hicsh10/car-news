@@ -151,7 +151,7 @@
     "published": "2026-12-09T08:18:37+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM CEO 메리 바라(Mary Barra)는 은퇴를 무시하고 당장 떠날 계획은 없다고 말했다.",
+    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
     "translated": true,
     "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
+     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
+    ]
    },
    {
     "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
