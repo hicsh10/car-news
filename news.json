@@ -1,46 +1,85 @@
 {
- "updated": "2026-12-08T08:46:56.876421+09:00",
+ "updated": "2026-12-08T09:48:08.350815+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[미국 특징주] 테슬라, 배터리 증산 시급한데 생산 수장 퇴사",
-    "link": "https://www.newspim.com/news/view/20261208000091",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRWMtRVdZakRIODhGWkRtNnBGYm9IOHVuOHdyWlpyODlKblBvNHY4MFRueUYyai0wV2pvR29SNjFkUHJ6ZXNIc25YZGhrNHNWbWpZRHZQdWdyRFVy?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-08T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
-    "title": "수출로 버틴 K자동차, 내년엔 생산마저 뒷걸음질…400만대 수성 '비상'",
-    "link": "https://www.fnnews.com/news/202612080812272326",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zb2ctZVU2dFdlTHdKSTUtRXFsSmdmVi1MRk5CeE5talVBWGloTDUxZE1tUDB4Rmdwb2xnZmwtZFdnb09HMFhRNHZ1SFF3dHNQSVJacDc3VHFSdw?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-08T08:29:28+09:00",
+    "title": "해외 생산 늘리는 車업계…내년 국내 생산 405만대·수출 275만대 전망",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002953",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aTm8ybEhNMWVsaEhsMGpvM2JzazJxYnZKbTdEdUctTXUxMHA5V2Nac25WZzBTT1pObllvTkc5WEVFYWFaNDZGZ1F4N3NvbUNiM2RsRzByRkRLengyUjdneWZVU2pKZEd4Tm45My1n?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-08T09:35:26+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
-    "domain": "fnnews.com",
+    "domain": "asiatoday.co.kr",
     "coverage": 1
    },
    {
-    "title": "인지컨트롤스 \"사업 경쟁력 강화·시장 소통 확대로 내년 성장 지속\"",
-    "link": "https://www.newsis.com/view/NISX20261208_0003899567",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbkJlODc0UkRZNnJjekhpY1IzejVVSmlTU0tTbEFCbEVaTzBQQUZnNjhfSW9ibERaaXhMZEdwdHpvaGpYTkR6Z2dTSUsxUEQtWjNaVTRiaEpiZmZGQUlPbtIBeEFVX3lxTFA1aUZUc3BrT1VocmNIMEZ5VUN2d29NRVZpS25mb093VW5fTVJKNEdhQmphQlp4eXRkVVFBZjBwYTBEZTQ5OHc5VFFPWUg2SW56UWlFaTYyMlRyLWxyWkhoZzB4SnRfNFRpQlV0MkhXNlBPMGRlNzhJYg?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-08T08:27:11+09:00",
+    "title": "농한기 트랙터 배터리로 전력망 지원…양방향 충전설비 성능 확보",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375788",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzLU1yZTBGSTh4QjVCWVAzc2VXcTdsOEFoNjV1UlVrRnJPNlM5S3NOTmlZZTEzcE0zWHFRZ3EtN05lUWlfNlk1b3lVOU5WZjROZ2UyZ09zMjRqTlpDNldtbnNWOU1JYVFQRGMwMdIBcEFVX3lxTE1DXzM0UzRlNHlCT0RHOHh6eTY5b2JCQzlmRUlwbFg4WENTNDdpVDU3LUlfeUVGbW4wcEpvUnVabng4UkM3MTFDVWNxU3FpS01QX2psblBudVB1V3I1b2hYQU1USlNvYTRVQTZCQ1BMd3o?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-08T09:25:43+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "newsis.com",
+    "topic": "전기차·배터리",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "기아, 타스만 기반 특수차 3종 첫 공개…군용 모빌리티 강화",
+    "link": "https://zdnet.co.kr/view/?no=20261208091852",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CWnRLeFdjTUZsOGM5ZE1uTG90cUZPMl9JVGE5NjZvYjcxUlBiVk5QUjFRMXhUVVRXMi1ZZVRycURuTDY2eUU4WXJuaHV4TkZ4aXp1dzJn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-08T09:18:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "zdnet.co.kr",
+    "coverage": 10
+   },
+   {
+    "title": "타타대우모빌리티, 'Tech Festa 2026' 성료…전동화·AI·자율주행 협력 확대",
+    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323922",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Jbm53STlMUEl0cmVQS1l1dV9SZlI4cWpPRHdHSDBiblZ2NWhjZHBwUHlSeVdkalVWX3F1ZWkzckdNTnJVNjF0aWF4cnJGd3ctSmw5WjJWUkRUazVWem1OUlJWU2I1Y3NvY1Fj?oc=5",
+    "source": "물류신문",
+    "published": "2026-12-08T09:15:06+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "klnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "한국지엠, 수출·생산 증가율 업계 중 1위··· 내수 감소는 가장 커",
+    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327428",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94dzFSa2VVbW9MYVpsYnVlQkJTU1VCdXcta25fWUFnR210ak15YTh3alp1NmNNNUFzVEVQZV9jeENqYVJNUmJ6cnhmSEtqbnV5OHZNaHl5Y3BDWmVyQm9xelQ3QUktUDZzNm1kaHBOVXA?oc=5",
+    "source": "인천투데이",
+    "published": "2026-12-08T09:07:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "incheontoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "내년 자동차 수출·생산 감소 전망…해외 생산 확대 영향",
+    "link": "https://www.yna.co.kr/view/AKR20261208033700003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaEV6bmg2YVplZmNNRzUtT3UtVEE2ZXFhc1ZPNXlHY1FBN1NfWW1uVWVlM1pXRVM3Rk1zcmE5VC1mV01PY082UC1JUHNfbjQ2RklpVXcwWktPNG_SAWBBVV95cUxQZGUtalEyYVRQUUZxeGw1cGQ5NloyekhwMWEyUDhVRUhLeWNxSU1nM2pBbENJemgzdnUwMk1MdVNkR1JWRUFTdFJPcDJ1MXUweDZhUEdWNm5QNFFyV3V2SUM?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-08T08:56:58+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -54,34 +93,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증",
-    "link": "https://newsfield.net/%ED%98%84%EB%8C%80%EC%B0%A8-%EC%BA%90%EC%8A%A4%ED%8D%BC-%EC%B6%9C%EC%8B%9C-5%EB%85%84-%EB%A7%8C%EC%97%90-%EB%B6%80%EC%8B%9D-%EB%85%BC%EB%9E%80%EC%9C%A0%EB%9F%BD-%EC%88%98%EC%B6%9C%ED%98%95/",
-    "gnews": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRUtEXy1zdmlJZ3E3c19LQzgzaHd5YWF4R2NDalZIeTVoMHpvSzl0R0NCTUFKOE5mbXVKN1hVQlNxTjFvYWVwUTBheVl6a2xVQ2FLR0xYbWE3ZC1fd3Z3MzdJOWxROEJydldEQzh2dEhjVGtlZGZPN09EbUQ0NkpUX3VkUy1ma1BEODl3SGV2RmtfMFZhTVFhRXdobzdMWHhqYURCMEtISF9hSHNLT28wVmxRS19TdThFZkRhLVZyWDVROUZrcXNRYlBtNUFDTjNwSTZFSTNpQWF3YmJnbWRhVHdWeW5hSVpRSXllTl85MUd3Skp0TWhSWlJFUWlqZGNWVUFEb0t5aWQzUW1IcklHNjBxZDhtUG51SlFRSkpBbWdfWFlBMzFlVVVqdnF1b1dlVjBtdzNB?oc=5",
-    "source": "뉴스필드",
-    "published": "2026-12-08T06:42:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "newsfield.net",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 구입 문턱 낮추는 '배터리 구독제' 시범 도입…국내 셀 업계 '기대 반 우려 반'",
-    "link": "https://www.newsis.com/view/NISX20261207_0003899163",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdlI0QkZpbzh1ZGFKOThsc0dCZ3hMUndmdnN6NWs4eXR1Tm9BUWh5Z19BWTRHeWxaUnBDUUZybEN5TFhOYlU3LW9BZ2xSRkVQQ3NLWXNWMUVwN29xOXRnOdIBeEFVX3lxTFBGTkxnYXZJNURWSC1Celk4VDBpMFpGcHhmZ290N201NTF2ZFVVVGduV1F5am00QUdzOW1kd2UwNmhUbmhIZ0JIRVNPRVdreUpENUprTWF0WUUxQ2NZSTFSa2ZPNmV0TW5OZFNIR25zQ2ZFT29UbU80SA?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-08T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newsis.com",
     "coverage": 1
    },
    {
@@ -115,26 +126,11 @@
     "coverage": 1
    },
    {
-    "title": "아우디, 미국 공장 승인…'폐쇄 위기' 독일 공장도 살리기로",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261208001900082",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hX3FDamJDOTZCR1FjZlJJMkt0MjE5M1M5b0hVSEFjbUdFT3U4aUNKV1FmTVBZbTR6aVZKaWpHQklPNmludVhnZDU2dkJZZllGUnZ2NENsYndRVndwQVNCVNIBYEFVX3lxTE1hX3FDamJDOTZCR1FjZlJJMkt0MjE5M1M5b0hVSEFjbUdFT3U4aUNKV1FmTVBZbTR6aVZKaWpHQklPNmludVhnZDU2dkJZZllGUnZ2NENsYndRVndwQVNCVA?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-08T01:24:44+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "아우디"
-    ],
-    "topic": "생산·공장",
-    "domain": "yna.co.kr",
-    "coverage": 3
-   },
-   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/6051677",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rdjdnQzRRZ05pMnZSV2ZraUlsTDQyZXd5aF9NeXRjcm1JV2pzTW9mdVJTWFZlYnRYVFcwaWpVWXVSQkdiXzlTVzRHLWw?oc=5",
+    "link": "https://auto.danawa.com/news/5952524",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zZDRIaEFycVRRTEwwa3AtRlFOYlNxQy1la2VUY1YzX0Q0alBBYzNXU0ZWSjRfTlJ5MWtYNHJrakRPYmJhTnR4UEpzVXo?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-07T23:03:11+09:00",
+    "published": "2026-12-08T02:26:24+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -144,6 +140,24 @@
    }
   ],
   "global": [
+   {
+    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-08T08:33:35+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "SpaceX 합병 협상이 난관에 부딪히면서 Tesla는 새로운 성장 동력을 찾아야 한다는 압력을 받고 있습니다.",
+    "translated": true,
+    "summary_ko": "적어도 현재로서는 SpaceX 합병이 불가능해짐에 따라 Tesla 투자자들은 Elon Musk의 자동차 제조업체를 구매해야 할 다른 이유가 필요합니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 7
+   },
    {
     "title": "Honda names new president as automaker looks to rebuild profitability, reset strategy",
     "link": "https://news.dealershipguy.com/p/honda-names-new-president-as-automaker-looks-to-rebuild-profitability-reset-strategy",
@@ -164,29 +178,25 @@
     ],
     "topic": "실적·판매",
     "domain": "news.dealershipguy.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
-    "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
-    "link": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
+    "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
+    "link": "https://www.reuters.com/world/asia-pacific/byd-sign-protocol-brazil-battery-plant-minas-gerais-incoming-secretary-says-2026-12-07/",
+    "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmdiUS1jQWhZUkNYdE5PdUdIZ1BYZXNtdmdacl9tZ0UzMzV2VEZjWFVjUkNPczVRWDJFbllfdVdYenBkdHVXRVdBeFNSa3FWRXgya0k1YUlxc2gtejdidVptN0dySjFpTE9HcW5Qeko0aklhVUt3QmJhU1NLN2U0aFg2T3ZpR2RYdG5LTTZHd0d3ZVNCRS1Obm5MN3U1UFVOanZBclJRMmt1aFNKa0hmX1pYN3RNQmk1VUd6RkVBb3AyLU4wemxiMGR3?oc=5",
     "source": "Reuters",
-    "published": "2026-12-08T05:30:30+09:00",
+    "published": "2026-12-08T04:22:56+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "테슬라, 스페이스X 합병 무산 후 기술 투자 압력 증가",
+    "title_ko": "BYD, 미나스 제라이스에 있는 브라질 배터리 공장 프로토콜에 서명할 것이라고 차기 장관이 밝혔습니다.",
     "translated": true,
-    "summary_ko": "Tesla와 SpaceX의 합병 협상이 예기치 않게 결렬되면서 EV 제조업체는 다음과 같은 비용이 많이 들고 입증되지 않은 기술에 대한 고위험 베팅을 정당화해야 한다는 압력을 가중시켰습니다.",
-    "points": [
-     "테슬라가 고위험 투자로 인한 압력을 받고 있다.",
-     "Cybercab 기술의 실용성 입증이 시급하다."
-    ],
+    "summary_ko": "중국 자동차 제조사 BYD가 올해 1월 브라질 미나스 제라이스 주에 배터리 공장을 설립하겠다는 의정서에 서명할 예정이다.",
     "companies": [
-     "테슬라"
+     "BYD"
     ],
-    "topic": "인사·경영",
+    "topic": "전기차·배터리",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 1
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
@@ -209,29 +219,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
-    "link": "https://www.reuters.com/business/volkswagens-audi-gives-german-plant-lifeline-return-us-investment-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWE0QmtweGVlbXZ6R2R6anZ0YnRkUkljcVZTTGI1Vk5pak9pTlhTNVJmM29COFFLQjNxSGpkUkcwU0h6UHJ0M2gyYUdLTTZDRm9MWmtrS3RDZlo3NEYxaUlwbFIzcE1Ib0wwZzd5cENndENZU3BQZ3RwVnEtTGtqaGhFMm1fclZrMk1sdVNQVVYxdHhBLWVFMEhxUVNGWnhuX2RNekQtamREckRndzlZ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T02:14:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐 아우디 독일 공장 생산 지속 제안",
-    "translated": true,
-    "summary_ko": "폭스바겐 아우디는 월요일 폐쇄 위기에 처한 독일 네카줄름 공장에서 계속 생산을 제안했다.",
-    "points": [
-     "폭스바겐 아우디가 네카줄름 공장 생산 지속을 제안했다.",
-     "미국 공장 지원을 대가로 독일 공장 생존 기회를 제공한다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "아우디"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 2
    },
    {
     "title": "Factorial signs development agreement with global automaker to advance its solid-state battery technology",
@@ -340,7 +327,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
