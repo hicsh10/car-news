@@ -151,7 +151,7 @@
     "published": "2026-12-09T04:39:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD vs. Tesla: 2027년에는 어떤 EV 자동차 제조업체 거대 주식이 더 나은 구매입니까?",
+    "title_ko": "BYD vs. Tesla 주식 2027년 비교",
     "translated": true,
     "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
     "companies": [
@@ -160,7 +160,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "nasdaq.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Tesla는 성장 중이지만 BYD의 수익은 감소 중이다.",
+     "두 회사 주식은 큰 차이로 거래되고 있다."
+    ]
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -192,7 +196,7 @@
     "published": "2026-12-09T01:07:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 2명 사망과 관련된 리콜 관련 집단 소송 직면",
+    "title_ko": "포드, 2명 사망 리콜 소송에 직면",
     "translated": true,
     "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
     "companies": [
@@ -200,7 +204,11 @@
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
+     "이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
+    ]
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
