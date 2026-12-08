@@ -217,7 +217,7 @@
     "published": "2026-12-08T02:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW의 새로운 i3는 468마일의 EPA 범위를 자랑하는 거의 모든 EV를 능가합니다.",
+    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
     "translated": true,
     "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
     "companies": [
@@ -225,7 +225,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
+     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
+    ]
    },
    {
     "title": "Volkswagen's Audi offers German plant lifeline in return for US factory backing",
