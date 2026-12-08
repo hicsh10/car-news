@@ -237,7 +237,7 @@
     "published": "2026-12-08T02:22:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "아우디, 미국 공장 승인, 넥카줄름 공장에 비용 절감과 연계된 생명선 제공",
+    "title_ko": "아우디, 미국 공장 승인 및 넥카줄름 공장 생산 약속",
     "translated": true,
     "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
     "companies": [
@@ -245,7 +245,11 @@
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "아우디 감독위원회가 조지아에 위치한 미국 공장을 승인했다.",
+     "폭스바겐 그룹의 최종 승인을 기다리는 넥카줄름 공장에 장기 생산 약속을 했다."
+    ]
    },
    {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
