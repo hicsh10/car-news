@@ -1,34 +1,103 @@
 {
- "updated": "2026-12-08T11:14:03.964994+09:00",
+ "updated": "2026-12-08T13:55:03.244643+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "사천소방서, 전기차 폐배터리 화재 예방 안전수칙 안내 - FPN-소방방재신문",
-    "link": "http://www.fpn119.co.kr/260579",
-    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0VU80bXU3d2cwdzh5SGNqYUhINWJ5XzV5NEhjMWY1V1RFRDV5eTF4N2ZreWFucXVqQ3lIdVpGcERiYmlP?oc=5",
-    "source": "FPN-소방방재신문",
-    "published": "2026-12-08T10:36:00+09:00",
+    "title": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만대 사수 관건",
+    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205910",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pLTFoMWRiSTZVaXhPd2RiVkRuT2pSQ3Z5V0dMdm5fN3RJSHNCSUI2M29wblJIMy1MV0Vqc3NUMGJ4VW9ZQWl0QXNzNFUxSWFGUDZhRTNFRTd3RGVDM1VyTkJPY0s2X1JYejFYbkNzV2hNZw?oc=5",
+    "source": "에너지데일리",
+    "published": "2026-12-08T13:30:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "energydaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
+    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-08T12:32:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "fpn119.co.kr",
+    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
-    "title": "기아, 국제지상군 방위산업전서 타스만 기반 특수차 4종 선보여",
-    "link": "https://www.khan.co.kr/article/202612081030001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tREwwaEdtR1RXTDJLelNTanFmSnBJeG1TYTI3N1RIN0hRTXQ4bmY1YmVqcjRaVW5MSGZaQU1iMzNYdV92MExTLVQxNjk4ZVhpR0JsclY1NFVxdw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-08T10:30:00+09:00",
+    "title": "[차차차] 기술 혁신부터 고객 경험까지…자동차업계, 미래 경쟁력 확보 총력",
+    "link": "https://www.koreapost.co.kr/news/articleView.html?idxno=90584",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBRzh6YWVYM1gyWXBQRzFrZHk1SC1saUpLQkNPSTJWYXIyYktQbEpuMHpSeU5iUEdrT3Mxa3FXcGRBbjMwbk9FbzJZRlc5VHFGZkZWUmlSR3dxWVlaakRDRVowbFFDWEhDeXA0SFFR?oc=5",
+    "source": "코리아포스트 한글판",
+    "published": "2026-12-08T12:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "koreapost.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "中지커, 한국서 전기차 넘어 PHEV까지…내년 신차 3종 출시",
+    "link": "https://www.mt.co.kr/industry/2026/12/08/2026120811124416913",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX242MkJpU0pQVTNxaHhlNVNDSTFhMERiSnlabkVfdkhwX3JiclhRX1Q5NUx2VWVON3pEd0piQ0FBc3EwNXZKZnZ0SHlmSjczbk9EdzRieURIcFFWMHBycjZKYzctTTI1TTE3RtIBckFVX3lxTE45ZDF4ZVAydnJjZnV3X2oyUU4zd05BYnZjaHlIN3ZmekpJUkd6aF9iYUZCcGVTWmZNV2hpZE01dWtjeFdYanUxcEtYT1N1dzM3dVJDUEwxSGgwdTBiOFdJTk5SczQ2VXN4RVBXcHhPZGhZQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-08T11:43:18+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "지리"
     ],
-    "topic": "신차·제품",
-    "domain": "khan.co.kr",
-    "coverage": 8
+    "topic": "전기차·배터리",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "수출 비중 절반 넘긴 제네시스…\"'고성능 마그마' 해외서 통했다\"",
+    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261208_0003900088",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnX9IBeEFVX3lxTE9lVkw5N2RLMG44aGp2cGYyWkZBX1N6MVVZSnBsWkJsbUpSMkNzYVNCWXV4Qkp4emlNc2VjT2thWEhiSTdRM2tUQzRGQkd0cnZrcDBoNWhlOWZrWkpVLUY4N0RHc2VkNFctS3JSSlVmRUJUNWREeGhnXw?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-08T11:38:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "실적·판매",
+    "domain": "mobile.newsis.com",
+    "coverage": 1
+   },
+   {
+    "title": "[2026 자동차결산④] 수입차시장 성장 주역 '테슬라'가 흔든 판도",
+    "link": "https://m.newsprime.co.kr/section_view.html?no=758209&menu=index",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxN1dyeUNEVmU1N2Qzckd3M3VVSno3OEw3VFFhM2dkc3NLQ2RQVHFlNFlsM1VwMFpRU1czYlhmVWZ3VVhBZTBaUk1lWlM1MktsaHlkb1BwX2lwNUU0WU5Eal9yVERvU0o5T055OUVOTUFCZw?oc=5",
+    "source": "프라임경제",
+    "published": "2026-12-08T11:16:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "m.newsprime.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "인천 자동차부품 제조업계 고령화·구인난 '이중고'",
+    "link": "https://www.yna.co.kr/view/AKR20261208084800065",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2dHMxS0FPcWNRbF9nZzNkUDRxVHRKS0pFSWNqMXEyZ2xrSDNyZnZZczJ4WDM5bnlEdktoMEN4Vzk5bkE3YmR1NWo5NXVUTGc0Q2Y0WjNHWVdZWFHSAWBBVV95cUxNWXBzeW00LWhDdzFMMHcwVDZKZ1pqM0U3NVlJWE1WYzRwSGxmZW5rNkR6LVpiRzVrblB5YlM1WEhQVGVRaUdka2xFbU1tTmZLUXdiOVRwa0hldUQ0SWoxdEE?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-08T11:11:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 1
    },
    {
     "title": "배터리 갈아 끼우는 트랙터·물류로봇, 내년 현장 실증 나선다",
@@ -44,76 +113,6 @@
     "coverage": 1
    },
    {
-    "title": "[수입차 Pick] 아우디, 디자인 경쟁력 인정받아…만트럭, 신차 구매 지원",
-    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212708",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11VmVWUDVtMHFPQUs5TEhwWGVxdlluYzJQUDhFbjdYMTBYSkxPbWM0VFFyNi1xVE1teVFUbVluWVlGZGhKdjVCVWJpTTJVQnhvUDZWTU5wUlhRMHVZSFFFekZLdW02a0ZxQ0JR?oc=5",
-    "source": "라이센스뉴스",
-    "published": "2026-12-08T09:50:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "아우디"
-    ],
-    "topic": "신차·제품",
-    "domain": "lcnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "테슬라, 벤츠 판매량 두 배로 따돌려...수입차 시장 ‘전기차 대세’ 굳혔다",
-    "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55648",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMFlpYWNFZWNTeHdON1BMZ2k1OW1CSDJjTXp6M3RJRklkdFhRNjMzYUEtM2NWVnh2VDcwQjdNdlZKZktnX2pScDdycnZ0Z29WZUtlUXFCVklFQW9WTVgyb2RfMDBWaWZIZnpfNWtxSEg?oc=5",
-    "source": "코리아리포트",
-    "published": "2026-12-08T09:41:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "벤츠"
-    ],
-    "topic": "실적·판매",
-    "domain": "koreareport.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "해외 생산 늘리는 車업계…내년 국내 생산 405만대·수출 275만대 전망",
-    "link": "http://www.asiatoday.co.kr/kn/view.php?key=20261208010002953",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tVDRRWFV1eDdjR2tscjlCcTlITjdobktSSWpFU3JvTlJFcXRqQ1hsdHZJNFB2TGVkcmVDaVF6c3VRTXNCdzQxY0lFa0RoRE5feVh1ZmR5MERzVktIOV9vS0g5b1Qya3EyQlRQRg?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-08T09:35:26+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "asiatoday.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "한국지엠, 수출·생산 증가율 업계 중 1위··· 내수 감소는 가장 커",
-    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327428",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94dzFSa2VVbW9MYVpsYnVlQkJTU1VCdXcta25fWUFnR210ak15YTh3alp1NmNNNUFzVEVQZV9jeENqYVJNUmJ6cnhmSEtqbnV5OHZNaHl5Y3BDWmVyQm9xelQ3QUktUDZzNm1kaHBOVXA?oc=5",
-    "source": "인천투데이",
-    "published": "2026-12-08T09:07:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "incheontoday.com",
-    "coverage": 1
-   },
-   {
-    "title": "내년 자동차 수출·생산 감소 전망…해외 생산 확대 영향",
-    "link": "https://www.yna.co.kr/view/AKR20261208033700003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaEV6bmg2YVplZmNNRzUtT3UtVEE2ZXFhc1ZPNXlHY1FBN1NfWW1uVWVlM1pXRVM3Rk1zcmE5VC1mV01PY082UC1JUHNfbjQ2RklpVXcwWktPNG_SAWBBVV95cUxQZGUtalEyYVRQUUZxeGw1cGQ5NloyekhwMWEyUDhVRUhLeWNxSU1nM2pBbENJemgzdnUwMk1MdVNkR1JWRUFTdFJPcDJ1MXUweDZhUEdWNm5QNFFyV3V2SUM?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-08T08:56:58+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 2
-   },
-   {
     "title": "기아, K-DEX 2026 방산전시회 참가",
     "link": "https://www.hyundaimotorgroup.com/ko/news/kia-k-dex-2026-defense-exhibition",
     "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFNVcFNLZndzc213VnA3TXQwS3prNjV3NzJSYjRGZVdLNllPai1ia2dkZlpRVDk1c3BVcGUyQV9TM1c4eGVjcmZNZTIwLXFnTkptYnNVY0JCZVdnVWNXNHU0Q1dpWWQzcmQ3RzlhXzlKT096dWJOc3FwU2Z1ekdiZg?oc=5",
@@ -126,7 +125,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 10
+    "coverage": 9
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -148,20 +147,20 @@
     "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
     "source": "WSJ",
-    "published": "2026-12-08T10:00:00+09:00",
+    "published": "2026-12-08T10:02:15+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "자동차 제조사, 칩 부족에 또다른 위기 대비",
     "translated": true,
     "summary_ko": "많은 자동차 거대 기업은 전염병 관련 위기 이후에도 여전히 반도체에 대한 깊은 공급망이 부족합니다.",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "wsj.com",
-    "coverage": 1,
     "points": [
      "자동차 제조사가 칩 공급 부족으로 인한 또 다른 위기에 대비하고 있다.",
      "AI 데이터 센터가 반도체 공급을 흡수해 칩 부족이 지속되고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "wsj.com",
+    "coverage": 1
    },
    {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
@@ -174,16 +173,16 @@
     "title_ko": "테슬라, 성장 동력 찾기 압력에 직면",
     "translated": true,
     "summary_ko": "적어도 현재로서는 SpaceX 합병이 불가능해짐에 따라 Tesla 투자자들은 Elon Musk의 자동차 제조업체를 구매해야 할 다른 이유가 필요합니다.",
+    "points": [
+     "테슬라 주가 7주 전보다 낮아지며 성장 둔화 우려",
+     "Optimus 로봇과 Cybercab 수익 기여 비중 언급되나 실현 여부 미지수"
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 7,
-    "points": [
-     "테슬라 주가 7주 전보다 낮아지며 성장 둔화 우려",
-     "Optimus 로봇과 Cybercab 수익 기여 비중 언급되나 실현 여부 미지수"
-    ]
+    "coverage": 7
    },
    {
     "title": "Honda names new president as automaker looks to rebuild profitability, reset strategy",
@@ -218,16 +217,16 @@
     "title_ko": "BYD, 브라질 배터리 공장 설립 의정서 서명 예정",
     "translated": true,
     "summary_ko": "중국 자동차 제조사 BYD가 올해 1월 브라질 미나스 제라이스 주에 배터리 공장을 설립하겠다는 의정서에 서명할 예정이다.",
+    "points": [
+     "BYD가 올해 1월 미나스 제라이스에 배터리 공장 설립 의정서에 서명할 예정이다.",
+     "브라질에서 전기차 배터리 생산을 확대하기 위한 계획이다."
+    ],
     "companies": [
      "BYD"
     ],
     "topic": "전기차·배터리",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "BYD가 올해 1월 미나스 제라이스에 배터리 공장 설립 의정서에 서명할 예정이다.",
-     "브라질에서 전기차 배터리 생산을 확대하기 위한 계획이다."
-    ]
+    "coverage": 1
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
@@ -323,7 +322,7 @@
     "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
     "source": "Reuters",
-    "published": "2026-12-07T17:31:19+09:00",
+    "published": "2026-12-07T10:34:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "혼다 주가 시카마 사장 선임 소식에 상승",
