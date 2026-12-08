@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T23:13:17.311553+09:00",
+ "updated": "2026-12-09T00:51:30.108762+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "\"전기차 고객 부담 줄일 실질방안 검토\"",
+    "link": "https://www.hankyung.com/article/2026120874661",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HTHRVWFdhSUZSNmVnUzgtY3ZxdUZoT3VULW9VNnNDWTdYRzhubG9yVjk3MmtMckN0TkJtTXMyTFl5UDBlRXh1bFJqS1NWT2p1NmRTM0p4VXlQZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-09T00:21:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
    {
     "title": "현대차·기아 급여 1억원대…정년 65세 입법에 인건비 부담",
     "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9845",
@@ -19,7 +32,7 @@
     "coverage": 1
    },
    {
-    "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 최초 공개",
+    "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 공개",
     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602864",
     "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVQwWDNOalMxNF9zeUlrWUR1anVLTnJLVTB5RGJ0WjNZTEl2Q0t3dFBiQkE2MUd1OXdnT1dwek9nWVJUV1J6NGtXdkQtWk9vM0trcWtiTklFY3g5eGhUalJwOUplRzJXYWxrWU1vaw?oc=5",
     "source": "엠투데이",
@@ -31,7 +44,7 @@
     ],
     "topic": "신차·제품",
     "domain": "autodaily.co.kr",
-    "coverage": 10
+    "coverage": 11
    },
    {
     "title": "'신차 리스·장기렌트' 원하는 조건으로 계약…탐즈, '차똑' 출시",
@@ -57,21 +70,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "electimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 협력사 `원산지 둔갑` 의혹…현대차 경영진 등 고발 당해",
-    "link": "https://mobile.busan.com/view/bstoday/view.php?code=2026120817534902462",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vRm9LT3A2NzBVcU15dTA2T254RUwxTE5hVkNuMG9ScEstdEVNS0dXYlF1eFA0emdMNXUzOE0yVlBnNHJqaHZvMktnRjQtX0N5TFlSSWZwRHBrc0xsRU14VmZvZlZablpFOV9HM0NQa3U3NF83bUliUTdxMA?oc=5",
-    "source": "부산일보",
-    "published": "2026-12-08T19:36:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "mobile.busan.com",
     "coverage": 1
    },
    {
@@ -127,20 +125,57 @@
     "coverage": 1
    },
    {
-    "title": "일반차도 전기차도 주의! 충전구역 주차, 이것만은 지키세요",
-    "link": "https://mediahub.seoul.go.kr/archives/2020258",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFaVc1WmJOQmcxNWFHc2FRMGlTdXdwTDFteVdwSE9CX0d5LVN6MFQ1QlBieU83SHVMbDlvc2hMdDdGc01BMFh0R005eTlJcTQ4cnFjOXhGZzM?oc=5",
-    "source": "서울특별시",
-    "published": "2026-12-08T15:35:58+09:00",
+    "title": "기아·현대로템, 'K-DEX 2026' 참가…현대차그룹 방산 기술 총집결",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448526",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SXloemJJTlNGZm5YZWhWcTQtWERxU2tlbTVjRDYzWVVNZjVraE9iWWJkOXc3VUxWMHNXWnlxOW5mbENRZEtNRmxIV2dCTWtKVzlvQVJjQ3BhalhDSl8wVjJkZGNnR3RlZDQ5RV81ak1WQ0tL?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-08T11:48:36+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "mediahub.seoul.go.kr",
-    "coverage": 1
+    "companies": [
+     "기아",
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "news.einfomax.co.kr",
+    "coverage": 3
    }
   ],
   "global": [
+   {
+    "title": "What Will Be The Last Automaker Left In America?",
+    "link": "https://www.jalopnik.com/2338877/what-will-be-last-automaker-left-in-america/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3d5M0FNUVM5LTZUWl9EM0VlUFlDbXdlUmFnTzYzNENnOTVTVl9rcl9UUFZrbXBVTjQ3OS1SeDNZWm9DRkRXMVEyamVXWWVoVVJWczJ6NzNteW5XOUJkQS1UZGdiRmtzdFJWUEpjQ0J2cjNqSGR2bHdFbXp0andWdEkwNA?oc=5",
+    "source": "Jalopnik",
+    "published": "2026-12-08T23:25:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국에 남은 마지막 자동차 제조사는 어디일까?",
+    "translated": true,
+    "summary_ko": "미국 자동차 시장이 망각의 얼굴을 바라보고 있다고 느낀 적이 있습니까?",
+    "companies": [],
+    "topic": null,
+    "domain": "jalopnik.com",
+    "coverage": 1
+   },
+   {
+    "title": "EXCLUSIVE: Volkswagen board split over using Chinese software in Europe, sources say",
+    "link": "https://www.reuters.com/business/autos-transportation/volkswagen-board-split-over-using-chinese-software-europe-sources-say-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHhJTzU4bmZPajhOd2tOR25KaFItZEVfaEpEbUV0d0NSNC1kbEZJVFpQYXFvckV4MzBRb1F0ZHUxMHlydTBLcnRsQUhCNVNiMUd3ZXJEMDdVNjVzTlhKenNUXzlKbHBtN1FCcnE2cGplNC1yaENZQWhibGVUNU1ZbXpGOGlaTW9WVG5aYzlhbFB3TXNHLXhMbTgyekEya1RVTy1wVXUta25HeG1VdzFjN1B4MWhoNVVPTzBMWm1yaElUX3Y5eE1oOG55MmQ0VU5t?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T23:10:35+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "독점: 폭스바겐 이사회는 유럽에서 중국 소프트웨어를 사용하여 분할되었다고 소식통은 말합니다.",
+    "translated": true,
+    "summary_ko": "폭스바겐의 리더십은 중국에서 개발된 저가형 소프트웨어를 유럽으로 가져갈 계획을 두고 엇갈리고 있는데, 두 사람은…",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
    {
     "title": "Renault India hikes vehicle prices by up to 3.5%",
     "link": "https://www.reuters.com/world/india/renault-india-hikes-vehicle-prices-by-up-35-2026-12-08/",
@@ -179,29 +214,29 @@
     ],
     "topic": null,
     "domain": "autonews.gasgoo.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
-    "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
-    "link": "https://www.reuters.com/world/asia-pacific/byd-sign-protocol-brazil-battery-plant-minas-gerais-incoming-secretary-says-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmdiUS1jQWhZUkNYdE5PdUdIZ1BYZXNtdmdacl9tZ0UzMzV2VEZjWFVjUkNPczVRWDJFbllfdVdYenBkdHVXRVdBeFNSa3FWRXgya0k1YUlxc2gtejdidVptN0dySjFpTE9HcW5Qeko0aklhVUt3QmJhU1NLN2U0aFg2T3ZpR2RYdG5LTTZHd0d3ZVNCRS1Obm5MN3U1UFVOanZBclJRMmt1aFNKa0hmX1pYN3RNQmk1VUd6RkVBb3AyLU4wemxiMGR3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T04:22:56+09:00",
+    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-08T08:33:35+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 브라질 배터리 공장 설립 의정서 서명 예정",
+    "title_ko": "테슬라, 성장 동력 찾기 압력에 직면",
     "translated": true,
-    "summary_ko": "중국 자동차 제조사 BYD가 올해 1월 브라질 미나스 제라이스 주에 배터리 공장을 설립하겠다는 의정서에 서명할 예정이다.",
+    "summary_ko": "적어도 현재로서는 SpaceX 합병이 불가능해짐에 따라 Tesla 투자자들은 Elon Musk의 자동차 제조업체를 구매해야 할 다른 이유가 필요합니다.",
     "points": [
-     "BYD가 올해 1월 미나스 제라이스에 배터리 공장 설립 의정서에 서명할 예정이다.",
-     "브라질에서 전기차 배터리 생산을 확대하기 위한 계획이다."
+     "테슬라 주가 7주 전보다 낮아지며 성장 둔화 우려",
+     "Optimus 로봇과 Cybercab 수익 기여 비중 언급되나 실현 여부 미지수"
     ],
     "companies": [
-     "BYD"
+     "테슬라"
     ],
-    "topic": "전기차·배터리",
-    "domain": "reuters.com",
-    "coverage": 1
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 8
    },
    {
     "title": "These 10 EVs have had the biggest price cuts over the past year",
@@ -224,29 +259,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "Audi approves U.S. plant, offers Neckarsulm factory a lifeline tied to cost cuts",
-    "link": "https://www.autonews.com/volkswagen/audi/ane-audi-neckarsulm-reprieve-us-plant-deal-1207/",
-    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUpFVXhGUW12dk1IaE95SWNWb25OcjJTaDloYVREN3lOR2lWc0p0aDBwRGhfbFhPRlNHUDFxXzI0Y2FkdmVHZnlGOWd6aldMQXZlSDVuYm8zR3VOcGlOUG1vYlBvRHZTZEFsaWJFV3VKVTBua19ybS1DT2lwejdOcHh5NUx2QTJKQzVuVDhqblF1bEU?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-08T02:22:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "아우디, 미국 공장 승인 및 넥카줄름 공장 생산 약속",
-    "translated": true,
-    "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
-    "points": [
-     "아우디 감독위원회가 조지아에 위치한 미국 공장을 승인했다.",
-     "폭스바겐 그룹의 최종 승인을 기다리는 넥카줄름 공장에 장기 생산 약속을 했다."
-    ],
-    "companies": [
-     "아우디",
-     "폭스바겐"
-    ],
-    "topic": "생산·공장",
-    "domain": "autonews.com",
-    "coverage": 2
    },
    {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
@@ -292,24 +304,6 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
-    "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-07T23:30:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "도요타 파이낸셜 서비스(Toyota Financial Services) CEO 알렉 하게이(Alec Hagey)가 은퇴한다. 텔리스 베델, 12개월 만에 3번째 CEO로 취임",
-    "translated": true,
-    "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "인사·경영",
-    "domain": "autonews.com",
-    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
