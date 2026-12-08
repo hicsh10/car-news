@@ -150,13 +150,17 @@
     "published": "2026-12-08T23:25:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국에 남은 마지막 자동차 제조사는 어디일까?",
+    "title_ko": "미국 자동차 산업의 마지막 생존자 예측",
     "translated": true,
     "summary_ko": "미국 자동차 시장이 망각의 얼굴을 바라보고 있다고 느낀 적이 있습니까?",
     "companies": [],
     "topic": null,
     "domain": "jalopnik.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "혼다를 미국 자동차 제조사 생존자로 예측했다.",
+     "GM과 포드가 수익을 얻기 쉬운 회사로 꼽혔다."
+    ]
    },
    {
     "title": "EXCLUSIVE: Volkswagen board split over using Chinese software in Europe, sources say",
@@ -166,7 +170,7 @@
     "published": "2026-12-08T23:10:35+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독점: 폭스바겐 이사회는 유럽에서 중국 소프트웨어를 사용하여 분할되었다고 소식통은 말합니다.",
+    "title_ko": "폭스바겐 이사회, 중국 소프트웨어 유럽 도입 논란",
     "translated": true,
     "summary_ko": "폭스바겐의 리더십은 중국에서 개발된 저가형 소프트웨어를 유럽으로 가져갈 계획을 두고 엇갈리고 있는데, 두 사람은…",
     "companies": [
@@ -174,7 +178,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐 이사회가 중국 개발 소프트웨어 유럽 도입에 대해 의견 분열했다.",
+     "저가형 중국 소프트웨어를 유럽 시장에 도입할지 여부가 핵심 논점이다."
+    ]
    },
    {
     "title": "Renault India hikes vehicle prices by up to 3.5%",
@@ -192,7 +200,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "르노인디아는 2027년 1월부터 차량 전체 가격을 최대 3.5% 인상한다.",
+     "인상 이유는 원자재 가격 상승과 생산비 증가 때문이다."
+    ]
    },
    {
     "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
