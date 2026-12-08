@@ -150,13 +150,17 @@
     "published": "2026-12-08T15:35:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조사, 약 80만 대의 차량 리콜: 중국 시장도 영향을 받나요?",
+    "title_ko": "포드, 전 세계 80만 대 차량 리콜 발표",
     "translated": true,
     "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
     "companies": [],
     "topic": null,
     "domain": "autonews.gasgoo.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드가 전 세계 80만 대 차량을 리콜하며 촉매 변환기 균열로 일산화탄소 누출 위험 발생",
+     "미국 내 70만 대와 캐나다 등 다른 지역 9만 대가 영향을 받고 복구 솔루션은 2027년 8월에 제공 예정"
+    ]
    },
    {
     "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
