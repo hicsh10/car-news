@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:58:13.805323+09:00",
+ "updated": "2026-12-08T23:13:17.311553+09:00",
  "categories": {
   "domestic": [
    {
@@ -31,7 +31,20 @@
     ],
     "topic": "신차·제품",
     "domain": "autodaily.co.kr",
-    "coverage": 11
+    "coverage": 10
+   },
+   {
+    "title": "'신차 리스·장기렌트' 원하는 조건으로 계약…탐즈, '차똑' 출시",
+    "link": "https://www.mt.co.kr/future/2026/12/08/2026120810315996270",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82eHpNQkVWLWItVUxiR3A0d21SV1dYX1pvV1J2MFBsTXJxT0NTd1pmQTFoWUVJci13bURfbkx4Y0ZOaThqcGZuMTJSaUI4dllMUHY2c1ZYREg1SUNXRDF6d0g5dUtpeTZtRHfSAW9BVV95cUxQYzZ1bGJaU0lVQnhySHdxZW9qWm5XaXRzZUZuZm1qVU5ya0RKVmdoVU9mTGFHNmJaLTd1QWYzQ1BxU0RBSl9EVDU5OHN3VnVwZ2xmeVpjT2ZueFpUQWI3Z01uLTFwb01JcnpPeS1uYlE?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-08T20:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 3
    },
    {
     "title": "“통과된 생산세액공제는 면피용”…배터리 업계, 생산세액공제 보완 촉구",
@@ -75,19 +88,6 @@
     "coverage": 1
    },
    {
-    "title": "차 바꿀까?…내년 신차부터 보세요",
-    "link": "https://biz.sbs.co.kr/amp/article/20000351545",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wa1BZNExYNk16Yk83MTd6Qmczbm41cXRkOVFfeURPM0owRGNEcGJDdjZoS2pQaklGVWZPQVZjNUtFRVpzWjFkZXZjbkE3Um9VRnoyNkszNDTSAVhBVV95cUxOcGtQWTRMWDZNemJPNzE3ekJnM25uNXF0ZDlRX3lETzNKMERjRHBiQ3Y2aEtqUGpJRlVmT0FWYzVLRUVac1oxZGV2Y25BN1JvVUZ6MjZLMzQ0?oc=5",
-    "source": "SBS Biz",
-    "published": "2026-12-08T17:51:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "biz.sbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "인천 자동차 부품업계, 현장 기피·처우 미흡에 신규 인력난",
     "link": "https://www.incheontoday.com/news/articleView.html?idxno=327478",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQXdxeWNKazRvQ1JrN0NnM1NqTkVOWG5QRGFoSFpncmsyam5PMTJ0SWFwUXVZM2JFaUE3dS1wcGE2ODBlYWF2Qzl2dUNNTmYxRjhtTGo3TXJPdnM0QnA1MThIV3dZV2RuWGNIOFNOLXA?oc=5",
@@ -111,7 +111,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "m-economynews.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "차 팔러 갔다가 차 만들어 온다? 세계의 자동차 공장 된 중국",
@@ -142,6 +142,24 @@
   ],
   "global": [
    {
+    "title": "Renault India hikes vehicle prices by up to 3.5%",
+    "link": "https://www.reuters.com/world/india/renault-india-hikes-vehicle-prices-by-up-35-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGRhRUtnMTliZ2drWUllQ3JIbFJWTXdwekN6aDMyVF9rSDZZSGxnZWdGb2tsb0RkUUNKb0VZU1BuY2tGYndMdVVMbHlwQXBvUmprdV85YWVqZkJ6NUU4NVpwbk8xQ1dRajh1bnVhZGo5UVo3SUMyRFlDSGdkMEdVZ29aMjVTNVRwSHJlRm13OURiMHJUYVE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T19:51:48+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "르노인디아, 차량 가격 최대 3.5% 인상",
+    "translated": true,
+    "summary_ko": "프랑스 자동차 제조사 르노(Renault)의 인도 지사는 2027년 1월부터 차량 범위 전체에 걸쳐 가격을 최대 3.5% 인상하여 증가하는 투입량과 ...",
+    "companies": [
+     "르노"
+    ],
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
     "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
     "link": "https://autonews.gasgoo.com/articles/news/automaker-recalls-nearly-800000-vehicles-is-the-chinese-market-affected-2130189441859518464",
     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hXZjR6QmR2OGlwNWtaNVFVT2w4TjRDVTZZZWFqWUJCdWxkRlF6Q29TZmcybEZmbE5jQlBtNzQ0cU1FdHlCMTdtdVZ1SElfUWFmZm1KelR0UVdoZWZvNHY3eG9XdG9tVUFIZzNoNUNKb1pYNENTb21qT3JXZFUyZFhUZG1xVERMRkVVLTBrZE5xNzdFWGNiTkhWR3BsVUJzYnBOQXBEZ3c0a29UcHBIN0FEU294dnBBN1lWRU9uTHdHSVpqTkVvZ0dXelR0dw?oc=5",
@@ -162,28 +180,6 @@
     "topic": null,
     "domain": "autonews.gasgoo.com",
     "coverage": 2
-   },
-   {
-    "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-    "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-08T08:33:35+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 성장 동력 찾기 압력에 직면",
-    "translated": true,
-    "summary_ko": "적어도 현재로서는 SpaceX 합병이 불가능해짐에 따라 Tesla 투자자들은 Elon Musk의 자동차 제조업체를 구매해야 할 다른 이유가 필요합니다.",
-    "points": [
-     "테슬라 주가 7주 전보다 낮아지며 성장 둔화 우려",
-     "Optimus 로봇과 Cybercab 수익 기여 비중 언급되나 실현 여부 미지수"
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 7
    },
    {
     "title": "BYD to sign protocol for Brazil battery plant in Minas Gerais, incoming secretary says",
@@ -240,16 +236,17 @@
     "title_ko": "아우디, 미국 공장 승인 및 넥카줄름 공장 생산 약속",
     "translated": true,
     "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
-    "companies": [
-     "아우디"
-    ],
-    "topic": "생산·공장",
-    "domain": "autonews.com",
-    "coverage": 2,
     "points": [
      "아우디 감독위원회가 조지아에 위치한 미국 공장을 승인했다.",
      "폭스바겐 그룹의 최종 승인을 기다리는 넥카줄름 공장에 장기 생산 약속을 했다."
-    ]
+    ],
+    "companies": [
+     "아우디",
+     "폭스바겐"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 2
    },
    {
     "title": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
@@ -297,6 +294,24 @@
     "coverage": 2
    },
    {
+    "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
+    "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-07T23:30:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "도요타 파이낸셜 서비스(Toyota Financial Services) CEO 알렉 하게이(Alec Hagey)가 은퇴한다. 텔리스 베델, 12개월 만에 3번째 CEO로 취임",
+    "translated": true,
+    "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "인사·경영",
+    "domain": "autonews.com",
+    "coverage": 1
+   },
+   {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
@@ -317,28 +332,6 @@
     "topic": "생산·공장",
     "domain": "cnbc.com",
     "coverage": 2
-   },
-   {
-    "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
-    "link": "https://www.reuters.com/sustainability/boards-policy-regulation/honda-shares-rise-29-after-report-shikama-become-president-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T10:47:13+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다 주가 시카마 사장 선임 소식에 상승",
-    "translated": true,
-    "summary_ko": "혼다 주가는 일본 2위 자동차 제조사가 회사 베테랑인 마히토 시카마를 선임할 계획이라는 보도 이후 월요일 2.9% 상승했습니다.",
-    "points": [
-     "혼다 주가 시카마 사장 선임 소식에 2.9% 상승했다.",
-     "시카마는 회사 베테랑 엔지니어로 내부 승진 예정이다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 4
    },
    {
     "title": "New GM patent extends winter range by using brakes to heat the cabin",
