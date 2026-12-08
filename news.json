@@ -149,7 +149,7 @@
     "published": "2026-12-09T00:44:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Toyota의 첫 번째 확장형 EV가 곧 출시됩니다. 이름은 Highlander 9X입니다.",
+    "title_ko": "토요타, 하이랜더 9X로 2027년 EREV 출시 준비",
     "translated": true,
     "summary_ko": "Toyota는 CATL 배터리와 Huawei의 스마트 조종석 설정을 사용하여 2027년에 판매 예정인 최초의 확장 범위 EV에 Highlander 명판을 사용할 예정입니다. 토요타, 하이랜더 9x 언제 출시…",
     "companies": [
@@ -157,7 +157,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "GAC 토요타는 2027년 초 하이랜더 9X를 통해 토요타 최초의 EREV를 출시할 계획이다.",
+     "하이랜더 9X는 CATL 배터리와 화웨이 기술을 적용해 1,000km 이상 주행 가능하다."
+    ]
    },
    {
     "title": "Stellantis' shares dip below €3, lowest price since carmaker's inception in 2021",
@@ -167,7 +171,7 @@
     "published": "2026-12-09T00:01:44+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis의 주가는 2021년 자동차 제조업체 창립 이후 최저 가격인 3유로 아래로 떨어졌습니다.",
+    "title_ko": "스텔란티스 주가 2021년 창립 후 최저 가격 기록",
     "translated": true,
     "summary_ko": "밀라노에 상장된 Stellantis의 주식은 화요일에 5% 하락한 €2.98($3.23)로 처음으로 €3 기준점 아래로 떨어졌으며 창립 이후 최저 가격을 기록했습니다.",
     "companies": [
@@ -175,7 +179,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "스텔란티스 주가 €2.98로 2021년 창립 이후 최저 가격을 기록했다.",
+     "주가는 화요일 5% 하락하며 €3 기준점 아래로 떨어졌다."
+    ]
    },
    {
     "title": "What Will Be The Last Automaker Left In America?",
