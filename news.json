@@ -1,18 +1,33 @@
 {
- "updated": "2026-12-09T06:43:05.913724+09:00",
+ "updated": "2026-12-09T07:46:23.641066+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "인도 전기차, ‘신차 점유율 첫 10%’ 돌파… 올해 판매량 50% 급증",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026120822150714030c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVBjMV9EZnNjNEM1aHFUMFNjX2ZHWGhSSVZXWkN4Q2xqcDVYdDBNd2M3TWRQRzN2RUJKb0VMNHZyV00zYTBkRm1kZVB1aGFKSEZQN0hJa3d5cldkQzRlYjdZMG1oMWZsODJ0TGNsR0NIN2lmWmNROUFUaEpveHhLTGF3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-09T06:25:00+09:00",
+    "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니]",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733709",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Y3Mxemw5bEhTVzNRRG1GQkFVTjVoZGpKeldkbFlqZm5MT3VsQVhGTEVPVnVWNDFPQnJTUF9ialE0djYtT3ppVnBjTHhmUWdJR21FcHoxQVdoX1ZkSGVYdXpSeVdxdw?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-09T06:58:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
+    "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubXhwU3dQanhwbjVlT3lNTVFiYlhORFNLNGxDTnJzVXNvdDhlcjlxNWk4WUlCRFFYWEJLd2dwZVJORlRlamx4QWpkOUotNlNnd0diZ3praDd3YWU3OXhlQnYxRU1qTVg2TUplR004SjA?oc=5",
+    "source": "매일노동뉴스",
+    "published": "2026-12-09T06:30:03+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
+    "topic": "자율주행·SW",
+    "domain": "labortoday.co.kr",
     "coverage": 1
    },
    {
@@ -101,21 +116,6 @@
     "coverage": 10
    },
    {
-    "title": "고급차 시장까지 중국차 공세… 지커, 내년 신차 3종 투입",
-    "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292621",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrbGwtN3BUOFlSaUpvY1NmT2ZjSk5NeWZBcDQ0bUQ3NjdrblJzUDNJTmx2V3ZYcV9CeG9GR3JoOVRMQ2JBSmExV290TllKZjJjdGh6NG9CZFNWX0NHUDFacFZ6OGtvWDRhamdUc1hqd3lMWVdXOEY40gF0QVVfeXFMTVFndWdTSGI5bVVoXzloYWtKTG1yRDRvYVBfalhZbmNDMERUcE01Ml9IRWRwSmszOXAxVXk5bWRrVngxOEZVb0NtLTltVURGTklFbk5KRmdoZmI5dXBCd1h3WWVzUGRrRW9vSE54Ri1fUkFLN3U?oc=5",
-    "source": "OhmyNews",
-    "published": "2026-12-08T18:53:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "지리"
-    ],
-    "topic": "신차·제품",
-    "domain": "ohmynews.com",
-    "coverage": 1
-   },
-   {
     "title": "인천 자동차 부품업계, 현장 기피·처우 미흡에 신규 인력난",
     "link": "https://www.incheontoday.com/news/articleView.html?idxno=327478",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQXdxeWNKazRvQ1JrN0NnM1NqTkVOWG5QRGFoSFpncmsyam5PMTJ0SWFwUXVZM2JFaUE3dS1wcGE2ODBlYWF2Qzl2dUNNTmYxRjhtTGo3TXJPdnM0QnA1MThIV3dZV2RuWGNIOFNOLXA?oc=5",
@@ -139,10 +139,29 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "m-economynews.com",
-    "coverage": 4
+    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
+    "link": "https://www.nasdaq.com/articles/byd-vs-tesla-which-ev-automaker-giant-stock-better-buy-2027",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDhvMzAyOXpHQmJmdTF2ZENmYlV6cDVOeUc4RUhWWXliSGtPZ3ZlRDlUdUx3cm5BckoyMG1ndEpCZjU3OGVjSGFxZEhrZTJMWXBsQ25Yb19XNW1hSzluLW1oa3JKVVR1WURzOHJtZ0s0OVV4RHF1cVEtTTZPTU54VVZlS05odGxKWXdJVFd5M0pXcHVzZHc?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-09T04:39:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD vs. Tesla: 2027년에는 어떤 EV 자동차 제조업체 거대 주식이 더 나은 구매입니까?",
+    "translated": true,
+    "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
+    "companies": [
+     "BYD",
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "nasdaq.com",
+    "coverage": 1
+   },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
     "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
@@ -164,6 +183,24 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 4
+   },
+   {
+    "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
+    "link": "https://www.autonews.com/ford/an-ford-lawsuits-bronco-sport-recall-1208/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcTRvSEFJd01FX0pieEZxWk1nemh1ZUY0TUt2eV9LOFl5WkxrckVnYTV4T29venFqd0I0MF9Rck1jczhGYWNEQTRpY3psNG5jNXhTRm9DYVo4eUdCX3EtYjlHZVFVckxOY1ltdnhVNUhPdEVwT0FTbXEtajk?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-09T01:07:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드, 2명 사망과 관련된 리콜 관련 집단 소송 직면",
+    "translated": true,
+    "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "autonews.com",
+    "coverage": 2
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -214,25 +251,25 @@
     "coverage": 1
    },
    {
-    "title": "Renault India hikes vehicle prices by up to 3.5%",
-    "link": "https://www.reuters.com/world/india/renault-india-hikes-vehicle-prices-by-up-35-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGRhRUtnMTliZ2drWUllQ3JIbFJWTXdwekN6aDMyVF9rSDZZSGxnZWdGb2tsb0RkUUNKb0VZU1BuY2tGYndMdVVMbHlwQXBvUmprdV85YWVqZkJ6NUU4NVpwbk8xQ1dRajh1bnVhZGo5UVo3SUMyRFlDSGdkMEdVZ29aMjVTNVRwSHJlRm13OURiMHJUYVE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T19:51:48+09:00",
+    "title": "Automaker Recalls Nearly 800,000 Vehicles: Is the Chinese Market Affected?",
+    "link": "https://autonews.gasgoo.com/articles/news/automaker-recalls-nearly-800000-vehicles-is-the-chinese-market-affected-2130189441859518464",
+    "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2hXZjR6QmR2OGlwNWtaNVFVT2w4TjRDVTZZZWFqWUJCdWxkRlF6Q29TZmcybEZmbE5jQlBtNzQ0cU1FdHlCMTdtdVZ1SElfUWFmZm1KelR0UVdoZWZvNHY3eG9XdG9tVUFIZzNoNUNKb1pYNENTb21qT3JXZFUyZFhUZG1xVERMRkVVLTBrZE5xNzdFWGNiTkhWR3BsVUJzYnBOQXBEZ3c0a29UcHBIN0FEU294dnBBN1lWRU9uTHdHSVpqTkVvZ0dXelR0dw?oc=5",
+    "source": "Gasgoo",
+    "published": "2026-12-08T15:35:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "르노인디아, 차량 가격 최대 3.5% 인상",
+    "title_ko": "포드, 전 세계 80만 대 차량 리콜 발표",
     "translated": true,
-    "summary_ko": "프랑스 자동차 제조사 르노(Renault)의 인도 지사는 2027년 1월부터 차량 범위 전체에 걸쳐 가격을 최대 3.5% 인상하여 증가하는 투입량과 ...",
+    "summary_ko": "12월 2일 NHTSA는 포드가 전 세계적으로 약 80만 대의 차량을 리콜한다고 밝혔다. 이러한 차량에는 1.5리터 엔진이 장착되어 있어 배기 시스템 위험이 있습니다.",
     "points": [
-     "르노인디아는 2027년 1월부터 차량 전체 가격을 최대 3.5% 인상한다.",
-     "인상 이유는 원자재 가격 상승과 생산비 증가 때문이다."
+     "포드가 전 세계 80만 대 차량을 리콜하며 촉매 변환기 균열로 일산화탄소 누출 위험 발생",
+     "미국 내 70만 대와 캐나다 등 다른 지역 9만 대가 영향을 받고 복구 솔루션은 2027년 8월에 제공 예정"
     ],
     "companies": [
-     "르노"
+     "포드"
     ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
+    "topic": null,
+    "domain": "autonews.gasgoo.com",
     "coverage": 2
    },
    {
@@ -258,26 +295,26 @@
     "coverage": 1
    },
    {
-    "title": "Audi approves U.S. plant, offers Neckarsulm factory a lifeline tied to cost cuts",
-    "link": "https://www.autonews.com/volkswagen/audi/ane-audi-neckarsulm-reprieve-us-plant-deal-1207/",
-    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUpFVXhGUW12dk1IaE95SWNWb25OcjJTaDloYVREN3lOR2lWc0p0aDBwRGhfbFhPRlNHUDFxXzI0Y2FkdmVHZnlGOWd6aldMQXZlSDVuYm8zR3VOcGlOUG1vYlBvRHZTZEFsaWJFV3VKVTBua19ybS1DT2lwejdOcHh5NUx2QTJKQzVuVDhqblF1bEU?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-08T02:22:00+09:00",
+    "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
+    "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBlV0hMalhLdHAzcjQyM2FoM21aRVVYTi15LVgxVjR4TkplYVMza1JwaHBscG9EMFJUSVhfVkVaVVdwTW1pOHhmcmxhbUp4RVZVNjJ1Sk0xSDBuMDdWS2xsU2FpLUNzVXNPZzMxR2tERm9hX3ZORnNtZGZHSnQ0ak9wSTlOSXdUM20wUGlQNHVpaWFRc0lLSjhB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-08T02:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "아우디, 미국 공장 승인 및 넥카줄름 공장 생산 약속",
+    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
     "translated": true,
-    "summary_ko": "아우디 감독위원회는 조지아에 있는 미국 공장을 승인하고 모회사인 폭스바겐 그룹의 최종 승인을 기다리고 있는 넥카술름 공장에 대한 장기 생산 약속을 약속했습니다.",
+    "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
     "points": [
-     "아우디 감독위원회가 조지아에 위치한 미국 공장을 승인했다.",
-     "폭스바겐 그룹의 최종 승인을 기다리는 넥카줄름 공장에 장기 생산 약속을 했다."
+     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
+     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
     ],
     "companies": [
-     "아우디",
-     "폭스바겐"
+     "BMW",
+     "루시드"
     ],
-    "topic": "생산·공장",
-    "domain": "autonews.com",
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 2
    },
    {
@@ -303,29 +340,6 @@
     "coverage": 1
    },
    {
-    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
-    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T00:42:06+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스 주가 노동 계약으로 상승",
-    "translated": true,
-    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
-    "points": [
-     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
-     "노동 계약으로 독일 공장 폐쇄를 막았다."
-    ],
-    "companies": [
-     "벤츠",
-     "폭스바겐"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 3
-   },
-   {
     "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
     "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
     "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
@@ -346,38 +360,13 @@
     "topic": "인사·경영",
     "domain": "autonews.com",
     "coverage": 1
-   },
-   {
-    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-07T22:09:02+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스 직원, 추가 근무로 독일 공장 운영 유지",
-    "translated": true,
-    "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
-    "points": [
-     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
-     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
-    ],
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "생산·공장",
-    "domain": "cnbc.com",
-    "coverage": 2
    }
   ]
  },
  "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests"
+  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker site:reuters.com: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
