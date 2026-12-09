@@ -152,7 +152,7 @@
     "published": "2026-12-09T21:10:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 중국과의 경쟁 위해 직원들에게 '스프린트 보너스' 제공",
+    "title_ko": "폭스바겐, 중국 경쟁에 직원 해고 유도",
     "translated": true,
     "summary_ko": "유럽 ​​최대 자동차 제조업체가 급격한 변화를 겪으면서 근로자들에게 정리해고 계약으로 €50,000를 지급합니다",
     "companies": [
@@ -160,7 +160,11 @@
     ],
     "topic": null,
     "domain": "theguardian.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐이 직원들에게 5만 유로 보너스를 지급해 조기에 퇴사 유도",
+     "2030년까지 10만 명 이상 해고 예정, 조직 개편 통해 30억 유로 절감 목표"
+    ]
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
