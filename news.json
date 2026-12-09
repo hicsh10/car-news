@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-10T07:58:40.701686+09:00",
+ "updated": "2026-12-10T08:43:48.486970+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-10T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "신차·제품",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 1
+   },
+   {
+    "title": "중국 자동차 수출 1,000만대 첫 돌파…자동차운반선 시장도 영향권",
+    "link": "http://www.haesanews.com/news/articleView.html?idxno=153718",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcHdFT1dDQmJ5UG10cDhIUnN4T0tDMWdISm1NbmNId2JmTWd4dVpGRzJ0YndhQXphUkUxNjRldExvVWp0MlQweVM3eVdGS3g5U2p6NWc5OU10QUJ2ZHlVV3FkUnlVY0dwZTZV?oc=5",
+    "source": "해사신문",
+    "published": "2026-12-10T08:22:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "haesanews.com",
+    "coverage": 1
+   },
+   {
+    "title": "조직문화 개선한다더니‥또 현대차 연구원 사망",
+    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872283_37012.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HcG5wbGRRVkVTTkJadGZOeXFIY0hGdGRieEo0QVRyNWt2MzgyV2Q2X3VkYUJHc3hvT2lhbmg2amZ4Q2ZIYTdoUDhGM3VWd2tJejUtVmRiczNPY3h3bGstUU5Rc2JiVENOc0xlQUlGSndFZksxbkMwSFlB0gF6QVVfeXFMTnFBcW5hbkNYZFNtSlV2Z1VJcUdlVnNlVDBBYUp4ZGxPSnJQeHFoN0l0TmNvM1JvOWFWMWQ3dlB6V0toRk9PWlpfcS1ha0xfVWl0bEQ4Q0U3N2REX2ZFMjJtckd5QnE1TWQ4YzFvQVFGUjltS29VUkREakE?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-10T07:44:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "imnews.imbc.com",
+    "coverage": 1
+   },
    {
     "title": "엠플러스, 유럽서 방산용 배터리 장비 100억원 추가 수주",
     "link": "https://www.thelec.kr/news/articleView.html?idxno=66616",
@@ -29,49 +72,16 @@
     "coverage": 1
    },
    {
-    "title": "정의선의 '2년' 승부수…현대차 임원인사, SDV 속도전에 방점",
-    "link": "https://www.newspim.com/news/view/20261209000949",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KTWgzMzlCcjZ3TXpCVDBjVnd5cDVUaXpRd3hlQWhFeEVCUllCclhPcVZsVDVfRU53TkF5Y051dlQteFNfbDl3cmNlenBLRmtmQU1WRjJsbnd5dXlL?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-10T06:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "newspim.com",
-    "coverage": 2
-   },
-   {
-    "title": "안방서 외면받자 세계로 쏟아지는 중국차…현대차·기아 '긴장'",
-    "link": "https://www.mt.co.kr/industry/2026/12/10/2026120914352255610",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Wc3ViSFREeXR1d1pTLVlsMUhQRnplUkxJaEM3cGhwZHRjZHJRSHM2cjJuSlhCU0RIVDhELUR4UmRmbjl0cnF3TEJDNG5uRzFIMEpXQW5zclJreUJUeWRFYVNNdkhvemc0enBJMdIBckFVX3lxTE5WYWhlUGpvWEtjSFF6akwxWTNNRFQwNERaQlFFbWdMQnJMalNVNVBjTlN3aGJRVHVLVEtwWWFuYi1kbzdSLVE4YzBqOG9HR3hkdTdxWlVLZWRuUnYtODFndlNMenJvWTFJa1NZVTVEX1l3UQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-10T05:40:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
-    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261209_0003902386",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbtIBeEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbg?oc=5",
-    "source": "뉴시스",
+    "title": "베트남 전기 오토바이 판매 108만대 돌파…신차 3대 중 1대",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121000004224469a1f309431_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDlZM2stLWEwWkV0MXREMUE1YVA4T01SNWIzV0RlaDZNTWs3Nm5McXlLLXFIdGNOTUZPcjRfSlJIeDRMUERIZ1VnQzZKSTE1X1drbVZWZTdpZ0FnYjRUU1JzYlZkeDBaS1BxTVF4dGVGVEVwZGxqOUZnb0FKSVo3NEVR?oc=5",
+    "source": "글로벌이코노믹",
     "published": "2026-12-10T05:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "신차·제품",
-    "domain": "mobile.newsis.com",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -90,16 +100,16 @@
     "coverage": 1
    },
    {
-    "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261210004700098",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQtIBYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-10T03:04:48+09:00",
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/newcar/estimate?Model=4563&Trims=98963",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nLTF3aGI2YXlGaDRqdUFuQkdaTW5TWEItalBGeXd5ZlFBUHZFd1h5enhIbzF6eUtUcjdMTld2bkhTZWR6Q1F3U21yZGtxblF3NG9KeVN4YkVLOG10OXVXUGU3cUt0TENycUduazltSQ?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-09T22:56:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
@@ -113,19 +123,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "kr.investing.com",
-    "coverage": 1
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/newcar/estimate?Model=4714&Trims=96815",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVEs0eGxoN20yclFGdUw3dDhQRldTOG9FRy1vcm5mdmw3NnVuLUVtblhMMXRmS0pHdXFhZHJwTUFXVVJieDNLdEZyN0o4S1dhRWtsSXRWMUo0NnVmQkxrVm5SQlFtRE9zMndoQlVnVQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-09T17:02:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
@@ -226,7 +223,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "lohud.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
