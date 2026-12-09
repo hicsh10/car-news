@@ -171,7 +171,7 @@
     "published": "2026-12-09T10:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체가 차세대 핸즈프리 운전 시스템을 공개하면서 포드 주식이 주목받고 있습니다.",
+    "title_ko": "포드, 차세대 핸즈프리 시스템 공개",
     "translated": true,
     "summary_ko": "Quick Read Ford는 곧 출시될 2027 Fathom 전기 픽업에 차세대 핸즈프리 고속도로 주행 기능을 도입했습니다. Latitude AI 자회사가 개발한 이 시스템은 운전자가 다음을 수행할 수 있도록 설계되었습니다.",
     "companies": [
@@ -179,7 +179,11 @@
     ],
     "topic": "신차·제품",
     "domain": "finance.yahoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드, 2027년 Fathom 전기 픽업트럭에 차세대 핸즈프리 고속도로 주행 기능 도입",
+     "Latitude AI 개발 시스템은 지정된 블루존 내 핸즈프리 주행 가능하며 무선 업데이트로 확장 예정"
+    ]
    },
    {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
