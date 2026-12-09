@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-09T23:42:57.081463+09:00",
+ "updated": "2026-12-10T01:30:40.129350+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아, 오션클린업 협력 성과 알렸다…디지털 광고 대상 동상",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2029243",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nQlMtMl9IR200dnZkLWRpS0NxUng5MXFvUlhCcFl1SktMTElJeTZPcTRXemltNmhMcEd5bG5hQ2ZKT2JMNmtTWHJndFZjMjRnVG1XZFByUUlBUEZrYWZpcGo4emE?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-09T23:29:51+09:00",
+    "title": "현대차 넥쏘, 日서 수소차 주행거리 신기록",
+    "link": "https://www.chosun.com/economy/auto/2026/12/10/OTFCKHMXPNG45NRY4ITWLDYGOU/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TNTVGX3dVV2RHNzNGVFMtQWl0SGQ0eXk2Rk5PX3VLeVRqQXpVOUJsX1YxR2ZSSTBNaHFfLVdtbUxTMEVOdzFXV3dGb21zTmRUcjJrb3RWOUlRZ3hyQzRtR1Z5My1nRGl6XzJ5NDNFaDZMay1RODNpTFNqUHVQczQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-10T00:33:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "현대차"
     ],
-    "topic": null,
-    "domain": "m-i.kr",
-    "coverage": 4
+    "topic": "전기차·배터리",
+    "domain": "chosun.com",
+    "coverage": 3
    },
    {
-    "title": "태양광으로 파파야 키우고 폐배터리로 전력 저장…제주 농업 RE100 실증",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375893",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laU5oakZsU1FreDVyUWdCNThZRVNaVDN4X1hndmx4clhDd3BBNnpXTWZnSnBsYzJUTkZYZFljQm9wcWtPeDk4dlBZb3ZORmlyQy11bzVaRFhNa2pRUDFfSnNtMXNRcmt0Smg2Q9IBcEFVX3lxTE1xbTQxUi16MXVLYXFPZkt6WENhS2xGcUszMnF6N1dwR1lmbkpORnZGbEl2c25CdmZQNFFzWU9zb2l1WjRtSkFsdEtwWHJJSjJhdWlyX0lEd1ZaRUxIUUR0bnE0NWdtSXl0R2NyMUY2X0c?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-09T22:35:08+09:00",
+    "title": "英 옥사, 피지컬 AI 기반 산업용 자율주행차 안전 인증 획득",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50037",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSG56cE1HcHFHRnhtSmhjNlFFY203MnBZZFZEUDhRUEV2c0ZmcENPZTN2NnhYNnBWdGkzRS1DRWljdlFTcENyTjV3cUh1cWl0Q3BSbU9vamtZT3ZTNHV1VUtoNW01M1RDVDU1OQ?oc=5",
+    "source": "로봇신문",
+    "published": "2026-12-09T23:22:31+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electimes.com",
+    "topic": "자율주행·SW",
+    "domain": "irobotnews.com",
     "coverage": 1
    },
    {
@@ -137,7 +137,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 17
+    "coverage": 19
    }
   ],
   "global": [
@@ -152,14 +152,14 @@
     "title_ko": "올해 최대 자동차 행사에 첫 자동차 제조사 참여 확정",
     "translated": true,
     "summary_ko": "디트로이트 - 디트로이트 모터쇼가 참가를 확정한 최초의 자동차 제조업체를 발표하면서 올해 최대 규모의 자동차 행사가 구체화되기 시작했습니다. 디트로이트 오토쇼는 2019년 11월 1일부터 개최됩니다.",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "mlive.com",
-    "coverage": 1,
     "points": [
      "디트로이트 오토쇼에 참가를 확정한 최초의 자동차 제조사가 발표되었다.",
      "디트로이트 오토쇼는 2019년 11월 1일부터 개최된다."
-    ]
+    ],
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "mlive.com",
+    "coverage": 1
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -206,6 +206,24 @@
     "coverage": 1
    },
    {
+    "title": "Stellantis moves closer to junk status as Moody’s cuts outlook to negative",
+    "link": "https://www.autonews.com/stellantis/ane-stellantis-moodys-downgrade-junk-status-1209/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHB0UUh1eU9jLUJRZWxOdk42blo3RVd5ckxBOFMyWXlOVkJEQnZSaTM4NkduUEFOMXRVWnd4TGNVa0hVNlByWEJUR0g1MDVqX3VIaDVJWEx0RUdIbDZ6ZEJxVlRpT05xczh3Zkx3VExlTXFjbEYzSE5ZTlBoeFdfeDlhWHd6ZWxwaXoyc3Vn?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-09T18:20:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "무디스가 전망을 부정적으로 하향함에 따라 Stellantis는 정크 상태에 가까워졌습니다.",
+    "translated": true,
+    "summary_ko": "평가 기관은 메모에서 전망 변경은 그룹의 2027년 수익성 회복에 대한 불확실성 증가와 조정된 2028년 목표 달성에 대한 위험을 반영한다고 밝혔습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "autonews.com",
+    "coverage": 2
+   },
+   {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
     "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
@@ -247,7 +265,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 7
    },
    {
     "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
@@ -294,26 +312,6 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Nice: Santa set to deliver gifts in a custom electric semi truck",
-    "link": "https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/",
-    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1ZQ01HRllVRjlySGJpRnd2X3Q0WnNxNFQyX1dOTXRUWUxacGd2SGx2TFpyQUdLUDktbDJSMUNmSU8ySVpzOTJJSDlCbFBwOGlyMEJHYndzYjhTWWlGdE5nb3lOYTJyMG5TWm9CSDlua0pwY1BBWHlCVlF4b2lhbTRtdFdIM3V4QUxFc09SWTItMHZhT1p6V1ZmSQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-08T21:16:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "산타, Mercedes-Benz 전기 세미 트럭으로 선물 배달 준비",
-    "translated": true,
-    "summary_ko": "다임러 직원들의 사기 진작을 위해 설계된 맞춤형 산타 트럭 전기 세미 트럭은 충전과 환호로 가득 차 있으며 직원들이 가족에게 개인 휴가 메시지를 전달합니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "산타가 Mercedes-Benz eActros 600 전기 세미 트럭으로 선물 배달을 할 예정이다.",
-     "eActros 600은 충전 시 최대 500km 주행이 가능한 대용량 배터리 팩을 탑재하였다."
-    ]
    },
    {
     "title": "Renault India hikes vehicle prices by up to 3.5%",
