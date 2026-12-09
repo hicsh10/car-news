@@ -1,11 +1,86 @@
 {
- "updated": "2026-12-09T15:28:53.690016+09:00",
+ "updated": "2026-12-09T17:56:41.209882+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "도이체방크 “2027년 자동차 업계 실적, 판매량보다 인플레이션이 좌우”",
+    "link": "https://kr.investing.com/news/stock-market-news/article-2204154",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WV2pYQTZyajJ5dUVIcTFTNW9aT3VvcTd6aWg4S2ZFdlpzTHVfQUpIQTJsVy1OSWg4Z2RwYjZtZWtZQ3FTUXRpVUNPQS02eXlFalVoam52RVRCOTJPcmpVem1feElMdW9aQTFLTEpHOWM?oc=5",
+    "source": "Investing.com 한국어",
+    "published": "2026-12-09T17:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "kr.investing.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, '코리아 테크 페스티벌' 참가…PBV 핵심 기술 공개",
+    "link": "https://www.newspim.com/news/view/20261209001138",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85UmMyX1ZMM3Q1RnhzVHQtYWRuamh4UUcweDgyamMxSWxtLTNmLV94a2s5TFVXbGJfOWF4c3k2ZFBJa2lXVVlVbUV2ODNpNGxrYlRRRGNoVVkxM0Qz?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-09T17:24:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "newspim.com",
+    "coverage": 18
+   },
+   {
+    "title": "[영상] 테슬라보다 비싼 중국차…지커 \"내년 신차 3종 한국 출시\"",
+    "link": "https://www.yna.co.kr/view/AKR20261209157300704",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWlNyZ3Y1TnBwdXBZSl9weWtZd0ZhYVFUczVTU1BNamlBenVORGZqdDdXWDNhNVVJNW51NGgxRzVqc1ZWRmw0ZWxRMXdWektjdVBUTXV5Z0dldkHSAWBBVV95cUxNZEI4N1FRWVNSZWNOdFJpVUs4UEY0Mml2NUcxN3ZyNkstUG1UN3ExbWxrVklYUWMwbUZWbzVFRk9saVRUZVNBbEFqZFh0Vy1FNU0yakdtWW1tTnFxS21mRlM?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-09T17:05:10+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라",
+     "지리"
+    ],
+    "topic": "신차·제품",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 넥쏘, 수소차 1회 충전 주행거리 기네스 세계기록 달성",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-nexo-hydrogen-range-guinness-world-record",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHdkMlo4TkxVNlNfMmZrWHRCNjc1WE45MURZQVRYbnhXdV9BRDJCbzFUZnVCNUdOenhlZi1jSFdLNmxHMUFCM0I0YWhIX0VlWk1abHBJNWNsSXdKbE4xREFCTDNURkNObUllbVoxaXJVVzJmUE5ucjNXX0tXeWl0LTJGZmtzWlNKZEIzVkJEYk10aUg0TTRZbnQwblcweEF4R2hMa1hLLXc?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-09T16:49:25+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 11
+   },
+   {
+    "title": "현대차, 의왕 전고체 파일럿 라인 증설…배터리 기술 내재화 속도",
+    "link": "https://www.etnews.com/20261209000363",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wcGhpR0RHWkNqbXdmOXoxd0VSTDFoYXh6RFBiZ0NMalZIX2Vubnc5R0h0YnFOcDdyVFhYeXoxRTlla21NckZHcGdrN0FiQQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-09T16:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "etnews.com",
+    "coverage": 1
+   },
+   {
     "title": "글로벌 전기차 침투율 25.4%… 수입차 공세에 국내 완성차·부품업계 위기감 고조",
-    "link": "http://www.mtnews.net/news/articleView.html?idxno=26781",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93eU4xX3JQd3JOUHBKSFRPaDVMYjFXZThoWEVUcm5TQTJtOVk3MXlfQzN5REk1aU5RN0xiaXVGbUd3aHAyb0IwdWFoYThtXzF4Sk8weGZSbGpTQXlqMUcyUjY2WU5BZw?oc=5",
+    "link": "https://www.mtnews.net/news/articleView.html?idxno=26781",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bdm02SVhVNHVHZnZlbkNCdkpHV1U3VUJIVVd5NXVhcHVDd2hxdDRfekxaVG9QdFdjRUFRaThza0xOU2dDM0pnUDFldWJEVE14RGloTmx0TVdqNGpUVEt0a1ZkWU93TW8?oc=5",
     "source": "기계신문",
     "published": "2026-12-09T15:23:44+09:00",
     "category": "domestic",
@@ -29,114 +104,44 @@
     "coverage": 1
    },
    {
-    "title": "홍은희 현대차그룹 부사장 \"수소차 '넥쏘', 유럽 진출 준비 중\"",
-    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120914274835131",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ibHdOUTZDZEYyX0ZzdEhVNF90cDd2OTlPTWo3WW9mY3FZZjNZTW5QX1BNa3NpMGR4aVVJYlVpWjhKYXJqRUpUalFXVkEyVVhIb01CRmRHSzBObDVzQ1l5bkdCSEY0OUpvblYyWNIBckFVX3lxTE1uWGY4UzVka3BNdEp4VTNIOWRPUWJ2YnA1cnNqaDJNbGpnZXJ1RWxONzNMbUZXVGZyWExVNTZma3dodl9iUkZIYjAyNFlBWmRtZXAxcEcxTnliNjAxek9mODlMT3lfSDNqWHFYdDVuVmFwdw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-09T14:32:58+09:00",
+    "title": "20톤 화물 싣고 하루 800km…AI가 96% 운전하는 자율주행 트레일러",
+    "link": "https://www.donga.com/news/Physical%20AI/article/all/20261209/135168555/2",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JYVVhaTFzS3ZxeXl2UGRfeGYtNmNRVEIwd0x0YXNJNmdBcEgwci1fVTN4Z3V0SDlBbnRCTGNwZENVMjZ3Rk55UGVQMmJBRTlGR09qTEVGZ19XRnhVbXNXcmRoM3J0ek1EekRuV2MyV1ZoOGVVV3RsaDZreERKQQ?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-09T14:25:38+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "인사·경영",
-    "domain": "mt.co.kr",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "donga.com",
     "coverage": 1
    },
    {
     "title": "[기업 이모저모] 車업계의 CES 격세지감",
-    "link": "https://kbthink.com/news-list/view.html?newsId=20261209135921620",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ONXlKcGdQN2JWTGFqckdzb3BSa3UzbUJ5M19XdHNzbXBUdjQtUEJkQnBkbzF1RTNER2g2alhyUmF0MTduQXdZb2RwdEhjOEFtOTE1c0tHdHpxa3hiTFFXN19nZlRhQ2RibXJkU2R5VmY0Zw?oc=5",
-    "source": "KB Think",
-    "published": "2026-12-09T13:59:20+09:00",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448776",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JeDNXdGtoajdPQjNWODFCLWlfM3pCNDZEUFkxU1ZDRVZZeGJYZVZTMkI0emFsNXg5aUprNlJZZEJsRFhYWGE2WUpnSDBONkZaY3ZmUm04MTQ4Rk5pSmtuVi1lbDhzaU93eUlHR0J6b00tcEdI?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-09T14:03:13+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "kbthink.com",
+    "domain": "news.einfomax.co.kr",
     "coverage": 1
    },
    {
-    "title": "군용 배터리 '두뇌' 칩도 국산화, 외산 의존 깬다",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66579",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qRG41TDB4UnFhRkVhYlRQUDZzMU1rUEI4SmhodlVuQVNldGl6ejZyczNkYkxmbWVxOW9mTHEwN05yeXpsaVQxRzQtRm1wMFlMZE5HRXc5V05TWU9yUWRyMWlRSzVCZw?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-09T13:50:00+09:00",
+    "title": "제네시스 첫 하이브리드… 가속력·주행거리 꽉 잡은 GV80 [타봤더니]",
+    "link": "https://www.hankookilbo.com/news/article/A2026120808300005455",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xbGZGZ3VleHcydTJhaWZOdzlaNlY1SGpwNnBxUnFneEFfSzN4RDB1eW16empuXzk0VzFiMm1iYzA1bGJWNzZBNV84WklMc1BESUQyVG14Y0YxWVRaRTRhRVY2bVZRNUhaRDZ5ZktR0gFzQVVfeXFMT2lJVHpkMl9NcmI3d3FHaVBmVUF1cWM3ZmtWMjlMeWdyU0RLSEtDWndFNDl3TDF4a3pXaHM0US1JaXQzT0tNOFplaDlubkh3OXZaTXFkVGxCYm1rdG9ZT3dvcE8yYnlFeXR6bDJVTTc3Unc0MA?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-09T11:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "제네시스"
+    ],
     "topic": "전기차·배터리",
-    "domain": "thelec.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"수입차 전시장인 줄\"...이색 운전면허 학원 [나우쇼츠]",
-    "link": "https://www.ytn.co.kr/_ln/0103_202612091245210130",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cC0xZ1JrbEEyWEltN1pOaTk1VU9DaWxnNVVTN2xrR1V3TG9VU3h6RUg1QmtXakRNQ2ZjNVdZNUYtVDcyNU1UTXZZZldZODBsaXIzcUh4VWplbzZGUnc?oc=5",
-    "source": "YTN",
-    "published": "2026-12-09T12:45:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "ytn.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "KAMA “車 환경규제, 국내 생산 전기차에 인센티브 줘야”",
-    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375848",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vejVjRF9NTFFtTkFCWDlSSk43aTFyZkg5U2RzbWtRWjItNXFrOURDSE9QTHNtT3Iya3A3MnJPNTZ3bnZrRVRsbDdWOWdFdUdZUG10ZTFGWF9xY2Nud2lSWGVtdXlXZHF4VVhaTXF4dDPSAXBBVV95cUxPb3o1Y0RfTUxRbU5BQlg5UkpON2kxcmZIOVNkc21rUVoyLTVxazlEQ0hPUExzbU9yMmtwNzJyTzU2d252a0VUbGw3VjlnRXVHWVBtdGUxRlhfcWNjbndpUlhlbXV5V2RxeFVYWk1xeHQz?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-09T12:29:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "electimes.com",
-    "coverage": 3
-   },
-   {
-    "title": "현대차·기아, ‘코리아 테크 페스티벌’서 고객 중심 PBV 핵심 기술 선보인다",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-korea-tech-festival-customer-centric-pbv-tech",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlZ4SlcwWWJ2cUJiaFNtdGNpczR1WEVpdnhEbTFTbk93SWZUcUVTVUZRdU9BWUFBMEpza0t5YkFGWkEtSU8ydnd2UkVxOE40VnhCcTMxWUpCUVlkenFjTUhhMWlLcmlFZmZHME02UFlabVZ3VENNb1lnSEdzbDFNX294YXA1R1pWamU3aFkzQ0JMWGYydktwMktUYTdmdDZYR3VMekxORXJiNWpSellvQlFOcw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-09T12:00:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 13
-   },
-   {
-    "title": "현대차, 해외 생산 확대 속 울산공장 로봇 투자 시험대",
-    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425658",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XcGQydHhuaXQwdGVuU3NPNWlndlpBVkNRV0tLOVVyVDNkM1liQ2djdGhUVWVqLTZpOUNyVGVlck5JMm52SzJxbnVmMEdQTlEtaVMtT3lncXpEV3pQbXdZeTZfOEZoVVlqUF8yMUFLamlxMDRwQ3fSAXZBVV95cUxOV3BkMnR4bml0MHRlblNzTzVpZ3ZaQVZDUVdLSzlVclQzZDNZYkNnY3RoVFVlai02aTlDclRlZXJOSTJudksycW51ZjBHUE5RLWlTLU95Z3F6RFd6UG13WXk2XzhGaFVZalBfMjFBS2ppcTA0cEN3?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-09T11:37:58+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차 공세-美 관세에 치인 獨 자동차 업계 ‘고강도 위기경영’",
-    "link": "https://www.donga.com/news/Economy/article/all/20261208/135164556/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pekF5aXZlWTBFczJCQzZrWW5XSVlGSkFDR1dyR2tJRURRNjVGc2hqVlI3eUZ3ZXAzZFYtQ28yb0FnMWd5SmthSmFac0NXanhyd29kbGx3Y2hTN1hVT0xRTzNIWE1obWlGY1N2YzlIdDBRT3JCQVHSAWZBVV95cUxQNVFWcWxzWEFKVm80SHhvTlgtbmwtRmViNEZMaTBMMlNGYWVrOUhhQXkweGg3YkY5VUtYYzFCWlFNM09Ucm5mLXI0Z20wX3NsSUFJMEcwcGNLZ0lXWTRNNmVPNzJTUUE?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-09T00:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "donga.com",
+    "domain": "hankookilbo.com",
     "coverage": 1
    }
   ],
