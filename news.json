@@ -154,7 +154,7 @@
     "published": "2026-12-09T19:11:44+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐은 자발적 감원을 가속화하기 위해 약 54,000달러의 '스프린트' 보너스를 제공합니다.",
+    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
     "translated": true,
     "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
+     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
+    ]
    },
    {
     "title": "Volkswagen shares rise after reaching 'restructuring milestone' in job cuts drive",
@@ -172,7 +176,7 @@
     "published": "2026-12-09T17:39:30+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐 주가는 일자리 감축 추진으로 '구조조정 이정표' 도달 후 상승",
+    "title_ko": "폭스바겐 주가, 감원 비용 35억 유로 달성 후 상승",
     "translated": true,
     "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
     "companies": [
@@ -180,7 +184,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "폭스바겐 주가는 감원 비용 35억 유로 달성 후 1% 상승했다.",
+     "도이체방크 분석가들이 감원 가속화 관련 주가 상승을 분석했다."
+    ]
    },
    {
     "title": "Ford Stock In Focus As Automaker Unveils Next-Gen Hands-Free Driving System",
