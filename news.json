@@ -1,20 +1,21 @@
 {
- "updated": "2026-12-10T08:43:48.486970+09:00",
+ "updated": "2026-12-10T08:55:00.755629+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-10T08:30:00+09:00",
+    "title": "현대차·기아가 비워둔 PHEV 시장…중국차가 파고든다",
+    "link": "https://zdnet.co.kr/view/?no=20261210002603",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9admdPTHhRTzRYbWNENlJpNG51RmZIUmNick1TRUdqYThEcVBGTEhrNUwwTl90TVRFRFM3bjlvektZV3plRldDRnRMUlQzekJkVW4tLVpn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-10T08:30:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "제네시스"
+     "현대차",
+     "기아"
     ],
-    "topic": "신차·제품",
-    "domain": "hyundaimotorgroup.com",
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -72,16 +73,18 @@
     "coverage": 1
    },
    {
-    "title": "베트남 전기 오토바이 판매 108만대 돌파…신차 3대 중 1대",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121000004224469a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDlZM2stLWEwWkV0MXREMUE1YVA4T01SNWIzV0RlaDZNTWs3Nm5McXlLLXFIdGNOTUZPcjRfSlJIeDRMUERIZ1VnQzZKSTE1X1drbVZWZTdpZ0FnYjRUU1JzYlZkeDBaS1BxTVF4dGVGVEVwZGxqOUZnb0FKSVo3NEVR?oc=5",
-    "source": "글로벌이코노믹",
+    "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
+    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261209_0003902386",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbtIBeEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbg?oc=5",
+    "source": "뉴시스",
     "published": "2026-12-10T05:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "신차·제품",
+    "domain": "mobile.newsis.com",
     "coverage": 1
    },
    {
