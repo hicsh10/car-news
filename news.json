@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-09T17:56:41.209882+09:00",
+ "updated": "2026-12-09T19:36:28.708792+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "마스오토·롯데글로벌로지스, 국내 최초 자율주행 트레일러 화물운송 시작",
+    "link": "https://www.hellot.net/news/article.html?no=117045",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLbTRxdDliaUlpTTNwLTkzWld6VVNDS0pnbk1YYVA2ZWpXSEhkeWlSQUdTVmJxWDVOem9TNHZKaDBtbVVjcVQtRGxtZzZvbHFxU3FHWndSRlc1cktweFJV?oc=5",
+    "source": "헬로티",
+    "published": "2026-12-09T18:06:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hellot.net",
+    "coverage": 10
+   },
    {
     "title": "도이체방크 “2027년 자동차 업계 실적, 판매량보다 인플레이션이 좌우”",
     "link": "https://kr.investing.com/news/stock-market-news/article-2204154",
@@ -29,7 +42,7 @@
     ],
     "topic": "신차·제품",
     "domain": "newspim.com",
-    "coverage": 18
+    "coverage": 17
    },
    {
     "title": "[영상] 테슬라보다 비싼 중국차…지커 \"내년 신차 3종 한국 출시\"",
@@ -45,7 +58,7 @@
     ],
     "topic": "신차·제품",
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "현대차 넥쏘, 수소차 1회 충전 주행거리 기네스 세계기록 달성",
@@ -60,7 +73,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 11
+    "coverage": 13
    },
    {
     "title": "현대차, 의왕 전고체 파일럿 라인 증설…배터리 기술 내재화 속도",
@@ -104,19 +117,6 @@
     "coverage": 1
    },
    {
-    "title": "20톤 화물 싣고 하루 800km…AI가 96% 운전하는 자율주행 트레일러",
-    "link": "https://www.donga.com/news/Physical%20AI/article/all/20261209/135168555/2",
-    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JYVVhaTFzS3ZxeXl2UGRfeGYtNmNRVEIwd0x0YXNJNmdBcEgwci1fVTN4Z3V0SDlBbnRCTGNwZENVMjZ3Rk55UGVQMmJBRTlGR09qTEVGZ19XRnhVbXNXcmRoM3J0ek1EekRuV2MyV1ZoOGVVV3RsaDZreERKQQ?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-09T14:25:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "donga.com",
-    "coverage": 1
-   },
-   {
     "title": "[기업 이모저모] 車업계의 CES 격세지감",
     "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448776",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JeDNXdGtoajdPQjNWODFCLWlfM3pCNDZEUFkxU1ZDRVZZeGJYZVZTMkI0emFsNXg5aUprNlJZZEJsRFhYWGE2WUpnSDBONkZaY3ZmUm04MTQ4Rk5pSmtuVi1lbDhzaU93eUlHR0J6b00tcEdI?oc=5",
@@ -147,20 +147,34 @@
   ],
   "global": [
    {
-    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T12:53:23+09:00",
+    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T19:11:44+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
+    "title_ko": "폭스바겐은 자발적 감원을 가속화하기 위해 약 54,000달러의 '스프린트' 보너스를 제공합니다.",
     "translated": true,
-    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
-    "points": [
-     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
-     "정비 가속화로 인력 감축 비용이 증가하고 있다."
+    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
+    "companies": [
+     "폭스바겐"
     ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 4
+   },
+   {
+    "title": "Volkswagen shares rise after reaching 'restructuring milestone' in job cuts drive",
+    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNqTWE5b250OXVGSkpwLU9uODdiVTdJMEN5S0I2ZTZvb2U4UmgtOU5Pdl9fNm9rNHdrTElSeXJZUUNoZnV1c3BRd3NWVGsyaEVRV2RydmZ3b0FFMHgzX1dDNkxlbk03TjdwQkZxVHprcUFqNzE5MWlPRDV1Vk13LUNaOTJCWXQzb2xDaGVGNVhId1ZRNURuY0xhMlZLVDBzbVBTbWl4ZVdBRE43YXN4NnpueFBVdnc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T17:39:30+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 주가는 일자리 감축 추진으로 '구조조정 이정표' 도달 후 상승",
+    "translated": true,
+    "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
     "companies": [
      "폭스바겐"
     ],
@@ -191,51 +205,6 @@
     "coverage": 1
    },
    {
-    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T08:18:37+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
-    "translated": true,
-    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
-    "points": [
-     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
-     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 3
-   },
-   {
-    "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
-    "link": "https://www.nasdaq.com/articles/byd-vs-tesla-which-ev-automaker-giant-stock-better-buy-2027",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDhvMzAyOXpHQmJmdTF2ZENmYlV6cDVOeUc4RUhWWXliSGtPZ3ZlRDlUdUx3cm5BckoyMG1ndEpCZjU3OGVjSGFxZEhrZTJMWXBsQ25Yb19XNW1hSzluLW1oa3JKVVR1WURzOHJtZ0s0OVV4RHF1cVEtTTZPTU54VVZlS05odGxKWXdJVFd5M0pXcHVzZHc?oc=5",
-    "source": "Nasdaq",
-    "published": "2026-12-09T04:39:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD vs. Tesla 주식 2027년 비교",
-    "translated": true,
-    "summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
-    "points": [
-     "Tesla는 성장 중이지만 BYD의 수익은 감소 중이다.",
-     "두 회사 주식은 큰 차이로 거래되고 있다."
-    ],
-    "companies": [
-     "BYD",
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "nasdaq.com",
-    "coverage": 1
-   },
-   {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
     "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUNZSnRiRGd6d1oycHVSSVU2SmR5ek5nUXk0Z3V2Z3hVRlRoTExfVEZJd29TOU15OGJzazVTRWRLUWJXd0FVZkw4SlBSVlFsYkRDckxDaTdQYnJxZVppcFo5cU5tb00yNzJTXzNxNDVEemk3d3R4ZUs2eTY3NWhNM3VydXplM1VnemY1WHZWeUJtMkt5cm9LRkFyUWEzTzZjV2FuMHA2b0FKUEJoS1dhNlNBdVZNOXl0VTdWcVA3NGE4QQ?oc=5",
@@ -255,7 +224,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 6
    },
    {
     "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
@@ -348,6 +317,29 @@
     "coverage": 1
    },
    {
+    "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
+    "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBlV0hMalhLdHAzcjQyM2FoM21aRVVYTi15LVgxVjR4TkplYVMza1JwaHBscG9EMFJUSVhfVkVaVVdwTW1pOHhmcmxhbUp4RVZVNjJ1Sk0xSDBuMDdWS2xsU2FpLUNzVXNPZzMxR2tERm9hX3ZORnNtZGZHSnQ0ak9wSTlOSXdUM20wUGlQNHVpaWFRc0lLSjhB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-08T02:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
+    "translated": true,
+    "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
+    "points": [
+     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
+     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
+    ],
+    "companies": [
+     "BMW",
+     "루시드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
+   },
+   {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
@@ -367,7 +359,7 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 1
    }
   ]
  },
