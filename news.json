@@ -150,7 +150,7 @@
     "published": "2026-12-09T06:27:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 정비 가속화로 38억 달러 규모의 인력 감축 비용 발표",
+    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
     "translated": true,
     "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
     "companies": [
@@ -158,7 +158,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
+     "정비 가속화로 인력 감축 비용이 증가하고 있다."
+    ]
    },
    {
     "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
