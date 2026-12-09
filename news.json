@@ -149,13 +149,17 @@
     "published": "2026-12-09T22:17:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "올해의 주 최대 자동차 행사에 참가한 최초의 자동차 제조업체",
+    "title_ko": "올해 최대 자동차 행사에 첫 자동차 제조사 참여 확정",
     "translated": true,
     "summary_ko": "디트로이트 - 디트로이트 모터쇼가 참가를 확정한 최초의 자동차 제조업체를 발표하면서 올해 최대 규모의 자동차 행사가 구체화되기 시작했습니다. 디트로이트 오토쇼는 2019년 11월 1일부터 개최됩니다.",
     "companies": [],
     "topic": "신차·제품",
     "domain": "mlive.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "디트로이트 오토쇼에 참가를 확정한 최초의 자동차 제조사가 발표되었다.",
+     "디트로이트 오토쇼는 2019년 11월 1일부터 개최된다."
+    ]
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -299,13 +303,17 @@
     "published": "2026-12-08T21:16:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "좋은: 산타가 맞춤형 전기 세미 트럭으로 선물을 배달하도록 설정되었습니다.",
+    "title_ko": "산타, Mercedes-Benz 전기 세미 트럭으로 선물 배달 준비",
     "translated": true,
     "summary_ko": "다임러 직원들의 사기 진작을 위해 설계된 맞춤형 산타 트럭 전기 세미 트럭은 충전과 환호로 가득 차 있으며 직원들이 가족에게 개인 휴가 메시지를 전달합니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "산타가 Mercedes-Benz eActros 600 전기 세미 트럭으로 선물 배달을 할 예정이다.",
+     "eActros 600은 충전 시 최대 500km 주행이 가능한 대용량 배터리 팩을 탑재하였다."
+    ]
    },
    {
     "title": "Renault India hikes vehicle prices by up to 3.5%",
