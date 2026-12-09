@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-09T21:23:21.401349+09:00",
+ "updated": "2026-12-09T23:42:57.081463+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "기아, 오션클린업 협력 성과 알렸다…디지털 광고 대상 동상",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2029243",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nQlMtMl9IR200dnZkLWRpS0NxUng5MXFvUlhCcFl1SktMTElJeTZPcTRXemltNmhMcEd5bG5hQ2ZKT2JMNmtTWHJndFZjMjRnVG1XZFByUUlBUEZrYWZpcGo4emE?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-09T23:29:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "m-i.kr",
+    "coverage": 4
+   },
+   {
+    "title": "태양광으로 파파야 키우고 폐배터리로 전력 저장…제주 농업 RE100 실증",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375893",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laU5oakZsU1FreDVyUWdCNThZRVNaVDN4X1hndmx4clhDd3BBNnpXTWZnSnBsYzJUTkZYZFljQm9wcWtPeDk4dlBZb3ZORmlyQy11bzVaRFhNa2pRUDFfSnNtMXNRcmt0Smg2Q9IBcEFVX3lxTE1xbTQxUi16MXVLYXFPZkt6WENhS2xGcUszMnF6N1dwR1lmbkpORnZGbEl2c25CdmZQNFFzWU9zb2l1WjRtSkFsdEtwWHJJSjJhdWlyX0lEd1ZaRUxIUUR0bnE0NWdtSXl0R2NyMUY2X0c?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-09T22:35:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "[단독] 현대차 연구소 또 '죽음'‥마지막 키워드는 \"괴롭힘\"",
+    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872187_37004.html",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRmU1SnFkZlFibUZnQXFmUndkaFNHZTQ5SnhXTzdocm8wekUtWnBuSkt0RjYtMWIyN2x2bE5MaGFpT1JYMnJmdllyaHozTTN1MFlJR1lreW9VSF9zZmo5M1JEQWhLbHVLUUVZOGo3WHo4RGFQWHc0c9IBeEFVX3lxTE10dGE0ZjdGdk1qQTFIazhBdjQteVNFQkotYkdDXzUycVFrZVlkRDR3QzBfSUZOMm0xRDZ0ZVpHRzgzcmZIamlpSG1Hc0pnbXBSdC1DZmxOcF9fMjNic1VoTi00cW5GXzR3Wk9wbTVlZ2NvcXVMU0hCWg?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-09T20:23:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "imnews.imbc.com",
+    "coverage": 1
+   },
    {
     "title": "K-배터리, 내년에도 전기차 ‘보릿고개’ 우려",
     "link": "https://biz.chosun.com/industry/company/2026/12/08/C3WRQZN32ND4RGPENETF5WQLL4/",
@@ -29,50 +72,16 @@
     "coverage": 1
    },
    {
-    "title": "현대차 넥쏘, 1회 충전으로 1469㎞ 달렸다…기네스 신기록",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2029167",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JTUVhcHlYdTkyS0xScm4tN2ttM1pQbmY1TkdhQWpoOTVOaV9kcGpvUXJySmFLbEZ1TFoyOUxCbXUyc1lmMzdES0VLSUhzSHJxSHVSY1lKMzNaNnBzY3EwcklvWFU?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-09T17:32:14+09:00",
+    "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218258",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zUWxvNFRMN05Cb3ZfVlphYzEwRGlNMmk2WTBaVnpQN0JoMFlib2l2R1I1YVY3bWZLZENjdWM1UXpTbVpxV2M4WG13QnBrZnZsem5YTnRwOHlKLTFLbk9ELXFvM01ZNnBYcmc?oc=5",
+    "source": "AI타임스",
+    "published": "2026-12-09T15:57:40+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "m-i.kr",
-    "coverage": 16
-   },
-   {
-    "title": "현대차·기아, '코리아 테크 페스티벌' 참가…PBV 핵심 기술 공개",
-    "link": "https://www.newspim.com/news/view/20261209001138",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85UmMyX1ZMM3Q1RnhzVHQtYWRuamh4UUcweDgyamMxSWxtLTNmLV94a2s5TFVXbGJfOWF4c3k2ZFBJa2lXVVlVbUV2ODNpNGxrYlRRRGNoVVkxM0Qz?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-09T17:24:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "newspim.com",
-    "coverage": 17
-   },
-   {
-    "title": "[영상] 테슬라보다 비싼 중국차…지커 \"내년 신차 3종 한국 출시\"",
-    "link": "https://www.yna.co.kr/view/AKR20261209157300704",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWlNyZ3Y1TnBwdXBZSl9weWtZd0ZhYVFUczVTU1BNamlBenVORGZqdDdXWDNhNVVJNW51NGgxRzVqc1ZWRmw0ZWxRMXdWektjdVBUTXV5Z0dldkHSAWBBVV95cUxNZEI4N1FRWVNSZWNOdFJpVUs4UEY0Mml2NUcxN3ZyNkstUG1UN3ExbWxrVklYUWMwbUZWbzVFRk9saVRUZVNBbEFqZFh0Vy1FNU0yakdtWW1tTnFxS21mRlM?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-09T17:05:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "지리"
-    ],
-    "topic": "신차·제품",
-    "domain": "yna.co.kr",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "aitimes.com",
     "coverage": 2
    },
    {
@@ -102,19 +111,6 @@
     "coverage": 1
    },
    {
-    "title": "자율주행차 상용화 다가오는데…보험체계 연구 착수 지연",
-    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323557",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qN19Sby0xbWhKNzJwencwYW1udnpoVFJ1OUQzNUJzdmtBa3dwaE92QnA4clp4YzhtcjhnRkR4aEVVNWtOTXk1ak5jUzVxczRKZklUSFA0MS1QSWM2VTZjcw?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-09T14:36:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "newstomato.com",
-    "coverage": 1
-   },
-   {
     "title": "[기업 이모저모] 車업계의 CES 격세지감",
     "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448776",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JeDNXdGtoajdPQjNWODFCLWlfM3pCNDZEUFkxU1ZDRVZZeGJYZVZTMkI0emFsNXg5aUprNlJZZEJsRFhYWGE2WUpnSDBONkZaY3ZmUm04MTQ4Rk5pSmtuVi1lbDhzaU93eUlHR0J6b00tcEdI?oc=5",
@@ -128,43 +124,60 @@
     "coverage": 1
    },
    {
-    "title": "기아, Kia x The Ocean Cleanup Always-on 캠페인 2026 대한민국 디지털 광고 대상 동상 수상",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-ocean-cleanup-always-on-2026-digital-ad-award-bronze",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2phWENTLXUyajJzNTJpS0hlaHE3ZjFKVzd3VzN0bW93S0hsWTJqeGl5b2JVZE1GQWNXRGpfOThXd0RVaVNhMWxiUUFOMDFfUlo3cEFXTDE4TUJKSG4xU0RhTzFSZmRhRjBwYmRrSGlZekJrSGViSlh1SzIzMDgwU1JiSTREaExoS1M2V1pvZTJwdUNCQ1hBbEFWRzM1R1U?oc=5",
+    "title": "현대차·기아, ‘코리아 테크 페스티벌’서 고객 중심 PBV 핵심 기술 선보인다",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-korea-tech-festival-customer-centric-pbv-tech",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlZ4SlcwWWJ2cUJiaFNtdGNpczR1WEVpdnhEbTFTbk93SWZUcUVTVUZRdU9BWUFBMEpza0t5YkFGWkEtSU8ydnd2UkVxOE40VnhCcTMxWUpCUVlkenFjTUhhMWlLcmlFZmZHME02UFlabVZ3VENNb1lnSEdzbDFNX294YXA1R1pWamU3aFkzQ0JMWGYydktwMktUYTdmdDZYR3VMekxORXJiNWpSellvQlFOcw?oc=5",
     "source": "Hyundai Motor Group",
-    "published": "2026-12-09T14:00:00+09:00",
+    "published": "2026-12-09T10:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
+     "현대차",
      "기아"
     ],
-    "topic": null,
+    "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 6
+    "coverage": 17
    }
   ],
   "global": [
    {
-    "title": "Volkswagen offers employees ‘sprint bonus’ to leave as carmaker struggles to compete with China",
-    "link": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0NQTEsyWGVGeW40RGJSck92bEV4TlpxbUV2RWMxbWpuZEppcXdBbTBhRHdFYUFsQXl2NDRyVmtka0hBRFJ2QW1WM2M2dU5oQVY4djAxQkxkbmZfUVNzRnBlU3lQU3RlYV84WkRlVFhKTWtLcGFXVElrYURYUURzR1lyVXpxN0I3d0Y2Tk9nUmJwVDZSVnhuWVlVUGI2X0x5STRRaDVpSHlaazA0?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-09T21:10:00+09:00",
+    "title": "First automakers revealed for the state’s biggest car event of the year",
+    "link": "https://www.mlive.com/business/2026/12/first-automakers-revealed-for-the-states-biggest-car-event-of-the-year.html",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFNEdHdSdW41UWhmQlRPbExlb25iaGl3cVhwOTRqRHhXem5faVlubThJU0Q3X3U2RVgtVGlTSFRuSVpTeFludlp5QWpOMnVHb0EyZ2lEaVBQUHBFZlZPdUhKUG9DX1ZfZVJCc0VLTHB0UnRyYUxrVURVbGVuWWtnR29nMDVMc056Q29pUkRCbDlFLTBWOTYzc1dsbGpiMkRnY0l5NnFTZFFaTHRWNGJhTG9jLWk?oc=5",
+    "source": "MLive.com",
+    "published": "2026-12-09T22:17:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 중국 경쟁에 직원 해고 유도",
+    "title_ko": "올해의 주 최대 자동차 행사에 참가한 최초의 자동차 제조업체",
     "translated": true,
-    "summary_ko": "유럽 ​​최대 자동차 제조업체가 급격한 변화를 겪으면서 근로자들에게 정리해고 계약으로 €50,000를 지급합니다",
+    "summary_ko": "디트로이트 - 디트로이트 모터쇼가 참가를 확정한 최초의 자동차 제조업체를 발표하면서 올해 최대 규모의 자동차 행사가 구체화되기 시작했습니다. 디트로이트 오토쇼는 2019년 11월 1일부터 개최됩니다.",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "mlive.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T19:11:44+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
+    "translated": true,
+    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
+    "points": [
+     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
+     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
+    ],
     "companies": [
      "폭스바겐"
     ],
-    "topic": null,
-    "domain": "theguardian.com",
-    "coverage": 2,
-    "points": [
-     "폭스바겐이 직원들에게 5만 유로 보너스를 지급해 조기에 퇴사 유도",
-     "2030년까지 10만 명 이상 해고 예정, 조직 개편 통해 30억 유로 절감 목표"
-    ]
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 4
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
@@ -186,50 +199,6 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
-    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T12:53:23+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
-    "translated": true,
-    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
-    "points": [
-     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
-     "정비 가속화로 인력 감축 비용이 증가하고 있다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 6
-   },
-   {
-    "title": "Ford Stock In Focus As Automaker Unveils Next-Gen Hands-Free Driving System",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-stock-focus-automaker-unveils-013007032.html",
-    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGNYd19iVm43LWtFUVF5aXlBRzRTc3NtdXhsems5VmpwMmU0ZXRxV0tIMFFPVVQ1NTk1aTFrcHUwQjdKZUtuLWFYUnFzb2lNSS04aHVEek0zM1VrZ2UtS213cHM2ZVpYYk5KQ3NSbnczTFN5bEJHcGRscjhIWWsxYVFFNGZTbTMtV3Q3RnE1Q3o2SEIwdHRmTEFNVFR0d21F?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-09T10:30:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 차세대 핸즈프리 시스템 공개",
-    "translated": true,
-    "summary_ko": "Quick Read Ford는 곧 출시될 2027 Fathom 전기 픽업에 차세대 핸즈프리 고속도로 주행 기능을 도입했습니다. Latitude AI 자회사가 개발한 이 시스템은 운전자가 다음을 수행할 수 있도록 설계되었습니다.",
-    "points": [
-     "포드, 2027년 Fathom 전기 픽업트럭에 차세대 핸즈프리 고속도로 주행 기능 도입",
-     "Latitude AI 개발 시스템은 지정된 블루존 내 핸즈프리 주행 가능하며 무선 업데이트로 확장 예정"
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "신차·제품",
-    "domain": "finance.yahoo.com",
     "coverage": 1
    },
    {
@@ -323,48 +292,65 @@
     "coverage": 2
    },
    {
-    "title": "These 10 EVs have had the biggest price cuts over the past year",
-    "link": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EVlNJaGlST1JqN0pWRmx1eVdWaVUtQXI5VzJ4aDQ2WWxHOE5HcmF5RUd5UHpYb28zZk41TkZJS1pqUFR3bTVoMUdtZi05bndNUE9ZcDZ0UGozX1hFNHREczB5UV8tMjFJMW41d0RaS1JLTUtudl90bGoxLXM?oc=5",
+    "title": "Nice: Santa set to deliver gifts in a custom electric semi truck",
+    "link": "https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/",
+    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1ZQ01HRllVRjlySGJpRnd2X3Q0WnNxNFQyX1dOTXRUWUxacGd2SGx2TFpyQUdLUDktbDJSMUNmSU8ySVpzOTJJSDlCbFBwOGlyMEJHYndzYjhTWWlGdE5nb3lOYTJyMG5TWm9CSDlua0pwY1BBWHlCVlF4b2lhbTRtdFdIM3V4QUxFc09SWTItMHZhT1p6V1ZmSQ?oc=5",
     "source": "Electrek",
-    "published": "2026-12-08T03:59:00+09:00",
+    "published": "2026-12-08T21:16:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "지난 1년간 가격 하락폭 가장 큰 10대 전기차",
+    "title_ko": "좋은: 산타가 맞춤형 전기 세미 트럭으로 선물을 배달하도록 설정되었습니다.",
     "translated": true,
-    "summary_ko": "7,500달러 세금 공제는 사라졌지만 일부 전기 자동차는 1년 전보다 수천 달러 저렴해졌습니다.",
-    "points": [
-     "현대 IONIQ 5는 1년간 7,350달러 가격을 낮춰 최대 인센티브와 일치했다.",
-     "혼다 프롤로그는 15.8% 가격 하락으로 2위를 차지하며 경쟁력 강화 중이다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "실적·판매",
+    "summary_ko": "다임러 직원들의 사기 진작을 위해 설계된 맞춤형 산타 트럭 전기 세미 트럭은 충전과 환호로 가득 차 있으며 직원들이 가족에게 개인 휴가 메시지를 전달합니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
    },
    {
-    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-07T22:09:02+09:00",
+    "title": "Renault India hikes vehicle prices by up to 3.5%",
+    "link": "https://www.reuters.com/world/india/renault-india-hikes-vehicle-prices-by-up-35-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGRhRUtnMTliZ2drWUllQ3JIbFJWTXdwekN6aDMyVF9rSDZZSGxnZWdGb2tsb0RkUUNKb0VZU1BuY2tGYndMdVVMbHlwQXBvUmprdV85YWVqZkJ6NUU4NVpwbk8xQ1dRajh1bnVhZGo5UVo3SUMyRFlDSGdkMEdVZ29aMjVTNVRwSHJlRm13OURiMHJUYVE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-08T16:06:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스 직원, 추가 근무로 독일 공장 운영 유지",
+    "title_ko": "르노인디아, 차량 가격 최대 3.5% 인상",
     "translated": true,
-    "summary_ko": "메르세데스-벤츠 직원들은 자동차 제조사의 독일 공장을 계속 열어두기 위한 잠정적 합의에 따라 무급으로 주당 2.5시간을 추가로 일하기로 합의했습니다.",
+    "summary_ko": "프랑스 자동차 제조사 르노(Renault)의 인도 지사는 2027년 1월부터 차량 범위 전체에 걸쳐 가격을 최대 3.5% 인상하여 증가하는 투입량과 ...",
     "points": [
-     "메르세데스 직원은 주당 2.5시간 무급 추가 근무로 독일 공장 운영을 유지하기로 합의했다.",
-     "메르세데스는 독일 자동차 공장에 70억 유로 이상 투자해 일자리 확보를 위한 협약을 체결했다."
+     "르노인디아는 2027년 1월부터 차량 전체 가격을 최대 3.5% 인상한다.",
+     "인상 이유는 원자재 가격 상승과 생산비 증가 때문이다."
     ],
     "companies": [
-     "벤츠"
+     "르노"
     ],
-    "topic": "생산·공장",
-    "domain": "cnbc.com",
-    "coverage": 1
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
+    "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBlV0hMalhLdHAzcjQyM2FoM21aRVVYTi15LVgxVjR4TkplYVMza1JwaHBscG9EMFJUSVhfVkVaVVdwTW1pOHhmcmxhbUp4RVZVNjJ1Sk0xSDBuMDdWS2xsU2FpLUNzVXNPZzMxR2tERm9hX3ZORnNtZGZHSnQ0ak9wSTlOSXdUM20wUGlQNHVpaWFRc0lLSjhB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-08T02:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW 신형 i3, 미국 최장 주행 거리 기록",
+    "translated": true,
+    "summary_ko": "새로운 BMW i3는 공식 EPA 추정 범위에서 Tesla Model 3, Audi A6 e-tron 및 Mercedes EQS를 능가합니다.",
+    "points": [
+     "신형 BMW i3는 EPA 기준 468마일 주행 거리를 달성해 미국 최장 주행 거리 EV로 선정",
+     "Lucid Air GT가 여전히 EPA 기준 512마일 주행 거리로 최장 기록을 유지"
+    ],
+    "companies": [
+     "BMW",
+     "루시드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
    }
   ]
  },
