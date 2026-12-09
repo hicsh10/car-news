@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-09T13:12:21.969210+09:00",
+ "updated": "2026-12-09T15:28:53.690016+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "글로벌 전기차 침투율 25.4%… 수입차 공세에 국내 완성차·부품업계 위기감 고조",
+    "link": "http://www.mtnews.net/news/articleView.html?idxno=26781",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93eU4xX3JQd3JOUHBKSFRPaDVMYjFXZThoWEVUcm5TQTJtOVk3MXlfQzN5REk1aU5RN0xiaXVGbUd3aHAyb0IwdWFoYThtXzF4Sk8weGZSbGpTQXlqMUcyUjY2WU5BZw?oc=5",
+    "source": "기계신문",
+    "published": "2026-12-09T15:23:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "mtnews.net",
+    "coverage": 1
+   },
+   {
+    "title": "반도체 쓸어가는 AI…자동차업계는 확보에 ‘골머리’",
+    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323576",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pM2pfN3B1aENpZU5rdXN6ZUppZmVSNjhrdGRQMFc5b1NZVmt4VS1MWWxxcU5pcXJQWEJKaXFIbDhIeU55QldySmRnYzJweHFTRERVdkxxWUVCeFZOUk0yUg?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-09T14:55:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "newstomato.com",
+    "coverage": 1
+   },
+   {
+    "title": "홍은희 현대차그룹 부사장 \"수소차 '넥쏘', 유럽 진출 준비 중\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120914274835131",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ibHdOUTZDZEYyX0ZzdEhVNF90cDd2OTlPTWo3WW9mY3FZZjNZTW5QX1BNa3NpMGR4aVVJYlVpWjhKYXJqRUpUalFXVkEyVVhIb01CRmRHSzBObDVzQ1l5bkdCSEY0OUpvblYyWNIBckFVX3lxTE1uWGY4UzVka3BNdEp4VTNIOWRPUWJ2YnA1cnNqaDJNbGpnZXJ1RWxONzNMbUZXVGZyWExVNTZma3dodl9iUkZIYjAyNFlBWmRtZXAxcEcxTnliNjAxek9mODlMT3lfSDNqWHFYdDVuVmFwdw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-09T14:32:58+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "인사·경영",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[기업 이모저모] 車업계의 CES 격세지감",
+    "link": "https://kbthink.com/news-list/view.html?newsId=20261209135921620",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ONXlKcGdQN2JWTGFqckdzb3BSa3UzbUJ5M19XdHNzbXBUdjQtUEJkQnBkbzF1RTNER2g2alhyUmF0MTduQXdZb2RwdEhjOEFtOTE1c0tHdHpxa3hiTFFXN19nZlRhQ2RibXJkU2R5VmY0Zw?oc=5",
+    "source": "KB Think",
+    "published": "2026-12-09T13:59:20+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "kbthink.com",
+    "coverage": 1
+   },
+   {
+    "title": "군용 배터리 '두뇌' 칩도 국산화, 외산 의존 깬다",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66579",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qRG41TDB4UnFhRkVhYlRQUDZzMU1rUEI4SmhodlVuQVNldGl6ejZyczNkYkxmbWVxOW9mTHEwN05yeXpsaVQxRzQtRm1wMFlMZE5HRXc5V05TWU9yUWRyMWlRSzVCZw?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-09T13:50:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
    {
     "title": "\"수입차 전시장인 줄\"...이색 운전면허 학원 [나우쇼츠]",
     "link": "https://www.ytn.co.kr/_ln/0103_202612091245210130",
@@ -16,17 +83,17 @@
     "coverage": 1
    },
    {
-    "title": "포엔, 자율주행 차량용 12V 리튬 배터리팩 양산… 48V까지 저전압 라인업 확대",
-    "link": "https://www.etnews.com/20261209000161",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94UnBRNTE0ZTRiS3pOdS1UYUVlOFFTSlIwbDZfZUZ1NUNJS2JWSl9hVlVyUnNzNkxtSnhkYldHanplaU0wSHNfa1prZHBDdw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-09T12:25:00+09:00",
+    "title": "KAMA “車 환경규제, 국내 생산 전기차에 인센티브 줘야”",
+    "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375848",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vejVjRF9NTFFtTkFCWDlSSk43aTFyZkg5U2RzbWtRWjItNXFrOURDSE9QTHNtT3Iya3A3MnJPNTZ3bnZrRVRsbDdWOWdFdUdZUG10ZTFGWF9xY2Nud2lSWGVtdXlXZHF4VVhaTXF4dDPSAXBBVV95cUxPb3o1Y0RfTUxRbU5BQlg5UkpON2kxcmZIOVNkc21rUVoyLTVxazlEQ0hPUExzbU9yMmtwNzJyTzU2d252a0VUbGw3VjlnRXVHWVBtdGUxRlhfcWNjbndpUlhlbXV5V2RxeFVYWk1xeHQz?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-09T12:29:48+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "etnews.com",
-    "coverage": 4
+    "topic": "정책·규제",
+    "domain": "electimes.com",
+    "coverage": 3
    },
    {
     "title": "현대차·기아, ‘코리아 테크 페스티벌’서 고객 중심 PBV 핵심 기술 선보인다",
@@ -45,19 +112,6 @@
     "coverage": 13
    },
    {
-    "title": "‘전기차 폐배터리 재활용’ 산업 본격 육성한다",
-    "link": "https://www.munhwa.com/article/11637411",
-    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iOTBDMGdFRnhjLTBEZkgtdXFJQUxWMEJucEVWQjJxS1BpbkpHVUVwYkNJRGZTQXBFSW1nc3BjXzlNd2xWT0hfR2lJRHQ1VnNF?oc=5",
-    "source": "문화일보",
-    "published": "2026-12-09T11:54:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "munhwa.com",
-    "coverage": 1
-   },
-   {
     "title": "현대차, 해외 생산 확대 속 울산공장 로봇 투자 시험대",
     "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425658",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XcGQydHhuaXQwdGVuU3NPNWlndlpBVkNRV0tLOVVyVDNkM1liQ2djdGhUVWVqLTZpOUNyVGVlck5JMm52SzJxbnVmMEdQTlEtaVMtT3lncXpEV3pQbXdZeTZfOEZoVVlqUF8yMUFLamlxMDRwQ3fSAXZBVV95cUxOV3BkMnR4bml0MHRlblNzTzVpZ3ZaQVZDUVdLSzlVclQzZDNZYkNnY3RoVFVlai02aTlDclRlZXJOSTJudksycW51ZjBHUE5RLWlTLU95Z3F6RFd6UG13WXk2XzhGaFVZalBfMjFBS2ppcTA0cEN3?oc=5",
@@ -71,60 +125,6 @@
     "topic": "생산·공장",
     "domain": "sisajournal-e.com",
     "coverage": 1
-   },
-   {
-    "title": "국회, 녹색철강 수요 키울 인센티브 모색…‘자동차’로 시장 여는 방안 토론",
-    "link": "https://www.snmnews.com/news/articleView.html?idxno=578521",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdnlCU3h3a1VSdVh6NlZ4NnF4eURCeF9GVmhDdHo1YmxpeTR1ZzBwSlR2WF9yMjM0Vnd6NEtva0NxaTNLVHdHTE5SVzhzWUVxQzJJSHA3U0FQd2VFN2RVT1JDdXpFODEzOEE?oc=5",
-    "source": "철강금속신문",
-    "published": "2026-12-09T11:20:55+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "snmnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "車업계 국내 생산 전기차 '규제 우대' 촉구…수입차 비중 45% 차지",
-    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120909141624595",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrT1RiRmsxQUcyYlRmWjNFS0twRlJaZi1MQWhNZ0FXQUtNdE1xQ2FYSjYxUlZqUlVhTDdhY3pNT0dYdlZ4VVZaSENxM3h1Q0pEdXYtbVp3aW5lT1V5YkZxUXBiUmNJN0hpdEtZdNIBckFVX3lxTFBJUWR1all6QnpjekxlaGR6MWRsMFppSV9WeXF6ZWZpYjY2MW50UzRlYzlpVFZHRlQ2eDJlTmNDSGdwWFhxMjQ2MEloRTIwbGM1OGN1NXZZZGJQU29CMkJBT2RxLUsxa1ZEaXR6Q21aYU9ydw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-09T10:23:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"자동차 환경규제, 국내 생산·공급망 경쟁력 강화와 연계해야\"",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261209062700003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PN3lvTmRJTDNUWU95cVZJc0xLRm41UDJQajkxc0g5Tkc5aHVGeWh0bkVYZHM2cEptLW8zZ3lEWkFtekFRUlN4WnRfOGZGQWZFZ1RqN0ZxRmxBZTQ4cmZ6RtIBYEFVX3lxTE9PN3lvTmRJTDNUWU95cVZJc0xLRm41UDJQajkxc0g5Tkc5aHVGeWh0bkVYZHM2cEptLW8zZ3lEWkFtekFRUlN4WnRfOGZGQWZFZ1RqN0ZxRmxBZTQ4cmZ6Rg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-09T10:22:42+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 5
-   },
-   {
-    "title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
-    "link": "https://www.chosun.com/economy/auto/2026/12/09/ITS2UXTI2RHXZC2LFYJNDF5VOE/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PdmduVlFzUGtjRkJZTTNBTThIZTJBRlNwcElMNGVHZ004LTVhN1Y0Y2FoR29CcDZLWG5wbHZUUkFORHFfOUN1TnJKcWNJTHl2T1FvUi01elI4Vk5FTThtWkloOW9rYVBDdjNIVm9DajVXR3BYOU5tUTgzOXNNSUU?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-09T10:02:59+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "chosun.com",
-    "coverage": 2
    },
    {
     "title": "中 전기차 공세-美 관세에 치인 獨 자동차 업계 ‘고강도 위기경영’",
@@ -174,16 +174,16 @@
     "title_ko": "포드, 차세대 핸즈프리 시스템 공개",
     "translated": true,
     "summary_ko": "Quick Read Ford는 곧 출시될 2027 Fathom 전기 픽업에 차세대 핸즈프리 고속도로 주행 기능을 도입했습니다. Latitude AI 자회사가 개발한 이 시스템은 운전자가 다음을 수행할 수 있도록 설계되었습니다.",
+    "points": [
+     "포드, 2027년 Fathom 전기 픽업트럭에 차세대 핸즈프리 고속도로 주행 기능 도입",
+     "Latitude AI 개발 시스템은 지정된 블루존 내 핸즈프리 주행 가능하며 무선 업데이트로 확장 예정"
+    ],
     "companies": [
      "포드"
     ],
     "topic": "신차·제품",
     "domain": "finance.yahoo.com",
-    "coverage": 1,
-    "points": [
-     "포드, 2027년 Fathom 전기 픽업트럭에 차세대 핸즈프리 고속도로 주행 기능 도입",
-     "Latitude AI 개발 시스템은 지정된 블루존 내 핸즈프리 주행 가능하며 무선 업데이트로 확장 예정"
-    ]
+    "coverage": 1
    },
    {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
@@ -250,7 +250,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
