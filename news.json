@@ -1,13 +1,84 @@
 {
- "updated": "2026-12-09T08:47:25.025982+09:00",
+ "updated": "2026-12-09T09:53:56.260253+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "현대차 넥쏘, 수소차 1회 충전 주행거리 기네스 세계기록 달성",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-nexo-hydrogen-range-guinness-world-record",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHdkMlo4TkxVNlNfMmZrWHRCNjc1WE45MURZQVRYbnhXdV9BRDJCbzFUZnVCNUdOenhlZi1jSFdLNmxHMUFCM0I0YWhIX0VlWk1abHBJNWNsSXdKbE4xREFCTDNURkNObUllbVoxaXJVVzJmUE5ucjNXX0tXeWl0LTJGZmtzWlNKZEIzVkJEYk10aUg0TTRZbnQwblcweEF4R2hMa1hLLXc?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-09T09:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 12
+   },
+   {
+    "title": "[곽재선의 원칙 ③] 토레스로 살아난 KGM, 다음 신차가 시험대",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=645122",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WZ3ZxV2txeGZlWTFsSUhsclJiZ0xaMk9kQTk5anJZd1E3LVcyaVJxTjlqaXRGdE9TV3hQRGo1YzB1S3NnQ25aZlRrb2JGQ0U0ZXlNRkczVDhCVDdYSWllenVid2NpT215R2c?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-09T09:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "KGM"
+    ],
+    "topic": "신차·제품",
+    "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "3년 만에 바뀐 현대차 싼타페… 앞뒤 ‘H’자 조명, 실내엔 대형 화면",
+    "link": "https://biz.chosun.com/industry/car/2026/12/09/JQF674HBORHTZC2SP6OQP4G5IQ/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVTB0RW5OUFpwZG40dzNJUnh5bnJiNDIwNzFwazNQR1JVRHpoSjhna1gxZHVGUG5UYTJGWC1zRHFydmJaLUlLVGFZc3ZTNnVtWWhmTHNrU0ZkeWxvSV9ObDhHQ3RxM0I1eEFRWFplS21faERyYUhhdkxkcEZ3YlXSAZMBQVVfeXFMTm1Pc2lleGludEhxWjZVVXpydFBXMDAtR3lYRUh1UUE5TWlReVNIMzhqenV5V01vNnR6RWcycWctZXRjb0VUSzlieWc5b1NrLXJMWEFLRTZXNnhPaEI4VmJmQVdUOTFsa3VMaGR0MFNzeGE4OXZweHk5RDZ1a3pxUXA5aHJkZWJKUHZ1R0ZNQVVjWkww?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-09T09:08:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "biz.chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "롯데글로벌로지스, 국내 첫 자율주행 트레일러 화물운송… 인천~울산 800㎞ 운행",
+    "link": "https://biz.chosun.com/industry/company/2026/12/09/D43JIJPZYFGWFL7AJ3MZPMRELY/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0xYNEE3S1hkNUtPbGgzbkpDeW9fZmdEUHdjTWFRTURkbkpXNExkWTlVWlhNdnhEUFRnTlo5UDBTZy1oWkl5U2VINnd3M3lrT3YtaW1CTG5qUTktUGZ0RnFFTjBERmh0OFN1cDhLa04tVWJwcEdFZDZIeEw4UDFucUxpOVU?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-09T08:48:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "biz.chosun.com",
+    "coverage": 18
+   },
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/6029479",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04RVF1WElqX1gzNkVaRnkzMlNKSzVhMjBZSTMwbVFlXzc3aG1HYzNueVRPbThZajRuaDJhcVF2WUFCOUpMOU41WjBha3Q?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-09T08:27:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
     "title": "[2027 EV]① 현대차, 가격인하 여건 속 '신차 부족' 과제 풀까",
-    "link": "https://www.bloter.net/news/articleView.html?idxno=680780",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfODVhQjNTcVpGVXZEclVXUGJxSU5pQU9oUlpzQ3JXQ3lrRUttX2pQOGJDU2Jjb1pkTy1FQ2FSMGlLSGZIaTlFTjBZbUQ0eE8wMnFuS2lkREtqUENrd0hsU2hDalVobE1O0gFsQVVfeXFMT3FjRFozdTZkYUNWc3N2VWFua0w4Tkc1VWhLSnNfTGRBdzg3OHp0blV3YVpkeGhaU2dibU9jQThreUpFdURnSXczaV9LMnVMWFFzRlFjbGQtWm92bXB1U2hUZjR6bnJwejFjU3dZ?oc=5",
+    "link": "https://www.bloter.net/news/articleViewAmp.html?idxno=680780",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xY0RaM3U2ZGFDVnNzdlVhbmtMOE5HNVVoS0pzX0xkQXc4Nzh6dG5Vd2FaZHhoWlNnYm1PY0E4a3lKRXVEZ0l3M2lfSzJ1TFhRc0ZRY2xkLVpvdm1wdVNoVGY0em5ycHoxY1N3WdIBbEFVX3lxTE9xY0RaM3U2ZGFDVnNzdlVhbmtMOE5HNVVoS0pzX0xkQXc4Nzh6dG5Vd2FaZHhoWlNnYm1PY0E4a3lKRXVEZ0l3M2lfSzJ1TFhRc0ZRY2xkLVpvdm1wdVNoVGY0em5ycHoxY1N3WQ?oc=5",
     "source": "블로터",
-    "published": "2026-12-09T08:23:57+09:00",
+    "published": "2026-12-09T08:27:12+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -31,21 +102,6 @@
     "coverage": 1
    },
    {
-    "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니]",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733709",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Y3Mxemw5bEhTVzNRRG1GQkFVTjVoZGpKeldkbFlqZm5MT3VsQVhGTEVPVnVWNDFPQnJTUF9ialE0djYtT3ppVnBjTHhmUWdJR21FcHoxQVdoX1ZkSGVYdXpSeVdxdw?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-09T06:58:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubXhwU3dQanhwbjVlT3lNTVFiYlhORFNLNGxDTnJzVXNvdDhlcjlxNWk4WUlCRFFYWEJLd2dwZVJORlRlamx4QWpkOUotNlNnd0diZ3praDd3YWU3OXhlQnYxRU1qTVg2TUplR004SjA?oc=5",
@@ -56,48 +112,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "labortoday.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "인도 전기차, ‘신차 점유율 첫 10%’ 돌파… 올해 판매량 50% 급증",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026120822150714030c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVBjMV9EZnNjNEM1aHFUMFNjX2ZHWGhSSVZXWkN4Q2xqcDVYdDBNd2M3TWRQRzN2RUJKb0VMNHZyV00zYTBkRm1kZVB1aGFKSEZQN0hJa3d5cldkQzRlYjdZMG1oMWZsODJ0TGNsR0NIN2lmWmNROUFUaEpveHhLTGF3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-09T06:25:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "정의선 회장 공들이는 인도 시장…현대차·기아 판매 12.5% 늘었다",
-    "link": "https://www.mt.co.kr/industry/2026/12/09/2026120815351568681",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSmdWdDJfZWZOZmNTT3AtdnJIc25DZkEyRTlJX2ZudkJNcnNRT01tUldrVHhSa0JZUlBUZkVvbVNqY0JrN0g4QzhZTGNfMDJ1WjFJYnlGOUxIN29aTHlqMXhFVVRPcmpBZERHQtIBckFVX3lxTFBOdnhNbnBOZEFMU1Z0RXNXVUpNTFlqYlpZcFppQkVjOGwwbnBwLUtZNTVaNU5vS20yR0cySkRpbnBpSzZsZF9sM2h5MDZDc3FiSmVFS2JwemlUYm5TdTdmV1JrU1F2bW93RzkxMHpnelB6Zw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-09T05:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "에이스웍스, 전기차 BMS 검증 기술 ‘국가핵심기술’ 판정",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7235",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waHMzY3BRWGM5OFJIWkN1OVN1OHpnaTdOaE1hMFFGdXREQU9BdXZjdHVoV0NmRENxZGxCTDFyeld1dEJUanpWb2FLeTVZQkt4TmtFZk81RmZOWHNQVFZGeF9uWTRLMlZWdUlaNjFETEVSWFN4?oc=5",
-    "source": "https://www.autoelectronics.co.kr/",
-    "published": "2026-12-09T04:09:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "autoelectronics.co.kr",
     "coverage": 1
    },
    {
@@ -112,21 +126,6 @@
     "topic": "정책·규제",
     "domain": "donga.com",
     "coverage": 1
-   },
-   {
-    "title": "픽업트럭에서 군용 모빌리티로⋯기아 타스만 특수차 3종 공개",
-    "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602864",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRVQwWDNOalMxNF9zeUlrWUR1anVLTnJLVTB5RGJ0WjNZTEl2Q0t3dFBiQkE2MUd1OXdnT1dwek9nWVJUV1J6NGtXdkQtWk9vM0trcWtiTklFY3g5eGhUalJwOUplRzJXYWxrWU1vaw?oc=5",
-    "source": "엠투데이",
-    "published": "2026-12-08T20:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "autodaily.co.kr",
-    "coverage": 9
    },
    {
     "title": "AI 열풍에 자동차업계 반도체 확보 총력전...공급 대란 재발 우려",
@@ -144,26 +143,22 @@
   ],
   "global": [
    {
-    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T08:18:37+09:00",
+    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T06:27:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
+    "title_ko": "폭스바겐, 정비 가속화로 38억 달러 규모의 인력 감축 비용 발표",
     "translated": true,
-    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
-    "points": [
-     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
-     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
-    ],
+    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
     "companies": [
-     "GM"
+     "폭스바겐"
     ],
     "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 1
+    "domain": "reuters.com",
+    "coverage": 3
    },
    {
     "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027?",
@@ -208,7 +203,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
@@ -325,27 +320,26 @@
     "coverage": 1
    },
    {
-    "title": "Mercedes shares get boost from labour deal seen as blueprint for VW",
-    "link": "https://www.reuters.com/business/world-at-work/mercedes-shares-get-boost-labour-deal-seen-blueprint-vw-2026-12-07/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-08T00:42:06+09:00",
+    "title": "Toyota Financial Services CEO Alec Hagey to retire; Tellis Bethel to become 3rd CEO in 12 months",
+    "link": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-07T23:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스 주가 노동 계약으로 상승",
+    "title_ko": "도요타 파이낸셜 서비스 CEO 하게이 은퇴, 베델 3번째 CEO로 취임",
     "translated": true,
-    "summary_ko": "메르세데스-벤츠 주가는 월요일 근로자들이 더 많은 일을 하는 대가로 독일 공장 폐쇄를 막기 위해 노동 계약을 체결한 후 상승했습니다.",
+    "summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
     "points": [
-     "메르세데스-벤츠 주가 노동 계약 체결로 상승했다.",
-     "노동 계약으로 독일 공장 폐쇄를 막았다."
+     "도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
+     "텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
     ],
     "companies": [
-     "벤츠",
-     "폭스바겐"
+     "도요타"
     ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 3
+    "topic": "인사·경영",
+    "domain": "autonews.com",
+    "coverage": 1
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
