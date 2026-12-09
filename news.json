@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-10T06:56:29.005304+09:00",
+ "updated": "2026-12-10T07:58:40.701686+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "엠플러스, 유럽서 방산용 배터리 장비 100억원 추가 수주",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66616",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS1dPZ3JmWnF4YXVQUHhtT0Z1T1l3Zy1fVGlPeFZHRkpZMEZlQ3UyQVVKSmU4QzQtVVVQX0NYTXI1SXNRMmZyY3dZdHhZUDliMU56TUlVUnRWdjVBZ1hWdHdhUTV6UQ?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-10T07:43:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 2
+   },
+   {
+    "title": "강원 원주서 전기차 자가 충전시설 불‥다친 사람 없어",
+    "link": "https://imnews.imbc.com/news/2026/society/article/6872269_36918.html",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVVUxYUM4S0tKaTBLWjg2d0wwSDZpWmVZZ1NxMTkzUW5yYjhiOHJVeXBfeXJETnFMaElrekZjSllHSk1HRGo3T0IzSUE3RlpjQlB6UU9GMXB3OUNfdUpYMGlWNll2M0xIS1c0X3puVU9JQ0RFeDhj0gF3QVVfeXFMTjJ6NlRtN0VYd0JnbE05aDVhZ2tGVW9LZlF6Sk53OUNnRzAzaWVKQmttbUZoVVhxNTRTMW43SW9maGdLRHNsVEl3U3ROQ1BWd2ZKb0hnbWJiOHpTYms2cnJwVXdZNXU1RENnbWFrVzFDVXpNNU1sZjA?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-10T07:01:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "imnews.imbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "정의선의 '2년' 승부수…현대차 임원인사, SDV 속도전에 방점",
+    "link": "https://www.newspim.com/news/view/20261209000949",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KTWgzMzlCcjZ3TXpCVDBjVnd5cDVUaXpRd3hlQWhFeEVCUllCclhPcVZsVDVfRU53TkF5Y051dlQteFNfbDl3cmNlenBLRmtmQU1WRjJsbnd5dXlL?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-10T06:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "newspim.com",
+    "coverage": 2
+   },
    {
     "title": "안방서 외면받자 세계로 쏟아지는 중국차…현대차·기아 '긴장'",
     "link": "https://www.mt.co.kr/industry/2026/12/10/2026120914352255610",
@@ -19,22 +60,9 @@
     "coverage": 1
    },
    {
-    "title": "[포스코 자동차 세미나] 배터리팩부터 휠·외장재까지…\"철강의 한계를 넓히다\"",
-    "link": "https://www.ferrotimes.com/news/articleView.html?idxno=51991",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQeGpYa2R6THhFVzFTWGNSdmRFc05ONlNXUzVOZHF6eUxyRmxZRUF6bWl3RkIyeEZDdHRIMzlWdlJ2dTNXRHhyXzFjM09ncEN0OGl6LTlGMV96TTRlUVRuWW1ObTE2MUJWeVFiag?oc=5",
-    "source": "페로타임즈",
-    "published": "2026-12-10T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "ferrotimes.com",
-    "coverage": 2
-   },
-   {
     "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
-    "link": "https://www.newsis.com/view/NISX20261209_0003902386",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uM1l3empLNXBpc01QVHgzVjBTOTBzMEZzMEtlSnRIZ1RpZXNvSnBlZXA4S2l1REdoY2NFVWQ1U2w3RVN6NGU0Y0dmYnJJUWxTN2hnb3NNaUNXa2t4ekZUVNIBeEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbg?oc=5",
+    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261209_0003902386",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbtIBeEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbg?oc=5",
     "source": "뉴시스",
     "published": "2026-12-10T05:00:00+09:00",
     "category": "domestic",
@@ -43,21 +71,8 @@
      "제네시스"
     ],
     "topic": "신차·제품",
-    "domain": "newsis.com",
+    "domain": "mobile.newsis.com",
     "coverage": 1
-   },
-   {
-    "title": "한온시스템, 영하 40도에도 난방되는 전기차 냉매모듈 기술 공개",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWktfc0hHRjdrSFRjbTR1OFRZWjEzeG9TMFoxazNLa2h6SG5PRDY4cjJMNEdkdnRnS191Z0NBYVh2NHI1Ui00aVZ3YV9zZFBMTmZjMDZMWHFFU25CeGVkNlhLRzRDdHZuUTJVS9IBcEFVX3lxTE9lS2E3ODBwUmpRS18tWExNR09JYjRhRktJc0kwOHJ6TXd0bVVfSWFkRzg4eW5RTWdBOGp0U1pOTVZYcDBiZVloWS1RZVhGNmtqemZtWElqR2IwNElnZDdfRTNUUEFnMk9XYmFGeWtrU0g?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWktfc0hHRjdrSFRjbTR1OFRZWjEzeG9TMFoxazNLa2h6SG5PRDY4cjJMNEdkdnRnS191Z0NBYVh2NHI1Ui00aVZ3YV9zZFBMTmZjMDZMWHFFU25CeGVkNlhLRzRDdHZuUTJVS9IBcEFVX3lxTE9lS2E3ODBwUmpRS18tWExNR09JYjRhRktJc0kwOHJ6TXd0bVVfSWFkRzg4eW5RTWdBOGp0U1pOTVZYcDBiZVloWS1RZVhGNmtqemZtWElqR2IwNElnZDdfRTNUUEFnMk9XYmFGeWtrU0g?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-10T04:41:53+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 2
    },
    {
     "title": "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화",
@@ -72,21 +87,6 @@
     ],
     "topic": null,
     "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 일본에 전기 스타리아 출시…560km 주행으로 법인 시장 공략",
-    "link": "https://www.g-enews.com/article/World/2026/12/202612092014443952bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdzFQdFl3VEVzNkFPWXVvV2hlbDcwWGUteEE3UmFvOUVVdUx3TWpxWWxxNVZQWG9qbnZ6bkdUN0ViSTIyWGt5Qk52ZmZhSGFqMFVUNTNYV0wtczNYRWlqQl9EWFFHMlFqYXlpdVhvYk8tMWp2RHQzMnVsTWwzUHNSeA?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-10T03:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -130,8 +130,8 @@
    },
    {
     "title": "반도체 쓸어가는 AI…자동차업계는 확보에 ‘골머리’",
-    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323576",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pM2pfN3B1aENpZU5rdXN6ZUppZmVSNjhrdGRQMFc5b1NZVmt4VS1MWWxxcU5pcXJQWEJKaXFIbDhIeU55QldySmRnYzJweHFTRERVdkxxWUVCeFZOUk0yUg?oc=5",
+    "link": "https://www.newstomato.com/readnews.aspx?no=1323576",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZcldMdFc0WGt5RlFSeER5WXphMExtZmMwZ2JzaU16TlNCSm8xTnNJUlZhT0ZtUFJmcUtzODNWZE9ZWS02N2F0VXp5ZzlTajltOGlWOHUtWjBmdGlaVXZtTg?oc=5",
     "source": "뉴스토마토",
     "published": "2026-12-09T14:55:16+09:00",
     "category": "domestic",
@@ -154,14 +154,14 @@
     "title_ko": "미국 하원, 중국산 차량 수입 금지 법안 통과",
     "translated": true,
     "summary_ko": "입법자들과 자동차 업계 경영진은 국가 안보상의 이유와 중국의 불공정한 사업 관행으로부터 미국 시장을 보호하기 위해 금지 조치가 필요하다고 말했습니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "cnbc.com",
-    "coverage": 3,
     "points": [
      "미국 하원은 중국, 러시아, 이란, 북한 차량 수입·판매·제조 금지 법안을 승인했다.",
      "2026년 법안은 2026년 1월 1일 발효되며 2042년까지 적용되며 면제 가능성을 두고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 3
    },
    {
     "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
@@ -174,17 +174,17 @@
     "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
     "translated": true,
     "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
+    "points": [
+     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
+     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
+    ],
     "companies": [
      "현대차",
      "도요타"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
-     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
-    ]
+    "coverage": 3
    },
    {
     "title": "Porsche’s North American CEO Says the Brand Won’t Abandon Entry-Level Cars",
@@ -206,7 +206,7 @@
     ],
     "topic": "인사·경영",
     "domain": "roadandtrack.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Chinese Automaker Sees Strong Demand in Dubai, with Some Customers Ordering 20 Vehicles at a Time",
@@ -226,12 +226,12 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "lohud.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
     "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMA?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
     "source": "CNBC",
     "published": "2026-12-09T19:11:44+09:00",
     "category": "global",
@@ -249,28 +249,6 @@
     "topic": "인사·경영",
     "domain": "cnbc.com",
     "coverage": 4
-   },
-   {
-    "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
-    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
-    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNqTWE5b250OXVGSkpwLU9uODdiVTdJMEN5S0I2ZTZvb2U4UmgtOU5Pdl9fNm9rNHdrTElSeXJZUUNoZnV1c3BRd3NWVGsyaEVRV2RydmZ3b0FFMHgzX1dDNkxlbk03TjdwQkZxVHprcUFqNzE5MWlPRDV1Vk13LUNaOTJCWXQzb2xDaGVGNVhId1ZRNURuY0xhMlZLVDBzbVBTbWl4ZVdBRE43YXN4NnpueFBVdnc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T19:02:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐 주가, 감원 비용 35억 유로 달성 후 상승",
-    "translated": true,
-    "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
-    "points": [
-     "폭스바겐 주가는 감원 비용 35억 유로 달성 후 1% 상승했다.",
-     "도이체방크 분석가들이 감원 가속화 관련 주가 상승을 분석했다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1
    },
    {
     "title": "Stellantis moves closer to junk status as Moody’s cuts outlook to negative",
@@ -295,28 +273,6 @@
     "coverage": 2
    },
    {
-    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T12:53:23+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
-    "translated": true,
-    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
-    "points": [
-     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
-     "정비 가속화로 인력 감축 비용이 증가하고 있다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 6
-   },
-   {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
     "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUNZSnRiRGd6d1oycHVSSVU2SmR5ek5nUXk0Z3V2Z3hVRlRoTExfVEZJd29TOU15OGJzazVTRWRLUWJXd0FVZkw4SlBSVlFsYkRDckxDaTdQYnJxZVppcFo5cU5tb00yNzJTXzNxNDVEemk3d3R4ZUs2eTY3NWhNM3VydXplM1VnemY1WHZWeUJtMkt5cm9LRkFyUWEzTzZjV2FuMHA2b0FKUEJoS1dhNlNBdVZNOXl0VTdWcVA3NGE4QQ?oc=5",
@@ -336,7 +292,51 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 6
+   },
+   {
+    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T02:40:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
+    "translated": true,
+    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
+    "points": [
+     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
+     "정비 가속화로 인력 감축 비용이 증가하고 있다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 6
+   },
+   {
+    "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
+    "link": "https://www.autonews.com/ford/an-ford-lawsuits-bronco-sport-recall-1208/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcTRvSEFJd01FX0pieEZxWk1nemh1ZUY0TUt2eV9LOFl5WkxrckVnYTV4T29venFqd0I0MF9Rck1jczhGYWNEQTRpY3psNG5jNXhTRm9DYVo4eUdCX3EtYjlHZVFVckxOY1ltdnhVNUhPdEVwT0FTbXEtajk?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-09T01:07:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드, 2명 사망 리콜 소송에 직면",
+    "translated": true,
+    "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
+    "points": [
+     "포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
+     "이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": "실적·판매",
+    "domain": "autonews.com",
+    "coverage": 3
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
