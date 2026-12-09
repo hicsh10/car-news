@@ -1,36 +1,62 @@
 {
- "updated": "2026-12-10T03:10:34.817197+09:00",
+ "updated": "2026-12-10T05:02:21.633742+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "또 현대차 연구원 죽음‥조직문화 개선한다더니",
-    "link": "https://imnews.imbc.com/replay/2026/nw2500/article/6872221_36989.html",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wV0ladFBLQUVmNElBQ2lhZkNMaUpxV241aXplcWhKVzZaTzZmTGppZ0RuUlQydEhqZl9tLWxJVXp4TnlvUEtBdzljcS1GUTZPV1Z4NUNaajlLT0ZqN2tlSVI5OXFKem1EbVRjdjBEajR3SjFHYWtsQ9IBeEFVX3lxTE5BUGdUUUFlRmpVb0VOdldhLUNSdFYzN1lfcHliakhnNjQweTJYUUVhV0hhaExQMzRVQlh1RWkySGpiSWxsU3hKaGJpbkl2MmNQQUVNam01LVhzeHBHelo0SDBqSmNySFl1NFZfeWJsOXdsOWdPT2N2OQ?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-10T01:15:15+09:00",
+    "title": "한온시스템, 영하 40도에도 난방되는 전기차 냉매모듈 기술 공개",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWktfc0hHRjdrSFRjbTR1OFRZWjEzeG9TMFoxazNLa2h6SG5PRDY4cjJMNEdkdnRnS191Z0NBYVh2NHI1Ui00aVZ3YV9zZFBMTmZjMDZMWHFFU25CeGVkNlhLRzRDdHZuUTJVS9IBcEFVX3lxTE9lS2E3ODBwUmpRS18tWExNR09JYjRhRktJc0kwOHJ6TXd0bVVfSWFkRzg4eW5RTWdBOGp0U1pOTVZYcDBiZVloWS1RZVhGNmtqemZtWElqR2IwNElnZDdfRTNUUEFnMk9XYmFGeWtrU0g?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWktfc0hHRjdrSFRjbTR1OFRZWjEzeG9TMFoxazNLa2h6SG5PRDY4cjJMNEdkdnRnS191Z0NBYVh2NHI1Ui00aVZ3YV9zZFBMTmZjMDZMWHFFU25CeGVkNlhLRzRDdHZuUTJVS9IBcEFVX3lxTE9lS2E3ODBwUmpRS18tWExNR09JYjRhRktJc0kwOHJ6TXd0bVVfSWFkRzg4eW5RTWdBOGp0U1pOTVZYcDBiZVloWS1RZVhGNmtqemZtWElqR2IwNElnZDdfRTNUUEFnMk9XYmFGeWtrU0g?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-10T04:41:53+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "news.google.com",
+    "coverage": 2
+   },
+   {
+    "title": "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화",
+    "link": "https://www.chosun.com/international/us/2026/12/10/F7MREAJZ7RHQVEJPS4IAOV3YTM/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHBib3NOclAza21NbFk4NFZBMC1JR0R3NXdTUlp4QU5qeURmVVFsOWs4bGpuRFNiYnJtRXdGMXRQQ2RWajBjdG84Y3dQbnBpQVF0aGtMLXUzb1p3MXJRRGhyZHdzaC1nUTQzNWF5bVNhbkNMbzVwYzNaSGhGdG5uT09Zc0k?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-10T04:34:20+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "imnews.imbc.com",
+    "domain": "chosun.com",
     "coverage": 1
    },
    {
-    "title": "현대차 넥쏘, 日서 수소차 주행거리 신기록",
-    "link": "https://www.chosun.com/economy/auto/2026/12/10/OTFCKHMXPNG45NRY4ITWLDYGOU/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TNTVGX3dVV2RHNzNGVFMtQWl0SGQ0eXk2Rk5PX3VLeVRqQXpVOUJsX1YxR2ZSSTBNaHFfLVdtbUxTMEVOdzFXV3dGb21zTmRUcjJrb3RWOUlRZ3hyQzRtR1Z5My1nRGl6XzJ5NDNFaDZMay1RODNpTFNqUHVQczQ?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-10T00:33:00+09:00",
+    "title": "현대차 넥쏘, 한 번 충전에 1468㎞…미라이 꺾고 기네스 기록",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTXBSMGQzdXJHOUNDaTk2VFRjVDctcWgtYkU4TzV6ZnJpb3RVWkxxczZzbEdWZkttMkkwX3diOUZXc1pYV05heTEyQ0R1V01Dd0ZzUEhKRE52RDBYeUVhemdNSXphTmc3ZEtaZtIBcEFVX3lxTE1LZnc1NlNwd0hWOE1GTGxlNlhjOThvTWdjYjUtMmtHQUl0SlJMSkRVRUNfVjFheDBHSlJfVU16dUhUal9ScDk3QlNqYWVmYktpY1c2MkVTNHR2a2RWMHVqamdpdVB3ZmcxbHJ0QzhILUI?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTXBSMGQzdXJHOUNDaTk2VFRjVDctcWgtYkU4TzV6ZnJpb3RVWkxxczZzbEdWZkttMkkwX3diOUZXc1pYV05heTEyQ0R1V01Dd0ZzUEhKRE52RDBYeUVhemdNSXphTmc3ZEtaZtIBcEFVX3lxTE1LZnc1NlNwd0hWOE1GTGxlNlhjOThvTWdjYjUtMmtHQUl0SlJMSkRVRUNfVjFheDBHSlJfVU16dUhUal9ScDk3QlNqYWVmYktpY1c2MkVTNHR2a2RWMHVqamdpdVB3ZmcxbHJ0QzhILUI?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-10T04:23:09+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": "전기차·배터리",
-    "domain": "chosun.com",
-    "coverage": 3
+    "domain": "news.google.com",
+    "coverage": 9
+   },
+   {
+    "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lV2VZSjhfa2ZTak10VjZnSTlobGJFZENzNzFfS3NXdWV1V1c3MFk2SnJpSDc0c09yTVZnMW4wZ0NvZTBCdm83QlBTa3pTLV93MTlwTUZkbmNIMkHSAWBBVV95cUxOcm9GTm1BSHhMM05wakd2MDFOZDhYRVp0VTFwdzFheDEyUHhSRHVCczBTU2RKNVhMNGh0NXc0SFUwVFhBTWNaY0FfMy1NMWRFZWRqc2haSEF0clNEaEJYcUI?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lV2VZSjhfa2ZTak10VjZnSTlobGJFZENzNzFfS3NXdWV1V1c3MFk2SnJpSDc0c09yTVZnMW4wZ0NvZTBCdm83QlBTa3pTLV93MTlwTUZkbmNIMkHSAWBBVV95cUxOcm9GTm1BSHhMM05wakd2MDFOZDhYRVp0VTFwdzFheDEyUHhSRHVCczBTU2RKNVhMNGh0NXc0SFUwVFhBTWNaY0FfMy1NMWRFZWRqc2haSEF0clNEaEJYcUI?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-10T03:04:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "news.google.com",
+    "coverage": 1
    },
    {
     "title": "英 옥사, 피지컬 AI 기반 산업용 자율주행차 안전 인증 획득",
@@ -46,16 +72,31 @@
     "coverage": 1
    },
    {
-    "title": "태양광으로 파파야 키우고 폐배터리로 전력 저장…제주 농업 RE100 실증",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=375893",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laU5oakZsU1FreDVyUWdCNThZRVNaVDN4X1hndmx4clhDd3BBNnpXTWZnSnBsYzJUTkZYZFljQm9wcWtPeDk4dlBZb3ZORmlyQy11bzVaRFhNa2pRUDFfSnNtMXNRcmt0Smg2Q9IBcEFVX3lxTE1xbTQxUi16MXVLYXFPZkt6WENhS2xGcUszMnF6N1dwR1lmbkpORnZGbEl2c25CdmZQNFFzWU9zb2l1WjRtSkFsdEtwWHJJSjJhdWlyX0lEd1ZaRUxIUUR0bnE0NWdtSXl0R2NyMUY2X0c?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-09T22:35:08+09:00",
+    "title": "[단독] 현대차 연구소 또 '죽음'‥마지막 키워드는 \"괴롭힘\"",
+    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872187_37004.html",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRmU1SnFkZlFibUZnQXFmUndkaFNHZTQ5SnhXTzdocm8wekUtWnBuSkt0RjYtMWIyN2x2bE5MaGFpT1JYMnJmdllyaHozTTN1MFlJR1lreW9VSF9zZmo5M1JEQWhLbHVLUUVZOGo3WHo4RGFQWHc0c9IBeEFVX3lxTE10dGE0ZjdGdk1qQTFIazhBdjQteVNFQkotYkdDXzUycVFrZVlkRDR3QzBfSUZOMm0xRDZ0ZVpHRzgzcmZIamlpSG1Hc0pnbXBSdC1DZmxOcF9fMjNic1VoTi00cW5GXzR3Wk9wbTVlZ2NvcXVMU0hCWg?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-09T20:23:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "imnews.imbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "K-배터리, 내년에도 전기차 ‘보릿고개’ 우려",
+    "link": "https://biz.chosun.com/industry/company/2026/12/08/C3WRQZN32ND4RGPENETF5WQLL4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnFOTllKcWJ6Mm1SS0lRXzNaNnVvbTB2RVh2TW41Yno2a3Brb193elZza1JRaExteU1JSmtRZFJRcC1VQld2Y0l3by1UUlc3T1pMRFJiZk9CX3JBcDl4N1R4eURXaFYtNldYa3dSRnVYbnVwa25FcGhYRzFDdjlubVpCQljSAZgBQVVfeXFMT1lCU0FOZlZHa2FrMzVEaW1mZktfaTNhbUdqLUtQbUhESng1Y0NiYmlOMFBvMmEyT3hOclVSaTFWem4zc3N0a3hPUHRPY0xMRVlUX2MtVTB1VFh5Q25Cak4yWENVbFJiTnc3bUZNcmljbWU3YTVmSTlqXzdYX2xIOHdjQWptSGc5SUhVNXRMdTFtMHYwQ3RjQzk?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-09T18:03:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "electimes.com",
+    "domain": "biz.chosun.com",
     "coverage": 1
    },
    {
@@ -72,32 +113,6 @@
     "coverage": 1
    },
    {
-    "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218258",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zUWxvNFRMN05Cb3ZfVlphYzEwRGlNMmk2WTBaVnpQN0JoMFlib2l2R1I1YVY3bWZLZENjdWM1UXpTbVpxV2M4WG13QnBrZnZsem5YTnRwOHlKLTFLbk9ELXFvM01ZNnBYcmc?oc=5",
-    "source": "AI타임스",
-    "published": "2026-12-09T15:57:40+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "aitimes.com",
-    "coverage": 2
-   },
-   {
-    "title": "글로벌 전기차 침투율 25.4%… 수입차 공세에 국내 완성차·부품업계 위기감 고조",
-    "link": "https://www.mtnews.net/news/articleView.html?idxno=26781",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Bdm02SVhVNHVHZnZlbkNCdkpHV1U3VUJIVVd5NXVhcHVDd2hxdDRfekxaVG9QdFdjRUFRaThza0xOU2dDM0pnUDFldWJEVE14RGloTmx0TVdqNGpUVEt0a1ZkWU93TW8?oc=5",
-    "source": "기계신문",
-    "published": "2026-12-09T15:23:44+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "mtnews.net",
-    "coverage": 1
-   },
-   {
     "title": "반도체 쓸어가는 AI…자동차업계는 확보에 ‘골머리’",
     "link": "https://www.newstomato.com/ReadNews.aspx?no=1323576",
     "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pM2pfN3B1aENpZU5rdXN6ZUppZmVSNjhrdGRQMFc5b1NZVmt4VS1MWWxxcU5pcXJQWEJKaXFIbDhIeU55QldySmRnYzJweHFTRERVdkxxWUVCeFZOUk0yUg?oc=5",
@@ -108,19 +123,6 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "newstomato.com",
-    "coverage": 1
-   },
-   {
-    "title": "[기업 이모저모] 車업계의 CES 격세지감",
-    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448776",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JeDNXdGtoajdPQjNWODFCLWlfM3pCNDZEUFkxU1ZDRVZZeGJYZVZTMkI0emFsNXg5aUprNlJZZEJsRFhYWGE2WUpnSDBONkZaY3ZmUm04MTQ4Rk5pSmtuVi1lbDhzaU93eUlHR0J6b00tcEdI?oc=5",
-    "source": "연합인포맥스",
-    "published": "2026-12-09T14:03:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "news.einfomax.co.kr",
     "coverage": 1
    },
    {
@@ -136,7 +138,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 6
+    "coverage": 5
    }
   ],
   "global": [
@@ -151,36 +153,52 @@
     "title_ko": "포르쉐, 보급형 차량 포기 않겠다",
     "translated": true,
     "summary_ko": "자동차 제조업체는 상위 제품군에서 더 높은 거래 가격을 추진할 수 있지만 Macan과 같은 차량을 희생하지는 않습니다.",
+    "points": [
+     "포르쉐 북미 CEO는 보급형 자동차 시장에서 떠나지 않을 것이라고 밝혔다.",
+     "2028년 출시 예정인 소형 화석 연료 SUV는 Macan으로 명명될 예정이다."
+    ],
     "companies": [
      "포르쉐"
     ],
     "topic": "인사·경영",
     "domain": "roadandtrack.com",
-    "coverage": 2,
-    "points": [
-     "포르쉐 북미 CEO는 보급형 자동차 시장에서 떠나지 않을 것이라고 밝혔다.",
-     "2028년 출시 예정인 소형 화석 연료 SUV는 Macan으로 명명될 예정이다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Chinese Automaker Sees Strong Demand in Dubai, with Some Customers Ordering 20 Vehicles at a Time",
-    "link": "https://www.kitsapsun.com/press-release/story/835356/chinese-automaker-sees-strong-demand-in-dubai-with-some-customers-ordering-20-vehicles-at-a-time/",
-    "gnews": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOEM1V3RndGVVaU5HVUZfMnpodjNILWpXX2UzYjJVVHowMWt6ekN4blUxU01HQm0wOTQyWUpNVnY4QTZCRWhONG1VWlliQUVSRVlUTVY5SC1QY1lKNEtzM1g2YjdLNnlSYXhGSGRlcy1HYUw1NEkzaWlkNVEzMzctWDZiZ1pnbm9zRzcySUFiMExSNHJNR0ZhTXQtMHp4eWNKTVpXc1djbTZDWE5IcEdoaW90VjFPZmY3Zm1HalVlM01PQ1ZNZkllVTdzZ1NwVWZwVE5UU0RqMFZ6NVJmS1doNDlJTGs?oc=5",
-    "source": "Kitsap Sun",
-    "published": "2026-12-10T02:36:31+09:00",
+    "link": "https://www.lohud.com/press-release/story/265332/chinese-automaker-sees-strong-demand-in-dubai-with-some-customers-ordering-20-vehicles-at-a-time/",
+    "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWd1dVF1UmEwdEJuQXNQSTJGeTluZVU2b0pnMThseFJoTHlVU0Fma1ZTSnhpazg2QkpCeUR2SGdiTmtVVVpVbDUxOXc2eVI0ZVFGUjJyZjg0UDV4aXd4b2NWd1R3TnFJMzZ2LTdDaFB3QWFVWE5yUUpIMS1ISnh5b2JZV0VwSE5VTHFiV2d3ak1FQ1ZEZmFLZVlRVGhjVmJPaGwxbGNPV2lmdEMzRGF6c05Lc1UxSUh0NDdQZnczSkVaUVBCcEJpTy1BV0FEbmJsanBYN2w3LUwzMkJ0MGFF?oc=5",
+    "source": "The Journal News | lohud.com",
+    "published": "2026-12-10T02:56:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 브랜드, 두바이에서 높은 수요 기록",
+    "title_ko": "중국 자동차 제조업체는 두바이에서 수요가 많으며 일부 고객은 한 번에 20대의 차량을 주문합니다.",
     "translated": true,
     "summary_ko": "그러나 BYD와 GAC를 포함한 중국 브랜드가 아랍에미리트에서 입지를 확보하면서 전기 자동차도 도시의 자동차 환경의 일부가 되고 있습니다. 스텔라 리 부사장…",
     "companies": [],
     "topic": null,
-    "domain": "kitsapsun.com",
-    "coverage": 1,
+    "domain": "lohud.com",
+    "coverage": 1
+   },
+   {
+    "title": "First automakers revealed for the state’s biggest car event of the year",
+    "link": "https://www.mlive.com/business/2026/12/first-automakers-revealed-for-the-states-biggest-car-event-of-the-year.html",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFNEdHdSdW41UWhmQlRPbExlb25iaGl3cVhwOTRqRHhXem5faVlubThJU0Q3X3U2RVgtVGlTSFRuSVpTeFludlp5QWpOMnVHb0EyZ2lEaVBQUHBFZlZPdUhKUG9DX1ZfZVJCc0VLTHB0UnRyYUxrVURVbGVuWWtnR29nMDVMc056Q29pUkRCbDlFLTBWOTYzc1dsbGpiMkRnY0l5NnFTZFFaTHRWNGJhTG9jLWk?oc=5",
+    "source": "MLive.com",
+    "published": "2026-12-09T22:17:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "올해 최대 자동차 행사에 첫 자동차 제조사 참여 확정",
+    "translated": true,
+    "summary_ko": "디트로이트 - 디트로이트 모터쇼가 참가를 확정한 최초의 자동차 제조업체를 발표하면서 올해 최대 규모의 자동차 행사가 구체화되기 시작했습니다. 디트로이트 오토쇼는 2019년 11월 1일부터 개최됩니다.",
     "points": [
-     "중국 브랜드가 두바이에서 전기차 수요를 높이면서 시장 확대 중이다.",
-     "일부 고객이 한 번에 20대의 차량을 주문하는 등 인기다."
-    ]
+     "디트로이트 오토쇼에 참가를 확정한 최초의 자동차 제조사가 발표되었다.",
+     "디트로이트 오토쇼는 2019년 11월 1일부터 개최된다."
+    ],
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "mlive.com",
+    "coverage": 3
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -193,16 +211,16 @@
     "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
     "translated": true,
     "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
+    "points": [
+     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
+     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
+    ],
     "companies": [
      "폭스바겐"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4,
-    "points": [
-     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
-     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
-    ]
+    "coverage": 4
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
@@ -315,54 +333,29 @@
     "coverage": 7
    },
    {
-    "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
-    "link": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkdnMUcxcXdaTlB3VERrbWdDU2lfY1YxSm1kWDFrVGpoMEtPcTB6bU1OYUZBbEUyVjQ3X0NIRENBQ1M1dnhyTXNheE9qVmg5cndrTTk0d2JQUG1uSFlDRjlFMVlZTDItRGh0VC1oYWNwTGlSREpsNEhXajczSUhPeXg3cDNhUzRSdVNTSQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-09T00:44:00+09:00",
+    "title": "VW to Fold Financial Arm Into Bank in Restructuring Push",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/vw-to-fold-financial-arm-into-bank-in-latest-restructuring-push",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjNSd0Vmemo2Vm54VjlGRFpxWV9lU3RSblVYRDlXUzhYS2twU2VnR3NHeWl6RDNQY0psM3NoT1VxOHhUdWdFcDViOHhjQk02NEowY2gza2lINzZ2aDN6WmJKMnFtX0s0QmViRVVIUHVhTjFaUThwUzhNX2syeFNXcVBoOHktY3ZXSzJ5MmZsRkJISk9SdS02RUUxek8wUnJBeURqT1ViQlBMcGR3dUlkUGI4dDc?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-08T22:20:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 하이랜더 9X로 2027년 EREV 출시 준비",
+    "title_ko": "폭스바겐, 구조조정 추진에 금융부문을 은행으로 전환",
     "translated": true,
-    "summary_ko": "Toyota는 CATL 배터리와 Huawei의 스마트 조종석 설정을 사용하여 2027년에 판매 예정인 최초의 확장 범위 EV에 Highlander 명판을 사용할 예정입니다. 토요타, 하이랜더 9x 언제 출시…",
-    "points": [
-     "GAC 토요타는 2027년 초 하이랜더 9X를 통해 토요타 최초의 EREV를 출시할 계획이다.",
-     "하이랜더 9X는 CATL 배터리와 화웨이 기술을 적용해 1,000km 이상 주행 가능하다."
-    ],
+    "summary_ko": "폭스바겐 AG(Volkswagen AG)는 금융 업무를 간소화하기 위한 노력의 일환으로 금융 서비스 부문을 은행 부문으로 통합하여 금융 사업을 단순화하고 있습니다.",
     "companies": [
-     "도요타",
-     "GAC",
-     "CATL"
+     "폭스바겐"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2
-   },
-   {
-    "title": "Nice: Santa set to deliver gifts in a custom electric semi truck",
-    "link": "https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/",
-    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1ZQ01HRllVRjlySGJpRnd2X3Q0WnNxNFQyX1dOTXRUWUxacGd2SGx2TFpyQUdLUDktbDJSMUNmSU8ySVpzOTJJSDlCbFBwOGlyMEJHYndzYjhTWWlGdE5nb3lOYTJyMG5TWm9CSDlua0pwY1BBWHlCVlF4b2lhbTRtdFdIM3V4QUxFc09SWTItMHZhT1p6V1ZmSQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-08T21:16:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "산타, Mercedes-Benz 전기 세미 트럭으로 선물 배달 준비",
-    "translated": true,
-    "summary_ko": "다임러 직원들의 사기 진작을 위해 설계된 맞춤형 산타 트럭 전기 세미 트럭은 충전과 환호로 가득 차 있으며 직원들이 가족에게 개인 휴가 메시지를 전달합니다.",
-    "points": [
-     "산타가 Mercedes-Benz eActros 600 전기 세미 트럭으로 선물 배달을 할 예정이다.",
-     "eActros 600은 충전 시 최대 500km 주행이 가능한 대용량 배터리 팩을 탑재하였다."
-    ],
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 4
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests",
+  "electric vehicle OR EV site:electrek.co OR site:insideevs.com OR site:theverge.com OR site:techcrunch.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
