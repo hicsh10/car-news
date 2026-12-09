@@ -213,7 +213,7 @@
     "published": "2026-12-09T18:20:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "무디스가 전망을 부정적으로 하향함에 따라 Stellantis는 정크 상태에 가까워졌습니다.",
+    "title_ko": "무디스, 스텔란티스 전망 부정적 조정",
     "translated": true,
     "summary_ko": "평가 기관은 메모에서 전망 변경은 그룹의 2027년 수익성 회복에 대한 불확실성 증가와 조정된 2028년 목표 달성에 대한 위험을 반영한다고 밝혔습니다.",
     "companies": [
@@ -221,7 +221,11 @@
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "무디스는 스텔란티스의 전망을 부정적으로 하향 조정했다.",
+     "2027년 수익성 회복에 대한 불확실성이 증가했다."
+    ]
    },
    {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
