@@ -151,13 +151,17 @@
     "published": "2026-12-10T06:30:32+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "하원, 최소 2042년까지 미국 내 중국산 차량 금지 법안 통과",
+    "title_ko": "미국 하원, 중국산 차량 수입 금지 법안 통과",
     "translated": true,
     "summary_ko": "입법자들과 자동차 업계 경영진은 국가 안보상의 이유와 중국의 불공정한 사업 관행으로부터 미국 시장을 보호하기 위해 금지 조치가 필요하다고 말했습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "미국 하원은 중국, 러시아, 이란, 북한 차량 수입·판매·제조 금지 법안을 승인했다.",
+     "2026년 법안은 2026년 1월 1일 발효되며 2042년까지 적용되며 면제 가능성을 두고 있다."
+    ]
    },
    {
     "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
@@ -167,7 +171,7 @@
     "published": "2026-12-10T04:34:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차 수소전기차, 912마일 연속 주행해 토요타 세계신기록 경신",
+    "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
     "translated": true,
     "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
     "companies": [
@@ -176,7 +180,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
+     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
+    ]
    },
    {
     "title": "Porsche’s North American CEO Says the Brand Won’t Abandon Entry-Level Cars",
