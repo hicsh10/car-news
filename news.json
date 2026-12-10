@@ -156,7 +156,7 @@
     "published": "2026-12-10T23:59:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis의 Maserati 턴어라운드 계획에는 중국 제휴, 신제품 및 두바이 섬 포함",
+    "title_ko": "마세라티, 중국 제휴와 신차로 경영 전략 발표",
     "translated": true,
     "summary_ko": "마세라티는 2028년에 새로운 르반떼 SUV를, 2030년에는 콰트로포르테에서 영감을 받은 크로스오버를 계획하고 있습니다.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": "신차·제품",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "마세라티, 중국 자동차 제조사와 협력을 통해 생산 비용 20% 절감 및 투자 50% 감소 한다.",
+     "2028년 신형 레바nte SUV 출시로 턴어라운드 계획 본격화 한다."
+    ]
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
@@ -196,13 +200,17 @@
     "published": "2026-12-10T23:07:35+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "도널드 트럼프와의 거래로 캐나다 자동차 제조업체를 구할 수 있을까요?",
+    "title_ko": "캐나다 자동차 산업, 10만 명 이상 고용",
     "translated": true,
     "summary_ko": "캐나다의 자동차 및 자동차 부품 산업은 100,000명 이상의 직원을 고용하고 있습니다. 이는 국가 수출의 10%에 조금 못 미치는 수준입니다(차트 참조). 하지만 이 분야의 중요성은 수익 그 이상입니다. 그것 …",
     "companies": [],
     "topic": null,
     "domain": "economist.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "캐나다 자동차 및 부품 산업은 10만 명 이상의 직원을 고용하고 있다.",
+     "이 산업은 국가 수출의 약 10%를 차지하고 있다."
+    ]
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
