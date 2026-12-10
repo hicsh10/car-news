@@ -1,34 +1,19 @@
 {
- "updated": "2026-12-10T18:52:51.068286+09:00",
+ "updated": "2026-12-10T20:27:41.486715+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZGZZRWZLNTcyYkk3VmRNVk9XalU3dEhKdzFLRFV3UzlmdU5jZlc4aTZWYld5Q1RUazlnYkJyYnNVeU5qRzlEZEZZMHN5RTNGNE1ScDNrMklvT0VNV19fQnFjSC1fQQ?oc=5",
+    "title": "배터리산업협회, 직원 20여명 비위…조직 쇄신 추진",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66674",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RSFNZaFJfLVpydmI0czd6M0p5ZmFJcC1YVXZyZmlpWkxvRFcwbHIxQ1hWeVV5TC04OEtPM3JrRFlqT1h3OGFtelJHUTktM0hyZFFRYjhJRGVkc0wtck1RN21UdllPZw?oc=5",
     "source": "디일렉",
-    "published": "2026-12-10T18:11:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "thelec.kr",
-    "coverage": 1
-   },
-   {
-    "title": "“자율주행 시대, 주차장·도로 비워 도시 모습 바꾼다”",
-    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612101449466370823",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GRG5kNTRVdlFYU0lULVZWUTFDQTBTN0dLVWlOU2xHS0JMVTFMZjVvWGwtbUxySXlpVWJORWVYYzgxM1JSUW9rczZMQ1FNdk0wNTBjcm5vTEk5eE91Z29RRG5DRFgzZ21kVWhaWVUxc01RdTQ?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-10T17:32:48+09:00",
+    "published": "2026-12-10T19:12:16+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "m.dnews.co.kr",
-    "coverage": 1
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 7
    },
    {
     "title": "“한국형 벤츠트럭 경영 체질 완성…‘영업·서비스 혁신’과 ‘맞춤형 신차’로 승부하겠다”",
@@ -47,8 +32,8 @@
    },
    {
     "title": "미국 하원, 최소 2042년까지 중국차 미국 상륙 원천 차단 만장일치 통과…국내 업체, 반사이익 기대",
-    "link": "https://www.khan.co.kr/article/202612101655001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YmViTlRGckR4akZrRm5BZV9aYW5XTUdvWDVtT0NXTjZLdkpaSEY0M2kyMm1PMkJITW9EdjVPdzJ3NlozRGp2TzdyZWg4S1p6QWZFQUtyWk90UQ?oc=5",
+    "link": "https://www.khan.co.kr/article/202612101655001/amp",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tckJhRHNCZC1tdW5RR244UllTY1gtRGJYSUhqaEk0cGlDYnY1dldLWUI2OTV6dnV0Z3JkRlNmU285UUdlamVDSU83dmFfLVhpdnFHd055b3VTR0pVT0Uw?oc=5",
     "source": "경향신문",
     "published": "2026-12-10T16:55:00+09:00",
     "category": "domestic",
@@ -56,6 +41,19 @@
     "companies": [],
     "topic": null,
     "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "\"자율주행 기술이 미래 신도시 문화 결정한다\"",
+    "link": "https://www.topdaily.kr/articles/113425",
+    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaWFoNnZUR3FMQ0hCRnVFMlRZX01paHVJaFZCSmVkUE5fUnAxdFcycmNVT2ljLVFtc0VZZHA3ZFlaV2pQdXhhS1ZGa0RsNTlC?oc=5",
+    "source": "톱데일리",
+    "published": "2026-12-10T16:24:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "topdaily.kr",
     "coverage": 1
    },
    {
@@ -69,22 +67,6 @@
     "companies": [],
     "topic": "생산·공장",
     "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 中 중고차 시장서 존재감…中 잔존가치 ‘5위·7위’",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110896",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS0M4OU5ES3J0SWZ1cG9TNVVncTQyRzI3V3MyUS1RNVAzNGktVkhCUVpiT0ozMG56bGM0aVFDSmgwSTZkUVBiX0Q0TU53MVVzNTNyT0xCeUJ3VEVlYVFidjBCYw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-10T13:59:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
     "coverage": 1
    },
    {
@@ -133,6 +115,21 @@
     "coverage": 1
    },
    {
+    "title": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’",
+    "link": "https://newsfield.net/%EC%A0%95%EC%9D%98%EC%84%A0-%EC%83%81%EC%8B%9D%EC%9D%B4-%EB%B0%94%EB%A1%9C-%EC%84%9C%EB%8A%94-%EC%9D%BC%ED%84%B0-%EC%95%BD%EC%86%8D%ED%96%88%EC%A7%80%EB%A7%8C%ED%98%84%EB%8C%80%EC%B0%A8/",
+    "gnews": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMWVxNTZyV1VQd0dzQ0NQR3J2TkMyenVFMmE5UDhOTnZMWDBmc1ViMUdOSl9jUjVleWp2Um1lSjFKN213MGtZZG92bXppSWFaOTVSY2tjRHc4Q2hEVm5sV0JwRkhzcDUzTUJtQmtyMHhSR1NablRnanc1eVJXSEdqWUlNSWU2UmFJblFOeFd1b2p0MEM0Y1RvUkNHNE9QNmFmVW5tN3FBX2ppN2IyVFBVdkZ2b1dLZ2RGSUQwWE9PUFJmRW52T3g3UGUyX3FWRGo3dHI4T0xtZVU1SjBIR1NTeFFReEZXSGlkbzlWWUFwdExHVllEQjJldDB1U0w3V1NGOXBRZGJpUS1LcnV5ektSb1NaM2x0RktUT0VkYm9FbF9jejFybmJHWkROVnc3bGM5eWc?oc=5",
+    "source": "뉴스필드",
+    "published": "2026-12-10T09:12:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "newsfield.net",
+    "coverage": 2
+   },
+   {
     "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
     "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
     "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
@@ -145,29 +142,46 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 21
+    "coverage": 23
    }
   ],
   "global": [
    {
-    "title": "On This Day: Mary Barra becomes 1st woman to lead major automaker",
-    "link": "https://www.upi.com/Top_News/2026/12/10/On-This-Day-Mary-Barra-becomes-1st-woman-to-lead-major-automaker/9691796878572/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW4tc2VraUNBcFQwZmZrM2dLS01lcE14WURRcVkyMUhzQ2JWbjBkaU43UGF0LUxmNm9HNzBkOVVkVWFQcW1RTGw2UXVNTldNcFpPNm9rcGN1NDdkV2c5dTRCS1BUcTJYQUFUTlVyOUhXR0dxV0F2VmctNy1OMEM0aDNmVWZ3RjN2NDhyaXZ1TWdfT1BYenBSdjhCTWxMR242dVo3NGFIVGdsMUtNQy1lYTlUc25Nd1hMOUhj0gHAAUFVX3lxTE9qamhWVTlsbmtwMXBqQWdVNllNTnU1em8zWE9xUHY5U09uWFNpUlN0d1NmLTFIX21oNkRDZ29oUjE5eHZDekN5aWQzUFVVUTcxb0kxOExFd2pVaV9uNXpkdVJZYmJ1elJWc2NzVVRFbXdJWXhRZW5tcU9fLURneFBDcWgtbnpGYVRITlpJYlIwaEl4M1BldXd0YnJQdUZVbWRvWnJfd3NjbHdhTHlZNi1TenlXSTVjYWZINzdPQmEtTg?oc=5",
-    "source": "upi",
-    "published": "2026-12-10T17:00:07+09:00",
+    "title": "Asian carmaker acquires Mercedes-Benz and Nissan factory in Mexico",
+    "link": "https://latinlawyer.com/article/asian-carmaker-acquires-mercedes-benz-and-nissan-factory-in-mexico",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUldXaU9CVHY4cnRNRFZrSlZxbUhWUlhnVGNwbDBTN2dTSEc1YXB5S2kyNWh2Unl2WmpxREQzcmx3N3AwT0swTlkyUVNhdUE4eGdGa0JSV2RPZ29DWFN3NXlUNmxrbk4zT3dDRThIXzRxQkpUemlRaWdIOEQ3S2pwNy04SDh1MWF5aWg0UjV0OEZ1X2Nna3h4Q1JiUTRVNnM?oc=5",
+    "source": "Latin Lawyer",
+    "published": "2026-12-10T19:33:36+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메리 바라, 주요 자동차 회사 첫 여성 CEO로 임명",
+    "title_ko": "아시아 자동차 제조사, 멕시코 메르세데스-벤츠·닛산 공장 인수",
     "translated": true,
-    "summary_ko": "2013년 12월 10일, 메리 바라(Mary Barra)는 주요 자동차 회사를 이끄는 최초의 여성 CEO가 되었습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "upi.com",
-    "coverage": 3,
-    "points": [
-     "메리 바라가 2013년 12월 10일 주요 자동차 회사 CEO로 임명되었다.",
-     "메리 바라는 주요 자동차 제조사를 이끄는 최초의 여성 CEO가 되었다."
-    ]
+    "summary_ko": "DLA Piper(멕시코)는 베트남 전기 자동차 제조업체 VinFast가 공동 소유주인 독일 자동차 제조업체로부터 멕시코 자동차 제조 공장 COMPAS를 3억 7천만 달러에 인수하는 것에 대해 조언했습니다.",
+    "companies": [
+     "벤츠",
+     "닛산"
+    ],
+    "topic": "인사·경영",
+    "domain": "latinlawyer.com",
+    "coverage": 1
+   },
+   {
+    "title": "Are AI-powered robots German carmaker BMW's future?",
+    "link": "https://www.dw.com/en/are-ai-powered-robots-german-carmaker-bmws-future/video-80188651",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUxKUjZnRFFTQ0dfcWVUWEw3ZG94RTgzX2p6cFpmOFIzY01yVjJZZW91RHM5N1hJcjdLS2hYYjVvLWE4ZmVNWU81MTdFeFhKaExhQkVyU3F5OHFLR3VkbEpobG5tWWswcGF0YnF6WUd2a1Jud1A2OUF5OXBpX2NGWGE4Y0FTOW8tMm8zYlN1MA?oc=5",
+    "source": "DW.com",
+    "published": "2026-12-10T19:11:12+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "AI 기반 로봇은 독일 자동차 제조사 BMW의 미래인가?",
+    "translated": true,
+    "summary_ko": "BMW 파일럿 프로젝트는 라이프치히 공장에서 두 대의 휴머노이드 로봇을 테스트했습니다. 그것들은 새로운 산업 혁명의 일부입니까? 아니면 결국 고철로 남게 될까요?",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "dw.com",
+    "coverage": 1
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -187,7 +201,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
@@ -210,26 +224,6 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 5
-   },
-   {
-    "title": "Some carmakers keep hated Stop-Start tech despite end of federal rule",
-    "link": "https://www.detroitnews.com/story/business/autos/2026/12/10/carmakers-no-longer-have-to-include-stop-start-tech-but-some-still-do/92898738007/",
-    "gnews": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYld2b3JKcldTLVdIQUhQRjU5UEdZcWRtenM1Zm1kb2dMRzdLSXRaTU1zWHFpVEtUZVNGWmNHa2pGVHkyZGhScC0wOUhDOWdNVlZNcTdVamhoQlNjcjJTemlfVlB4d2VDZjU0YTZYaXVIWlFyRkxjZ3dWV0hkLVdiQWYzNjFSN0RucVZfczdtdDU2REVuVmw0dHQ0ZWNFOFBUcUN2MTQ5OTVId29hYTZlaVhIdkF1S0tscURRRXVfUE5sLUZPNGFIekJnQllkYzF5WHNLcHU2endqQQ?oc=5",
-    "source": "The Detroit News",
-    "published": "2026-12-10T14:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "일부 자동차 회사, Stop-Start 기술 계속 유지",
-    "translated": true,
-    "summary_ko": "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 자동차 제조업체는 이를 제거하는 데 소극적입니다.",
-    "points": [
-     "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 회사는 이를 제거하지 않음",
-     "일부 자동차 제조업체는 Stop-Start 기술을 계속 사용하고 있음"
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "detroitnews.com",
-    "coverage": 1
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -306,16 +300,16 @@
     "title_ko": "투자자 의심에 스텔란티스 주가 2021년 합병 이후 최저",
     "translated": true,
     "summary_ko": "무디스는 최근 스텔란티스의 채권 등급 전망을 부정적으로 낮추면서 2027년에도 계속되는 현금 소진이 대차대조표에 부담을 줄 수 있다고 경고했다.",
+    "points": [
+     "스텔란티스 주가 2021년 합병 이후 최저 수준으로 하락하며 투자자들의 복귀 의심이 커지고 있다.",
+     "600억 유로 턴어라운드 계획에 대한 의구심이 증가하며 신용등급 강등과 현금 부족 위험이 제기되고 있다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 6,
-    "points": [
-     "스텔란티스 주가 2021년 합병 이후 최저 수준으로 하락하며 투자자들의 복귀 의심이 커지고 있다.",
-     "600억 유로 턴어라운드 계획에 대한 의구심이 증가하며 신용등급 강등과 현금 부족 위험이 제기되고 있다."
-    ]
+    "coverage": 6
    },
    {
     "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
