@@ -1,22 +1,51 @@
 {
- "updated": "2026-12-10T08:55:00.755629+09:00",
+ "updated": "2026-12-10T10:07:46.832875+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차·기아가 비워둔 PHEV 시장…중국차가 파고든다",
-    "link": "https://zdnet.co.kr/view/?no=20261210002603",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9admdPTHhRTzRYbWNENlJpNG51RmZIUmNick1TRUdqYThEcVBGTEhrNUwwTl90TVRFRFM3bjlvektZV3plRldDRnRMUlQzekJkVW4tLVpn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-10T08:30:01+09:00",
+    "title": "내년 초 자율주행 실증도시 추가 공모",
+    "link": "https://www.cenews.co.kr/news/articleView.html?idxno=30025",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN29yMEhkaTN2N1NJaS12dDZoUGRJYXpQMmVnd0hfZ2tMY1JXNnFSUXU5MWRvWXpIM0J0VUJ5XzlvNHp0cWdUTkNLcEtISkphdzVrLVZFenZLUW9rSm54eFk5R3VKT2RjaUE?oc=5",
+    "source": "토목신문",
+    "published": "2026-12-10T09:50:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "cenews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "토요타 등 日 7대 완성차 R&D ‘3.6%’로 2년 연속 하락… BYD·테슬라에 추격 허용",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121008420563090c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlcwQmtfUFktZGdvX2FUMTl3bnl5VS1fYnJ2ZWktMEItUVdMNlhLdDYxeC1jeU1WM1Vwb0ZLeFByUFFFRzh5emxQTVlicnhhUnZieFVJaXVsU2hmRmlVeFF2VHRlVFF4ZU1tYWxYZ3ZaV0h2S0tDZXVmUW5aWF82djlR?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-10T08:43:31+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "도요타",
+     "BYD",
+     "테슬라"
     ],
-    "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
+    "topic": null,
+    "domain": "g-enews.com",
     "coverage": 1
+   },
+   {
+    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-10T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "신차·제품",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 18
    },
    {
     "title": "중국 자동차 수출 1,000만대 첫 돌파…자동차운반선 시장도 영향권",
@@ -29,7 +58,7 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "haesanews.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "조직문화 개선한다더니‥또 현대차 연구원 사망",
@@ -57,34 +86,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "thelec.kr",
-    "coverage": 2
-   },
-   {
-    "title": "강원 원주서 전기차 자가 충전시설 불‥다친 사람 없어",
-    "link": "https://imnews.imbc.com/news/2026/society/article/6872269_36918.html",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNVVUxYUM4S0tKaTBLWjg2d0wwSDZpWmVZZ1NxMTkzUW5yYjhiOHJVeXBfeXJETnFMaElrekZjSllHSk1HRGo3T0IzSUE3RlpjQlB6UU9GMXB3OUNfdUpYMGlWNll2M0xIS1c0X3puVU9JQ0RFeDhj0gF3QVVfeXFMTjJ6NlRtN0VYd0JnbE05aDVhZ2tGVW9LZlF6Sk53OUNnRzAzaWVKQmttbUZoVVhxNTRTMW43SW9maGdLRHNsVEl3U3ROQ1BWd2ZKb0hnbWJiOHpTYms2cnJwVXdZNXU1RENnbWFrVzFDVXpNNU1sZjA?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-10T07:01:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "imnews.imbc.com",
-    "coverage": 1
-   },
-   {
-    "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
-    "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261209_0003902386",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbtIBeEFVX3lxTE1RV1BIYmR4Z3JXUmMwNkFFUldXbWM3Tm8wSnE2UFRmX0l1QW5xa1VuNG40Y0RfYlhtWE5lQUpoRjZLOGs0ZndEbHA2UDJsLVphUHBkdDlhZWt1RnZLeVdTVUYzMTgzODV2SUxoMXRFQ3VGUklsLS1wbg?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-10T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "신차·제품",
-    "domain": "mobile.newsis.com",
     "coverage": 1
    },
    {
@@ -103,6 +104,19 @@
     "coverage": 1
    },
    {
+    "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261210004700098",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQtIBYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQg?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-10T03:04:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/newcar/estimate?Model=4563&Trims=98963",
     "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nLTF3aGI2YXlGaDRqdUFuQkdaTW5TWEItalBGeXd5ZlFBUHZFd1h5enhIbzF6eUtUcjdMTld2bkhTZWR6Q1F3U21yZGtxblF3NG9KeVN4YkVLOG10OXVXUGU3cUt0TENycUduazltSQ?oc=5",
@@ -113,19 +127,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "도이체방크 “2027년 자동차 업계 실적, 판매량보다 인플레이션이 좌우”",
-    "link": "https://kr.investing.com/news/stock-market-news/article-2204154",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WV2pYQTZyajJ5dUVIcTFTNW9aT3VvcTd6aWg4S2ZFdlpzTHVfQUpIQTJsVy1OSWg4Z2RwYjZtZWtZQ3FTUXRpVUNPQS02eXlFalVoam52RVRCOTJPcmpVem1feElMdW9aQTFLTEpHOWM?oc=5",
-    "source": "Investing.com 한국어",
-    "published": "2026-12-09T17:43:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "kr.investing.com",
     "coverage": 1
    },
    {
@@ -144,24 +145,20 @@
   ],
   "global": [
    {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3NaV0dFbWI4RDZmcnNCZlhObGNnUVlvSlpyVmlWN19JS0hWdDN2Q0J3Z2tmRENxTVVPNWplXzhqU1hqd0pPci1pejhSXzJ1WnJsMjVScFhFNzZTUVBvSTdHc0pLbVkwaUFvUWJDM1lZWHZiNEVvWnpQSlVNaFEtRE90QUfSAYoBQVVfeXFMUDBOclZfUnA2T1BUMFg0THc4MlRSV18xUVFZcUcxRXVsU1VNZFl0d3JYdkxwZWRVWGcxdG1odFlfby1fcGU2LWk5eHZSYVVySGdNOS15bzFtVXFEOUxVQjRYblpEeTNqVzNqNENVY3RBLU5vSWxJUVRqUWE1Mzg1Um5ITkdEanMyMERn?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-10T06:30:32+09:00",
+    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+    "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T07:52:18+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 하원, 중국산 차량 수입 금지 법안 통과",
+    "title_ko": "미국 하원, 중국 자동차 금지 법안 승인했지만 상원에서는 운명이 불확실함",
     "translated": true,
-    "summary_ko": "입법자들과 자동차 업계 경영진은 국가 안보상의 이유와 중국의 불공정한 사업 관행으로부터 미국 시장을 보호하기 위해 금지 조치가 필요하다고 말했습니다.",
-    "points": [
-     "미국 하원은 중국, 러시아, 이란, 북한 차량 수입·판매·제조 금지 법안을 승인했다.",
-     "2026년 법안은 2026년 1월 1일 발효되며 2042년까지 적용되며 면제 가능성을 두고 있다."
-    ],
+    "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "cnbc.com",
-    "coverage": 3
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
@@ -209,26 +206,6 @@
     "coverage": 3
    },
    {
-    "title": "Chinese Automaker Sees Strong Demand in Dubai, with Some Customers Ordering 20 Vehicles at a Time",
-    "link": "https://www.lohud.com/press-release/story/265332/chinese-automaker-sees-strong-demand-in-dubai-with-some-customers-ordering-20-vehicles-at-a-time/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWd1dVF1UmEwdEJuQXNQSTJGeTluZVU2b0pnMThseFJoTHlVU0Fma1ZTSnhpazg2QkpCeUR2SGdiTmtVVVpVbDUxOXc2eVI0ZVFGUjJyZjg0UDV4aXd4b2NWd1R3TnFJMzZ2LTdDaFB3QWFVWE5yUUpIMS1ISnh5b2JZV0VwSE5VTHFiV2d3ak1FQ1ZEZmFLZVlRVGhjVmJPaGwxbGNPV2lmdEMzRGF6c05Lc1UxSUh0NDdQZnczSkVaUVBCcEJpTy1BV0FEbmJsanBYN2w3LUwzMkJ0MGFF?oc=5",
-    "source": "The Journal News | lohud.com",
-    "published": "2026-12-10T02:56:24+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 브랜드, 두바이에서 높은 수요 기록",
-    "translated": true,
-    "summary_ko": "그러나 BYD와 GAC를 포함한 중국 브랜드가 아랍에미리트에서 입지를 확보하면서 전기 자동차도 도시의 자동차 환경의 일부가 되고 있습니다. 스텔라 리 부사장…",
-    "points": [
-     "중국 브랜드가 두바이에서 전기차 수요를 이끌고 있다.",
-     "일부 고객이 한 번에 20대의 차량을 주문하는 등 인기다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "lohud.com",
-    "coverage": 2
-   },
-   {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
     "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
     "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
@@ -271,6 +248,28 @@
     "topic": null,
     "domain": "autonews.com",
     "coverage": 2
+   },
+   {
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T08:18:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
+    "translated": true,
+    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
+    "points": [
+     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
+     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
+    ],
+    "companies": [
+     "GM"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 3
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -336,7 +335,7 @@
     ],
     "topic": "실적·판매",
     "domain": "autonews.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
