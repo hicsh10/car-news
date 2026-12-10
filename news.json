@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:53:05.690192+09:00",
+ "updated": "2026-12-11T08:57:31.051038+09:00",
  "categories": {
   "domestic": [
    {
@@ -44,7 +44,20 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 13
+    "coverage": 14
+   },
+   {
+    "title": "[GAM]中 전고체 배터리 '2027년 대전환'① 상용화 카운트다운, 수혜주 탐색 본격화",
+    "link": "https://www.newspim.com/news/view/20261210001081",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nMTF0dC1Ga29TQnJRRC1haWtvRElCbGhmV2hnVVkwV1A5aEttX0ppaGhVTjhQam42YkRWMTRtMHhsTmpiZjhRVWJ3TUJwOWo1S1pNQU1wOGtxQTN6?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-11T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 2
    },
    {
     "title": "기아 직원들 40만원 선물 받는다니 “우린 왜 안 주냐”…현대차 노조 반발",
@@ -73,21 +86,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "it.chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "“中 전기차, 5년 뒤 가치 없어질 것”… 前 폭스바겐 CEO 경고에 中 술렁",
-    "link": "https://www.g-enews.com/article/World/2026/12/202612101958526110c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLUZNQmduTEc2aG83bFRQQmtTTmxOSVFDS0Vmd3JLTmc0OTRSanl5SjU1akJfb2xreFkwZktSQmRaOUFfZTVvdkNiVUltNzFzbGplWDRaekg1RUMyaG1wVW9SSXhkeC1kQzFib0VHOURVU2V5b3FaZHExNjh4M1k4NA?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-11T06:25:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -193,28 +191,6 @@
     "coverage": 1
    },
    {
-    "title": "Turkish automaker Tofaş signs $750 million SUV deal with Stellantis",
-    "link": "https://www.dailysabah.com/business/economy/turkish-automaker-tofas-signs-750-million-suv-deal-with-stellantis",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHNXbVNVa1hRbFFGX3Npb3IwS2RrWVZlMVlmbHBmX1lMZ1UyOGtscDQyYXdmYkVxNXl4T3RoeFRJQUFhYVhVUkJ2dF9GZXhBdW9USnF4eUdsN25WY3JId0JNWEt1T1dDcjgzVTg3Y040Y2dDdU9UQ19sTEl1SXduNm1yamtaU0t4UFk5NTZ4OTNtVF9MR19NTGNLRm1xdVRZVFRPN0ctRzRhTTk2RHo4?oc=5",
-    "source": "Daily Sabah",
-    "published": "2026-12-11T01:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "터키 자동차 제조사, 스텔란티스와 SUV 제조 계약 체결",
-    "translated": true,
-    "summary_ko": "터키 자동차 제조업체인 Tofaş의 주가는 회사가 Stellantis Europe과 생산 계약 두 건을 체결한 후 목요일 급등했습니다.",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "실적·판매",
-    "domain": "dailysabah.com",
-    "coverage": 6,
-    "points": [
-     "토파쉬는 스텔란티스와 7억 5천만 달러 규모의 SUV 제조 계약을 체결했다.",
-     "2027년부터 2036년까지 약 100만 대의 차량을 생산하는 프로젝트를 진행한다."
-    ]
-   },
-   {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
     "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
@@ -295,6 +271,28 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T19:11:44+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
+    "translated": true,
+    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
+    "points": [
+     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
+     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 5
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
