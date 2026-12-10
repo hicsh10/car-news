@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-11T05:59:10.187674+09:00",
+ "updated": "2026-12-11T07:12:27.570668+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[GAM]中 전고체 배터리 '2027년 대전환'① 상용화 카운트다운, 수혜주 탐색 본격화",
+    "link": "https://www.newspim.com/news/view/20261210001081",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nMTF0dC1Ga29TQnJRRC1haWtvRElCbGhmV2hnVVkwV1A5aEttX0ppaGhVTjhQam42YkRWMTRtMHhsTmpiZjhRVWJ3TUJwOWo1S1pNQU1wOGtxQTN6?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-11T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newspim.com",
+    "coverage": 2
+   },
+   {
+    "title": "수입차가 키운 PHEV 시장…신차 공세 속 보조금 부재에 업계 '딜레마'",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003075",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bUlGY0FVUlJsbEZGREVkbGFXOHdIZ1hvLUFXTDRibHNlVzR6WjBQQW9yVTROUnJOdlVuem5GcTFfSjhrR25LX25QWk82YjcwdzVJek5YWEtJVE9mR1V5TkNTNnltak0xbktBVXJEQmbSAXRBVV95cUxQQVJCaEtZdjE4SFpTLVFVQnhmVE42b0k2ZEp2UDZ1bTViRmJyaEJydm1PYm1XNTAzaU1MUkt0OWFRRnlES1hMUWM1R3NVZGNWV1lhVjRwbjVVSVZkLVVwaVBDVDhBaG1aQkVwXzFOR1NWX1JEUw?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-11T06:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "it.chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "“中 전기차, 5년 뒤 가치 없어질 것”… 前 폭스바겐 CEO 경고에 中 술렁",
+    "link": "https://www.g-enews.com/article/World/2026/12/202612101958526110c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLUZNQmduTEc2aG83bFRQQmtTTmxOSVFDS0Vmd3JLTmc0OTRSanl5SjU1akJfb2xreFkwZktSQmRaOUFfZTVvdkNiVUltNzFzbGplWDRaekg1RUMyaG1wVW9SSXhkeC1kQzFib0VHOURVU2V5b3FaZHExNjh4M1k4NA?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-11T06:25:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
    {
     "title": "中 설 자리 잃은 자동차 부품사들, ‘마지막 보루’ 인도로 대이동",
     "link": "https://www.g-enews.com/article/World/2026/12/2026121019322018550c8c1c064d_1",
@@ -14,32 +55,6 @@
     "topic": null,
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "11월 세계 전기차 226만 대, 유럽 급증이 중국 부진 상쇄",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121021493049772bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWtqS2JQTWV1cUROWUU5c3EtNFhFNk43S1c1V3ZOeDI3OUtPVVdCUHJrQktvTXdibXhZUEdRem00Q1RsV0FWY19XaUJ0YXhHZmNMRktXd1dJblR0MzJGT0xIVVVMSVV5aEtEd2wwT2NJQndZNEFNb1dVNWlNTzlwS21n?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-11T03:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "배터리산업협회, `한·EU 배터리 산업협력 라운드테이블`… 내년 배터리 여권 의무화 공동 대응",
-    "link": "https://www.ddaily.co.kr/page/view/2026121017433927872",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PQnhLNHRtSklFZnc3RFpGYTJvTUt1QUwzcjl4VlRpSTlpa0hLVmhBV2ZhNVlFNGZHaFpoMFVqLWJVZE1UcWNraEd5V1c3UjNucm1zcWRwZWVyRjlqRl9tVUJNS04?oc=5",
-    "source": "디지털데일리",
-    "published": "2026-12-11T01:50:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "ddaily.co.kr",
-    "coverage": 3
    },
    {
     "title": "미국, 중국 자동차 2042년까지 진입 금지 추진…한국 자동차업계 기회와 과제",
@@ -98,19 +113,6 @@
     "coverage": 1
    },
    {
-    "title": "車반도체 부족에 생산 차질 잇따라…글로벌 완성차업체, 공급망 안정화 총력",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9icmRZVnMzSnBkaG1FMVJtWHR4V3FwOVBaN3lVa25RREUwRG94ZXpkT0RTampTNEktQ0pmZ3lMWXNfWEFiQmNTbE0zWnJKam9UUG1XTV8wdGx3QXZVZGFfSVl1Q1U?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9icmRZVnMzSnBkaG1FMVJtWHR4V3FwOVBaN3lVa25RREUwRG94ZXpkT0RTampTNEktQ0pmZ3lMWXNfWEFiQmNTbE0zWnJKam9UUG1XTV8wdGx3QXZVZGFfSVl1Q1U?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-10T15:41:32+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
     "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
     "link": "https://www.hankyung.com/article/202612101422i",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
@@ -139,10 +141,26 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 26
+    "coverage": 25
    }
   ],
   "global": [
+   {
+    "title": "Michigan auto industry under pressure from China, Southern states",
+    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-11T06:00:01+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미시간 자동차 산업, 중국과 남부 주로부터 압력 받아",
+    "translated": true,
+    "summary_ko": "미시간은 '자동차 도시'의 본고장이지만, 새로운 보고서에 따르면 미시간주는 중국과 남부 주와의 경쟁이 치열해지면서 이에 대응하기 위해 더 빠르게 움직여야 한다고 합니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
    {
     "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
     "link": "https://www.fool.com/coverage/better-buy/2026/12/10/general-motors-vs-stellantis-which-automaker-stock-is-a-better-buy-for-2027/",
@@ -226,7 +244,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -267,28 +285,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T19:11:44+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
-    "translated": true,
-    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
-    "points": [
-     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
-     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 5
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
@@ -358,16 +354,7 @@
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
