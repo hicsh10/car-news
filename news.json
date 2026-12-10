@@ -1,24 +1,71 @@
 {
- "updated": "2026-12-11T07:12:27.570668+09:00",
+ "updated": "2026-12-11T08:53:05.690192+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[GAM]中 전고체 배터리 '2027년 대전환'① 상용화 카운트다운, 수혜주 탐색 본격화",
-    "link": "https://www.newspim.com/news/view/20261210001081",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nMTF0dC1Ga29TQnJRRC1haWtvRElCbGhmV2hnVVkwV1A5aEttX0ppaGhVTjhQam42YkRWMTRtMHhsTmpiZjhRVWJ3TUJwOWo1S1pNQU1wOGtxQTN6?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-11T07:00:00+09:00",
+    "title": "전기차 베팅 흔들리고 중국서 밀리고…혼다·벤츠, 경영진 물갈이",
+    "link": "https://zdnet.co.kr/view/?no=20261211082613",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VNGx5ZzRxY2dMcF8xSjJSRHRaTHNzLXlTVktaSllwRERyYlRGREZkWFVELXJiMWsweUJrN1dZaWMyU2hvdE1Uem9iNzcySzFZRklYQUxB?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-11T08:33:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "혼다",
+     "벤츠"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "서산 자동차 산업, 기업 목소리에서 해법 찾는다, 민관 소통 본격화",
+    "link": "https://m.joongdo.co.kr/view.php?key=20261211010003928",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2S3lmMl9jdTBiNm9nbmlyS0UzeGljcUNFX1JsaGdZSmZaa1loMmVKSlpvakVmLWpiTHJudG1LOTNCOFdjN19PaHAzWDBnVmtGUnV5cllOLThRdGowODF1akRwLV8?oc=5",
+    "source": "중도일보",
+    "published": "2026-12-11T08:06:47+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
+    "topic": null,
+    "domain": "m.joongdo.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개",
+    "link": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
+    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzRuVEhrRzltTmV0UkRFY3dMcWp2cE0xS0l5ZmxhSWRkUEhaYWJxbVJjSjI5UWtlbmZYQUdCQS1NRGF4Nk1QZWRZVHdyeDlqTjJDRVdNNlJCeUxIUkUtck1KSmV3dTZSZ1I0TExubHpTeFRRVS0tT25uNHQwRXdNek1oelNtN1VsaXRwOVBjaUpRUjYtVlRRNg?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T08:01:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "신차·제품",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 13
+   },
+   {
+    "title": "기아 직원들 40만원 선물 받는다니 “우린 왜 안 주냐”…현대차 노조 반발",
+    "link": "https://www.sedaily.com/article/20125453",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94bi0tQ2p5Xzd3SjA4TGpaOFRjTXVwQjBQRU5SaURvTUV4MVdrQU9lZFRkaWRCeDl3Z1JqZ2V6WHhDcEhiNW5HMGpTZTJkLU5yTUHSAVNBVV95cUxOQjI0TVJLTEoxZHRWaFlmSHhMU0Mxb3NGMm44Z2R4SnRxUTlaTjlHV2hYVXRwRG95a2hZM1N3U2JpYzVPZF9xeWUwMGpzc3VCMUI2cw?oc=5",
+    "source": "서울경제",
+    "published": "2026-12-11T06:36:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "sedaily.com",
     "coverage": 2
    },
    {
     "title": "수입차가 키운 PHEV 시장…신차 공세 속 보조금 부재에 업계 '딜레마'",
-    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003075",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bUlGY0FVUlJsbEZGREVkbGFXOHdIZ1hvLUFXTDRibHNlVzR6WjBQQW9yVTROUnJOdlVuem5GcTFfSjhrR25LX25QWk82YjcwdzVJek5YWEtJVE9mR1V5TkNTNnltak0xbktBVXJEQmbSAXRBVV95cUxQQVJCaEtZdjE4SFpTLVFVQnhmVE42b0k2ZEp2UDZ1bTViRmJyaEJydm1PYm1XNTAzaU1MUkt0OWFRRnlES1hMUWM1R3NVZGNWV1lhVjRwbjVVSVZkLVVwaVBDVDhBaG1aQkVwXzFOR1NWX1JEUw?oc=5",
+    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003075",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBUkJoS1l2MThIWlMtUVVCeGZUTjZvSTZkSnZQNnVtNWJGYnJoQnJ2bU9ibVc1MDNpTUxSS3Q5YVFGeURLWExRYzVHc1VkY1ZXWWFWNHBuNVVJVmQtVXBpUENUOEFobVpCRXBfMU5HU1ZfUkRT0gF0QVVfeXFMUEFSQmhLWXYxOEhaUy1RVUJ4ZlRONm9JNmRKdlA2dW01YkZicmhCcnZtT2JtVzUwM2lNTFJLdDlhUUZ5REtYTFFjNUdzVWRjVldZYVY0cG41VUlWZC1VcGlQQ1Q4QWhtWkJFcF8xTkdTVl9SRFM?oc=5",
     "source": "IT조선",
     "published": "2026-12-11T06:30:00+09:00",
     "category": "domestic",
@@ -70,18 +117,19 @@
     "coverage": 1
    },
    {
-    "title": "‘출루왕’ 홍창기, LG 떠나 KIA로…4년 최대 100억원",
-    "link": "https://www.hani.co.kr/arti/sports/baseball/1291368.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVHpHODJLd1ZDSmdwRXF1Z041R3dTeENyY2FCUVRYSERYNzI0ZXhhYWhRbHV1S0xzWmVxU0dJNW1LaS13VEVLa1hFNl9lYWlUcW80X215a3ZXaXN2NU9kenFVMjI4QXc?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-10T19:20:00+09:00",
+    "title": "\"벤츠보다 좋다\" \"미쳤다\" 극찬…현대차 주주들 '화색' [분석+]",
+    "link": "https://www.hankyung.com/article/2026121022856",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNDRyZFU5UGJTSm1MVzZocFh4cHJ4RGpmaUtYdExybEExV3IxZjZBeVhQTXlvYy1MT2ZUZ1kzcE9BakxLMmdCekNocU84SjRabF80MkJYMlhMQQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-10T20:00:08+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "벤츠",
+     "현대차"
     ],
     "topic": null,
-    "domain": "hani.co.kr",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -98,50 +146,6 @@
     "topic": "신차·제품",
     "domain": "cvinfo.com",
     "coverage": 1
-   },
-   {
-    "title": "미국 하원, 최소 2042년까지 중국차 미국 상륙 원천 차단 만장일치 통과…국내 업체, 반사이익 기대",
-    "link": "https://www.khan.co.kr/article/202612101655001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YmViTlRGckR4akZrRm5BZV9aYW5XTUdvWDVtT0NXTjZLdkpaSEY0M2kyMm1PMkJITW9EdjVPdzJ3NlozRGp2TzdyZWg4S1p6QWZFQUtyWk90UQ?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-10T16:55:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
-    "link": "https://www.hankyung.com/article/202612101422i",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-10T11:36:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-10T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "신차·제품",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 25
    }
   ],
   "global": [
@@ -156,14 +160,14 @@
     "title_ko": "미시간 자동차 산업, 경쟁 심화와 생산 감소로 위기",
     "translated": true,
     "summary_ko": "미시간은 '자동차 도시'의 본고장이지만, 새로운 보고서에 따르면 미시간주는 중국과 남부 주와의 경쟁이 치열해지면서 이에 대응하기 위해 더 빠르게 움직여야 한다고 합니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "cnbc.com",
-    "coverage": 1,
     "points": [
      "미시간 자동차 산업이 경쟁 심화와 투자 감소로 위기에 처해 조정 필요하다.",
      "남부 주와 중국의 생산량 증가로 미시간 생산량은 2004년 대비 25% 감소했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "cnbc.com",
+    "coverage": 1
    },
    {
     "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
@@ -189,6 +193,24 @@
     "coverage": 1
    },
    {
+    "title": "Turkish automaker Tofaş signs $750 million SUV deal with Stellantis",
+    "link": "https://www.dailysabah.com/business/economy/turkish-automaker-tofas-signs-750-million-suv-deal-with-stellantis",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHNXbVNVa1hRbFFGX3Npb3IwS2RrWVZlMVlmbHBmX1lMZ1UyOGtscDQyYXdmYkVxNXl4T3RoeFRJQUFhYVhVUkJ2dF9GZXhBdW9USnF4eUdsN25WY3JId0JNWEt1T1dDcjgzVTg3Y040Y2dDdU9UQ19sTEl1SXduNm1yamtaU0t4UFk5NTZ4OTNtVF9MR19NTGNLRm1xdVRZVFRPN0ctRzRhTTk2RHo4?oc=5",
+    "source": "Daily Sabah",
+    "published": "2026-12-11T01:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "터키 자동차 제조사 토파쉬(Tofaş)는 스텔란티스(Stellantis)와 7억 5천만 달러 규모의 SUV 계약을 체결했습니다.",
+    "translated": true,
+    "summary_ko": "터키 자동차 제조업체인 Tofaş의 주가는 회사가 Stellantis Europe과 생산 계약 두 건을 체결한 후 목요일 급등했습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "dailysabah.com",
+    "coverage": 6
+   },
+   {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
     "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
@@ -211,26 +233,6 @@
     "coverage": 5
    },
    {
-    "title": "Can a deal with Donald Trump save Canada’s carmakers?",
-    "link": "https://www.economist.com/the-americas/2026/12/10/can-a-deal-with-donald-trump-save-canadas-carmakers",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnRrWmJpcmp0ZXVMRHRMeWtod2RPOExIOHdRUHh4MDNPbjFNbGl1Wnh6OE9GeTNva2N1dndndUtLSUd5UXlOTks5N3h5RWZOdV9vX0QyNzRqWDJ6T3JmdzBVbnNZdHl3dTVuZUcxcnZ0eE8yQ01ZTzhIQkhhbk0zU1JKTTBFWXpOeEFjZHNtQmplcjV1b0lhaDFjdkhvcVJKWFln?oc=5",
-    "source": "The Economist",
-    "published": "2026-12-10T23:07:35+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "캐나다 자동차 산업, 10만 명 이상 고용",
-    "translated": true,
-    "summary_ko": "캐나다의 자동차 및 자동차 부품 산업은 100,000명 이상의 직원을 고용하고 있습니다. 이는 국가 수출의 10%에 조금 못 미치는 수준입니다(차트 참조). 하지만 이 분야의 중요성은 수익 그 이상입니다. 그것 …",
-    "points": [
-     "캐나다 자동차 및 부품 산업은 10만 명 이상의 직원을 고용하고 있다.",
-     "이 산업은 국가 수출의 약 10%를 차지하고 있다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "economist.com",
-    "coverage": 1
-   },
-   {
     "title": "Uber launches EV charging features to get more drivers to go electric",
     "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUVBWTZFWUs3eEEweHNFdndMaUhvaVRxUVVGUXhBME1sd2kwX002UUQzTFJKR1MyMkdsdmpDbFE4X3BaeUQ3d0E3ajhiYUNvZ1lJQjltLVh0YVZ3Z1p3ZzRWQUVSRFkyQ3dIWHVjTGZ4S3hkeDQwSWIyYWRuakVTMG9QLXBQc3hZeW9ZSXhhT0VpTm5VV2NjWjZwNWNrWGpjbDFkUjZn?oc=5",
@@ -251,26 +253,6 @@
     "coverage": 4
    },
    {
-    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-    "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T16:43:41+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
-    "translated": true,
-    "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
-    "points": [
-     "미국 하원은 2042년까지 중국 자동차 수입 금지 법안을 만장일치로 승인했다.",
-     "이 법안은 수십 년 만에 가장 중요한 자동차 관련 법률로 평가받고 있다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
     "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
     "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
@@ -288,6 +270,26 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
+    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+    "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T06:31:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
+    "translated": true,
+    "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
+    "points": [
+     "미국 하원은 2042년까지 중국 자동차 수입 금지 법안을 만장일치로 승인했다.",
+     "이 법안은 수십 년 만에 가장 중요한 자동차 관련 법률로 평가받고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
     "coverage": 2
    },
    {
