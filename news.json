@@ -1,22 +1,80 @@
 {
- "updated": "2026-12-10T12:30:19.937932+09:00",
+ "updated": "2026-12-10T14:31:12.466967+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[단독]\"왜 기아만 선물 줘\"…기아 사장에 항의한 현대차 노조",
+    "title": "\"36초면 전기차 충전 끝\"…100C 전기차 배터리 나왔다",
+    "link": "https://zdnet.co.kr/view/?no=20261210132345",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GV1pDQ2cwMEdYS1dQcHptMGVQcXVNeUVlTlI5VjFYVHFUb2ZROG9HTmN5Y3RRR3dwb0toSzZ5NW1RY2FmRkwzQ3FjWE1fcWFzOElSSzVR?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-10T14:00:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[단독] '40만원 선물'에 발끈한 현대차 노조…기아 사장에 항의",
     "link": "https://www.hankyung.com/article/202612101422i",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
     "source": "한국경제",
-    "published": "2026-12-10T11:36:33+09:00",
+    "published": "2026-12-10T13:07:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아",
-     "현대차"
+     "현대차",
+     "기아"
     ],
     "topic": "인사·경영",
     "domain": "hankyung.com",
     "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 루크 동커볼케 디자인 아카이브 전시 내년 1월까지 연장",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/202612101259462753112616b072_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDl2ODQ2dGd6QVhUR1VscERzZTZQdnZQUERDeFFIMXoxcFdyQVBRZ2cweTJKM1E3Z2E1SGNPTUxsenpzUUI2TVY0RkwzNzRyNzlZRjRkYU9ILW9XRTFPS01wcjdJUjEyZjY5d0hJeWI0V0NhNTdqV0kyRDljdktTVF9OWEU?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-10T13:02:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "g-enews.com",
+    "coverage": 12
+   },
+   {
+    "title": "[자동차업계 동향] 기아ㆍ현대모비스 (12.10)",
+    "link": "https://www.weeklytoday.com/news/articleView.html?idxno=805230",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14MGhVSldUWVFkQnQwWHpLa3NxcTdFcmZxSHlnbmRVVDhJX2ZrRTlXS1RMcVhYS1R4Wlpkb2NmUk5RaWlRRVdmWlAtTnNTbWF6bkhvZjB0dUhMc3I0aUFWVk5HcUt5ei1vT1FmUGxYQQ?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-10T12:35:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대모비스"
+    ],
+    "topic": null,
+    "domain": "weeklytoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
+    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448959",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ak15QnUxLUQ3b3B5ODI0QUl6V2FoU21iTVNtZmdrTDhPdDY0aHd0UG1xTXhxMU1IcU1vdVFNYk5hb0FWQlp2OU9iY2xmNDhuQWotVVl5djZvOVJiZ2M2bjlZMl9UcXRUd0F1bndibkw?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-10T12:26:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "news.einfomax.co.kr",
+    "coverage": 2
    },
    {
     "title": "엠플러스, 유럽 우주·방산 배터리 기업에 장비 100억원 추가 수주",
@@ -29,32 +87,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electimes.com",
-    "coverage": 2
-   },
-   {
-    "title": "美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
-    "link": "https://kbthink.com/news-list/view.html?newsId=20261210102633383",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qbVBZVEk0SW83ODRYSUZfUGI5OFNHb0FKUngtM2JOX3U1OVdkR2VBVVVBUmJJNWFUREZMdTlBVERTZ2RyajlZaG5KU05YaFY4aHVYOFJqU3RTMFNmeTkxbmJVejFfUkZfbDV3ZU9KQVFodw?oc=5",
-    "source": "KB Think",
-    "published": "2026-12-10T10:26:32+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "kbthink.com",
-    "coverage": 2
-   },
-   {
-    "title": "EU, 한국산 자동차 부품 '유럽산' 인정 합의 불발…16일 재논의하기로",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110879",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sUTNfazRQVS1rQUlKYkZnSjdBelpadTl3elFkM203Tk85cEJNVmgxVThKLW1EUVBJdWxYSmF6eHpQQ0dDQWt1dlhfa0VTalI2U1c0MFRqOVJmQlJwOFVRNG11dw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-10T10:06:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "theguru.co.kr",
     "coverage": 2
    },
    {
@@ -71,16 +103,16 @@
     "coverage": 1
    },
    {
-    "title": "내년 초 자율주행 실증도시 추가 공모",
-    "link": "https://www.cenews.co.kr/news/articleView.html?idxno=30025",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN29yMEhkaTN2N1NJaS12dDZoUGRJYXpQMmVnd0hfZ2tMY1JXNnFSUXU5MWRvWXpIM0J0VUJ5XzlvNHp0cWdUTkNLcEtISkphdzVrLVZFenZLUW9rSm54eFk5R3VKT2RjaUE?oc=5",
-    "source": "토목신문",
-    "published": "2026-12-10T09:50:30+09:00",
+    "title": "중국차 '택갈이' 아니냐고?…작정하고 내놓은 신차 정체 [현장+]",
+    "link": "https://www.hankyung.com/article/202612100580g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuaU9RajA3eURramRNVTNJWTlpSVI3TTh3SnBmQm91bW9xN3VaNklfZk1LQkxnWlNmSGJKSThTelIzVW9QRi1xMGk2YzcyUHc5SWFZOXpqZVBZUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-10T09:00:05+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "cenews.co.kr",
+    "topic": "신차·제품",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -113,35 +145,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 28
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/newcar/estimate?Model=4563&Trims=98963",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nLTF3aGI2YXlGaDRqdUFuQkdaTW5TWEItalBGeXd5ZlFBUHZFd1h5enhIbzF6eUtUcjdMTld2bkhTZWR6Q1F3U21yZGtxblF3NG9KeVN4YkVLOG10OXVXUGU3cUt0TENycUduazltSQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-09T22:56:21+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "[단독] 현대차 연구소 또 '죽음'‥마지막 키워드는 \"괴롭힘\"",
-    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872187_37004.html",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRmU1SnFkZlFibUZnQXFmUndkaFNHZTQ5SnhXTzdocm8wekUtWnBuSkt0RjYtMWIyN2x2bE5MaGFpT1JYMnJmdllyaHozTTN1MFlJR1lreW9VSF9zZmo5M1JEQWhLbHVLUUVZOGo3WHo4RGFQWHc0c9IBeEFVX3lxTE10dGE0ZjdGdk1qQTFIazhBdjQteVNFQkotYkdDXzUycVFrZVlkRDR3QzBfSUZOMm0xRDZ0ZVpHRzgzcmZIamlpSG1Hc0pnbXBSdC1DZmxOcF9fMjNic1VoTi00cW5GXzR3Wk9wbTVlZ2NvcXVMU0hCWg?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-09T20:23:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "imnews.imbc.com",
-    "coverage": 1
+    "coverage": 27
    }
   ],
   "global": [
@@ -156,14 +160,14 @@
     "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
     "translated": true,
     "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 2,
     "points": [
      "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
      "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -186,26 +190,27 @@
     "coverage": 2
    },
    {
-    "title": "Porsche’s North American CEO Says the Brand Won’t Abandon Entry-Level Cars",
-    "link": "https://www.roadandtrack.com/news/a74654102/porsches-north-american-ceo-says-the-brand-wont-abandon-entry-level-cars/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1dtZEtUVXc3RlprcFQxWXNtRUNac0NUSmx6aDYwZDRCeTJ6RUxrbTh4RTVmUjh6N0pxR3REbDJXMERSSmMzS2llejV2RHoweUkwRWJzTUlpSENRRW1hVlF6a0JVV2RFVE0zaUhGTlp1WVZTQkUwTjZyRHRmZWZqUmJxU0pmeUNWMjZKOFJUZEFlTW9uWVY5VnB1dmp4V01XOHc3bTg4YWVGeHdUVnBuc2FKVE51cGR2?oc=5",
-    "source": "Road & Track",
-    "published": "2026-12-10T03:02:00+09:00",
+    "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+    "link": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3JfZGpTT3RxLWwyem9RVWVmMGZncXBrVlQtLTltcHg2MjM0XzZCa0t2Z3plUlp3R2xGX2VfdEZJd0FoSWZ0cDdkdEk3Z2pOOVVObW56LVF2cXMtUHZTVlJRelppTWhodGlBaWtWclFsWUZ1WXZTNEgxeFpFWG5XdnU5MlVfanNfME9xc0NmNWtYVTVhVmUwVW00enl6MFh0SmxPY193YzBXdw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-10T04:34:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포르쉐, 보급형 차량 포기 않겠다",
+    "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
     "translated": true,
-    "summary_ko": "자동차 제조업체는 상위 제품군에서 더 높은 거래 가격을 추진할 수 있지만 Macan과 같은 차량을 희생하지는 않습니다.",
+    "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
     "points": [
-     "포르쉐 북미 CEO는 보급형 자동차 시장에서 떠나지 않을 것이라고 밝혔다.",
-     "2028년 출시 예정인 소형 화석 연료 SUV는 Macan으로 명명될 예정이다."
+     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
+     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
     ],
     "companies": [
-     "포르쉐"
+     "현대차",
+     "도요타"
     ],
-    "topic": "인사·경영",
-    "domain": "roadandtrack.com",
-    "coverage": 3
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -227,7 +232,7 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 1
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
@@ -252,28 +257,6 @@
     "coverage": 1
    },
    {
-    "title": "Stellantis moves closer to junk status as Moody’s cuts outlook to negative",
-    "link": "https://www.autonews.com/stellantis/ane-stellantis-moodys-downgrade-junk-status-1209/",
-    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHB0UUh1eU9jLUJRZWxOdk42blo3RVd5ckxBOFMyWXlOVkJEQnZSaTM4NkduUEFOMXRVWnd4TGNVa0hVNlByWEJUR0g1MDVqX3VIaDVJWEx0RUdIbDZ6ZEJxVlRpT05xczh3Zkx3VExlTXFjbEYzSE5ZTlBoeFdfeDlhWHd6ZWxwaXoyc3Vn?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-09T18:20:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "무디스, 스텔란티스 전망 부정적 조정",
-    "translated": true,
-    "summary_ko": "평가 기관은 메모에서 전망 변경은 그룹의 2027년 수익성 회복에 대한 불확실성 증가와 조정된 2028년 목표 달성에 대한 위험을 반영한다고 밝혔습니다.",
-    "points": [
-     "무디스는 스텔란티스의 전망을 부정적으로 하향 조정했다.",
-     "2027년 수익성 회복에 대한 불확실성이 증가했다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "autonews.com",
-    "coverage": 2
-   },
-   {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
     "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
@@ -293,7 +276,7 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
@@ -315,7 +298,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 2
    },
    {
     "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
@@ -337,7 +320,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 1
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -361,11 +344,36 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
+   },
+   {
+    "title": "VW to Fold Financial Arm Into Bank in Restructuring Push",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/vw-to-fold-financial-arm-into-bank-in-latest-restructuring-push",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjNSd0Vmemo2Vm54VjlGRFpxWV9lU3RSblVYRDlXUzhYS2twU2VnR3NHeWl6RDNQY0psM3NoT1VxOHhUdWdFcDViOHhjQk02NEowY2gza2lINzZ2aDN6WmJKMnFtX0s0QmViRVVIUHVhTjFaUThwUzhNX2syeFNXcVBoOHktY3ZXSzJ5MmZsRkJISk9SdS02RUUxek8wUnJBeURqT1ViQlBMcGR3dUlkUGI4dDc?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-08T22:20:16+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, 금융부문 은행으로 통합",
+    "translated": true,
+    "summary_ko": "폭스바겐 AG(Volkswagen AG)는 금융 업무를 간소화하기 위한 노력의 일환으로 금융 서비스 부문을 은행 부문으로 통합하여 금융 사업을 단순화하고 있습니다.",
+    "points": [
+     "폭스바겐이 금융 서비스 부문을 은행 부문으로 통합했다.",
+     "금융 업무 간소화를 위한 구조조정 일환으로 진행했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
