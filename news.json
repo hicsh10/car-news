@@ -200,7 +200,7 @@
     "published": "2026-12-11T01:52:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "터키 자동차 제조사 토파쉬(Tofaş)는 스텔란티스(Stellantis)와 7억 5천만 달러 규모의 SUV 계약을 체결했습니다.",
+    "title_ko": "터키 자동차 제조사, 스텔란티스와 SUV 제조 계약 체결",
     "translated": true,
     "summary_ko": "터키 자동차 제조업체인 Tofaş의 주가는 회사가 Stellantis Europe과 생산 계약 두 건을 체결한 후 목요일 급등했습니다.",
     "companies": [
@@ -208,7 +208,11 @@
     ],
     "topic": "실적·판매",
     "domain": "dailysabah.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "토파쉬는 스텔란티스와 7억 5천만 달러 규모의 SUV 제조 계약을 체결했다.",
+     "2027년부터 2036년까지 약 100만 대의 차량을 생산하는 프로젝트를 진행한다."
+    ]
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
