@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-10T20:27:41.486715+09:00",
+ "updated": "2026-12-10T22:23:18.799511+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
+    "link": "https://stock.mk.co.kr/news/view/1215001",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMWVGampMZkh2QjZqaFpFdWZydlREVDc5QVNHWHdBdzZrZi04NHFlakRFNWRaTnBTMmVYc2FabnZ4bHE1ZTJXMzJTYk5VVmIyY1E?oc=5",
+    "source": "매일경제 마켓",
+    "published": "2026-12-10T21:13:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "stock.mk.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미국, 중국차 판매 2042년까지 막는다…현대차·기아에 기회 될까 - 전남일보|진일보",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092229",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bmJlQURCT0FGV0liMmxfcFpvUHl3cXZGSXhmcmZUaUozZ1E4WlMzZDYzejh0bVU4V000QjZMdXdXalR4cXdvaTNIZWx1X2F4ZGl0a1NEeWNsWERzTzBYTGdKYlFwZ0J0eXp1Y09xaw?oc=5",
+    "source": "전남일보|진일보",
+    "published": "2026-12-10T19:20:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "jnilbo.com",
+    "coverage": 1
+   },
    {
     "title": "배터리산업협회, 직원 20여명 비위…조직 쇄신 추진",
     "link": "https://www.thelec.kr/news/articleView.html?idxno=66674",
@@ -32,8 +61,8 @@
    },
    {
     "title": "미국 하원, 최소 2042년까지 중국차 미국 상륙 원천 차단 만장일치 통과…국내 업체, 반사이익 기대",
-    "link": "https://www.khan.co.kr/article/202612101655001/amp",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tckJhRHNCZC1tdW5RR244UllTY1gtRGJYSUhqaEk0cGlDYnY1dldLWUI2OTV6dnV0Z3JkRlNmU285UUdlamVDSU83dmFfLVhpdnFHd055b3VTR0pVT0Uw?oc=5",
+    "link": "https://www.khan.co.kr/article/202612101655001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YmViTlRGckR4akZrRm5BZV9aYW5XTUdvWDVtT0NXTjZLdkpaSEY0M2kyMm1PMkJITW9EdjVPdzJ3NlozRGp2TzdyZWg4S1p6QWZFQUtyWk90UQ?oc=5",
     "source": "경향신문",
     "published": "2026-12-10T16:55:00+09:00",
     "category": "domestic",
@@ -41,19 +70,6 @@
     "companies": [],
     "topic": null,
     "domain": "khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"자율주행 기술이 미래 신도시 문화 결정한다\"",
-    "link": "https://www.topdaily.kr/articles/113425",
-    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaWFoNnZUR3FMQ0hCRnVFMlRZX01paHVJaFZCSmVkUE5fUnAxdFcycmNVT2ljLVFtc0VZZHA3ZFlaV2pQdXhhS1ZGa0RsNTlC?oc=5",
-    "source": "톱데일리",
-    "published": "2026-12-10T16:24:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "topdaily.kr",
     "coverage": 1
    },
    {
@@ -67,22 +83,6 @@
     "companies": [],
     "topic": "생산·공장",
     "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "[자동차업계 동향] 기아ㆍ현대모비스 (12.10)",
-    "link": "https://www.weeklytoday.com/news/articleView.html?idxno=805230",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14MGhVSldUWVFkQnQwWHpLa3NxcTdFcmZxSHlnbmRVVDhJX2ZrRTlXS1RMcVhYS1R4Wlpkb2NmUk5RaWlRRVdmWlAtTnNTbWF6bkhvZjB0dUhMc3I0aUFWVk5HcUt5ei1vT1FmUGxYQQ?oc=5",
-    "source": "위클리오늘",
-    "published": "2026-12-10T12:35:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대모비스"
-    ],
-    "topic": null,
-    "domain": "weeklytoday.com",
     "coverage": 1
    },
    {
@@ -142,7 +142,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 23
+    "coverage": 26
    }
   ],
   "global": [
@@ -157,39 +157,37 @@
     "title_ko": "VinFast, 메르세데스-벤츠·닛산 멕시코 공장 37억 달러에 인수",
     "translated": true,
     "summary_ko": "DLA Piper(멕시코)는 베트남 전기 자동차 제조업체 VinFast가 공동 소유주인 독일 자동차 제조업체로부터 멕시코 자동차 제조 공장 COMPAS를 3억 7천만 달러에 인수하는 것에 대해 조언했습니다.",
+    "points": [
+     "베트남 전기차 제조사 VinFast가 메르세데스-벤츠와 닛산의 멕시코 공장 COMPAS를 3억 7천만 달러에 인수했다.",
+     "DLA Piper(멕시코)가 이 인수 거래에 대한 법적 조언을 제공했다."
+    ],
     "companies": [
      "벤츠",
      "닛산"
     ],
     "topic": "인사·경영",
     "domain": "latinlawyer.com",
-    "coverage": 1,
-    "points": [
-     "베트남 전기차 제조사 VinFast가 메르세데스-벤츠와 닛산의 멕시코 공장 COMPAS를 3억 7천만 달러에 인수했다.",
-     "DLA Piper(멕시코)가 이 인수 거래에 대한 법적 조언을 제공했다."
-    ]
+    "coverage": 1
    },
    {
-    "title": "Are AI-powered robots German carmaker BMW's future?",
-    "link": "https://www.dw.com/en/are-ai-powered-robots-german-carmaker-bmws-future/video-80188651",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUxKUjZnRFFTQ0dfcWVUWEw3ZG94RTgzX2p6cFpmOFIzY01yVjJZZW91RHM5N1hJcjdLS2hYYjVvLWE4ZmVNWU81MTdFeFhKaExhQkVyU3F5OHFLR3VkbEpobG5tWWswcGF0YnF6WUd2a1Jud1A2OUF5OXBpX2NGWGE4Y0FTOW8tMm8zYlN1MA?oc=5",
-    "source": "DW.com",
-    "published": "2026-12-10T19:11:12+09:00",
+    "title": "On This Day: Mary Barra becomes 1st woman to lead major automaker",
+    "link": "https://www.upi.com/Top_News/2026/12/10/On-This-Day-Mary-Barra-becomes-1st-woman-to-lead-major-automaker/9691796878572/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW4tc2VraUNBcFQwZmZrM2dLS01lcE14WURRcVkyMUhzQ2JWbjBkaU43UGF0LUxmNm9HNzBkOVVkVWFQcW1RTGw2UXVNTldNcFpPNm9rcGN1NDdkV2c5dTRCS1BUcTJYQUFUTlVyOUhXR0dxV0F2VmctNy1OMEM0aDNmVWZ3RjN2NDhyaXZ1TWdfT1BYenBSdjhCTWxMR242dVo3NGFIVGdsMUtNQy1lYTlUc25Nd1hMOUhj0gHAAUFVX3lxTE9qamhWVTlsbmtwMXBqQWdVNllNTnU1em8zWE9xUHY5U09uWFNpUlN0d1NmLTFIX21oNkRDZ29oUjE5eHZDekN5aWQzUFVVUTcxb0kxOExFd2pVaV9uNXpkdVJZYmJ1elJWc2NzVVRFbXdJWXhRZW5tcU9fLURneFBDcWgtbnpGYVRITlpJYlIwaEl4M1BldXd0YnJQdUZVbWRvWnJfd3NjbHdhTHlZNi1TenlXSTVjYWZINzdPQmEtTg?oc=5",
+    "source": "upi",
+    "published": "2026-12-10T17:00:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW, 라이프치히 공장에서 휴머노이드 로봇 테스트",
+    "title_ko": "메리 바라, 주요 자동차 회사 첫 여성 CEO로 임명",
     "translated": true,
-    "summary_ko": "BMW 파일럿 프로젝트는 라이프치히 공장에서 두 대의 휴머노이드 로봇을 테스트했습니다. 그것들은 새로운 산업 혁명의 일부입니까? 아니면 결국 고철로 남게 될까요?",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "dw.com",
-    "coverage": 1,
+    "summary_ko": "2013년 12월 10일, 메리 바라(Mary Barra)는 주요 자동차 회사를 이끄는 최초의 여성 CEO가 되었습니다.",
     "points": [
-     "BMW가 라이프치히 공장에서 두 대의 휴머노이드 로봇을 테스트했다.",
-     "AI 기반 로봇이 산업 혁명의 일부가 될지 여부를 검토 중이다."
-    ]
+     "메리 바라가 2013년 12월 10일 주요 자동차 회사 CEO로 임명되었다.",
+     "메리 바라는 주요 자동차 제조사를 이끄는 최초의 여성 CEO가 되었다."
+    ],
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "upi.com",
+    "coverage": 3
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -363,7 +361,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    }
   ]
  },
