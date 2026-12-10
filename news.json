@@ -157,13 +157,17 @@
     "published": "2026-12-10T17:00:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이날: 메리 바라(Mary Barra)가 주요 자동차 제조사를 이끄는 최초의 여성이 되었습니다.",
+    "title_ko": "메리 바라, 주요 자동차 회사 첫 여성 CEO로 임명",
     "translated": true,
     "summary_ko": "2013년 12월 10일, 메리 바라(Mary Barra)는 주요 자동차 회사를 이끄는 최초의 여성 CEO가 되었습니다.",
     "companies": [],
     "topic": null,
     "domain": "upi.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "메리 바라가 2013년 12월 10일 주요 자동차 회사 CEO로 임명되었다.",
+     "메리 바라는 주요 자동차 제조사를 이끄는 최초의 여성 CEO가 되었다."
+    ]
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -299,7 +303,7 @@
     "published": "2026-12-09T17:49:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "투자자들이 복귀에 의문을 제기하면서 자동차 대기업 Stellantis 주가는 2021년 합병 이후 최저 수준을 기록했습니다.",
+    "title_ko": "투자자 의심에 스텔란티스 주가 2021년 합병 이후 최저",
     "translated": true,
     "summary_ko": "무디스는 최근 스텔란티스의 채권 등급 전망을 부정적으로 낮추면서 2027년에도 계속되는 현금 소진이 대차대조표에 부담을 줄 수 있다고 경고했다.",
     "companies": [
@@ -307,7 +311,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "스텔란티스 주가 2021년 합병 이후 최저 수준으로 하락하며 투자자들의 복귀 의심이 커지고 있다.",
+     "600억 유로 턴어라운드 계획에 대한 의구심이 증가하며 신용등급 강등과 현금 부족 위험이 제기되고 있다."
+    ]
    },
    {
     "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
