@@ -153,7 +153,7 @@
     "published": "2026-12-11T01:55:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "제너럴 모터스 vs. 스텔란티스: 2027년에는 어느 자동차 제조업체 주식이 더 나은 매수인가?",
+    "title_ko": "2027년 자동차 주식 매수 비교",
     "translated": true,
     "summary_ko": "Stellantis는 향후 수익 측면에서 더 저렴해 보이지만 General Motors의 더 큰 잉여 현금 흐름으로 인해 선택이 훨씬 덜 명확해집니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "제너럴 모터스는 잉여 현금 흐름이 176억 달러로 재투자와 주주 수익에 유리하다.",
+     "스텔란티스는 2025년 회계연도에 243억 달러의 순손실을 기록하며 수익성에 약점을 보인다."
+    ]
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
