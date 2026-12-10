@@ -1,20 +1,61 @@
 {
- "updated": "2026-12-10T16:31:23.943603+09:00",
+ "updated": "2026-12-10T18:52:51.068286+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "'1조원 투입' 현대차그룹, 인도 자히라바드에 초대형 주행시험장·R&D 거점 구축",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110876",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nNWRGd3IxNmFlUHE4NzJHczI5bUNoc2lvMW5QeERjT3VGQk1kUFB0X3VfN1kyUHNtbWZEMmd2bVZEV0VzRlZPUzVKMTBMSnBBQlhaazBtY0dkdUtuUC1Ybktlaw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-10T16:05:57+09:00",
+    "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZGZZRWZLNTcyYkk3VmRNVk9XalU3dEhKdzFLRFV3UzlmdU5jZlc4aTZWYld5Q1RUazlnYkJyYnNVeU5qRzlEZEZZMHN5RTNGNE1ScDNrMklvT0VNV19fQnFjSC1fQQ?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-10T18:11:22+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "현대차"
     ],
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
+   {
+    "title": "“자율주행 시대, 주차장·도로 비워 도시 모습 바꾼다”",
+    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612101449466370823",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GRG5kNTRVdlFYU0lULVZWUTFDQTBTN0dLVWlOU2xHS0JMVTFMZjVvWGwtbUxySXlpVWJORWVYYzgxM1JSUW9rczZMQ1FNdk0wNTBjcm5vTEk5eE91Z29RRG5DRFgzZ21kVWhaWVUxc01RdTQ?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-10T17:32:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "m.dnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "“한국형 벤츠트럭 경영 체질 완성…‘영업·서비스 혁신’과 ‘맞춤형 신차’로 승부하겠다”",
+    "link": "https://www.cvinfo.com/news/articleView.html?idxno=32112",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNm5RX0tPRVh0WF94bDZlN2RBYkpnSGd2MmlsWV9hV2szZ3ptd3VqeTh6bndyaGhfT2paVzB2TTRFUW9pcXl4OTc1UlpseEJVM1FUSVg5a25sLWVPWktneGFTckJaT1k?oc=5",
+    "source": "상용차매거진",
+    "published": "2026-12-10T17:03:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "신차·제품",
+    "domain": "cvinfo.com",
+    "coverage": 1
+   },
+   {
+    "title": "미국 하원, 최소 2042년까지 중국차 미국 상륙 원천 차단 만장일치 통과…국내 업체, 반사이익 기대",
+    "link": "https://www.khan.co.kr/article/202612101655001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YmViTlRGckR4akZrRm5BZV9aYW5XTUdvWDVtT0NXTjZLdkpaSEY0M2kyMm1PMkJITW9EdjVPdzJ3NlozRGp2TzdyZWg4S1p6QWZFQUtyWk90UQ?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-10T16:55:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
     "topic": null,
-    "domain": "theguru.co.kr",
+    "domain": "khan.co.kr",
     "coverage": 1
    },
    {
@@ -31,17 +72,20 @@
     "coverage": 1
    },
    {
-    "title": "렌터카업계, 장기렌터카 자동차세 최대 13배 인상 반발… 16일 국회 앞 집회",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aNGpJZWNwWjNQZjAxd3ZUeUpYVThzdy1zUXNpc3FLSXd5SHNaU3JmNmwtd3VDTV91UmxtZ1ZHVWpaZ2xSdDNIaVpfSVozZFhoNWRkVkJ0UTJsSEh4VEHSAWNBVV95cUxOcUFSWm5MMU5kSkF4NnBkUUNhV09NcEdYc1ZiTGpXZGgtNVAyY2FNc0pQRzJoYzhMaWVsSzdMTkNNWXRmb21zUk1XN0lzcmViT1VPYXNGUVpsY21xUWl1a0NLWEU?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aNGpJZWNwWjNQZjAxd3ZUeUpYVThzdy1zUXNpc3FLSXd5SHNaU3JmNmwtd3VDTV91UmxtZ1ZHVWpaZ2xSdDNIaVpfSVozZFhoNWRkVkJ0UTJsSEh4VEHSAWNBVV95cUxOcUFSWm5MMU5kSkF4NnBkUUNhV09NcEdYc1ZiTGpXZGgtNVAyY2FNc0pQRzJoYzhMaWVsSzdMTkNNWXRmb21zUk1XN0lzcmViT1VPYXNGUVpsY21xUWl1a0NLWEU?oc=5",
-    "source": "스포츠경향",
-    "published": "2026-12-10T15:10:00+09:00",
+    "title": "현대차·기아, 中 중고차 시장서 존재감…中 잔존가치 ‘5위·7위’",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110896",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS0M4OU5ES3J0SWZ1cG9TNVVncTQyRzI3V3MyUS1RNVAzNGktVkhCUVpiT0ozMG56bGM0aVFDSmgwSTZkUVBiX0Q0TU53MVVzNTNyT0xCeUJ3VEVlYVFidjBCYw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-10T13:59:30+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "news.google.com",
-    "coverage": 2
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "theguru.co.kr",
+    "coverage": 1
    },
    {
     "title": "[자동차업계 동향] 기아ㆍ현대모비스 (12.10)",
@@ -89,51 +133,6 @@
     "coverage": 1
    },
    {
-    "title": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’",
-    "link": "https://newsfield.net/%EC%A0%95%EC%9D%98%EC%84%A0-%EC%83%81%EC%8B%9D%EC%9D%B4-%EB%B0%94%EB%A1%9C-%EC%84%9C%EB%8A%94-%EC%9D%BC%ED%84%B0-%EC%95%BD%EC%86%8D%ED%96%88%EC%A7%80%EB%A7%8C%ED%98%84%EB%8C%80%EC%B0%A8/",
-    "gnews": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMWVxNTZyV1VQd0dzQ0NQR3J2TkMyenVFMmE5UDhOTnZMWDBmc1ViMUdOSl9jUjVleWp2Um1lSjFKN213MGtZZG92bXppSWFaOTVSY2tjRHc4Q2hEVm5sV0JwRkhzcDUzTUJtQmtyMHhSR1NablRnanc1eVJXSEdqWUlNSWU2UmFJblFOeFd1b2p0MEM0Y1RvUkNHNE9QNmFmVW5tN3FBX2ppN2IyVFBVdkZ2b1dLZ2RGSUQwWE9PUFJmRW52T3g3UGUyX3FWRGo3dHI4T0xtZVU1SjBIR1NTeFFReEZXSGlkbzlWWUFwdExHVllEQjJldDB1U0w3V1NGOXBRZGJpUS1LcnV5ektSb1NaM2x0RktUT0VkYm9FbF9jejFybmJHWkROVnc3bGM5eWc?oc=5",
-    "source": "뉴스필드",
-    "published": "2026-12-10T09:12:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "newsfield.net",
-    "coverage": 1
-   },
-   {
-    "title": "중국차 '택갈이' 아니냐고?…작정하고 내놓은 신차 정체 [현장+]",
-    "link": "https://www.hankyung.com/article/202612100580g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuaU9RajA3eURramRNVTNJWTlpSVI3TTh3SnBmQm91bW9xN3VaNklfZk1LQkxnWlNmSGJKSThTelIzVW9QRi1xMGk2YzcyUHc5SWFZOXpqZVBZUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-10T09:00:05+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "토요타 등 日 7대 완성차 R&D ‘3.6%’로 2년 연속 하락… BYD·테슬라에 추격 허용",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121008420563090c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlcwQmtfUFktZGdvX2FUMTl3bnl5VS1fYnJ2ZWktMEItUVdMNlhLdDYxeC1jeU1WM1Vwb0ZLeFByUFFFRzh5emxQTVlicnhhUnZieFVJaXVsU2hmRmlVeFF2VHRlVFF4ZU1tYWxYZ3ZaV0h2S0tDZXVmUW5aWF82djlR?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-10T08:43:31+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "도요타",
-     "BYD",
-     "테슬라"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
     "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
     "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
@@ -146,10 +145,46 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 22
+    "coverage": 21
    }
   ],
   "global": [
+   {
+    "title": "On This Day: Mary Barra becomes 1st woman to lead major automaker",
+    "link": "https://www.upi.com/Top_News/2026/12/10/On-This-Day-Mary-Barra-becomes-1st-woman-to-lead-major-automaker/9691796878572/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW4tc2VraUNBcFQwZmZrM2dLS01lcE14WURRcVkyMUhzQ2JWbjBkaU43UGF0LUxmNm9HNzBkOVVkVWFQcW1RTGw2UXVNTldNcFpPNm9rcGN1NDdkV2c5dTRCS1BUcTJYQUFUTlVyOUhXR0dxV0F2VmctNy1OMEM0aDNmVWZ3RjN2NDhyaXZ1TWdfT1BYenBSdjhCTWxMR242dVo3NGFIVGdsMUtNQy1lYTlUc25Nd1hMOUhj0gHAAUFVX3lxTE9qamhWVTlsbmtwMXBqQWdVNllNTnU1em8zWE9xUHY5U09uWFNpUlN0d1NmLTFIX21oNkRDZ29oUjE5eHZDekN5aWQzUFVVUTcxb0kxOExFd2pVaV9uNXpkdVJZYmJ1elJWc2NzVVRFbXdJWXhRZW5tcU9fLURneFBDcWgtbnpGYVRITlpJYlIwaEl4M1BldXd0YnJQdUZVbWRvWnJfd3NjbHdhTHlZNi1TenlXSTVjYWZINzdPQmEtTg?oc=5",
+    "source": "upi",
+    "published": "2026-12-10T17:00:07+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "이날: 메리 바라(Mary Barra)가 주요 자동차 제조사를 이끄는 최초의 여성이 되었습니다.",
+    "translated": true,
+    "summary_ko": "2013년 12월 10일, 메리 바라(Mary Barra)는 주요 자동차 회사를 이끄는 최초의 여성 CEO가 되었습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "upi.com",
+    "coverage": 3
+   },
+   {
+    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+    "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T16:43:41+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
+    "translated": true,
+    "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
+    "points": [
+     "미국 하원은 2042년까지 중국 자동차 수입 금지 법안을 만장일치로 승인했다.",
+     "이 법안은 수십 년 만에 가장 중요한 자동차 관련 법률로 평가받고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
     "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
@@ -161,16 +196,16 @@
     "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
     "translated": true,
     "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
-    "companies": [
-     "혼다"
-    ],
-    "topic": "신차·제품",
-    "domain": "reuters.com",
-    "coverage": 5,
     "points": [
      "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
      "새 사장은 회사의 '젊음'을 되찾고자 한다."
-    ]
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 5
    },
    {
     "title": "Some carmakers keep hated Stop-Start tech despite end of federal rule",
@@ -183,14 +218,14 @@
     "title_ko": "일부 자동차 회사, Stop-Start 기술 계속 유지",
     "translated": true,
     "summary_ko": "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 자동차 제조업체는 이를 제거하는 데 소극적입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "detroitnews.com",
-    "coverage": 1,
     "points": [
      "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 회사는 이를 제거하지 않음",
      "일부 자동차 제조업체는 Stop-Start 기술을 계속 사용하고 있음"
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "detroitnews.com",
+    "coverage": 1
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -211,48 +246,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3NaV0dFbWI4RDZmcnNCZlhObGNnUVlvSlpyVmlWN19JS0hWdDN2Q0J3Z2tmRENxTVVPNWplXzhqU1hqd0pPci1pejhSXzJ1WnJsMjVScFhFNzZTUVBvSTdHc0pLbVkwaUFvUWJDM1lZWHZiNEVvWnpQSlVNaFEtRE90QUfSAYoBQVVfeXFMUDBOclZfUnA2T1BUMFg0THc4MlRSV18xUVFZcUcxRXVsU1VNZFl0d3JYdkxwZWRVWGcxdG1odFlfby1fcGU2LWk5eHZSYVVySGdNOS15bzFtVXFEOUxVQjRYblpEeTNqVzNqNENVY3RBLU5vSWxJUVRqUWE1Mzg1Um5ITkdEanMyMERn?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-10T06:30:32+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 하원, 중국산 차량 수입 금지 법안 통과",
-    "translated": true,
-    "summary_ko": "입법자들과 자동차 업계 경영진은 국가 안보상의 이유와 중국의 불공정한 사업 관행으로부터 미국 시장을 보호하기 위해 금지 조치가 필요하다고 말했습니다.",
-    "points": [
-     "미국 하원은 중국, 러시아, 이란, 북한 차량 수입·판매·제조 금지 법안을 승인했다.",
-     "2026년 법안은 2026년 1월 1일 발효되며 2042년까지 적용되며 면제 가능성을 두고 있다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "cnbc.com",
-    "coverage": 4
-   },
-   {
-    "title": "Porsche’s North American CEO Says the Brand Won’t Abandon Entry-Level Cars",
-    "link": "https://www.roadandtrack.com/news/a74654102/porsches-north-american-ceo-says-the-brand-wont-abandon-entry-level-cars/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1dtZEtUVXc3RlprcFQxWXNtRUNac0NUSmx6aDYwZDRCeTJ6RUxrbTh4RTVmUjh6N0pxR3REbDJXMERSSmMzS2llejV2RHoweUkwRWJzTUlpSENRRW1hVlF6a0JVV2RFVE0zaUhGTlp1WVZTQkUwTjZyRHRmZWZqUmJxU0pmeUNWMjZKOFJUZEFlTW9uWVY5VnB1dmp4V01XOHc3bTg4YWVGeHdUVnBuc2FKVE51cGR2?oc=5",
-    "source": "Road & Track",
-    "published": "2026-12-10T03:02:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포르쉐, 보급형 차량 포기 않겠다",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 상위 제품군에서 더 높은 거래 가격을 추진할 수 있지만 Macan과 같은 차량을 희생하지는 않습니다.",
-    "points": [
-     "포르쉐 북미 CEO는 보급형 자동차 시장에서 떠나지 않을 것이라고 밝혔다.",
-     "2028년 출시 예정인 소형 화석 연료 SUV는 Macan으로 명명될 예정이다."
-    ],
-    "companies": [
-     "포르쉐"
-    ],
-    "topic": "인사·경영",
-    "domain": "roadandtrack.com",
-    "coverage": 3
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -296,51 +289,47 @@
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
-    "title": "Stellantis shares fall below €3, their lowest since carmaker's inception in 2021",
-    "link": "https://www.reuters.com/markets/europe/stellantis-shares-dip-below-3-lowest-price-since-carmakers-inception-2021-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUNZSnRiRGd6d1oycHVSSVU2SmR5ek5nUXk0Z3V2Z3hVRlRoTExfVEZJd29TOU15OGJzazVTRWRLUWJXd0FVZkw4SlBSVlFsYkRDckxDaTdQYnJxZVppcFo5cU5tb00yNzJTXzNxNDVEemk3d3R4ZUs2eTY3NWhNM3VydXplM1VnemY1WHZWeUJtMkt5cm9LRkFyUWEzTzZjV2FuMHA2b0FKUEJoS1dhNlNBdVZNOXl0VTdWcVA3NGE4QQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T03:05:48+09:00",
+    "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+    "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rRTlBa2taMEFSQ1lzamJsVC1lZWtXbmI3VWRMNE5fOUE1c3pWWjZuWjQ5LTg3WTF6VEdXLVdCSDYzOHdOdzhKem9RU3ZvOTBlQ2dSb2hVU3padjIwQWlUSUhNWmYxVmVfdWs5Z2RURzdZd3loVndQdUN30gF_QVVfeXFMT2M1Q2NBSWl5NkRUOElHWGp2WTI3MFRzNUxmWDRkS0JJa3BZdDhMRzZWcU9qSWRtWE82eERCcnhKbk91S04tM3YwdVprUlhvTnFpWUpaOWVkeFpQWmd0TDExUW9aM0VsQ2p4RnE5Ymx4NURPbU91MUE5OVBtNl85dw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T17:49:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스 주가 2021년 창립 후 최저 가격 기록",
+    "title_ko": "투자자들이 복귀에 의문을 제기하면서 자동차 대기업 Stellantis 주가는 2021년 합병 이후 최저 수준을 기록했습니다.",
     "translated": true,
-    "summary_ko": "밀라노에 상장된 Stellantis의 주식은 화요일에 5% 하락한 €2.98($3.23)로 처음으로 €3 기준점 아래로 떨어졌으며 창립 이후 최저 가격을 기록했습니다.",
-    "points": [
-     "스텔란티스 주가 €2.98로 2021년 창립 이후 최저 가격을 기록했다.",
-     "주가는 화요일 5% 하락하며 €3 기준점 아래로 떨어졌다."
-    ],
+    "summary_ko": "무디스는 최근 스텔란티스의 채권 등급 전망을 부정적으로 낮추면서 2027년에도 계속되는 현금 소진이 대차대조표에 부담을 줄 수 있다고 경고했다.",
     "companies": [
      "스텔란티스"
     ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
     "coverage": 6
    },
    {
-    "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
-    "link": "https://www.autonews.com/ford/an-ford-lawsuits-bronco-sport-recall-1208/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcTRvSEFJd01FX0pieEZxWk1nemh1ZUY0TUt2eV9LOFl5WkxrckVnYTV4T29venFqd0I0MF9Rck1jczhGYWNEQTRpY3psNG5jNXhTRm9DYVo4eUdCX3EtYjlHZVFVckxOY1ltdnhVNUhPdEVwT0FTbXEtajk?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-09T01:07:00+09:00",
+    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
+    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T02:40:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 2명 사망 리콜 소송에 직면",
+    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
     "translated": true,
-    "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
+    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
     "points": [
-     "포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
-     "이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
+     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
+     "정비 가속화로 인력 감축 비용이 증가하고 있다."
     ],
     "companies": [
-     "포드"
+     "폭스바겐"
     ],
-    "topic": "실적·판매",
-    "domain": "autonews.com",
-    "coverage": 2
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 7
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
@@ -368,9 +357,7 @@
    }
   ]
  },
- "errors": [
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
