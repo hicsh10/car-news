@@ -172,13 +172,17 @@
     "published": "2026-12-10T22:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Uber, 더 많은 운전자가 전기차를 이용할 수 있도록 EV 충전 기능 출시",
+    "title_ko": "Uber, 운전자 위한 EV 충전 기능 출시",
     "translated": true,
     "summary_ko": "Uber로 충전 기능을 사용하면 운전자는 Uber 드라이버 앱 내에서 사용 가능한 충전기를 찾고, 가격을 비교하고, 충전 세션을 시작하고, 요금을 지불할 수 있습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Uber, 운전자가 EV 충전을 쉽게 할 수 있도록 앱 내 기능 출시",
+     "샌프란시스코 등에서 출시하며 충전 비용 40% 절감 가능"
+    ]
    },
    {
     "title": "Asian carmaker acquires Mercedes-Benz and Nissan factory in Mexico",
