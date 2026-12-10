@@ -153,13 +153,17 @@
     "published": "2026-12-10T09:01:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "플러그인 하이브리드 부진으로 글로벌 EV 판매량 2026년 최고치 기록",
+    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
     "translated": true,
     "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
+     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
+    ]
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
