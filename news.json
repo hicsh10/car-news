@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-11T00:31:03.843896+09:00",
+ "updated": "2026-12-11T02:19:01.450411+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "미국, 중국 자동차 2042년까지 진입 금지 추진…한국 자동차업계 기회와 과제",
+    "link": "http://www.nvp.co.kr/news/articleView.html?idxno=320020",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GWllPcnd4a3VYQ1BxZGdKWHF5NmQ1WTd0VkVLNGkyalZvWGN0TTVUVHhiNnVoMGh2VEZBSnc0WDkzX2RLY3l2NVhiam1nRVJBWTl6Qy1kTXRuSG5GRTdxQUtsNVdKdw?oc=5",
+    "source": "뉴스비전e",
+    "published": "2026-12-11T00:50:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "nvp.co.kr",
+    "coverage": 1
+   },
    {
     "title": "한국배터리산업협회 14억대 비위 의혹 적발…산업부 별도 감사",
     "link": "https://www.yna.co.kr/view/AKR20261210201400003",
@@ -16,46 +29,34 @@
     "coverage": 3
    },
    {
-    "title": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
-    "link": "https://stock.mk.co.kr/news/view/1215001",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMWVGampMZkh2QjZqaFpFdWZydlREVDc5QVNHWHdBdzZrZi04NHFlakRFNWRaTnBTMmVYc2FabnZ4bHE1ZTJXMzJTYk5VVmIyY1E?oc=5",
-    "source": "매일경제 마켓",
-    "published": "2026-12-10T21:13:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "stock.mk.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "미국, 중국차 판매 2042년까지 막는다…현대차·기아에 기회 될까 - 전남일보|진일보",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092229",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bmJlQURCT0FGV0liMmxfcFpvUHl3cXZGSXhmcmZUaUozZ1E4WlMzZDYzejh0bVU4V000QjZMdXdXalR4cXdvaTNIZWx1X2F4ZGl0a1NEeWNsWERzTzBYTGdKYlFwZ0J0eXp1Y09xaw?oc=5",
-    "source": "전남일보|진일보",
+    "title": "‘출루왕’ 홍창기, LG 떠나 KIA로…4년 최대 100억원",
+    "link": "https://www.hani.co.kr/arti/sports/baseball/1291368.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVHpHODJLd1ZDSmdwRXF1Z041R3dTeENyY2FCUVRYSERYNzI0ZXhhYWhRbHV1S0xzWmVxU0dJNW1LaS13VEVLa1hFNl9lYWlUcW80X215a3ZXaXN2NU9kenFVMjI4QXc?oc=5",
+    "source": "한겨레",
     "published": "2026-12-10T19:20:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
      "기아"
     ],
-    "topic": "실적·판매",
-    "domain": "jnilbo.com",
+    "topic": null,
+    "domain": "hani.co.kr",
     "coverage": 1
    },
    {
-    "title": "배터리산업협회, 직원 20여명 비위…조직 쇄신 추진",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66674",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RSFNZaFJfLVpydmI0czd6M0p5ZmFJcC1YVXZyZmlpWkxvRFcwbHIxQ1hWeVV5TC04OEtPM3JrRFlqT1h3OGFtelJHUTktM0hyZFFRYjhJRGVkc0wtck1RN21UdllPZw?oc=5",
+    "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=66666",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZGZZRWZLNTcyYkk3VmRNVk9XalU3dEhKdzFLRFV3UzlmdU5jZlc4aTZWYld5Q1RUazlnYkJyYnNVeU5qRzlEZEZZMHN5RTNGNE1ScDNrMklvT0VNV19fQnFjSC1fQQ?oc=5",
     "source": "디일렉",
-    "published": "2026-12-10T19:12:16+09:00",
+    "published": "2026-12-10T18:11:22+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "현대차"
+    ],
     "topic": "전기차·배터리",
     "domain": "thelec.kr",
-    "coverage": 7
+    "coverage": 1
    },
    {
     "title": "“한국형 벤츠트럭 경영 체질 완성…‘영업·서비스 혁신’과 ‘맞춤형 신차’로 승부하겠다”",
@@ -115,33 +116,56 @@
     "coverage": 1
    },
    {
-    "title": "미국 하원, 중국산 자동차 판매금지 법안 통과…2042년까지 시장 봉쇄 추진",
-    "link": "http://www.haesanews.com/news/articleView.html?idxno=153733",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSi1RV3V4Zm13anZuUjN6d3VwSEVoWHB2RW5IRS1BZ2hhcm5ldjNEQUJKOVBPZ2M3a0g4RmdMajV4azFlNWFzUXRKUVNZaW5kYnhfYTljOE1SYkVPdVk1UmNTZC1iUWVnNVgw?oc=5",
-    "source": "해사신문",
-    "published": "2026-12-10T10:03:39+09:00",
+    "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
+    "link": "https://www.hankyung.com/article/202612101422i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-10T11:36:33+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "haesanews.com",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/newcar/estimate?Model=4563&Trims=98963",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nLTF3aGI2YXlGaDRqdUFuQkdaTW5TWEItalBGeXd5ZlFBUHZFd1h5enhIbzF6eUtUcjdMTld2bkhTZWR6Q1F3U21yZGtxblF3NG9KeVN4YkVLOG10OXVXUGU3cUt0TENycUduazltSQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-09T22:56:21+09:00",
+    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-10T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "신차·제품",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 24
    }
   ],
   "global": [
+   {
+    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+    "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-10T23:59:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis의 Maserati 턴어라운드 계획에는 중국 제휴, 신제품 및 두바이 섬 포함",
+    "translated": true,
+    "summary_ko": "마세라티는 2028년에 새로운 르반떼 SUV를, 2030년에는 콰트로포르테에서 영감을 받은 크로스오버를 계획하고 있습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "신차·제품",
+    "domain": "cnbc.com",
+    "coverage": 2
+   },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
     "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
@@ -165,6 +189,22 @@
     "coverage": 5
    },
    {
+    "title": "Can a deal with Donald Trump save Canada’s carmakers?",
+    "link": "https://www.economist.com/the-americas/2026/12/10/can-a-deal-with-donald-trump-save-canadas-carmakers",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnRrWmJpcmp0ZXVMRHRMeWtod2RPOExIOHdRUHh4MDNPbjFNbGl1Wnh6OE9GeTNva2N1dndndUtLSUd5UXlOTks5N3h5RWZOdV9vX0QyNzRqWDJ6T3JmdzBVbnNZdHl3dTVuZUcxcnZ0eE8yQ01ZTzhIQkhhbk0zU1JKTTBFWXpOeEFjZHNtQmplcjV1b0lhaDFjdkhvcVJKWFln?oc=5",
+    "source": "The Economist",
+    "published": "2026-12-10T23:07:35+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "도널드 트럼프와의 거래로 캐나다 자동차 제조업체를 구할 수 있을까요?",
+    "translated": true,
+    "summary_ko": "캐나다의 자동차 및 자동차 부품 산업은 100,000명 이상의 직원을 고용하고 있습니다. 이는 국가 수출의 10%에 조금 못 미치는 수준입니다(차트 참조). 하지만 이 분야의 중요성은 수익 그 이상입니다. 그것 …",
+    "companies": [],
+    "topic": null,
+    "domain": "economist.com",
+    "coverage": 1
+   },
+   {
     "title": "Uber launches EV charging features to get more drivers to go electric",
     "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUVBWTZFWUs3eEEweHNFdndMaUhvaVRxUVVGUXhBME1sd2kwX002UUQzTFJKR1MyMkdsdmpDbFE4X3BaeUQ3d0E3ajhiYUNvZ1lJQjltLVh0YVZ3Z1p3ZzRWQUVSRFkyQ3dIWHVjTGZ4S3hkeDQwSWIyYWRuakVTMG9QLXBQc3hZeW9ZSXhhT0VpTm5VV2NjWjZwNWNrWGpjbDFkUjZn?oc=5",
@@ -175,37 +215,14 @@
     "title_ko": "Uber, 운전자 위한 EV 충전 기능 출시",
     "translated": true,
     "summary_ko": "Uber로 충전 기능을 사용하면 운전자는 Uber 드라이버 앱 내에서 사용 가능한 충전기를 찾고, 가격을 비교하고, 충전 세션을 시작하고, 요금을 지불할 수 있습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "techcrunch.com",
-    "coverage": 1,
     "points": [
      "Uber, 운전자가 EV 충전을 쉽게 할 수 있도록 앱 내 기능 출시",
      "샌프란시스코 등에서 출시하며 충전 비용 40% 절감 가능"
-    ]
-   },
-   {
-    "title": "Asian carmaker acquires Mercedes-Benz and Nissan factory in Mexico",
-    "link": "https://latinlawyer.com/article/asian-carmaker-acquires-mercedes-benz-and-nissan-factory-in-mexico",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUldXaU9CVHY4cnRNRFZrSlZxbUhWUlhnVGNwbDBTN2dTSEc1YXB5S2kyNWh2Unl2WmpxREQzcmx3N3AwT0swTlkyUVNhdUE4eGdGa0JSV2RPZ29DWFN3NXlUNmxrbk4zT3dDRThIXzRxQkpUemlRaWdIOEQ3S2pwNy04SDh1MWF5aWg0UjV0OEZ1X2Nna3h4Q1JiUTRVNnM?oc=5",
-    "source": "Latin Lawyer",
-    "published": "2026-12-10T19:33:36+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "VinFast, 메르세데스-벤츠·닛산 멕시코 공장 37억 달러에 인수",
-    "translated": true,
-    "summary_ko": "DLA Piper(멕시코)는 베트남 전기 자동차 제조업체 VinFast가 공동 소유주인 독일 자동차 제조업체로부터 멕시코 자동차 제조 공장 COMPAS를 3억 7천만 달러에 인수하는 것에 대해 조언했습니다.",
-    "points": [
-     "베트남 전기차 제조사 VinFast가 메르세데스-벤츠와 닛산의 멕시코 공장 COMPAS를 3억 7천만 달러에 인수했다.",
-     "DLA Piper(멕시코)가 이 인수 거래에 대한 법적 조언을 제공했다."
     ],
-    "companies": [
-     "벤츠",
-     "닛산"
-    ],
-    "topic": "인사·경영",
-    "domain": "latinlawyer.com",
-    "coverage": 1
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "techcrunch.com",
+    "coverage": 2
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -226,6 +243,26 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 3
+   },
+   {
+    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
+    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-10T09:01:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
+    "translated": true,
+    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
+    "points": [
+     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
+     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -294,28 +331,6 @@
     "coverage": 6
    },
    {
-    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T08:18:37+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
-    "translated": true,
-    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
-    "points": [
-     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
-     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 4
-   },
-   {
     "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
     "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
@@ -336,36 +351,10 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 7
-   },
-   {
-    "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
-    "link": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkdnMUcxcXdaTlB3VERrbWdDU2lfY1YxSm1kWDFrVGpoMEtPcTB6bU1OYUZBbEUyVjQ3X0NIRENBQ1M1dnhyTXNheE9qVmg5cndrTTk0d2JQUG1uSFlDRjlFMVlZTDItRGh0VC1oYWNwTGlSREpsNEhXajczSUhPeXg3cDNhUzRSdVNTSQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-09T00:44:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 하이랜더 9X로 2027년 EREV 출시 준비",
-    "translated": true,
-    "summary_ko": "Toyota는 CATL 배터리와 Huawei의 스마트 조종석 설정을 사용하여 2027년에 판매 예정인 최초의 확장 범위 EV에 Highlander 명판을 사용할 예정입니다. 토요타, 하이랜더 9x 언제 출시…",
-    "points": [
-     "GAC 토요타는 2027년 초 하이랜더 9X를 통해 토요타 최초의 EREV를 출시할 계획이다.",
-     "하이랜더 9X는 CATL 배터리와 화웨이 기술을 적용해 1,000km 이상 주행 가능하다."
-    ],
-    "companies": [
-     "도요타",
-     "GAC",
-     "CATL"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
    }
   ]
  },
- "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
