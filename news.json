@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10T22:23:18.799511+09:00",
+ "updated": "2026-12-11T00:31:03.843896+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "한국배터리산업협회 14억대 비위 의혹 적발…산업부 별도 감사",
+    "link": "https://www.yna.co.kr/view/AKR20261210201400003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1scmdWTTE2SHN4YTVNbjV5NEhrcG5wRjlvcTB1Z3NIOUFxXzlOeFJ2YjNqLUR1Q3R6TG1XeTl5aDQtUTZTSXpOb28zUmg3V0JqWTdwSkEyeVowbUXSAWBBVV95cUxPQkhGMi05by04S1M2bDdUVHN3MGtPTXBwZDRidmhzeU9FMnc2dmVHMVRWVzA3bE9vTmd1blluV3dFN2txdXl5ckJYQnNjS1kyZHY1dEQ0eFhzNlloNU5EeUw?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-10T21:56:22+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 3
+   },
    {
     "title": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
     "link": "https://stock.mk.co.kr/news/view/1215001",
@@ -86,19 +99,19 @@
     "coverage": 1
    },
    {
-    "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
-    "link": "https://www.hankyung.com/article/202612101422i",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-10T11:36:33+09:00",
+    "title": "[자동차업계 동향] 기아ㆍ현대모비스 (12.10)",
+    "link": "https://www.weeklytoday.com/news/articleView.html?idxno=805230",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14MGhVSldUWVFkQnQwWHpLa3NxcTdFcmZxSHlnbmRVVDhJX2ZrRTlXS1RMcVhYS1R4Wlpkb2NmUk5RaWlRRVdmWlAtTnNTbWF6bkhvZjB0dUhMc3I0aUFWVk5HcUt5ei1vT1FmUGxYQQ?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-10T12:35:13+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "기아",
-     "현대차"
+     "현대모비스"
     ],
-    "topic": "인사·경영",
-    "domain": "hankyung.com",
+    "topic": null,
+    "domain": "weeklytoday.com",
     "coverage": 1
    },
    {
@@ -115,37 +128,58 @@
     "coverage": 1
    },
    {
-    "title": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’",
-    "link": "https://newsfield.net/%EC%A0%95%EC%9D%98%EC%84%A0-%EC%83%81%EC%8B%9D%EC%9D%B4-%EB%B0%94%EB%A1%9C-%EC%84%9C%EB%8A%94-%EC%9D%BC%ED%84%B0-%EC%95%BD%EC%86%8D%ED%96%88%EC%A7%80%EB%A7%8C%ED%98%84%EB%8C%80%EC%B0%A8/",
-    "gnews": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMWVxNTZyV1VQd0dzQ0NQR3J2TkMyenVFMmE5UDhOTnZMWDBmc1ViMUdOSl9jUjVleWp2Um1lSjFKN213MGtZZG92bXppSWFaOTVSY2tjRHc4Q2hEVm5sV0JwRkhzcDUzTUJtQmtyMHhSR1NablRnanc1eVJXSEdqWUlNSWU2UmFJblFOeFd1b2p0MEM0Y1RvUkNHNE9QNmFmVW5tN3FBX2ppN2IyVFBVdkZ2b1dLZ2RGSUQwWE9PUFJmRW52T3g3UGUyX3FWRGo3dHI4T0xtZVU1SjBIR1NTeFFReEZXSGlkbzlWWUFwdExHVllEQjJldDB1U0w3V1NGOXBRZGJpUS1LcnV5ektSb1NaM2x0RktUT0VkYm9FbF9jejFybmJHWkROVnc3bGM5eWc?oc=5",
-    "source": "뉴스필드",
-    "published": "2026-12-10T09:12:49+09:00",
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/newcar/estimate?Model=4563&Trims=98963",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nLTF3aGI2YXlGaDRqdUFuQkdaTW5TWEItalBGeXd5ZlFBUHZFd1h5enhIbzF6eUtUcjdMTld2bkhTZWR6Q1F3U21yZGtxblF3NG9KeVN4YkVLOG10OXVXUGU3cUt0TENycUduazltSQ?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-09T22:56:21+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "newsfield.net",
-    "coverage": 2
-   },
-   {
-    "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-10T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "신차·제품",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 26
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
+    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T23:08:45+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
+    "translated": true,
+    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
+    "points": [
+     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
+     "새 사장은 회사의 '젊음'을 되찾고자 한다."
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 5
+   },
+   {
+    "title": "Uber launches EV charging features to get more drivers to go electric",
+    "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUVBWTZFWUs3eEEweHNFdndMaUhvaVRxUVVGUXhBME1sd2kwX002UUQzTFJKR1MyMkdsdmpDbFE4X3BaeUQ3d0E3ajhiYUNvZ1lJQjltLVh0YVZ3Z1p3ZzRWQUVSRFkyQ3dIWHVjTGZ4S3hkeDQwSWIyYWRuakVTMG9QLXBQc3hZeW9ZSXhhT0VpTm5VV2NjWjZwNWNrWGpjbDFkUjZn?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-12-10T22:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Uber, 더 많은 운전자가 전기차를 이용할 수 있도록 EV 충전 기능 출시",
+    "translated": true,
+    "summary_ko": "Uber로 충전 기능을 사용하면 운전자는 Uber 드라이버 앱 내에서 사용 가능한 충전기를 찾고, 가격을 비교하고, 충전 세션을 시작하고, 요금을 지불할 수 있습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "techcrunch.com",
+    "coverage": 1
+   },
    {
     "title": "Asian carmaker acquires Mercedes-Benz and Nissan factory in Mexico",
     "link": "https://latinlawyer.com/article/asian-carmaker-acquires-mercedes-benz-and-nissan-factory-in-mexico",
@@ -170,26 +204,6 @@
     "coverage": 1
    },
    {
-    "title": "On This Day: Mary Barra becomes 1st woman to lead major automaker",
-    "link": "https://www.upi.com/Top_News/2026/12/10/On-This-Day-Mary-Barra-becomes-1st-woman-to-lead-major-automaker/9691796878572/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW4tc2VraUNBcFQwZmZrM2dLS01lcE14WURRcVkyMUhzQ2JWbjBkaU43UGF0LUxmNm9HNzBkOVVkVWFQcW1RTGw2UXVNTldNcFpPNm9rcGN1NDdkV2c5dTRCS1BUcTJYQUFUTlVyOUhXR0dxV0F2VmctNy1OMEM0aDNmVWZ3RjN2NDhyaXZ1TWdfT1BYenBSdjhCTWxMR242dVo3NGFIVGdsMUtNQy1lYTlUc25Nd1hMOUhj0gHAAUFVX3lxTE9qamhWVTlsbmtwMXBqQWdVNllNTnU1em8zWE9xUHY5U09uWFNpUlN0d1NmLTFIX21oNkRDZ29oUjE5eHZDekN5aWQzUFVVUTcxb0kxOExFd2pVaV9uNXpkdVJZYmJ1elJWc2NzVVRFbXdJWXhRZW5tcU9fLURneFBDcWgtbnpGYVRITlpJYlIwaEl4M1BldXd0YnJQdUZVbWRvWnJfd3NjbHdhTHlZNi1TenlXSTVjYWZINzdPQmEtTg?oc=5",
-    "source": "upi",
-    "published": "2026-12-10T17:00:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메리 바라, 주요 자동차 회사 첫 여성 CEO로 임명",
-    "translated": true,
-    "summary_ko": "2013년 12월 10일, 메리 바라(Mary Barra)는 주요 자동차 회사를 이끄는 최초의 여성 CEO가 되었습니다.",
-    "points": [
-     "메리 바라가 2013년 12월 10일 주요 자동차 회사 CEO로 임명되었다.",
-     "메리 바라는 주요 자동차 제조사를 이끄는 최초의 여성 CEO가 되었다."
-    ],
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "upi.com",
-    "coverage": 3
-   },
-   {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
     "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
     "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
@@ -208,48 +222,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 3
-   },
-   {
-    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
-    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T16:19:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
-    "translated": true,
-    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
-    "points": [
-     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
-     "새 사장은 회사의 '젊음'을 되찾고자 한다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 5
-   },
-   {
-    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
-    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T09:01:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
-    "translated": true,
-    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
-    "points": [
-     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
-     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 2
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -318,6 +290,28 @@
     "coverage": 6
    },
    {
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94QTNIalNfM281dTRzeU1URGVGeEpOUjktMzdYZXFISlNGRGVEWFp4OW9VSF9xRUlnejBDbTZkWk5HUGota0ZwclEyV2x0aHo5QWxRWmdTcnNHd2pYQnVVdFhkZzk2ajhQOHV2azhEYkowdm44cFdVaUVINFjSAYIBQVVfeXFMUHZUWHZzdlYtR3RQbVhnaTJPdXFHU2pWWXJHa1FaSl9oamNKUnZNdXd6ekJhSGd5N1NlWVNhU1A5VVpxU1JzSGwyU2Q1Mm5lWjUtWE1Lelh0ZzJHWFBjMEFLdHQwUlZPLTBEaGo1RGQ4RzNRTkI4Sk1ucjkyamZvZ3JFdw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T08:18:37+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "GM CEO 메리 바라, 은퇴 계획 없음을 강조",
+    "translated": true,
+    "summary_ko": "제너럴모터스(GM) CEO 겸 회장 메리 바라(Mary Barra)는 화요일 디트로이트 자동차 제조사에서 즉각 은퇴할 계획이 없다고 밝혔다.",
+    "points": [
+     "메리 바라, 곧 은퇴할 것이라는 말을 경시하며 현재 회사 운영에 집중하고 있다고 밝혔다.",
+     "GM은 내부 후보자 선정을 위해 임원 검색 회사와 협력 중이며, 차기 CEO의 경험이 필요하다고 언급하지 않았다."
+    ],
+    "companies": [
+     "GM"
+    ],
+    "topic": "인사·경영",
+    "domain": "cnbc.com",
+    "coverage": 4
+   },
+   {
     "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
     "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
@@ -365,7 +359,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
