@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:19:01.450411+09:00",
+ "updated": "2026-12-11T04:00:55.850387+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,17 +16,17 @@
     "coverage": 1
    },
    {
-    "title": "한국배터리산업협회 14억대 비위 의혹 적발…산업부 별도 감사",
-    "link": "https://www.yna.co.kr/view/AKR20261210201400003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1scmdWTTE2SHN4YTVNbjV5NEhrcG5wRjlvcTB1Z3NIOUFxXzlOeFJ2YjNqLUR1Q3R6TG1XeTl5aDQtUTZTSXpOb28zUmg3V0JqWTdwSkEyeVowbUXSAWBBVV95cUxPQkhGMi05by04S1M2bDdUVHN3MGtPTXBwZDRidmhzeU9FMnc2dmVHMVRWVzA3bE9vTmd1blluV3dFN2txdXl5ckJYQnNjS1kyZHY1dEQ0eFhzNlloNU5EeUw?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-10T21:56:22+09:00",
+    "title": "中 연구진, 차세대 태양전지 개발… 전기차에 달면 하루 20㎞ 더 달려",
+    "link": "https://www.chosun.com/economy/tech_it/2026/12/11/IBVUWHO3ZNBJJDRL54NZQRHUAI/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLWdxR3JmRXFiQWpoU1NWNHNQNk04V3RLV01qd3VvbWJ2emtVZDlZZVlMYnJRYnVCS3l0Z2xMVWt1T05kQ2J3ZUJDSGZLaUVUS0I3OTZxZnhGT3FXaGNaSW1BMU1lNzZ0cXZMVmVOUUw3cGQ1a2NPWjFfY3cyMHRqTElXNA?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-11T00:34:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 3
+    "domain": "chosun.com",
+    "coverage": 1
    },
    {
     "title": "‘출루왕’ 홍창기, LG 떠나 KIA로…4년 최대 100억원",
@@ -100,22 +100,6 @@
     "coverage": 1
    },
    {
-    "title": "[자동차업계 동향] 기아ㆍ현대모비스 (12.10)",
-    "link": "https://www.weeklytoday.com/news/articleView.html?idxno=805230",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14MGhVSldUWVFkQnQwWHpLa3NxcTdFcmZxSHlnbmRVVDhJX2ZrRTlXS1RMcVhYS1R4Wlpkb2NmUk5RaWlRRVdmWlAtTnNTbWF6bkhvZjB0dUhMc3I0aUFWVk5HcUt5ei1vT1FmUGxYQQ?oc=5",
-    "source": "위클리오늘",
-    "published": "2026-12-10T12:35:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대모비스"
-    ],
-    "topic": null,
-    "domain": "weeklytoday.com",
-    "coverage": 1
-   },
-   {
     "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
     "link": "https://www.hankyung.com/article/202612101422i",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
@@ -132,6 +116,19 @@
     "coverage": 1
    },
    {
+    "title": "미국 하원, 중국산 자동차 판매금지 법안 통과…2042년까지 시장 봉쇄 추진",
+    "link": "http://www.haesanews.com/news/articleView.html?idxno=153733",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSi1RV3V4Zm13anZuUjN6d3VwSEVoWHB2RW5IRS1BZ2hhcm5ldjNEQUJKOVBPZ2M3a0g4RmdMajV4azFlNWFzUXRKUVNZaW5kYnhfYTljOE1SYkVPdVk1UmNTZC1iUWVnNVgw?oc=5",
+    "source": "해사신문",
+    "published": "2026-12-10T10:03:39+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "haesanews.com",
+    "coverage": 1
+   },
+   {
     "title": "제네시스, ‘더 뉴 G90’ 디자인 공개",
     "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal",
     "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
@@ -144,31 +141,28 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 24
+    "coverage": 26
    }
   ],
   "global": [
    {
-    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-    "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-10T23:59:50+09:00",
+    "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/10/general-motors-vs-stellantis-which-automaker-stock-is-a-better-buy-for-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmVKZTlzOU1nYVFjdm1VUXBJN1FIX1M0dkZQM3l2XzhsajdVb3ljcjJHMnBHT2t2Wno4d0ltSGprNEFHRG9vdGdnRk92OUZtTE4tS0Z0SzRGaE16TnhDcHUzZGhLTWR1NjlETmhRQjBDY1FXX1d1V2V0akNvU1lzdzZXLTN2RGZFaGtxRFF5ZjhjaU9xYTFlalppNzc2bHdXQS0tdnV2TEFLOExnUjNfUkRJQkJwSUxGVTJCQ2xxX0tBWUlUOThJ?oc=5",
+    "source": "The Motley Fool",
+    "published": "2026-12-11T01:55:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "마세라티, 중국 제휴와 신차로 경영 전략 발표",
+    "title_ko": "제너럴 모터스 vs. 스텔란티스: 2027년에는 어느 자동차 제조업체 주식이 더 나은 매수인가?",
     "translated": true,
-    "summary_ko": "마세라티는 2028년에 새로운 르반떼 SUV를, 2030년에는 콰트로포르테에서 영감을 받은 크로스오버를 계획하고 있습니다.",
+    "summary_ko": "Stellantis는 향후 수익 측면에서 더 저렴해 보이지만 General Motors의 더 큰 잉여 현금 흐름으로 인해 선택이 훨씬 덜 명확해집니다.",
     "companies": [
+     "GM",
      "스텔란티스"
     ],
-    "topic": "신차·제품",
-    "domain": "cnbc.com",
-    "coverage": 2,
-    "points": [
-     "마세라티, 중국 자동차 제조사와 협력을 통해 생산 비용 20% 절감 및 투자 50% 감소 한다.",
-     "2028년 신형 레바nte SUV 출시로 턴어라운드 계획 본격화 한다."
-    ]
+    "topic": null,
+    "domain": "fool.com",
+    "coverage": 2
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
@@ -203,14 +197,14 @@
     "title_ko": "캐나다 자동차 산업, 10만 명 이상 고용",
     "translated": true,
     "summary_ko": "캐나다의 자동차 및 자동차 부품 산업은 100,000명 이상의 직원을 고용하고 있습니다. 이는 국가 수출의 10%에 조금 못 미치는 수준입니다(차트 참조). 하지만 이 분야의 중요성은 수익 그 이상입니다. 그것 …",
-    "companies": [],
-    "topic": null,
-    "domain": "economist.com",
-    "coverage": 1,
     "points": [
      "캐나다 자동차 및 부품 산업은 10만 명 이상의 직원을 고용하고 있다.",
      "이 산업은 국가 수출의 약 10%를 차지하고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "economist.com",
+    "coverage": 1
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -250,7 +244,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 1
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -292,7 +286,29 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 5
+   },
+   {
+    "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
+    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNqTWE5b250OXVGSkpwLU9uODdiVTdJMEN5S0I2ZTZvb2U4UmgtOU5Pdl9fNm9rNHdrTElSeXJZUUNoZnV1c3BRd3NWVGsyaEVRV2RydmZ3b0FFMHgzX1dDNkxlbk03TjdwQkZxVHprcUFqNzE5MWlPRDV1Vk13LUNaOTJCWXQzb2xDaGVGNVhId1ZRNURuY0xhMlZLVDBzbVBTbWl4ZVdBRE43YXN4NnpueFBVdnc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T19:02:04+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 주가, 감원 비용 35억 유로 달성 후 상승",
+    "translated": true,
+    "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
+    "points": [
+     "폭스바겐 주가는 감원 비용 35억 유로 달성 후 1% 상승했다.",
+     "도이체방크 분석가들이 감원 가속화 관련 주가 상승을 분석했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Stellantis moves closer to junk status as Moody’s cuts outlook to negative",
@@ -336,29 +352,7 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 6
-   },
-   {
-    "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-    "link": "https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/",
-    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T02:40:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 38억 달러 규모 인력 감축 비용 발표",
-    "translated": true,
-    "summary_ko": "폭스바겐은 화요일에 2026년 감원과 관련된 비용으로 35억 유로(38억 달러)를 기록할 것이라고 밝혔으며, 유럽의 ...",
-    "points": [
-     "폭스바겐이 2026년 감원 관련 35억 유로(38억 달러) 비용을 발표했다.",
-     "정비 가속화로 인력 감축 비용이 증가하고 있다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 3
    }
   ]
  },
