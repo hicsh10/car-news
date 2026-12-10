@@ -153,13 +153,17 @@
     "published": "2026-12-11T06:00:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미시간 자동차 산업, 중국과 남부 주로부터 압력 받아",
+    "title_ko": "미시간 자동차 산업, 경쟁 심화와 생산 감소로 위기",
     "translated": true,
     "summary_ko": "미시간은 '자동차 도시'의 본고장이지만, 새로운 보고서에 따르면 미시간주는 중국과 남부 주와의 경쟁이 치열해지면서 이에 대응하기 위해 더 빠르게 움직여야 한다고 합니다.",
     "companies": [],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미시간 자동차 산업이 경쟁 심화와 투자 감소로 위기에 처해 조정 필요하다.",
+     "남부 주와 중국의 생산량 증가로 미시간 생산량은 2004년 대비 25% 감소했다."
+    ]
    },
    {
     "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
