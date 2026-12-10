@@ -158,7 +158,7 @@
     "published": "2026-12-10T16:19:04+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "혼다의 새 상사는 어려움을 겪고 있는 자동차 제조업체에서 '젊음'을 회복하고 싶어합니다.",
+    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
     "translated": true,
     "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
     "companies": [
@@ -166,7 +166,11 @@
     ],
     "topic": "신차·제품",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
+     "새 사장은 회사의 '젊음'을 되찾고자 한다."
+    ]
    },
    {
     "title": "Some carmakers keep hated Stop-Start tech despite end of federal rule",
@@ -176,13 +180,17 @@
     "published": "2026-12-10T14:02:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일부 자동차 제조업체는 연방 규정이 끝났음에도 불구하고 Stop-Start 기술을 계속 싫어합니다.",
+    "title_ko": "일부 자동차 회사, Stop-Start 기술 계속 유지",
     "translated": true,
     "summary_ko": "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 자동차 제조업체는 이를 제거하는 데 소극적입니다.",
     "companies": [],
     "topic": null,
     "domain": "detroitnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "트럼프 행정부는 2027년형 모델에서 자동 실속 기능을 제거했지만 일부 회사는 이를 제거하지 않음",
+     "일부 자동차 제조업체는 Stop-Start 기술을 계속 사용하고 있음"
+    ]
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
