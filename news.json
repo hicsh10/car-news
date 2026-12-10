@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-10T10:07:46.832875+09:00",
+ "updated": "2026-12-10T12:30:19.937932+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[단독]\"왜 기아만 선물 줘\"…기아 사장에 항의한 현대차 노조",
+    "link": "https://www.hankyung.com/article/202612101422i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-10T11:36:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "엠플러스, 유럽 우주·방산 배터리 기업에 장비 100억원 추가 수주",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=375927",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96RXdYbXAyRjhPOXRuTm0ycl9HRW5ieEtiem1Qb0VCbldteUJEcVFFTHBnaXdFbk1ZSWJBN3pQZDhYT3NqWkFVWVQ3Yzg5cHo5ZTJZWUpFYlAzdzN5bXBRUkQ5OGNkVFNGd3daVdIBcEFVX3lxTE9mVEZmeEV4R0ZZdFF4Tzd4cU81VWhJS3hQM1JNbi1QSkgxd0x1Ung5SVhYWW1ONDJ5VVdPMk1sRlNoOHJHT0tKNktKSDN0dm51eUFLYUNFbTg4dndwOGFkcjF3RWtlcDg2ckctNmZ6dHg?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-10T10:57:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electimes.com",
+    "coverage": 2
+   },
+   {
+    "title": "美하원, 中자동차 2042년까지 수입 금지안 통과…트럼프는 '노코멘트'",
+    "link": "https://kbthink.com/news-list/view.html?newsId=20261210102633383",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qbVBZVEk0SW83ODRYSUZfUGI5OFNHb0FKUngtM2JOX3U1OVdkR2VBVVVBUmJJNWFUREZMdTlBVERTZ2RyajlZaG5KU05YaFY4aHVYOFJqU3RTMFNmeTkxbmJVejFfUkZfbDV3ZU9KQVFodw?oc=5",
+    "source": "KB Think",
+    "published": "2026-12-10T10:26:32+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "kbthink.com",
+    "coverage": 2
+   },
+   {
+    "title": "EU, 한국산 자동차 부품 '유럽산' 인정 합의 불발…16일 재논의하기로",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110879",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sUTNfazRQVS1rQUlKYkZnSjdBelpadTl3elFkM203Tk85cEJNVmgxVThKLW1EUVBJdWxYSmF6eHpQQ0dDQWt1dlhfa0VTalI2U1c0MFRqOVJmQlJwOFVRNG11dw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-10T10:06:14+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "theguru.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "미국 하원, 중국산 자동차 판매금지 법안 통과…2042년까지 시장 봉쇄 추진",
+    "link": "http://www.haesanews.com/news/articleView.html?idxno=153733",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSi1RV3V4Zm13anZuUjN6d3VwSEVoWHB2RW5IRS1BZ2hhcm5ldjNEQUJKOVBPZ2M3a0g4RmdMajV4azFlNWFzUXRKUVNZaW5kYnhfYTljOE1SYkVPdVk1UmNTZC1iUWVnNVgw?oc=5",
+    "source": "해사신문",
+    "published": "2026-12-10T10:03:39+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "haesanews.com",
+    "coverage": 1
+   },
    {
     "title": "내년 초 자율주행 실증도시 추가 공모",
     "link": "https://www.cenews.co.kr/news/articleView.html?idxno=30025",
@@ -45,76 +113,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 18
-   },
-   {
-    "title": "중국 자동차 수출 1,000만대 첫 돌파…자동차운반선 시장도 영향권",
-    "link": "http://www.haesanews.com/news/articleView.html?idxno=153718",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcHdFT1dDQmJ5UG10cDhIUnN4T0tDMWdISm1NbmNId2JmTWd4dVpGRzJ0YndhQXphUkUxNjRldExvVWp0MlQweVM3eVdGS3g5U2p6NWc5OU10QUJ2ZHlVV3FkUnlVY0dwZTZV?oc=5",
-    "source": "해사신문",
-    "published": "2026-12-10T08:22:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "haesanews.com",
-    "coverage": 2
-   },
-   {
-    "title": "조직문화 개선한다더니‥또 현대차 연구원 사망",
-    "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872283_37012.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HcG5wbGRRVkVTTkJadGZOeXFIY0hGdGRieEo0QVRyNWt2MzgyV2Q2X3VkYUJHc3hvT2lhbmg2amZ4Q2ZIYTdoUDhGM3VWd2tJejUtVmRiczNPY3h3bGstUU5Rc2JiVENOc0xlQUlGSndFZksxbkMwSFlB0gF6QVVfeXFMTnFBcW5hbkNYZFNtSlV2Z1VJcUdlVnNlVDBBYUp4ZGxPSnJQeHFoN0l0TmNvM1JvOWFWMWQ3dlB6V0toRk9PWlpfcS1ha0xfVWl0bEQ4Q0U3N2REX2ZFMjJtckd5QnE1TWQ4YzFvQVFGUjltS29VUkREakE?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-10T07:44:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "imnews.imbc.com",
-    "coverage": 1
-   },
-   {
-    "title": "엠플러스, 유럽서 방산용 배터리 장비 100억원 추가 수주",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66616",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS1dPZ3JmWnF4YXVQUHhtT0Z1T1l3Zy1fVGlPeFZHRkpZMEZlQ3UyQVVKSmU4QzQtVVVQX0NYTXI1SXNRMmZyY3dZdHhZUDliMU56TUlVUnRWdjVBZ1hWdHdhUTV6UQ?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-10T07:43:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "thelec.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화",
-    "link": "https://www.chosun.com/international/us/2026/12/10/F7MREAJZ7RHQVEJPS4IAOV3YTM/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHBib3NOclAza21NbFk4NFZBMC1JR0R3NXdTUlp4QU5qeURmVVFsOWs4bGpuRFNiYnJtRXdGMXRQQ2RWajBjdG84Y3dQbnBpQVF0aGtMLXUzb1p3MXJRRGhyZHdzaC1nUTQzNWF5bVNhbkNMbzVwYzNaSGhGdG5uT09Zc0k?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-10T04:34:20+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261210004700098",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQtIBYEFVX3lxTE5yb0ZObUFIeEwzTnBqR3YwMU5kOFhFWnRVMXB3MWF4MTJQeFJEdUJzMFNTZEo1WEw0aHQ1dzRIVTBUWEFNY1pjQV8zLU0xZEVlZGpzaFpIQXRyU0RoQlhxQg?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-10T03:04:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 2
+    "coverage": 28
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -130,20 +129,38 @@
     "coverage": 1
    },
    {
-    "title": "반도체 쓸어가는 AI…자동차업계는 확보에 ‘골머리’",
-    "link": "https://www.newstomato.com/readnews.aspx?no=1323576",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZcldMdFc0WGt5RlFSeER5WXphMExtZmMwZ2JzaU16TlNCSm8xTnNJUlZhT0ZtUFJmcUtzODNWZE9ZWS02N2F0VXp5ZzlTajltOGlWOHUtWjBmdGlaVXZtTg?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-09T14:55:16+09:00",
+    "title": "[단독] 현대차 연구소 또 '죽음'‥마지막 키워드는 \"괴롭힘\"",
+    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872187_37004.html",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRmU1SnFkZlFibUZnQXFmUndkaFNHZTQ5SnhXTzdocm8wekUtWnBuSkt0RjYtMWIyN2x2bE5MaGFpT1JYMnJmdllyaHozTTN1MFlJR1lreW9VSF9zZmo5M1JEQWhLbHVLUUVZOGo3WHo4RGFQWHc0c9IBeEFVX3lxTE10dGE0ZjdGdk1qQTFIazhBdjQteVNFQkotYkdDXzUycVFrZVlkRDR3QzBfSUZOMm0xRDZ0ZVpHRzgzcmZIamlpSG1Hc0pnbXBSdC1DZmxOcF9fMjNic1VoTi00cW5GXzR3Wk9wbTVlZ2NvcXVMU0hCWg?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-09T20:23:51+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "newstomato.com",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "imnews.imbc.com",
     "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
+    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-10T09:01:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "플러그인 하이브리드 부진으로 글로벌 EV 판매량 2026년 최고치 기록",
+    "translated": true,
+    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
     "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
@@ -155,37 +172,14 @@
     "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
     "translated": true,
     "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 2,
     "points": [
      "미국 하원은 2042년까지 중국 자동차 수입 금지 법안을 만장일치로 승인했다.",
      "이 법안은 수십 년 만에 가장 중요한 자동차 관련 법률로 평가받고 있다."
-    ]
-   },
-   {
-    "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
-    "link": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3JfZGpTT3RxLWwyem9RVWVmMGZncXBrVlQtLTltcHg2MjM0XzZCa0t2Z3plUlp3R2xGX2VfdEZJd0FoSWZ0cDdkdEk3Z2pOOVVObW56LVF2cXMtUHZTVlJRelppTWhodGlBaWtWclFsWUZ1WXZTNEgxeFpFWG5XdnU5MlVfanNfME9xc0NmNWtYVTVhVmUwVW00enl6MFh0SmxPY193YzBXdw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T04:34:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
-    "translated": true,
-    "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
-    "points": [
-     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
-     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
     ],
-    "companies": [
-     "현대차",
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Porsche’s North American CEO Says the Brand Won’t Abandon Entry-Level Cars",
@@ -230,6 +224,28 @@
     "topic": "인사·경영",
     "domain": "cnbc.com",
     "coverage": 4
+   },
+   {
+    "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
+    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNqTWE5b250OXVGSkpwLU9uODdiVTdJMEN5S0I2ZTZvb2U4UmgtOU5Pdl9fNm9rNHdrTElSeXJZUUNoZnV1c3BRd3NWVGsyaEVRV2RydmZ3b0FFMHgzX1dDNkxlbk03TjdwQkZxVHprcUFqNzE5MWlPRDV1Vk13LUNaOTJCWXQzb2xDaGVGNVhId1ZRNURuY0xhMlZLVDBzbVBTbWl4ZVdBRE43YXN4NnpueFBVdnc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T19:02:04+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 주가, 감원 비용 35억 유로 달성 후 상승",
+    "translated": true,
+    "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
+    "points": [
+     "폭스바겐 주가는 감원 비용 35억 유로 달성 후 1% 상승했다.",
+     "도이체방크 분석가들이 감원 가속화 관련 주가 상승을 분석했다."
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Stellantis moves closer to junk status as Moody’s cuts outlook to negative",
@@ -317,29 +333,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 6
-   },
-   {
-    "title": "Ford faces class action lawsuits over recall linked to 2 deaths",
-    "link": "https://www.autonews.com/ford/an-ford-lawsuits-bronco-sport-recall-1208/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcTRvSEFJd01FX0pieEZxWk1nemh1ZUY0TUt2eV9LOFl5WkxrckVnYTV4T29venFqd0I0MF9Rck1jczhGYWNEQTRpY3psNG5jNXhTRm9DYVo4eUdCX3EtYjlHZVFVckxOY1ltdnhVNUhPdEVwT0FTbXEtajk?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-09T01:07:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 2명 사망 리콜 소송에 직면",
-    "translated": true,
-    "summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
-    "points": [
-     "포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
-     "이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "실적·판매",
-    "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 7
    },
    {
     "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
