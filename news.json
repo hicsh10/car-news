@@ -1,21 +1,37 @@
 {
- "updated": "2026-12-12T05:21:49.589846+09:00",
+ "updated": "2026-12-12T06:54:33.488754+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
-    "link": "https://www.chosun.com/economy/industry-company/2026/12/12/NNXJY7ZEFBFVRGCWDNROOR3L3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-12T00:43:00+09:00",
+    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
+    "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-12T06:23:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "기아"
     ],
     "topic": null,
-    "domain": "chosun.com",
-    "coverage": 11
+    "domain": "mt.co.kr",
+    "coverage": 4
+   },
+   {
+    "title": "[수입차 Pick] 한국토요타, 사회공헌 인정받아…지커, 7X 팝업스토어",
+    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212946",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsSmFSZVgzYnFFb0NMR0UwVGYtMVpzTmRnVkFsak50OTA5dXNTRllsb0p5SC1rcWlQaVo0TGxCa1pSZDhwZ2ZqLVk1VHAxU01qOE1QT1JYQ09YVFhOLTFSWnJKelBTdGE2SEJz?oc=5",
+    "source": "라이센스뉴스",
+    "published": "2026-12-12T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "도요타",
+     "지리"
+    ],
+    "topic": null,
+    "domain": "lcnews.co.kr",
+    "coverage": 1
    },
    {
     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
@@ -29,21 +45,6 @@
     "topic": "정책·규제",
     "domain": "yna.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
-    "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-12T00:19:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 4
    },
    {
     "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
@@ -72,6 +73,21 @@
     "coverage": 1
    },
    {
+    "title": "현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명",
+    "link": "https://www.chosun.com/national/regional/2026/12/11/45KEJVSO2FDPTCVQ26ASGDGKA4/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0t6VFNxdVI1OS14R0kyb1lQdzVmMDBtWEg4azVZVDlwN182dnJyYmdGcU1GVTRSZml6SGc1bjJYNkZYQm55NFQyQ29YWTlSMU9KX1VUR25rLTJROHhudEVodEo2eDRJV0xVc3Jrc0oyWGJDU0pkWmFnOUthcGNlb1NuYkNFQQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-11T20:51:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "chosun.com",
+    "coverage": 7
+   },
+   {
     "title": "지리·체리·SAIC 중국 완성차… 국내 업체 통해 시장 공략 본격화",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102902",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dGFidDBQMWhwOVdLdUpNVXMtT0pNZkhoY3RzTVdBRE0xZTgzVDZwemdQcUctdVZyUk04aHRKdjJra05DclFfY181Nm1aZ2R0TDFwbUs1Ry1jOHFR?oc=5",
@@ -87,6 +103,21 @@
     "coverage": 1
    },
    {
+    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+    "link": "https://www.hankyung.com/article/2026121150771",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-11T17:40:29+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 10
+   },
+   {
     "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
     "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
@@ -100,48 +131,40 @@
     "coverage": 1
    },
    {
-    "title": "[단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명",
-    "link": "https://www.ajunews.com/view/20261211161444274",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUkJhQW9pdHpDQmUtV1NSQkdCRWs4MzlGRDZpQnAxTXFuclBYSWZKOTVVTEN4U2FzcjlzWWRpZ3RqN1hpbmdTOGROeHZIWWs0ZkNWdG5sUGNrd9IBWEFVX3lxTE1yVWQyMDNzU0pSVUZocTVoQ2RrNVhvNmJEWk1iaXVSZEZodGx6YTJUUzFUV3BFTUd1bDBnZ2gxVl9IVFFYQ1Nrd05MMDBoQkh0UjJoNlZLZzM?oc=5",
-    "source": "아주경제",
-    "published": "2026-12-11T16:31:13+09:00",
+    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T11:31:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "현대차그룹"
     ],
-    "topic": "생산·공장",
-    "domain": "ajunews.com",
-    "coverage": 3
-   },
-   {
-    "title": "AI발 칩플레이션에 자동차 업계 떤다",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=03066806645677536&mediaCodeNo=257",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3kwVE5KZlJocXhjd1dCV1RGejNYckNtLWh6Q1I4VnpNakVYWTJJbHlWM1FGTXRZWHRjSzNFVVNEbElBNlE4dmFQTkhsNElHNzNfX1hFYzVwTy1tV2VZMUJQSXp0YTFjaWplSlExRFMwb2s2Z283RHFYdUYxbnE0bQ?oc=5",
-    "source": "이데일리",
-    "published": "2026-12-11T15:09:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "edaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
-    "link": "https://www.insidevina.com/news/articleView.html?idxno=44726",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lU1FYR1JVOUpjN2xkUTEwUG5McHo5YU42ekpxTmtwX09vdDk2ajhDSFd6OWFPRHFxRlgxOVRFRElURTJzcDcxLW53LThiNk5RTXVDaGh6cnFUSlpWMk5ZOHV1UDFyb0xHbDlKbg?oc=5",
-    "source": "인사이드비나",
-    "published": "2026-12-11T09:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "insidevina.com",
-    "coverage": 1
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 6
    }
   ],
   "global": [
+   {
+    "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
+    "link": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUszQV94cksyTVdFWWNhb0Q1ZWt6MV9KaUQzZVdDaU5Md0d4UUlORmJRb3hLbFpJcFhjWlZlSzhrd2RwTVprRXAxa0FLSTZ2M3VBcUl1aTVwRnZGTUZQNVJ2X3VEbFRuTG5ZZjdOV1JocUFCSWZENXV1MURDTGE3UF9lbC0?oc=5",
+    "source": "Car and Driver",
+    "published": "2026-12-12T04:49:54+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국 제조업을 구축하면서 Xterra의 복귀를 최소 2029년으로 추진하고 있습니다.",
+    "translated": true,
+    "summary_ko": "오랫동안 기다려온 Xterra의 복귀가 지연된 것은 자동차 제조업체가 미국 제조 시설에 10억 달러 이상을 투자했기 때문입니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": null,
+    "domain": "caranddriver.com",
+    "coverage": 1
+   },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
     "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
@@ -310,7 +333,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -331,26 +354,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-    "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T06:31:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
-    "translated": true,
-    "summary_ko": "수요일 미국 하원은 미국에서 최소 2042년까지 중국 자동차를 금지하는 법안을 음성 투표로 만장일치로 통과시켰습니다. 이는 수십 년 만에 가장 중요한 자동차 법안입니다.",
-    "points": [
-     "미국 하원은 2042년까지 중국 자동차 수입 금지 법안을 만장일치로 승인했다.",
-     "이 법안은 수십 년 만에 가장 중요한 자동차 관련 법률로 평가받고 있다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 4
    }
   ]
  },
