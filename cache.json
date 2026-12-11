@@ -69,7 +69,15 @@
 "summary_en": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
 "title_ko": "Tesla Supercharge 베테랑들이 EV, 로봇택시 및 AI 데이터 센터에 전력을 공급하기 위해 2천만 달러를 모금했습니다.",
 "summary_ko": "런던에 본사를 둔 스타트업 Hubber는 최대 600kW의 전력을 공급할 수 있는 초고속 충전 베이를 갖춘 PowerHubs라는 회원 전용 사이트를 구축하고 있습니다.",
-"url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+"url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+"ai": {
+"title": "Hubber, 2천만 달러 투자 유치해 전력 공급 인프라 확장",
+"points": [
+"Hubber, Energy Impact Partners 등과 함께 2천만 달러 시드 라운드 완료했다.",
+"런던에서 2027년 초 첫 PowerHub 개장 후 2028년까지 30개 전력 공급 사이트 구축 계획이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uWjlmejUzWHc2d3ZzRTVodkJjRm1LM3RMaFhQX1YyRkdHekZhblU4YTQzSFBfb09Vb0hGaTEzSVFZT1RZUHc?oc=5": {
 "t": "2026-12-11T20:21:47.887417+09:00",
@@ -178,7 +186,15 @@
 "summary_en": "Greater China chief Oliver Thöne will take on the new role of chief product officer. He’ll oversee the global product and portfolio strategy, including the commercial viability of individual model …",
 "title_ko": "메르세데스, CFO 빌헬름 퇴임으로 최고 경영진 개편",
 "summary_ko": "중화권 최고 책임자인 올리버 토네(Oliver Thöne)가 최고제품책임자(CPO)라는 새로운 직책을 맡게 됩니다. 그는 개별 모델의 상업적 생존 가능성을 포함하여 글로벌 제품 및 포트폴리오 전략을 감독하게 됩니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-10/mercedes-benz-swaps-out-cfo-as-china-slump-weighs-on-margins"
+"url": "https://www.bloomberg.com/news/articles/2026-12-10/mercedes-benz-swaps-out-cfo-as-china-slump-weighs-on-margins",
+"ai": {
+"title": "메르세데스, 올리버 토네 CPO로 임명",
+"points": [
+"중화권 최고 책임자 올리버 토네가 최고제품책임자(CPO)로 임명되었다.",
+"CPO는 글로벌 제품 및 포트폴리오 전략을 담당하게 된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2g2NGtiZWE5T2VkTkJEaUVUS3I5TGRadUV0Ti1iVFJHdW9qdmVFWXlTY2VESzVrZUlLNlFYekY2N0xqWncyclJZdlUyRi01aTRoTEVmQlFtQkk4eERWakd4b0dQUmJvTW1uY1dhdzJld3pKMWFVS0V0Mkd2Z0w5bHYtODNjZ3VoaXVlSGg3TklCeThua2V6Rmh2UHBkWUE?oc=5": {
 "t": "2026-12-11T14:24:33.102860+09:00",
@@ -391,7 +407,15 @@
 "summary_en": "Stellantis is in advanced talks to buy some Italian assets from parts maker Marelli, which is restructuring under Chapter 11 bankruptcy protection in the United States, the …",
 "title_ko": "Stellantis는 일부 Marelli 자산을 사내로 다시 가져오기 위해 협상 중입니다.",
 "summary_ko": "스텔란티스는 미국에서 파산보호법 제11조에 따라 구조조정을 진행 중인 부품업체 마렐리(Marelli)로부터 일부 이탈리아 자산을 인수하기 위한 사전 협상을 진행 중이다.",
-"url": "https://www.autonews.com/stellantis/ane-stellantis-marelli-assets-back-in-house-1210/"
+"url": "https://www.autonews.com/stellantis/ane-stellantis-marelli-assets-back-in-house-1210/",
+"ai": {
+"title": "스텔란티스, 마렐리 자산 매입 협상 시작",
+"points": [
+"스텔란티스가 마렐리의 일부 이탈리아 자산 매입을 위한 협상 중이다.",
+"협상은 미국 파산 보호 조항 11조에 따른 구조 조정 과정에서 진행된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWtqS2JQTWV1cUROWUU5c3EtNFhFNk43S1c1V3ZOeDI3OUtPVVdCUHJrQktvTXdibXhZUEdRem00Q1RsV0FWY19XaUJ0YXhHZmNMRktXd1dJblR0MzJGT0xIVVVMSVV5aEtEd2wwT2NJQndZNEFNb1dVNWlNTzlwS21n?oc=5": {
 "t": "2026-12-11T05:59:18.738446+09:00",
@@ -459,7 +483,15 @@
 "summary_en": "MODENA, Italy, Dec 10 - Maserati, the historic Italian carmaker, signed a long-term partnership with Chinese automaker JAC and tech firms HIMA and Yinwang on …",
 "title_ko": "마세라티, 중국 파트너, 추가 모델, 새 CEO와 함께 부활 계획",
 "summary_ko": "이탈리아 모데나, 12월 10일 - 역사적인 이탈리아 자동차 제조사 마세라티가 중국 자동차 제조사 JAC, 기술 기업 HIMA 및 Yinwang과 장기 파트너십을 체결했습니다.",
-"url": "https://www.reuters.com/business/autos-transportation/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-2026-12-10/"
+"url": "https://www.reuters.com/business/autos-transportation/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-2026-12-10/",
+"ai": {
+"title": "마세라티, 중국 파트너와 장기 협력 체결",
+"points": [
+"마세라티가 중국 자동차 제조사 JAC와 장기 파트너십을 맺었다.",
+"중국 기술 기업 HIMA 및 Yinwang과도 협력 관계를 확대했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HQ3RRaW00WjlTbXUwSUVQUWJuSkRkbHE1UzJ0djIwemsxblVLaEtOc3lWcG5zbURrZ1BFRVJubU9IbmJtYWRIdFl6ZkxuNUQ4REJGZEdneUEzb19FTmJSRjV0SFdHcUIyTk1LNjdKSG9ib0JKRDFrdnhB?oc=5": {
 "t": "2026-12-11T02:19:23.610786+09:00",
@@ -922,7 +954,15 @@
 "summary_en": "When diesel prices soared in Australia this year, Sven Guttenbeil decided to ditch his fuel-guzzling Ford Ranger utility vehicle. After test-driving the BYD …",
 "title_ko": "초점: 중국 브랜드, 호주에서 사랑받는 'ute' 트럭을 노린다",
 "summary_ko": "올해 호주에서 디젤 가격이 급등하자 Sven Guttenbeil은 연료를 많이 소모하는 Ford Ranger 다용도 차량을 버리기로 결정했습니다. BYD 시승 후…",
-"url": "https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/"
+"url": "https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/",
+"ai": {
+"title": "중국 브랜드, 호주 'UTE' 트럭 시장 공략",
+"points": [
+"호주에서 디젤 가격 급등으로 Ford Ranger 사용 중단 결정",
+"BYD가 호주 시장에서 UTE 트럭 경쟁에 진출한다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5": {
 "t": "2026-12-10T10:07:57.681101+09:00",

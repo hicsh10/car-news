@@ -176,13 +176,17 @@
     "published": "2026-12-11T02:05:13+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "마세라티, 중국 파트너, 추가 모델, 새 CEO와 함께 부활 계획",
+    "title_ko": "마세라티, 중국 파트너와 장기 협력 체결",
     "translated": true,
     "summary_ko": "이탈리아 모데나, 12월 10일 - 역사적인 이탈리아 자동차 제조사 마세라티가 중국 자동차 제조사 JAC, 기술 기업 HIMA 및 Yinwang과 장기 파트너십을 체결했습니다.",
     "companies": [],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "마세라티가 중국 자동차 제조사 JAC와 장기 파트너십을 맺었다.",
+     "중국 기술 기업 HIMA 및 Yinwang과도 협력 관계를 확대했다."
+    ]
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
@@ -236,7 +240,7 @@
     "published": "2026-12-10T23:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla Supercharge 베테랑들이 EV, 로봇택시 및 AI 데이터 센터에 전력을 공급하기 위해 2천만 달러를 모금했습니다.",
+    "title_ko": "Hubber, 2천만 달러 투자 유치해 전력 공급 인프라 확장",
     "translated": true,
     "summary_ko": "런던에 본사를 둔 스타트업 Hubber는 최대 600kW의 전력을 공급할 수 있는 초고속 충전 베이를 갖춘 PowerHubs라는 회원 전용 사이트를 구축하고 있습니다.",
     "companies": [
@@ -244,7 +248,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "techcrunch.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Hubber, Energy Impact Partners 등과 함께 2천만 달러 시드 라운드 완료했다.",
+     "런던에서 2027년 초 첫 PowerHub 개장 후 2028년까지 30개 전력 공급 사이트 구축 계획이다."
+    ]
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -274,7 +282,7 @@
     "published": "2026-12-10T20:26:20+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스, CFO 빌헬름 퇴임으로 최고 경영진 개편",
+    "title_ko": "메르세데스, 올리버 토네 CPO로 임명",
     "translated": true,
     "summary_ko": "중화권 최고 책임자인 올리버 토네(Oliver Thöne)가 최고제품책임자(CPO)라는 새로운 직책을 맡게 됩니다. 그는 개별 모델의 상업적 생존 가능성을 포함하여 글로벌 제품 및 포트폴리오 전략을 감독하게 됩니다.",
     "companies": [
@@ -282,7 +290,11 @@
     ],
     "topic": null,
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중화권 최고 책임자 올리버 토네가 최고제품책임자(CPO)로 임명되었다.",
+     "CPO는 글로벌 제품 및 포트폴리오 전략을 담당하게 된다."
+    ]
    },
    {
     "title": "Stellantis in talks to bring some Marelli assets back in-house",
@@ -292,7 +304,7 @@
     "published": "2026-12-10T18:59:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 일부 Marelli 자산을 사내로 다시 가져오기 위해 협상 중입니다.",
+    "title_ko": "스텔란티스, 마렐리 자산 매입 협상 시작",
     "translated": true,
     "summary_ko": "스텔란티스는 미국에서 파산보호법 제11조에 따라 구조조정을 진행 중인 부품업체 마렐리(Marelli)로부터 일부 이탈리아 자산을 인수하기 위한 사전 협상을 진행 중이다.",
     "companies": [
@@ -300,7 +312,11 @@
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "스텔란티스가 마렐리의 일부 이탈리아 자산 매입을 위한 협상 중이다.",
+     "협상은 미국 파산 보호 조항 11조에 따른 구조 조정 과정에서 진행된다."
+    ]
    },
    {
     "title": "Chinese brands take aim at Australia's beloved 'ute' trucks",
@@ -310,13 +326,17 @@
     "published": "2026-12-10T07:07:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "초점: 중국 브랜드, 호주에서 사랑받는 'ute' 트럭을 노린다",
+    "title_ko": "중국 브랜드, 호주 'UTE' 트럭 시장 공략",
     "translated": true,
     "summary_ko": "올해 호주에서 디젤 가격이 급등하자 Sven Guttenbeil은 연료를 많이 소모하는 Ford Ranger 다용도 차량을 버리기로 결정했습니다. BYD 시승 후…",
     "companies": [],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "호주에서 디젤 가격 급등으로 Ford Ranger 사용 중단 결정",
+     "BYD가 호주 시장에서 UTE 트럭 경쟁에 진출한다"
+    ]
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
