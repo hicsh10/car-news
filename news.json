@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12T03:58:52.644478+09:00",
+ "updated": "2026-12-12T05:21:49.589846+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/12/NNXJY7ZEFBFVRGCWDNROOR3L3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-12T00:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "chosun.com",
+    "coverage": 11
+   },
    {
     "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
     "link": "https://www.yna.co.kr/view/AKR20261211180700085",
@@ -13,7 +28,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
@@ -28,7 +43,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 6
+    "coverage": 4
    },
    {
     "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
@@ -57,21 +72,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차 울산4공장서 작업자 끼임 사고…의식불명",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030202",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMmZpaTlBSUhYUk03ZktoVFZPcVUxcVJtR0I5Ui1lUTJOMmRxQUxiWHdVWWxtaGprWHNGb1RSdWFVRlVSTDFvOFoyMGdYRzBCbTlZSWdHZUxPVDJuTDJWVWtRbDQ?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-11T21:57:36+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "m-i.kr",
-    "coverage": 5
-   },
-   {
     "title": "지리·체리·SAIC 중국 완성차… 국내 업체 통해 시장 공략 본격화",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102902",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dGFidDBQMWhwOVdLdUpNVXMtT0pNZkhoY3RzTVdBRE0xZTgzVDZwemdQcUctdVZyUk04aHRKdjJra05DclFfY181Nm1aZ2R0TDFwbUs1Ry1jOHFR?oc=5",
@@ -87,21 +87,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-    "link": "https://www.hankyung.com/article/2026121150771",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-11T17:40:29+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 11
-   },
-   {
     "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
     "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
@@ -115,19 +100,32 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T11:31:00+09:00",
+    "title": "[단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명",
+    "link": "https://www.ajunews.com/view/20261211161444274",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUkJhQW9pdHpDQmUtV1NSQkdCRWs4MzlGRDZpQnAxTXFuclBYSWZKOTVVTEN4U2FzcjlzWWRpZ3RqN1hpbmdTOGROeHZIWWs0ZkNWdG5sUGNrd9IBWEFVX3lxTE1yVWQyMDNzU0pSVUZocTVoQ2RrNVhvNmJEWk1iaXVSZEZodGx6YTJUUzFUV3BFTUd1bDBnZ2gxVl9IVFFYQ1Nrd05MMDBoQkh0UjJoNlZLZzM?oc=5",
+    "source": "아주경제",
+    "published": "2026-12-11T16:31:13+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "현대차"
     ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 5
+    "topic": "생산·공장",
+    "domain": "ajunews.com",
+    "coverage": 3
+   },
+   {
+    "title": "AI발 칩플레이션에 자동차 업계 떤다",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03066806645677536&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3kwVE5KZlJocXhjd1dCV1RGejNYckNtLWh6Q1I4VnpNakVYWTJJbHlWM1FGTXRZWHRjSzNFVVNEbElBNlE4dmFQTkhsNElHNzNfX1hFYzVwTy1tV2VZMUJQSXp0YTFjaWplSlExRFMwb2s2Z283RHFYdUYxbnE0bQ?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-11T15:09:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "edaily.co.kr",
+    "coverage": 1
    },
    {
     "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
@@ -155,14 +153,16 @@
     "title_ko": "캐나다, 스텔란티스에 공장 유휴 유지 지원",
     "translated": true,
     "summary_ko": "캐나다와 온타리오 정부는 Stellantis에 수억 달러를 제공하여 향후 3년 동안 공장과 직원을 유휴 상태로 유지할 것입니다.",
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "nytimes.com",
-    "coverage": 2,
     "points": [
      "캐나다와 온타리오 정부가 스텔란티스에 수억 달러를 지원해 공장과 직원을 3년간 유휴 상태로 유지한다.",
      "정부는 트럼프 대통령이 미국에서 떠날 때까지 직원들을 계속 고용할 것을 요구했다."
-    ]
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "nytimes.com",
+    "coverage": 2
    },
    {
     "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant",
@@ -184,7 +184,7 @@
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 6
+    "coverage": 8
    },
    {
     "title": "Polestar first automaker to join Meta’s Muse AI agent",
@@ -350,7 +350,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 4
    }
   ]
  },
