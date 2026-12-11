@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-12T07:55:00.131916+09:00",
+ "updated": "2026-12-12T08:46:44.577354+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "그룹14·앰프리우스, 차세대 국방·드론용 美 배터리 공급망 확대",
-    "link": "http://www.theguru.co.kr/news/article.html?no=110929",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Z0tjYi1kUGI5d291Q0dwWHNVcEZGbzlFZWNlM0RMNnRHcDNwbzduenNZR0RWdl9taUN5X01lRFppMDE3Sk54eWZiOEQ0WmR0UmZRRVRFY2pyNXF0SHU2M0Rn?oc=5",
-    "source": "더구루",
-    "published": "2026-12-12T07:50:01+09:00",
+    "title": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까",
+    "link": "https://www.munhwa.com/article/11638177",
+    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNDVwRHk5M3ZVMVh6V1huWXkyY2hWX2hGb2xHWWgwUXFZTWc4cFYxemJEanRGQU9aUVFXVUZTQ2VJcjgxbmkzd051UDNLTDd3?oc=5",
+    "source": "문화일보",
+    "published": "2026-12-12T07:59:06+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "munhwa.com",
+    "coverage": 1
+   },
+   {
+    "title": "LG엔솔, 중국서 배터리 혁신 대회·청년 포럼 개최…현지 R&D 인재 확보 속도",
+    "link": "https://theguru.co.kr/mobile/article.html?no=110685",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jdU53WlBvNWlJYlFWVXkyVXZlWG82RTRMUUNNWjVSSllrWnVwMllTYm9DM2I1aW9oTHpuOWF5dHdVOE5zZHg3UGU4UW1fOWxpcjdCWE9HMXlqdWJQWXFSQw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-12T07:55:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "LG엔솔"
+    ],
     "topic": "전기차·배터리",
     "domain": "theguru.co.kr",
     "coverage": 1
@@ -31,18 +48,31 @@
     "coverage": 1
    },
    {
-    "title": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 '대해부'",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306410",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Q1NHQ1ZHZHFaVmo5Wmpsc2RPU1oyRUZKLUlDMkZveUFiVFVaU3JrNHhFN1kwa3VpS3B3aTRiemNkOUQ0YmFQSkNtbUJDLTR5NFNJdlJlYkdXc2hjUk02UkgtNHJVNlNZNnU1VEJlZzB4MUxP?oc=5",
-    "source": "파이낸셜포스트",
-    "published": "2026-12-12T07:00:00+09:00",
+    "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
+    "link": "https://www.asiae.co.kr/article/2026121015391820916",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TXlkSUlXTG5IY2xndFlXbU9tLTEwUlF4ai1BRDAzNHp5S1oxMFJmVjVZeGRYamFfak9iT3VaZi1JYWFxS0NwRFczZ3llamV3bGFjN3BvZWxpYW9xU3RESQ?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-12T07:16:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "정책·규제",
-    "domain": "financialpost.co.kr",
+    "topic": null,
+    "domain": "asiae.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
+    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-12T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "sisajournal-e.com",
     "coverage": 1
    },
    {
@@ -61,35 +91,6 @@
     "coverage": 4
    },
    {
-    "title": "[수입차 Pick] 한국토요타, 사회공헌 인정받아…지커, 7X 팝업스토어",
-    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212946",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsSmFSZVgzYnFFb0NMR0UwVGYtMVpzTmRnVkFsak50OTA5dXNTRllsb0p5SC1rcWlQaVo0TGxCa1pSZDhwZ2ZqLVk1VHAxU01qOE1QT1JYQ09YVFhOLTFSWnJKelBTdGE2SEJz?oc=5",
-    "source": "라이센스뉴스",
-    "published": "2026-12-12T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "도요타",
-     "지리"
-    ],
-    "topic": null,
-    "domain": "lcnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
-    "link": "https://www.yna.co.kr/view/AKR20261211180700085",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-12T00:23:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 2
-   },
-   {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
     "link": "https://www.radiokorea.com/news/article.php?uid=512314",
     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WaVc1RlhjRXFDQ1NSTTdlSVdBZ3gtX1NNZ085WU9YaEFvYUMwLW1VNktxWnh1dmc4VkEyeElTczFaS0xTdjBmM0dDaWxmb1F0azg4cjRHNmpzTDhiX0hwbXZwRjc?oc=5",
@@ -100,7 +101,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "radiokorea.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명",
@@ -252,6 +253,28 @@
     "coverage": 5
    },
    {
+    "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
+    "link": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU0dPakNBaG93TDI4Uk1RdFNRdWtMM09hQkMyOFRzZ1Ayd1RaZ25PUk5oWmNDWTFzbjhWVnVTcEZrSzNWeUZtYVBnbFZ6LXNRQ2hmdHNXbllHVVZTYmZDRFpmbGVvS1UzbzZxaEdjQWI5NGZSX0tsQlk5dEJ5TXc?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-11T00:06:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "2027년 캐나다 출시 예정인 지리 E5",
+    "translated": true,
+    "summary_ko": "Geely는 2027년형 E5 전기 SUV를 캐나다 최초의 모델로 확정했습니다. 사양, 글로벌 가격 및 얻을 수 없는 리베이트는 다음과 같습니다.",
+    "points": [
+     "지리는 캐나다에 E5를 2027년에 출시할 계획이다.",
+     "E5는 중국에서 판매량 23만대 이상 기록한 베스트셀러 전기 SUV이다."
+    ],
+    "companies": [
+     "지리"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
+   },
+   {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
     "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
     "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
@@ -336,26 +359,6 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 6
-   },
-   {
-    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
-    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T09:01:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
-    "translated": true,
-    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
-    "points": [
-     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
-     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
    }
   ]
  },
