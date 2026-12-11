@@ -155,7 +155,7 @@
     "published": "2026-12-12T04:49:54+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 미국 제조업을 구축하면서 Xterra의 복귀를 최소 2029년으로 추진하고 있습니다.",
+    "title_ko": "닛산, Xterra 복귀 연기 최소 2029년으로",
     "translated": true,
     "summary_ko": "오랫동안 기다려온 Xterra의 복귀가 지연된 것은 자동차 제조업체가 미국 제조 시설에 10억 달러 이상을 투자했기 때문입니다.",
     "companies": [
@@ -163,7 +163,11 @@
     ],
     "topic": null,
     "domain": "caranddriver.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "닛산은 Xterra 복귀를 2029년 여름으로 연기하고 2030년형 모델로 출시할 가능성이 높다.",
+     "미국 제조에 14억 달러 투자하며 Xterra 생산을 캔톤 공장에서 진행할 계획이다."
+    ]
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
