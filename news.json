@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-12T06:54:33.488754+09:00",
+ "updated": "2026-12-12T07:55:00.131916+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "그룹14·앰프리우스, 차세대 국방·드론용 美 배터리 공급망 확대",
+    "link": "http://www.theguru.co.kr/news/article.html?no=110929",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Z0tjYi1kUGI5d291Q0dwWHNVcEZGbzlFZWNlM0RMNnRHcDNwbzduenNZR0RWdl9taUN5X01lRFppMDE3Sk54eWZiOEQ0WmR0UmZRRVRFY2pyNXF0SHU2M0Rn?oc=5",
+    "source": "더구루",
+    "published": "2026-12-12T07:50:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
+    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-12T07:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 '대해부'",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306410",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Q1NHQ1ZHZHFaVmo5Wmpsc2RPU1oyRUZKLUlDMkZveUFiVFVaU3JrNHhFN1kwa3VpS3B3aTRiemNkOUQ0YmFQSkNtbUJDLTR5NFNJdlJlYkdXc2hjUk02UkgtNHJVNlNZNnU1VEJlZzB4MUxP?oc=5",
+    "source": "파이낸셜포스트",
+    "published": "2026-12-12T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "financialpost.co.kr",
+    "coverage": 1
+   },
    {
     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
     "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
@@ -47,19 +90,6 @@
     "coverage": 2
    },
    {
-    "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110913",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-12T00:00:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
     "link": "https://www.radiokorea.com/news/article.php?uid=512314",
     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WaVc1RlhjRXFDQ1NSTTdlSVdBZ3gtX1NNZ085WU9YaEFvYUMwLW1VNktxWnh1dmc4VkEyeElTczFaS0xTdjBmM0dDaWxmb1F0azg4cjRHNmpzTDhiX0hwbXZwRjc?oc=5",
@@ -86,36 +116,6 @@
     "topic": "생산·공장",
     "domain": "chosun.com",
     "coverage": 7
-   },
-   {
-    "title": "지리·체리·SAIC 중국 완성차… 국내 업체 통해 시장 공략 본격화",
-    "link": "https://www.autoview.co.kr/ko-kr/articles/102902",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dGFidDBQMWhwOVdLdUpNVXMtT0pNZkhoY3RzTVdBRE0xZTgzVDZwemdQcUctdVZyUk04aHRKdjJra05DclFfY181Nm1aZ2R0TDFwbUs1Ry1jOHFR?oc=5",
-    "source": "오토뷰",
-    "published": "2026-12-11T18:23:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "SAIC"
-    ],
-    "topic": null,
-    "domain": "autoview.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-    "link": "https://www.hankyung.com/article/2026121150771",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-11T17:40:29+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 10
    },
    {
     "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
@@ -158,16 +158,16 @@
     "title_ko": "닛산, Xterra 복귀 연기 최소 2029년으로",
     "translated": true,
     "summary_ko": "오랫동안 기다려온 Xterra의 복귀가 지연된 것은 자동차 제조업체가 미국 제조 시설에 10억 달러 이상을 투자했기 때문입니다.",
-    "companies": [
-     "닛산"
-    ],
-    "topic": null,
-    "domain": "caranddriver.com",
-    "coverage": 1,
     "points": [
      "닛산은 Xterra 복귀를 2029년 여름으로 연기하고 2030년형 모델로 출시할 가능성이 높다.",
      "미국 제조에 14억 달러 투자하며 Xterra 생산을 캔톤 공장에서 진행할 계획이다."
-    ]
+    ],
+    "companies": [
+     "닛산"
+    ],
+    "topic": "생산·공장",
+    "domain": "caranddriver.com",
+    "coverage": 1
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -190,28 +190,6 @@
     "topic": "생산·공장",
     "domain": "nytimes.com",
     "coverage": 2
-   },
-   {
-    "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant",
-    "link": "https://www.autonews.com/canada/anc-stellantis-brampton-sale-reversed-cp1211/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNktEV0pwNmFsYk9LMTkzT3JKTGdlZ3ZDcW1PZ3lITTBmb2JOMjEtSFBqRGRITXhoU0k1WlJ4cjNHZUFrU0poNHVJVGp6QVRGdWhlazhtcDJEdS05TDhQbDQzTC1UamJCNmFqWENTQVdhMnAzZ3d1dHlpdy1RUjBTUDJjaw?oc=5",
-    "source": "Automotive News",
-    "published": "2026-12-11T21:27:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 온타리오 조립공장 매각 철회 합의",
-    "translated": true,
-    "summary_ko": "Stellantis는 자동차 제조업체, 캐나다, 온타리오 및 조합이 파트너를 찾고 사이트의 새로운 용도를 모색하는 동안 소유권을 유지합니다.",
-    "points": [
-     "스텔란티스가 유휴 온타리오 조립공장 매각을 취소하기로 합의했다.",
-     "자동차 제조사와 캐나다 조합이 새로운 용도 탐색에 나선다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "autonews.com",
-    "coverage": 8
    },
    {
     "title": "Polestar first automaker to join Meta’s Muse AI agent",
@@ -252,6 +230,26 @@
     "topic": "생산·공장",
     "domain": "cnbc.com",
     "coverage": 1
+   },
+   {
+    "title": "Maserati seeks revival with Chinese partners, additional models and new CEO",
+    "link": "https://www.reuters.com/business/autos-transportation/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc01lRGtOUzFIWHhiSV9hMkVqS0t4bFJaT0l3UHAxMTNoWms1WjdxbGNPRmk4NV8yTDZJU29XV0o5aUQ4dUI0NlVaMHNQZlU2YzRKam41aUlEX2xQNmYzbktBbVpCbkNNN3VONUdIcTMxVnNyZlZqQkZtQlVyX1pFSjJEOVVSZ216d0xoU2IyMWZtMnNRMFpCZm5mNlhyLXNYcUFEZ0Yxeml6RXlfWjBRbzRod01VRF9Db3czVHFSSWxrcktwc2s1bFFfcFU0NFdwZ2s5dWxmLXNlYTBVYUE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-11T02:05:13+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "마세라티, 중국 파트너와 장기 협력 체결",
+    "translated": true,
+    "summary_ko": "이탈리아 모데나, 12월 10일 - 역사적인 이탈리아 자동차 제조사 마세라티가 중국 자동차 제조사 JAC, 기술 기업 HIMA 및 Yinwang과 장기 파트너십을 체결했습니다.",
+    "points": [
+     "마세라티가 중국 자동차 제조사 JAC와 장기 파트너십을 맺었다.",
+     "중국 기술 기업 HIMA 및 Yinwang과도 협력 관계를 확대했다."
+    ],
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 5
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
