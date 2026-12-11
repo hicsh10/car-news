@@ -1,27 +1,50 @@
 {
- "updated": "2026-12-11T08:57:31.051038+09:00",
+ "updated": "2026-12-11T10:11:50.604053+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "전기차 베팅 흔들리고 중국서 밀리고…혼다·벤츠, 경영진 물갈이",
-    "link": "https://zdnet.co.kr/view/?no=20261211082613",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VNGx5ZzRxY2dMcF8xSjJSRHRaTHNzLXlTVktaSllwRERyYlRGREZkWFVELXJiMWsweUJrN1dZaWMyU2hvdE1Uem9iNzcySzFZRklYQUxB?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-11T08:33:21+09:00",
+    "title": "양평소방서, 전기차 화재대응 2차 교육ㆍ훈련 - FPN-소방방재신문",
+    "link": "http://www.fpn119.co.kr/260751",
+    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1rcmpLQldVYWotLVBrMW1ncXFDN0hhd2YwYlFGcmt0OWNxb1dxVVpWNjdUUVNWTFZuN1dmd0tDQ25PYXNk?oc=5",
+    "source": "FPN-소방방재신문",
+    "published": "2026-12-11T10:07:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "혼다",
-     "벤츠"
-    ],
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
+    "domain": "fpn119.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "피지컬 AI와 무인 자율주행 기술을 접목한 차세대 지상 플랫폼",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd01ueWZTSHlxWFRBaThYTUpKd2JUQmxIcFRGNmxNSGs4NWRCWUgzNFJaMUJUMVVUWklhYXRsRUt0LWRSV0xwX1paSTZjeUpsVU5iVlNwTFk5Z3FXSzJheEJnYmZXRW9HWHpURFNQOVc5bDhfQTZ5THByWWliLWhVeVdqV2JESnVvblRSTmoyZ0Y2QzFWWmdYTTl0WnhXdw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd01ueWZTSHlxWFRBaThYTUpKd2JUQmxIcFRGNmxNSGs4NWRCWUgzNFJaMUJUMVVUWklhYXRsRUt0LWRSV0xwX1paSTZjeUpsVU5iVlNwTFk5Z3FXSzJheEJnYmZXRW9HWHpURFNQOVc5bDhfQTZ5THByWWliLWhVeVdqV2JESnVvblRSTmoyZ0Y2QzFWWmdYTTl0WnhXdw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T09:00:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44726",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lU1FYR1JVOUpjN2xkUTEwUG5McHo5YU42ekpxTmtwX09vdDk2ajhDSFd6OWFPRHFxRlgxOVRFRElURTJzcDcxLW53LThiNk5RTXVDaGh6cnFUSlpWMk5ZOHV1UDFyb0xHbDlKbg?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-11T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "insidevina.com",
     "coverage": 1
    },
    {
     "title": "서산 자동차 산업, 기업 목소리에서 해법 찾는다, 민관 소통 본격화",
-    "link": "https://m.joongdo.co.kr/view.php?key=20261211010003928",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2S3lmMl9jdTBiNm9nbmlyS0UzeGljcUNFX1JsaGdZSmZaa1loMmVKSlpvakVmLWpiTHJudG1LOTNCOFdjN19PaHAzWDBnVmtGUnV5cllOLThRdGowODF1akRwLV8?oc=5",
+    "link": "http://m.joongdo.co.kr/view.php?key=20261211010003928",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94OV93ZW52djFzN2dXX1dkMlB0Y1MxNk1sNGc0X0dQZHl2R201WVJsRzlGdXF2YlVmeXJ5TFJhblRXSGFZczhTcHgwNkxjckJra2s0aGg0ZUVVazNqVDRUaWhxRQ?oc=5",
     "source": "중도일보",
     "published": "2026-12-11T08:06:47+09:00",
     "category": "domestic",
@@ -44,36 +67,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 14
-   },
-   {
-    "title": "[GAM]中 전고체 배터리 '2027년 대전환'① 상용화 카운트다운, 수혜주 탐색 본격화",
-    "link": "https://www.newspim.com/news/view/20261210001081",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nMTF0dC1Ga29TQnJRRC1haWtvRElCbGhmV2hnVVkwV1A5aEttX0ppaGhVTjhQam42YkRWMTRtMHhsTmpiZjhRVWJ3TUJwOWo1S1pNQU1wOGtxQTN6?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-11T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 2
-   },
-   {
-    "title": "기아 직원들 40만원 선물 받는다니 “우린 왜 안 주냐”…현대차 노조 반발",
-    "link": "https://www.sedaily.com/article/20125453",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94bi0tQ2p5Xzd3SjA4TGpaOFRjTXVwQjBQRU5SaURvTUV4MVdrQU9lZFRkaWRCeDl3Z1JqZ2V6WHhDcEhiNW5HMGpTZTJkLU5yTUHSAVNBVV95cUxOQjI0TVJLTEoxZHRWaFlmSHhMU0Mxb3NGMm44Z2R4SnRxUTlaTjlHV2hYVXRwRG95a2hZM1N3U2JpYzVPZF9xeWUwMGpzc3VCMUI2cw?oc=5",
-    "source": "서울경제",
-    "published": "2026-12-11T06:36:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "sedaily.com",
-    "coverage": 2
+    "coverage": 11
    },
    {
     "title": "수입차가 키운 PHEV 시장…신차 공세 속 보조금 부재에 업계 '딜레마'",
@@ -131,19 +125,20 @@
     "coverage": 1
    },
    {
-    "title": "“한국형 벤츠트럭 경영 체질 완성…‘영업·서비스 혁신’과 ‘맞춤형 신차’로 승부하겠다”",
-    "link": "https://www.cvinfo.com/news/articleView.html?idxno=32112",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNm5RX0tPRVh0WF94bDZlN2RBYkpnSGd2MmlsWV9hV2szZ3ptd3VqeTh6bndyaGhfT2paVzB2TTRFUW9pcXl4OTc1UlpseEJVM1FUSVg5a25sLWVPWktneGFTckJaT1k?oc=5",
-    "source": "상용차매거진",
-    "published": "2026-12-10T17:03:08+09:00",
+    "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려\" 동일 지급 요구",
+    "link": "https://www.newsis.com/view/NISX20261210_0003904089",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRmdWQXozRG5iM1VfVHhrOXF6YUZiOXNIVENodk9xc25QSzNaOEtRS3ZHTC1TTmlmY3pyRzRZR0V3NjR4dXdXZ3VvdEVSUnBPUWE3WENTa05RTkJaSWNnadIBeEFVX3lxTE1nMGFmYVJucmF1QVdrUHRuTjVXNE5DZHdIWC14T3JadGItbWN2RVVleGV2aFRIWkNfajVzOExDMnBPbEVhVXd0N1lwbXNzVkc5TlJ4WTNzRlhnbUV4V0lucklyYjhtZFYxaDh0cmZibTFoYloyd2NMNg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-10T16:27:23+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "벤츠"
+     "기아",
+     "현대차"
     ],
-    "topic": "신차·제품",
-    "domain": "cvinfo.com",
-    "coverage": 1
+    "topic": "인사·경영",
+    "domain": "newsis.com",
+    "coverage": 2
    }
   ],
   "global": [
