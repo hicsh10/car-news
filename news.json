@@ -1,18 +1,74 @@
 {
- "updated": "2026-12-11T14:24:17.544528+09:00",
+ "updated": "2026-12-11T16:26:07.290680+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中 순수전기차 판매량 내연차 첫 추월…\"상승세 지속 전망\"",
-    "link": "https://www.yna.co.kr/view/AKR20261211094900083",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96LVZsQ3FMZjdQRm9YcHBxSW5tamdsVTNHUzliNjl5eFk0QTdTbGRfOWdRSlE0M09Ua0FQckc0OE9nN1JLbWs5bnJXZ1VGaVQ5ckFlM1FHaHJ1dlXSAWBBVV95cUxNVEl1aUtWbVdVS1JxYXM1Nzg1Wkt0ZW9vMjJBLVBCaGxEUF9RSk90SXM3UXNFeldmNTZTMlNLX1FsTHRLeW9aRHRBa28xc2ZFLWh6MDVfaFRVaGI4cVlBT0k?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-11T13:51:50+09:00",
+    "title": "[2027 EV]③ BMW, i3 주행거리 702㎞…신차 3종 투입",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=681084",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PTjlvOUNwam5uQ3BFcnBHTnhXYzlPRC1ubnRYcjhBV1V6WXRuNjZHbU56aGdaZTNZSDlxUk94X3NmcEl2cnRfSjlZSm1VOUFuUFdBX0tieW5NbktCTGpnYnBBcTlVclBv0gFsQVVfeXFMUFdST3VSOWtXbWN0VGVtSlRSMFY5QXd0MjVONy1hd1FXOEtBWGRNZTBwU3BwZFZ1cFh2bkRPSFFKLWJsYW5KX2syd0d6aW1BSDJValMtclowUzYyczJJMU15ZGt1b2YtWXlkbjJW?oc=5",
+    "source": "블로터",
+    "published": "2026-12-11T15:40:06+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloter.net",
+    "coverage": 1
+   },
+   {
+    "title": "정부·현대차, 8조 5000억 원 규모 '미래차 전환·협력사 상생' 추진",
+    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977783&pWise=sub&pWiseSub=C1",
+    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVZrSGJaUVFlM3pTY19pUi0tUGhycWp4bW9Sd3VtY0tURlhuRWpVaURNczFfWm5UM0lwTnpqQncxWmtZT3M3SXFIUFU3Y29EMDFxUzA2THR1VENsZDl2czRUZlA0NG1EZG0xVmhvMzdiRE15OHNkYjQ1MHR5RzQyTFVjWERzbWFRWGc?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-11T15:30:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "korea.kr",
+    "coverage": 28
+   },
+   {
+    "title": "AI발 칩플레이션에 자동차 업계 떤다",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03066806645677536&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3kwVE5KZlJocXhjd1dCV1RGejNYckNtLWh6Q1I4VnpNakVYWTJJbHlWM1FGTXRZWHRjSzNFVVNEbElBNlE4dmFQTkhsNElHNzNfX1hFYzVwTy1tV2VZMUJQSXp0YTFjaWplSlExRFMwb2s2Z283RHFYdUYxbnE0bQ?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-11T15:09:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "edaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "베트남, ‘전기차’ 판매량 3년 새 20배 급증…작년 18.5만 대 동남아 최대시장 등극",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44734",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Y2hway1Gb2lLMnRzQmtmckMyanBuRTlRVkh3MFFEbzdDR0lSTFBoT25weFJCaElTZ1NwSElCdFpBUEx0djEyYUVJTXpQUjE0WnI4VGw5NXZSNnRJZGt2TTJ6d1VueVZaam9yMA?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-11T15:00:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
-    "domain": "yna.co.kr",
+    "domain": "insidevina.com",
+    "coverage": 1
+   },
+   {
+    "title": "[K-테크 페스티벌] 한국자동차연구원, AI자율주행부터 전기차 부품까지 '눈길'",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=357144",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtWjZLdlI5NW5QWHR3dEk3SHFjY0F0cnNKOFhVTk5BN3BpYjMtZjVUcHFoNHNyZ2tMMnNPWEVidzZWWHF3SEUxd0dqNU1ORmNJVFRVYndiYVRCWGZNeEFFUTZLR3dJRGtm?oc=5",
+    "source": "녹색경제신문",
+    "published": "2026-12-11T14:28:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "greened.kr",
     "coverage": 1
    },
    {
@@ -28,22 +84,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 6
-   },
-   {
-    "title": "현대차, 국내 자동차 생태계 지원 프로그램 가동…“협력사 미래차 경쟁력 높인다”",
-    "link": "https://www.khan.co.kr/article/202612111222011",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tTFlnZjVKbVd3NGNJLXhJVV9UQVFTLS0wTjd5bDN5UkktRVdfVmRPdGF2U0tLa3RwdDBweUFHUExvaHVtM19kWnlRWG40dHI1OUNGdlVxbFRDdw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-11T12:22:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "khan.co.kr",
-    "coverage": 24
+    "coverage": 4
    },
    {
     "title": "품질 검사부터 재고 관리까지…車 부품업계도 AX 바람",
@@ -56,19 +97,6 @@
     "companies": [],
     "topic": null,
     "domain": "ddaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전고체 배터리 상용화 속도전…中 당국, '안전 표준 제정' 첫 회의 개최",
-    "link": "https://www.theguru.co.kr/news/article.html?no=110935",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04SDJHa3E0dXVJZUtodV9odl9vLUpwOFlWdTY1Z1NCa0EwTml4b0lqZkNXZ1l5dGpXOXhfM2lzd0tYLTQ0ck91VDc1N0tzbWNieTNMN1c4RnA4cVV6bXRqTWpJNA?oc=5",
-    "source": "더구루",
-    "published": "2026-12-11T11:43:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "theguru.co.kr",
     "coverage": 1
    },
    {
@@ -87,32 +115,18 @@
     "coverage": 2
    },
    {
-    "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
-    "link": "https://www.insidevina.com/news/articleView.html?idxno=44726",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lU1FYR1JVOUpjN2xkUTEwUG5McHo5YU42ekpxTmtwX09vdDk2ajhDSFd6OWFPRHFxRlgxOVRFRElURTJzcDcxLW53LThiNk5RTXVDaGh6cnFUSlpWMk5ZOHV1UDFyb0xHbDlKbg?oc=5",
-    "source": "인사이드비나",
-    "published": "2026-12-11T09:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "insidevina.com",
-    "coverage": 1
-   },
-   {
-    "title": "실적차에 기아만 선물..현대차노조 반발 \"위기때만 '그룹사'\"",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=01640006645677536&mediaCodeNo=257",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWpNSml4S1AwenJ6UnZxWWxta1ZjZElSUm1nc3pqMVo1aE1VRDl3RlVwejRuM011bFZGeTNUS25QMUNKeC1zQVlDWFVoWGE5bnBFSFdhQk9VT1RSUUZwdDBrdl85N2J2d1VIbm5kY0tmMmNDSzE4YlZ1dU1YQUo5Mg?oc=5",
-    "source": "이데일리",
-    "published": "2026-12-11T07:27:21+09:00",
+    "title": "현대차그룹, 車부품 상생에 8.5조 투입한다",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4449161",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xY2M5ajVFa1NsMFdKNEoxVGpIckxTNWdDWk40cTZ6MXozQjdBdWR5SDZTSnV5c2hlcnN3bTRTa3p0UlBUMW4waG5KRElGWTJzWWVnWG9tU1dGLVVjYkl4UzdMNmU3MGxQNDRkMWVlSWpybUxM?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-11T11:05:05+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아",
-     "현대차"
+     "현대차그룹"
     ],
-    "topic": "실적·판매",
-    "domain": "edaily.co.kr",
+    "topic": null,
+    "domain": "news.einfomax.co.kr",
     "coverage": 1
    },
    {
@@ -126,19 +140,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "it.chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "미국, 중국 자동차 2042년까지 진입 금지 추진…한국 자동차업계 기회와 과제",
-    "link": "http://www.nvp.co.kr/news/articleView.html?idxno=320020",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GWllPcnd4a3VYQ1BxZGdKWHF5NmQ1WTd0VkVLNGkyalZvWGN0TTVUVHhiNnVoMGh2VEZBSnc0WDkzX2RLY3l2NVhiam1nRVJBWTl6Qy1kTXRuSG5GRTdxQUtsNVdKdw?oc=5",
-    "source": "뉴스비전e",
-    "published": "2026-12-11T00:50:42+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "nvp.co.kr",
     "coverage": 1
    }
   ],
@@ -187,6 +188,28 @@
     "coverage": 2
    },
    {
+    "title": "Turkish automaker Tofaş signs $750 million SUV deal with Stellantis",
+    "link": "https://www.dailysabah.com/business/economy/turkish-automaker-tofas-signs-750-million-suv-deal-with-stellantis",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHNXbVNVa1hRbFFGX3Npb3IwS2RrWVZlMVlmbHBmX1lMZ1UyOGtscDQyYXdmYkVxNXl4T3RoeFRJQUFhYVhVUkJ2dF9GZXhBdW9USnF4eUdsN25WY3JId0JNWEt1T1dDcjgzVTg3Y040Y2dDdU9UQ19sTEl1SXduNm1yamtaU0t4UFk5NTZ4OTNtVF9MR19NTGNLRm1xdVRZVFRPN0ctRzRhTTk2RHo4?oc=5",
+    "source": "Daily Sabah",
+    "published": "2026-12-11T01:52:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "터키 자동차 제조사, 스텔란티스와 SUV 제조 계약 체결",
+    "translated": true,
+    "summary_ko": "터키 자동차 제조업체인 Tofaş의 주가는 회사가 Stellantis Europe과 생산 계약 두 건을 체결한 후 목요일 급등했습니다.",
+    "points": [
+     "토파쉬는 스텔란티스와 7억 5천만 달러 규모의 SUV 제조 계약을 체결했다.",
+     "2027년부터 2036년까지 약 100만 대의 차량을 생산하는 프로젝트를 진행한다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "dailysabah.com",
+    "coverage": 6
+   },
+   {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
     "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
@@ -206,7 +229,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -226,7 +249,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -267,28 +290,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T19:11:44+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
-    "translated": true,
-    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
-    "points": [
-     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
-     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 5
    },
    {
     "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
