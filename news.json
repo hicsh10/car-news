@@ -156,7 +156,7 @@
     "published": "2026-12-12T05:06:19+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 최대 3억 3300만 달러 규모의 유휴 캐나다 공장 매각을 취소했습니다.",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 계약 철회",
     "translated": true,
     "summary_ko": "스텔란티스(Stellantis)는 도널드 트럼프 대통령의 무역전쟁 중에 자동차 제조업체가 계획된 지프 생산을 일리노이주로 이전한 지 1년여 만에 토론토 근처의 유휴 조립 공장 매각을 취소했습니다.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": "생산·공장",
     "domain": "cbsnews.com",
-    "coverage": 7
+    "coverage": 7,
+    "points": [
+     "스텔란티스가 최대 3억 3300만 달러 규모의 캐나다 공장 매각 계약을 철회했다.",
+     "정부와 노조와의 3년 계약으로 공장 소유권을 유지하고 새로운 산업 용도를 모색한다."
+    ]
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -218,13 +222,17 @@
     "published": "2026-12-12T02:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EV를 예열하면 겨울철 주행 거리를 얼마나 절약할 수 있나요? 꽤 많이",
+    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
     "translated": true,
     "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
+     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+    ]
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
