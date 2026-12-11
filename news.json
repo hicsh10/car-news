@@ -154,7 +154,7 @@
     "published": "2026-12-11T21:27:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 유휴 온타리오 조립 공장의 매각을 취소하기로 합의했습니다.",
+    "title_ko": "스텔란티스, 온타리오 조립공장 매각 철회 합의",
     "translated": true,
     "summary_ko": "Stellantis는 자동차 제조업체, 캐나다, 온타리오 및 조합이 파트너를 찾고 사이트의 새로운 용도를 모색하는 동안 소유권을 유지합니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "스텔란티스가 유휴 온타리오 조립공장 매각을 취소하기로 합의했다.",
+     "자동차 제조사와 캐나다 조합이 새로운 용도 탐색에 나선다."
+    ]
    },
    {
     "title": "Stellantis And Chinese Automaker Might Directly Partner In Germany: Report",
@@ -172,7 +176,7 @@
     "published": "2026-12-11T19:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis와 중국 자동차 제조업체가 독일에서 직접 파트너십을 맺을 수도 있음: 보고서",
+    "title_ko": "스텔란티스, 독일 Opel 공장에 중국 파트너 탐색",
     "translated": true,
     "summary_ko": "최근 보도에 따르면 Stellantis는 독일 아이제나흐에 있는 기존 Opel 공장과 협력할 중국 자동차 제조업체를 찾고 있습니다.",
     "companies": [
@@ -180,7 +184,11 @@
     ],
     "topic": null,
     "domain": "carscoops.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스텔란티스, 독일 Opel 공장에 중국 파트너를 찾고 있다.",
+     "GAC 등 중국 기업이 Opel 공장 방문하며 협력 의지를 보였다."
+    ]
    },
    {
     "title": "Polestar first automaker to join Meta’s Muse AI agent",
@@ -272,7 +280,7 @@
     "published": "2026-12-10T17:25:17+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "터키 자동차 제조사 Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 계약 체결, 주가 급등",
+    "title_ko": "Tofas, Stellantis와 SUV 제조 계약 체결",
     "translated": true,
     "summary_ko": "Tofas Turk Otomobil Fabrikasi의 주가는 Stellantis Europe S.P.A.와 두 건의 제조 계약을 체결한 후 목요일 급등했습니다. 생산과 유통에 대해…",
     "companies": [
@@ -280,7 +288,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 제조 계약을 체결했다.",
+     "계약 체결로 Tofas 주가가 급등했다."
+    ]
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
