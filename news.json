@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-11T12:25:11.114982+09:00",
+ "updated": "2026-12-11T14:24:17.544528+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "中 순수전기차 판매량 내연차 첫 추월…\"상승세 지속 전망\"",
+    "link": "https://www.yna.co.kr/view/AKR20261211094900083",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96LVZsQ3FMZjdQRm9YcHBxSW5tamdsVTNHUzliNjl5eFk0QTdTbGRfOWdRSlE0M09Ua0FQckc0OE9nN1JLbWs5bnJXZ1VGaVQ5ckFlM1FHaHJ1dlXSAWBBVV95cUxNVEl1aUtWbVdVS1JxYXM1Nzg1Wkt0ZW9vMjJBLVBCaGxEUF9RSk90SXM3UXNFeldmNTZTMlNLX1FsTHRLeW9aRHRBa28xc2ZFLWh6MDVfaFRVaGI4cVlBT0k?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-11T13:51:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동 실시",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-securities-happiness-sharing-bakery-volunteer",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T13:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 6
+   },
+   {
+    "title": "현대차, 국내 자동차 생태계 지원 프로그램 가동…“협력사 미래차 경쟁력 높인다”",
+    "link": "https://www.khan.co.kr/article/202612111222011",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tTFlnZjVKbVd3NGNJLXhJVV9UQVFTLS0wTjd5bDN5UkktRVdfVmRPdGF2U0tLa3RwdDBweUFHUExvaHVtM19kWnlRWG40dHI1OUNGdlVxbFRDdw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-11T12:22:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "khan.co.kr",
+    "coverage": 24
+   },
    {
     "title": "품질 검사부터 재고 관리까지…車 부품업계도 AX 바람",
     "link": "https://www.ddaily.co.kr/page/view/2026121110513630272",
@@ -16,77 +59,32 @@
     "coverage": 1
    },
    {
-    "title": "제네시스, 美 JD파워 차량 모바일 앱 평가 공동 1위",
-    "link": "https://www.g-enews.com/article/Economy/2026/12/202612111125154135112616b072_1",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1R4Y053R204MzUzYWMyXzA0OU5CVnBYcHFlaklSMHVNTHZaalpQd2NpNjdtVnZWMDFETnFUZmVsM1JNYTZZOEtSUHUyNWZJQWRVYzlCa04yR3Ntd2xJd3NaOEZpRy1qdW1VYllhSkNQUnp6d1E1dWVObllGajVJOV9WWHY?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-11T11:28:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 2
-   },
-   {
-    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원",
-    "link": "https://news.kbs.co.kr/news/view.do?ncd=8736397",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeERwTHMxaDVmRF9pYWkzRFVfQkNwMktlUlJCaWNwd1l0S2dkNU83OU1GWDdQZHdlZEpEcE5rYjB1RW5FZEE0ZTZyZHJ1QjMtd3Boa1Flc3UySVk?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-11T11:01:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 미래차 생태계 전환에 2030년까지 8조5000억원 투입",
-    "link": "https://www.etnews.com/20261211000103",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhVHIxSjJGa3YtYW5USGwxLUNCNWNKRGZLT1hmUmduWG80VWswbk5CekpLZUxyYW0yaVp6MWRzQWNHeVVaaExBdnFxQmZ6QQ?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-11T11:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "etnews.com",
-    "coverage": 26
-   },
-   {
-    "title": "드론 품은 전기차 나왔다…BYD, 3세대 ‘탕’ 화제",
-    "link": "https://zdnet.co.kr/view/?no=20261211092321",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SUGdCSmhETlZ1bEtfRkZudHNmbVIwLWg3TExIVDRZQW42V1RQQ29fNWc0SjZCSzYwaXA0TzlwQzBLelcySHRRVWZHbE41YTBJTWYzWEVB?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-11T10:08:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "피지컬 AI와 무인 자율주행 기술을 접목한 차세대 지상 플랫폼",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd01ueWZTSHlxWFRBaThYTUpKd2JUQmxIcFRGNmxNSGs4NWRCWUgzNFJaMUJUMVVUWklhYXRsRUt0LWRSV0xwX1paSTZjeUpsVU5iVlNwTFk5Z3FXSzJheEJnYmZXRW9HWHpURFNQOVc5bDhfQTZ5THByWWliLWhVeVdqV2JESnVvblRSTmoyZ0Y2QzFWWmdYTTl0WnhXdw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd01ueWZTSHlxWFRBaThYTUpKd2JUQmxIcFRGNmxNSGs4NWRCWUgzNFJaMUJUMVVUWklhYXRsRUt0LWRSV0xwX1paSTZjeUpsVU5iVlNwTFk5Z3FXSzJheEJnYmZXRW9HWHpURFNQOVc5bDhfQTZ5THByWWliLWhVeVdqV2JESnVvblRSTmoyZ0Y2QzFWWmdYTTl0WnhXdw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T09:00:52+09:00",
+    "title": "전고체 배터리 상용화 속도전…中 당국, '안전 표준 제정' 첫 회의 개최",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110935",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04SDJHa3E0dXVJZUtodV9odl9vLUpwOFlWdTY1Z1NCa0EwTml4b0lqZkNXZ1l5dGpXOXhfM2lzd0tYLTQ0ck91VDc1N0tzbWNieTNMN1c4RnA4cVV6bXRqTWpJNA?oc=5",
+    "source": "더구루",
+    "published": "2026-12-11T11:43:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "news.google.com",
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원",
+    "link": "https://dealsite.co.kr/articles/174501",
+    "gnews": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbzh4TmZqOUVZYXZGLWh3NnFKLXd6VE5KU0RhLVMxelpELUUweHd0c0prYkVPXzFzMGNxbDA5SUtpbmdCdS1kTUVMQVVTZ3c?oc=5",
+    "source": "딜사이트",
+    "published": "2026-12-11T11:20:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "dealsite.co.kr",
+    "coverage": 2
    },
    {
     "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
@@ -102,19 +100,20 @@
     "coverage": 1
    },
    {
-    "title": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개",
-    "link": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
-    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzRuVEhrRzltTmV0UkRFY3dMcWp2cE0xS0l5ZmxhSWRkUEhaYWJxbVJjSjI5UWtlbmZYQUdCQS1NRGF4Nk1QZWRZVHdyeDlqTjJDRVdNNlJCeUxIUkUtck1KSmV3dTZSZ1I0TExubHpTeFRRVS0tT25uNHQwRXdNek1oelNtN1VsaXRwOVBjaUpRUjYtVlRRNg?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T08:01:13+09:00",
+    "title": "실적차에 기아만 선물..현대차노조 반발 \"위기때만 '그룹사'\"",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01640006645677536&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMWpNSml4S1AwenJ6UnZxWWxta1ZjZElSUm1nc3pqMVo1aE1VRDl3RlVwejRuM011bFZGeTNUS25QMUNKeC1zQVlDWFVoWGE5bnBFSFdhQk9VT1RSUUZwdDBrdl85N2J2d1VIbm5kY0tmMmNDSzE4YlZ1dU1YQUo5Mg?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-11T07:27:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "제네시스"
+     "기아",
+     "현대차"
     ],
-    "topic": "신차·제품",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 4
+    "topic": "실적·판매",
+    "domain": "edaily.co.kr",
+    "coverage": 1
    },
    {
     "title": "수입차가 키운 PHEV 시장…신차 공세 속 보조금 부재에 업계 '딜레마'",
@@ -207,7 +206,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -227,14 +226,34 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
-    "coverage": 4
+    "coverage": 3
+   },
+   {
+    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
+    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-10T09:01:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
+    "translated": true,
+    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
+    "points": [
+     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
+     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
     "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
     "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
     "source": "Reuters",
-    "published": "2026-12-10T16:43:41+09:00",
+    "published": "2026-12-10T06:31:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
@@ -248,29 +267,6 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
-    "link": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3JfZGpTT3RxLWwyem9RVWVmMGZncXBrVlQtLTltcHg2MjM0XzZCa0t2Z3plUlp3R2xGX2VfdEZJd0FoSWZ0cDdkdEk3Z2pOOVVObW56LVF2cXMtUHZTVlJRelppTWhodGlBaWtWclFsWUZ1WXZTNEgxeFpFWG5XdnU5MlVfanNfME9xc0NmNWtYVTVhVmUwVW00enl6MFh0SmxPY193YzBXdw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T04:34:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
-    "translated": true,
-    "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
-    "points": [
-     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
-     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
-    ],
-    "companies": [
-     "현대차",
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
