@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-12T00:22:23.285921+09:00",
+ "updated": "2026-12-12T02:10:48.323422+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+    "link": "https://www.hankyung.com/article/2026121150771",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-12T01:35:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 10
+   },
+   {
+    "title": "中 자동차 수출 1000만대 첫 돌파… 신에너지차 비중 절반 넘어",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003227",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vYlRmZWlZdjZkTU9pTXN1ajJuM2NEeDBYVzlWV2tMbFljNjJlZ2w3MU0ySkNBSU9BN0FZY1NTQU9pbkZITUpDVl8zT2p6VEtlZnFzZFhZOFZYR1BXN01jUlVyMXVmMUZlU1NlM2JGVWHSAXRBVV95cUxNaWMzYmExTTNNSVEwT1p2ZWhjZmNOdktBN2NObFhISXJPTno5M3F3OVR1RjVVNm1OUUlGQjJoZW53ZzE3TGFsdlVESzlKMUNfS0RrVlNibkdQZXplU1JGMTNvalZOMlVtMUh5b1duYWpXTWtoMA?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-12T01:27:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "it.chosun.com",
+    "coverage": 1
+   },
    {
     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
     "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
@@ -15,7 +43,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한 포석",
@@ -29,6 +57,21 @@
     "topic": "정책·규제",
     "domain": "newspim.com",
     "coverage": 1
+   },
+   {
+    "title": "현대차 울산4공장서 작업자 끼임 사고…의식불명",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030202",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMmZpaTlBSUhYUk03ZktoVFZPcVUxcVJtR0I5Ui1lUTJOMmRxQUxiWHdVWWxtaGprWHNGb1RSdWFVRlVSTDFvOFoyMGdYRzBCbTlZSWdHZUxPVDJuTDJWVWtRbDQ?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-11T21:57:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "m-i.kr",
+    "coverage": 5
    },
    {
     "title": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
@@ -61,21 +104,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-    "link": "https://www.hankyung.com/article/2026121150771",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-11T17:40:29+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 10
-   },
-   {
     "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
     "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
@@ -86,34 +114,6 @@
     "companies": [],
     "topic": null,
     "domain": "tdaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명",
-    "link": "https://www.ajunews.com/view/20261211161444274",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUkJhQW9pdHpDQmUtV1NSQkdCRWs4MzlGRDZpQnAxTXFuclBYSWZKOTVVTEN4U2FzcjlzWWRpZ3RqN1hpbmdTOGROeHZIWWs0ZkNWdG5sUGNrd9IBWEFVX3lxTE1yVWQyMDNzU0pSVUZocTVoQ2RrNVhvNmJEWk1iaXVSZEZodGx6YTJUUzFUV3BFTUd1bDBnZ2gxVl9IVFFYQ1Nrd05MMDBoQkh0UjJoNlZLZzM?oc=5",
-    "source": "아주경제",
-    "published": "2026-12-11T16:31:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "ajunews.com",
-    "coverage": 2
-   },
-   {
-    "title": "AI발 칩플레이션에 자동차 업계 떤다",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=03066806645677536&mediaCodeNo=257",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3kwVE5KZlJocXhjd1dCV1RGejNYckNtLWh6Q1I4VnpNakVYWTJJbHlWM1FGTXRZWHRjSzNFVVNEbElBNlE4dmFQTkhsNElHNzNfX1hFYzVwTy1tV2VZMUJQSXp0YTFjaWplSlExRFMwb2s2Z283RHFYdUYxbnE0bQ?oc=5",
-    "source": "m.edaily.co.kr",
-    "published": "2026-12-11T15:09:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "edaily.co.kr",
     "coverage": 1
    },
    {
@@ -146,6 +146,42 @@
    }
   ],
   "global": [
+   {
+    "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant",
+    "link": "https://www.autonews.com/canada/anc-stellantis-brampton-sale-reversed-cp1211/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNktEV0pwNmFsYk9LMTkzT3JKTGdlZ3ZDcW1PZ3lITTBmb2JOMjEtSFBqRGRITXhoU0k1WlJ4cjNHZUFrU0poNHVJVGp6QVRGdWhlazhtcDJEdS05TDhQbDQzTC1UamJCNmFqWENTQVdhMnAzZ3d1dHlpdy1RUjBTUDJjaw?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-11T21:27:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis는 유휴 온타리오 조립 공장의 매각을 취소하기로 합의했습니다.",
+    "translated": true,
+    "summary_ko": "Stellantis는 자동차 제조업체, 캐나다, 온타리오 및 조합이 파트너를 찾고 사이트의 새로운 용도를 모색하는 동안 소유권을 유지합니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "autonews.com",
+    "coverage": 6
+   },
+   {
+    "title": "Stellantis And Chinese Automaker Might Directly Partner In Germany: Report",
+    "link": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZ0R2TVRsYzJtYnJhOXVHeUluQnFjMHVUUDQ5ZnZBR2owRVRkMWhVeElNZlJFN0ZUUG5aUHltWDhkV1NLSGlRSFREQkdhSGRiRmxEcHhWQ1M5MjJ2QTUxQnFqZERVWjdwZmFidXJJdm05NGwyQkE?oc=5",
+    "source": "CarScoops",
+    "published": "2026-12-11T19:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis와 중국 자동차 제조업체가 독일에서 직접 파트너십을 맺을 수도 있음: 보고서",
+    "translated": true,
+    "summary_ko": "최근 보도에 따르면 Stellantis는 독일 아이제나흐에 있는 기존 Opel 공장과 협력할 중국 자동차 제조업체를 찾고 있습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "carscoops.com",
+    "coverage": 1
+   },
    {
     "title": "Polestar first automaker to join Meta’s Muse AI agent",
     "link": "https://www.automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent/",
@@ -187,48 +223,6 @@
     "coverage": 1
    },
    {
-    "title": "Maserati seeks revival with Chinese partners, additional models and new CEO",
-    "link": "https://www.reuters.com/business/autos-transportation/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc01lRGtOUzFIWHhiSV9hMkVqS0t4bFJaT0l3UHAxMTNoWms1WjdxbGNPRmk4NV8yTDZJU29XV0o5aUQ4dUI0NlVaMHNQZlU2YzRKam41aUlEX2xQNmYzbktBbVpCbkNNN3VONUdIcTMxVnNyZlZqQkZtQlVyX1pFSjJEOVVSZ216d0xoU2IyMWZtMnNRMFpCZm5mNlhyLXNYcUFEZ0Yxeml6RXlfWjBRbzRod01VRF9Db3czVHFSSWxrcktwc2s1bFFfcFU0NFdwZ2s5dWxmLXNlYTBVYUE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T02:05:13+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "마세라티, 중국 파트너와 장기 협력 체결",
-    "translated": true,
-    "summary_ko": "이탈리아 모데나, 12월 10일 - 역사적인 이탈리아 자동차 제조사 마세라티가 중국 자동차 제조사 JAC, 기술 기업 HIMA 및 Yinwang과 장기 파트너십을 체결했습니다.",
-    "points": [
-     "마세라티가 중국 자동차 제조사 JAC와 장기 파트너십을 맺었다.",
-     "중국 기술 기업 HIMA 및 Yinwang과도 협력 관계를 확대했다."
-    ],
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 5
-   },
-   {
-    "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
-    "link": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU0dPakNBaG93TDI4Uk1RdFNRdWtMM09hQkMyOFRzZ1Ayd1RaZ25PUk5oWmNDWTFzbjhWVnVTcEZrSzNWeUZtYVBnbFZ6LXNRQ2hmdHNXbllHVVZTYmZDRFpmbGVvS1UzbzZxaEdjQWI5NGZSX0tsQlk5dEJ5TXc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-11T00:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2027년 캐나다 출시 예정인 지리 E5",
-    "translated": true,
-    "summary_ko": "Geely는 2027년형 E5 전기 SUV를 캐나다 최초의 모델로 확정했습니다. 사양, 글로벌 가격 및 얻을 수 없는 리베이트는 다음과 같습니다.",
-    "points": [
-     "지리는 캐나다에 E5를 2027년에 출시할 계획이다.",
-     "E5는 중국에서 판매량 23만대 이상 기록한 베스트셀러 전기 SUV이다."
-    ],
-    "companies": [
-     "지리"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
-   },
-   {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
     "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
     "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
@@ -251,28 +245,6 @@
     "coverage": 1
    },
    {
-    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
-    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T23:08:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
-    "translated": true,
-    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
-    "points": [
-     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
-     "새 사장은 회사의 '젊음'을 되찾고자 한다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 6
-   },
-   {
     "title": "Uber launches EV charging features to get more drivers to go electric",
     "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUVBWTZFWUs3eEEweHNFdndMaUhvaVRxUVVGUXhBME1sd2kwX002UUQzTFJKR1MyMkdsdmpDbFE4X3BaeUQ3d0E3ajhiYUNvZ1lJQjltLVh0YVZ3Z1p3ZzRWQUVSRFkyQ3dIWHVjTGZ4S3hkeDQwSWIyYWRuakVTMG9QLXBQc3hZeW9ZSXhhT0VpTm5VV2NjWjZwNWNrWGpjbDFkUjZn?oc=5",
@@ -293,6 +265,46 @@
     "coverage": 4
    },
    {
+    "title": "Turkish automaker Tofas signs 670 million euro SUV deal with Stellantis, shares jump",
+    "link": "https://www.reuters.com/business/turkish-automaker-tofas-signs-670-million-euro-deal-with-stellantis-produce-two-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHNyR19UZXk1OHZnc2RvQVBPV0Z5V0Ywb3lGLXpobHJPcDVzZGhtd3FWRFE2RkR3V1hBcjR4RU15S3lvLVdKNEZKZU8wbTNURU00VEJ0LUtXUkp3NkVUdE03M1VxUV9pRkpTZ2VKQU50bjMwMDluekxPaXBQSXY0QXY3c2pyZE01VmNndU1QOWUxTzg4Q1ZTZ2taU0NNdEYtbkdJUTkycU1jYU1SLXMza1RIZURCc1l2ZnlkQWtSb0gtQQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T17:25:17+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "터키 자동차 제조사 Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 계약 체결, 주가 급등",
+    "translated": true,
+    "summary_ko": "Tofas Turk Otomobil Fabrikasi의 주가는 Stellantis Europe S.P.A.와 두 건의 제조 계약을 체결한 후 목요일 급등했습니다. 생산과 유통에 대해…",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "reuters.com",
+    "coverage": 6
+   },
+   {
+    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
+    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T09:18:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
+    "translated": true,
+    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
+    "points": [
+     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
+     "새 사장은 회사의 '젊음'을 되찾고자 한다."
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 5
+   },
+   {
     "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
     "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
     "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
@@ -311,29 +323,6 @@
     "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "Chinese brands take aim at Australia's beloved 'ute' trucks",
-    "link": "https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTBUMlExYWoxVDFMZ0lSQVpiRmwwNkJ5alc4Y0tTeFloelhkRmoxVGh6bUplc1hVc1VjWmFCSWFzZEV5RTNLb0Y1TXVRWmZnSzdkSEdQUnZtenlXWEtqTWpza0Z0ZGRqRkdTMzlpUkJSVUFGNDQ3MVBlT0xLWlNnd2N5ZmNDUnJwVTJmUGJacWZ2ZGxfWS1SRWZ1clFnTmtFcC1hRDRLa2RtVlNtcDNlcVo1UXh1bHplN3ZN?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T07:07:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 브랜드, 호주 'UTE' 트럭 시장 공략",
-    "translated": true,
-    "summary_ko": "올해 호주에서 디젤 가격이 급등하자 Sven Guttenbeil은 연료를 많이 소모하는 Ford Ranger 다용도 차량을 버리기로 결정했습니다. BYD 시승 후…",
-    "points": [
-     "호주에서 디젤 가격 급등으로 Ford Ranger 사용 중단 결정",
-     "BYD가 호주 시장에서 UTE 트럭 경쟁에 진출한다"
-    ],
-    "companies": [
-     "포드",
-     "BYD"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 3
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
