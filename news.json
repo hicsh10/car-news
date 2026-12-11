@@ -1,33 +1,18 @@
 {
- "updated": "2026-12-12T02:10:48.323422+09:00",
+ "updated": "2026-12-12T03:58:52.644478+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-    "link": "https://www.hankyung.com/article/2026121150771",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-12T01:35:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 10
-   },
-   {
-    "title": "中 자동차 수출 1000만대 첫 돌파… 신에너지차 비중 절반 넘어",
-    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003227",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vYlRmZWlZdjZkTU9pTXN1ajJuM2NEeDBYVzlWV2tMbFljNjJlZ2w3MU0ySkNBSU9BN0FZY1NTQU9pbkZITUpDVl8zT2p6VEtlZnFzZFhZOFZYR1BXN01jUlVyMXVmMUZlU1NlM2JGVWHSAXRBVV95cUxNaWMzYmExTTNNSVEwT1p2ZWhjZmNOdktBN2NObFhISXJPTno5M3F3OVR1RjVVNm1OUUlGQjJoZW53ZzE3TGFsdlVESzlKMUNfS0RrVlNibkdQZXplU1JGMTNvalZOMlVtMUh5b1duYWpXTWtoMA?oc=5",
-    "source": "IT조선",
-    "published": "2026-12-12T01:27:59+09:00",
+    "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나",
+    "link": "https://www.yna.co.kr/view/AKR20261211180700085",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-12T00:23:02+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "it.chosun.com",
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
     "coverage": 1
    },
    {
@@ -43,19 +28,32 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 5
+    "coverage": 6
    },
    {
-    "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한 포석",
-    "link": "https://www.newspim.com/news/view/20261211001099",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHbWt6WDZOalJFaXh1cW9zQndGNzVQZzVwanExUlBqaFhVVV9mYXRQcmt1eW91NWpHV1RiOEVlS29zNFdRdHV6MjhMVmhaTDNtS3N1aVpZQWdwX0NV?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-11T23:39:00+09:00",
+    "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
+    "link": "https://www.theguru.co.kr/news/article.html?no=110913",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5",
+    "source": "더구루",
+    "published": "2026-12-12T00:00:47+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "newspim.com",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
+    "link": "https://www.radiokorea.com/news/article.php?uid=512314",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WaVc1RlhjRXFDQ1NSTTdlSVdBZ3gtX1NNZ085WU9YaEFvYUMwLW1VNktxWnh1dmc4VkEyeElTczFaS0xTdjBmM0dDaWxmb1F0azg4cjRHNmpzTDhiX0hwbXZwRjc?oc=5",
+    "source": "라디오코리아",
+    "published": "2026-12-11T22:52:34+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "radiokorea.com",
     "coverage": 1
    },
    {
@@ -74,21 +72,6 @@
     "coverage": 5
    },
    {
-    "title": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=66742",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNGZlUDhPdklRbjVyUGxqcFhHMy1DNFE3dElpVnc3bFJFd3FnaklCbjgwakF0NUhXNkJfR3A4T2VKYjFScU1xMW42czJqU2dkRHJkVGN1aU5FUTEtczEweFFXNG5mQQ?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-11T19:06:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "삼성SDI"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "thelec.kr",
-    "coverage": 1
-   },
-   {
     "title": "지리·체리·SAIC 중국 완성차… 국내 업체 통해 시장 공략 본격화",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102902",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dGFidDBQMWhwOVdLdUpNVXMtT0pNZkhoY3RzTVdBRE0xZTgzVDZwemdQcUctdVZyUk04aHRKdjJra05DclFfY181Nm1aZ2R0TDFwbUs1Ry1jOHFR?oc=5",
@@ -102,6 +85,21 @@
     "topic": null,
     "domain": "autoview.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+    "link": "https://www.hankyung.com/article/2026121150771",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-11T17:40:29+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 11
    },
    {
     "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
@@ -147,6 +145,22 @@
   ],
   "global": [
    {
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
+    "source": "The New York Times",
+    "published": "2026-12-12T03:38:08+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐나다, 자동차 제조업체에 나방 공장에 돈을 지불하고 트럼프가 떠날 때까지 근로자 유지",
+    "translated": true,
+    "summary_ko": "캐나다와 온타리오 정부는 Stellantis에 수억 달러를 제공하여 향후 3년 동안 공장과 직원을 유휴 상태로 유지할 것입니다.",
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "nytimes.com",
+    "coverage": 2
+   },
+   {
     "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant",
     "link": "https://www.autonews.com/canada/anc-stellantis-brampton-sale-reversed-cp1211/",
     "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNktEV0pwNmFsYk9LMTkzT3JKTGdlZ3ZDcW1PZ3lITTBmb2JOMjEtSFBqRGRITXhoU0k1WlJ4cjNHZUFrU0poNHVJVGp6QVRGdWhlazhtcDJEdS05TDhQbDQzTC1UamJCNmFqWENTQVdhMnAzZ3d1dHlpdy1RUjBTUDJjaw?oc=5",
@@ -157,38 +171,16 @@
     "title_ko": "스텔란티스, 온타리오 조립공장 매각 철회 합의",
     "translated": true,
     "summary_ko": "Stellantis는 자동차 제조업체, 캐나다, 온타리오 및 조합이 파트너를 찾고 사이트의 새로운 용도를 모색하는 동안 소유권을 유지합니다.",
+    "points": [
+     "스텔란티스가 유휴 온타리오 조립공장 매각을 취소하기로 합의했다.",
+     "자동차 제조사와 캐나다 조합이 새로운 용도 탐색에 나선다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "생산·공장",
     "domain": "autonews.com",
-    "coverage": 6,
-    "points": [
-     "스텔란티스가 유휴 온타리오 조립공장 매각을 취소하기로 합의했다.",
-     "자동차 제조사와 캐나다 조합이 새로운 용도 탐색에 나선다."
-    ]
-   },
-   {
-    "title": "Stellantis And Chinese Automaker Might Directly Partner In Germany: Report",
-    "link": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZ0R2TVRsYzJtYnJhOXVHeUluQnFjMHVUUDQ5ZnZBR2owRVRkMWhVeElNZlJFN0ZUUG5aUHltWDhkV1NLSGlRSFREQkdhSGRiRmxEcHhWQ1M5MjJ2QTUxQnFqZERVWjdwZmFidXJJdm05NGwyQkE?oc=5",
-    "source": "CarScoops",
-    "published": "2026-12-11T19:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 독일 Opel 공장에 중국 파트너 탐색",
-    "translated": true,
-    "summary_ko": "최근 보도에 따르면 Stellantis는 독일 아이제나흐에 있는 기존 Opel 공장과 협력할 중국 자동차 제조업체를 찾고 있습니다.",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "carscoops.com",
-    "coverage": 1,
-    "points": [
-     "스텔란티스, 독일 Opel 공장에 중국 파트너를 찾고 있다.",
-     "GAC 등 중국 기업이 Opel 공장 방문하며 협력 의지를 보였다."
-    ]
+    "coverage": 6
    },
    {
     "title": "Polestar first automaker to join Meta’s Muse AI agent",
@@ -253,6 +245,28 @@
     "coverage": 1
    },
    {
+    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
+    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T23:08:45+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
+    "translated": true,
+    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
+    "points": [
+     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
+     "새 사장은 회사의 '젊음'을 되찾고자 한다."
+    ],
+    "companies": [
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 6
+   },
+   {
     "title": "Uber launches EV charging features to get more drivers to go electric",
     "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUVBWTZFWUs3eEEweHNFdndMaUhvaVRxUVVGUXhBME1sd2kwX002UUQzTFJKR1MyMkdsdmpDbFE4X3BaeUQ3d0E3ajhiYUNvZ1lJQjltLVh0YVZ3Z1p3ZzRWQUVSRFkyQ3dIWHVjTGZ4S3hkeDQwSWIyYWRuakVTMG9QLXBQc3hZeW9ZSXhhT0VpTm5VV2NjWjZwNWNrWGpjbDFkUjZn?oc=5",
@@ -283,36 +297,14 @@
     "title_ko": "Tofas, Stellantis와 SUV 제조 계약 체결",
     "translated": true,
     "summary_ko": "Tofas Turk Otomobil Fabrikasi의 주가는 Stellantis Europe S.P.A.와 두 건의 제조 계약을 체결한 후 목요일 급등했습니다. 생산과 유통에 대해…",
+    "points": [
+     "Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 제조 계약을 체결했다.",
+     "계약 체결로 Tofas 주가가 급등했다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 6,
-    "points": [
-     "Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 제조 계약을 체결했다.",
-     "계약 체결로 Tofas 주가가 급등했다."
-    ]
-   },
-   {
-    "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
-    "link": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T09:18:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다, 최연소 사장 임명해 '젊음' 회복 추진",
-    "translated": true,
-    "summary_ko": "혼다는 목요일 49세의 엔지니어를 반세기 만에 최연소 사장으로 임명했습니다. 그는 \"젊음\"을 되찾고 싶다고 말했습니다.",
-    "points": [
-     "혼다는 49세 엔지니어를 반세기 만에 최연소 사장으로 임명했다.",
-     "새 사장은 회사의 '젊음'을 되찾고자 한다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 5
    },
