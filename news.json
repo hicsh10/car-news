@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:46:44.577354+09:00",
+ "updated": "2026-12-12T08:54:22.260465+09:00",
  "categories": {
   "domestic": [
    {
@@ -16,6 +16,21 @@
     "topic": "정책·규제",
     "domain": "munhwa.com",
     "coverage": 1
+   },
+   {
+    "title": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 ’대해부’ By FinancialPost",
+    "link": "https://kr.investing.com/news/stock-market-news/article-2208190",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sblo3dHJHYWNnLWd5cUFoeGh3N2w1SW1iUVZEOHRYRWpLX3BFZzZXLVJ0blZyLVluVG5QZzB3aWFUNWtaVTlmSHJpVUF3QnBqdHltREtQbFhMVV9ibHVxMUc0bldsRzFvaFdJbVR2Nlo?oc=5",
+    "source": "Investing.com 한국어",
+    "published": "2026-12-12T07:59:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "kr.investing.com",
+    "coverage": 2
    },
    {
     "title": "LG엔솔, 중국서 배터리 혁신 대회·청년 포럼 개최…현지 R&D 인재 확보 속도",
@@ -48,21 +63,6 @@
     "coverage": 1
    },
    {
-    "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
-    "link": "https://www.asiae.co.kr/article/2026121015391820916",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TXlkSUlXTG5IY2xndFlXbU9tLTEwUlF4ai1BRDAzNHp5S1oxMFJmVjVZeGRYamFfak9iT3VaZi1JYWFxS0NwRFczZ3llamV3bGFjN3BvZWxpYW9xU3RESQ?oc=5",
-    "source": "아시아경제",
-    "published": "2026-12-12T07:16:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "asiae.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
@@ -88,7 +88,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -144,10 +144,28 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 6
+    "coverage": 5
    }
   ],
   "global": [
+   {
+    "title": "Stellantis calls off sale of idled Canadian plant in deal worth up to $333 million",
+    "link": "https://www.cbsnews.com/detroit/news/stellantis-calls-off-sale-brampton-plant-canada-deal/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGFhaDkxWEFYZF9LU3ExeXNMdjNUNTZlSC14blZtc05yV1RSUmk3dmdkQzRteGhWUFpSdGZLZjI5SnFiT2xZNUNURVN0eEVZU2E2bU80RFQ5SWxwOGpKMzJuYTRyREVoZ2hudURoYlctcVpVMk92YXN5WEU4ZkFNS2NxZEg2ek1rSzJLdS1qYnF4UWFQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-12T05:06:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis는 최대 3억 3300만 달러 규모의 유휴 캐나다 공장 매각을 취소했습니다.",
+    "translated": true,
+    "summary_ko": "스텔란티스(Stellantis)는 도널드 트럼프 대통령의 무역전쟁 중에 자동차 제조업체가 계획된 지프 생산을 일리노이주로 이전한 지 1년여 만에 토론토 근처의 유휴 조립 공장 매각을 취소했습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "cbsnews.com",
+    "coverage": 7
+   },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
     "link": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
@@ -193,24 +211,20 @@
     "coverage": 2
    },
    {
-    "title": "Polestar first automaker to join Meta’s Muse AI agent",
-    "link": "https://www.automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUNVMnQwR1dHeGY1aGdYeTVlRVRZdUVaMDRpVmVUMHdZckJ2c0w4NlhGQUZwZzlzemVFdkZqSjNBWmZwUHhYZ1h5VndMNHhCanFRTVJYQVI2RFZMcnRtYTEzODFpbXJxVWdfTVBwUE5WazBUNzhOaDVtbTYwRnJ5LXEyWFM2VlJhcXpHUTd1c1ZCREti?oc=5",
-    "source": "Automotive World",
-    "published": "2026-12-11T15:20:39+09:00",
+    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
+    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T02:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폴스타, Meta Muse AI 에이전트에 합류",
+    "title_ko": "EV를 예열하면 겨울철 주행 거리를 얼마나 절약할 수 있나요? 꽤 많이",
     "translated": true,
-    "summary_ko": "Polestar는 AI 에이전트가 구매자를 위한 자동차 후보 목록을 작성하는 미래를 준비하고 있으며 이러한 대화에 참여하기를 원합니다.",
-    "points": [
-     "폴스타가 Meta의 Muse AI 에이전트에 처음으로 참여한다.",
-     "AI 에이전트가 소비자에게 차량 추천 목록을 제공하는 방식을 준비한다."
-    ],
+    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "automotiveworld.com",
-    "coverage": 2
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
@@ -251,28 +265,6 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 5
-   },
-   {
-    "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
-    "link": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU0dPakNBaG93TDI4Uk1RdFNRdWtMM09hQkMyOFRzZ1Ayd1RaZ25PUk5oWmNDWTFzbjhWVnVTcEZrSzNWeUZtYVBnbFZ6LXNRQ2hmdHNXbllHVVZTYmZDRFpmbGVvS1UzbzZxaEdjQWI5NGZSX0tsQlk5dEJ5TXc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-11T00:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2027년 캐나다 출시 예정인 지리 E5",
-    "translated": true,
-    "summary_ko": "Geely는 2027년형 E5 전기 SUV를 캐나다 최초의 모델로 확정했습니다. 사양, 글로벌 가격 및 얻을 수 없는 리베이트는 다음과 같습니다.",
-    "points": [
-     "지리는 캐나다에 E5를 2027년에 출시할 계획이다.",
-     "E5는 중국에서 판매량 23만대 이상 기록한 베스트셀러 전기 SUV이다."
-    ],
-    "companies": [
-     "지리"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
