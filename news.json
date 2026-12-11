@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:37:40.929217+09:00",
+ "updated": "2026-12-11T20:21:42.073897+09:00",
  "categories": {
   "domestic": [
    {
@@ -30,19 +30,36 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 1
+    "coverage": 3
    },
    {
-    "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
-    "link": "https://www.hankyung.com/article/2026121150841",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZFVRcndIa1ZCNmwzeWZKZGNHdHdpS2ZwMTRzQy1MQVN0UnhDSm11c0tXT2F0Y192NEY5bnJEWTNIaXZLNWwxUE5ia25wZGNjakRtcUE5M0twdw?oc=5",
+    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+    "link": "https://www.hankyung.com/article/2026121150771",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5",
     "source": "한국경제",
-    "published": "2026-12-11T17:41:29+09:00",
+    "published": "2026-12-11T17:40:29+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
     "domain": "hankyung.com",
+    "coverage": 7
+   },
+   {
+    "title": "[2027 EV]③ BMW, i3 주행거리 702㎞…신차 3종 투입",
+    "link": "https://v.daum.net/v/z1FJrqKpUq",
+    "gnews": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uWjlmejUzWHc2d3ZzRTVodkJjRm1LM3RMaFhQX1YyRkdHekZhblU4YTQzSFBfb09Vb0hGaTEzSVFZT1RZUHc?oc=5",
+    "source": "Daum",
+    "published": "2026-12-11T17:02:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "v.daum.net",
     "coverage": 1
    },
    {
@@ -71,22 +88,7 @@
     ],
     "topic": "생산·공장",
     "domain": "ajunews.com",
-    "coverage": 1
-   },
-   {
-    "title": "중기부·산업부, 현대차그룹과 함께 8.5조원 규모 미래차 전환·협력사 상생협력 추진",
-    "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793408&pWise=sub&pWiseSub=C3",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzdtT2tZSldLLWtxNHdsVGM5UlQ1aU5OUDBVamh0ZGlrbUt3WmhOMldXY2taTmVod3pCc1pQalZMLWRpMG8zNHZQMnJFeGdlTmJMUm1teXBxQ25Ec1FETFFBT3VXTWFDRUx2aXNjQW9oM2tzWFlyT0VKeHJBUG9CZnBXV1FMUUxzNWpWd1VxdEF4Zw?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-11T15:32:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "korea.kr",
-    "coverage": 41
+    "coverage": 2
    },
    {
     "title": "AI발 칩플레이션에 자동차 업계 떤다",
@@ -102,46 +104,46 @@
     "coverage": 1
    },
    {
-    "title": "베트남, ‘전기차’ 판매량 3년 새 20배 급증…작년 18.5만 대 동남아 최대시장 등극",
-    "link": "https://www.insidevina.com/news/articleView.html?idxno=44734",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Y2hway1Gb2lLMnRzQmtmckMyanBuRTlRVkh3MFFEbzdDR0lSTFBoT25weFJCaElTZ1NwSElCdFpBUEx0djEyYUVJTXpQUjE0WnI4VGw5NXZSNnRJZGt2TTJ6d1VueVZaam9yMA?oc=5",
+    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동 실시",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-securities-happiness-sharing-bakery-volunteer",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T13:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T11:31:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 6
+   },
+   {
+    "title": "베트남 ‘신차판매량’ 두 달 연속 감소세…11월 2.7만 대 전월比 8%↓",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44726",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lU1FYR1JVOUpjN2xkUTEwUG5McHo5YU42ekpxTmtwX09vdDk2ajhDSFd6OWFPRHFxRlgxOVRFRElURTJzcDcxLW53LThiNk5RTXVDaGh6cnFUSlpWMk5ZOHV1UDFyb0xHbDlKbg?oc=5",
     "source": "인사이드비나",
-    "published": "2026-12-11T15:00:21+09:00",
+    "published": "2026-12-11T09:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
     "domain": "insidevina.com",
-    "coverage": 1
-   },
-   {
-    "title": "빅딜 깨진 테슬라에 ‘대반격’ ···BMW·벤츠·폭스바겐, 2027년 신차大戰",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtUnpLT3FMYUpzeFJmU3BCNW5ERWF5NEROTDZVYnYtcUw3eGstZ0FZbnBnNFF1XzB4emdZVzlEcXN0MWpDcVU0VmdhbE9GaFRFNTBqYjRmNld1VVFheXdTZ1BJdVBZc3RYaHRmNkFtcmnSAXRBVV95cUxOdFhaRGE1QV82cTRWU201YXl5b2hCZWVMZ2lXUWMtT2M1dGtIT1lnM3JVQkVwNnFneW9VT3paXzRDT1JIUmE1U2hZZ0cwM0dKb05JRkh0YTR2S25BczhVLUFkRkk3Ykkzc2JzbUFxSzdSamtkTA?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtUnpLT3FMYUpzeFJmU3BCNW5ERWF5NEROTDZVYnYtcUw3eGstZ0FZbnBnNFF1XzB4emdZVzlEcXN0MWpDcVU0VmdhbE9GaFRFNTBqYjRmNld1VVFheXdTZ1BJdVBZc3RYaHRmNkFtcmnSAXRBVV95cUxOdFhaRGE1QV82cTRWU201YXl5b2hCZWVMZ2lXUWMtT2M1dGtIT1lnM3JVQkVwNnFneW9VT3paXzRDT1JIUmE1U2hZZ0cwM0dKb05JRkh0YTR2S25BczhVLUFkRkk3Ykkzc2JzbUFxSzdSamtkTA?oc=5",
-    "source": "이뉴스투데이",
-    "published": "2026-12-11T14:55:05+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "BMW",
-     "벤츠"
-    ],
-    "topic": "신차·제품",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "서산 자동차업계 “구인난, 주차 공간 부족”",
-    "link": "https://www.todaychungnam.net/news/articleView.html?idxno=482978",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tUVJwcnB6aTBJNmx3UVhXcG9kS0FobUtpTFRiMHBoRDBMRWZVbzFYQlZuNl9zMXRtRlJ6dnp6ZHVLTUFZMjFIbDM2QlYtQkF2UWZjR1l0T2Etd2JuaGN5RFdNYzI4UG9SLUVfNU5RT2hRdw?oc=5",
-    "source": "투데이충남",
-    "published": "2026-12-11T10:23:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "todaychungnam.net",
     "coverage": 1
    }
   ],
@@ -167,49 +169,20 @@
     "coverage": 1
    },
    {
-    "title": "General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
-    "link": "https://www.fool.com/coverage/better-buy/2026/12/10/general-motors-vs-stellantis-which-automaker-stock-is-a-better-buy-for-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmVKZTlzOU1nYVFjdm1VUXBJN1FIX1M0dkZQM3l2XzhsajdVb3ljcjJHMnBHT2t2Wno4d0ltSGprNEFHRG9vdGdnRk92OUZtTE4tS0Z0SzRGaE16TnhDcHUzZGhLTWR1NjlETmhRQjBDY1FXX1d1V2V0akNvU1lzdzZXLTN2RGZFaGtxRFF5ZjhjaU9xYTFlalppNzc2bHdXQS0tdnV2TEFLOExnUjNfUkRJQkJwSUxGVTJCQ2xxX0tBWUlUOThJ?oc=5",
-    "source": "The Motley Fool",
-    "published": "2026-12-11T01:55:01+09:00",
+    "title": "Maserati seeks revival with Chinese partners, additional models and new CEO",
+    "link": "https://www.reuters.com/business/autos-transportation/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-2026-12-10/",
+    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc01lRGtOUzFIWHhiSV9hMkVqS0t4bFJaT0l3UHAxMTNoWms1WjdxbGNPRmk4NV8yTDZJU29XV0o5aUQ4dUI0NlVaMHNQZlU2YzRKam41aUlEX2xQNmYzbktBbVpCbkNNN3VONUdIcTMxVnNyZlZqQkZtQlVyX1pFSjJEOVVSZ216d0xoU2IyMWZtMnNRMFpCZm5mNlhyLXNYcUFEZ0Yxeml6RXlfWjBRbzRod01VRF9Db3czVHFSSWxrcktwc2s1bFFfcFU0NFdwZ2s5dWxmLXNlYTBVYUE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-11T02:05:13+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "2027년 자동차 주식 매수 비교",
+    "title_ko": "마세라티, 중국 파트너, 추가 모델, 새 CEO와 함께 부활 계획",
     "translated": true,
-    "summary_ko": "Stellantis는 향후 수익 측면에서 더 저렴해 보이지만 General Motors의 더 큰 잉여 현금 흐름으로 인해 선택이 훨씬 덜 명확해집니다.",
-    "points": [
-     "제너럴 모터스는 잉여 현금 흐름이 176억 달러로 재투자와 주주 수익에 유리하다.",
-     "스텔란티스는 2025년 회계연도에 243억 달러의 순손실을 기록하며 수익성에 약점을 보인다."
-    ],
-    "companies": [
-     "GM",
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "fool.com",
-    "coverage": 2
-   },
-   {
-    "title": "Turkish automaker Tofaş signs $750 million SUV deal with Stellantis",
-    "link": "https://www.dailysabah.com/business/economy/turkish-automaker-tofas-signs-750-million-suv-deal-with-stellantis",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHNXbVNVa1hRbFFGX3Npb3IwS2RrWVZlMVlmbHBmX1lMZ1UyOGtscDQyYXdmYkVxNXl4T3RoeFRJQUFhYVhVUkJ2dF9GZXhBdW9USnF4eUdsN25WY3JId0JNWEt1T1dDcjgzVTg3Y040Y2dDdU9UQ19sTEl1SXduNm1yamtaU0t4UFk5NTZ4OTNtVF9MR19NTGNLRm1xdVRZVFRPN0ctRzRhTTk2RHo4?oc=5",
-    "source": "Daily Sabah",
-    "published": "2026-12-11T01:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "터키 자동차 제조사, 스텔란티스와 SUV 제조 계약 체결",
-    "translated": true,
-    "summary_ko": "터키 자동차 제조업체인 Tofaş의 주가는 회사가 Stellantis Europe과 생산 계약 두 건을 체결한 후 목요일 급등했습니다.",
-    "points": [
-     "토파쉬는 스텔란티스와 7억 5천만 달러 규모의 SUV 제조 계약을 체결했다.",
-     "2027년부터 2036년까지 약 100만 대의 차량을 생산하는 프로젝트를 진행한다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "실적·판매",
-    "domain": "dailysabah.com",
-    "coverage": 6
+    "summary_ko": "이탈리아 모데나, 12월 10일 - 역사적인 이탈리아 자동차 제조사 마세라티가 중국 자동차 제조사 JAC, 기술 기업 HIMA 및 Yinwang과 장기 파트너십을 체결했습니다.",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 3
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
@@ -253,7 +226,25 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 1
+   },
+   {
+    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+    "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSTB3ZGt1Y1VRRC1KcTZuZlA4Z2s2QVQ5T25xaDdqN01rV0tHdU9rdEduck05ZGtmNHdwdFVzUjZyZXgwZ2dodzdybk9pTG1lRHdPV1doSVFvT2lfWVQ5WUlub096SWdocmc2VkNlc1B5bDdzU3YxcHFFc3NmdDlDRWtCYUpOYzNDT2RsMXJYWUh6S3ljZE9BS0dYVG9BV0dVLUo5M2JB?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-12-10T23:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Tesla Supercharge 베테랑들이 EV, 로봇택시 및 AI 데이터 센터에 전력을 공급하기 위해 2천만 달러를 모금했습니다.",
+    "translated": true,
+    "summary_ko": "런던에 본사를 둔 스타트업 Hubber는 최대 600kW의 전력을 공급할 수 있는 초고속 충전 베이를 갖춘 PowerHubs라는 회원 전용 사이트를 구축하고 있습니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "techcrunch.com",
+    "coverage": 1
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -273,27 +264,59 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
-    "coverage": 4
+    "coverage": 2
    },
    {
-    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
-    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T09:01:00+09:00",
+    "title": "Mercedes Revamps Top Management With CFO Wilhelm Leaving",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/mercedes-benz-swaps-out-cfo-as-china-slump-weighs-on-margins",
+    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemRGNE14ZzBrWlpSbWxDTDkzMTRoWC04S0hCLVd6MHk3cEZoSzNaTlQ2ckF2QU5YMV9WZjVjdGFuWHgtVzBzUkR2N296YWt2aEJkMWlHNGJoM09JNlZMWlhUN29mWDkwaHQ1Z3hjaHU2RWstSjNLbmVOSzJMbG52SnpXeVdwYVRxZFN6VXU0M3VKamhNM2h3SDJNWTFtc2FKbUZreHk1MmNnOUFXSFpRcQ?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-10T20:26:20+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
+    "title_ko": "메르세데스, CFO 빌헬름 퇴임으로 최고 경영진 개편",
     "translated": true,
-    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
-    "points": [
-     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
-     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
+    "summary_ko": "중화권 최고 책임자인 올리버 토네(Oliver Thöne)가 최고제품책임자(CPO)라는 새로운 직책을 맡게 됩니다. 그는 개별 모델의 상업적 생존 가능성을 포함하여 글로벌 제품 및 포트폴리오 전략을 감독하게 됩니다.",
+    "companies": [
+     "벤츠"
     ],
+    "topic": null,
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis in talks to bring some Marelli assets back in-house",
+    "link": "https://www.autonews.com/stellantis/ane-stellantis-marelli-assets-back-in-house-1210/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTNySUtwc3gwb0EydEIyVnFzOGdyNDV3WW1HSDMtZW5wM25hVWNmYUlfU1ljS2p2RHhCUU5nQ0s0NzQ1cE5EalB6SW1GemFnY0hsZzlIUU5lOFlaZ3dGdDhIcFBwSzNpdmlNZm9DMWR0ZWlsRTVmZTc5Z1d6elZ6V0FaaV9zM3B4N3F0ZElR?oc=5",
+    "source": "Automotive News",
+    "published": "2026-12-10T18:59:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis는 일부 Marelli 자산을 사내로 다시 가져오기 위해 협상 중입니다.",
+    "translated": true,
+    "summary_ko": "스텔란티스는 미국에서 파산보호법 제11조에 따라 구조조정을 진행 중인 부품업체 마렐리(Marelli)로부터 일부 이탈리아 자산을 인수하기 위한 사전 협상을 진행 중이다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "autonews.com",
+    "coverage": 3
+   },
+   {
+    "title": "Chinese brands take aim at Australia's beloved 'ute' trucks",
+    "link": "https://www.reuters.com/business/autos-transportation/chinese-brands-take-aim-australias-beloved-ute-trucks-2026-12-09/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTBUMlExYWoxVDFMZ0lSQVpiRmwwNkJ5alc4Y0tTeFloelhkRmoxVGh6bUplc1hVc1VjWmFCSWFzZEV5RTNLb0Y1TXVRWmZnSzdkSEdQUnZtenlXWEtqTWpza0Z0ZGRqRkdTMzlpUkJSVUFGNDQ3MVBlT0xLWlNnd2N5ZmNDUnJwVTJmUGJacWZ2ZGxfWS1SRWZ1clFnTmtFcC1hRDRLa2RtVlNtcDNlcVo1UXh1bHplN3ZN?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-10T07:07:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "초점: 중국 브랜드, 호주에서 사랑받는 'ute' 트럭을 노린다",
+    "translated": true,
+    "summary_ko": "올해 호주에서 디젤 가격이 급등하자 Sven Guttenbeil은 연료를 많이 소모하는 Ford Ranger 다용도 차량을 버리기로 결정했습니다. BYD 시승 후…",
     "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 2
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
@@ -314,55 +337,12 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-    "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRjBjOTFwQlFfTk9oeGs2bGdadjhRQmJqZ0JqekdWRHNZVkUxd2JfdnhvMEl3UUtyakYyMFpaOVJOSjkyYlh5OGNSQnhyZkxaXzJjbGFkdU5KN09qdmlWN0c3RkxNYVltMEdpYkxGUUdJTEJXOExkR0pQMNIBgAFBVV95cUxOdTF3b29mTmhFb2NqMDFfUE9pTU44OEJTc25xQkpVSURjdlQ5d2kxMU9jcVpfVkdoVUVoU0dZVUtxWWh5dXRacWJJSmlNLVFVcEh4aGE5LU9xUWNOWnZLX2Q0MkRsWERzRDZkTlN6STJCQUdGRmxGaGNqd090dkxTYg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-09T19:11:44+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 자발적 감원 가속화를 위한 '스프린트' 보너스 제공",
-    "translated": true,
-    "summary_ko": "이번 제안은 폭스바겐이 중국 자동차 제조업체와의 치열한 경쟁과 높은 생산 및 에너지 비용에 직면해 있는 상황에서 독일에서 비용을 절감하려는 노력의 일환입니다.",
-    "points": [
-     "폭스바겐은 자발적 감원을 유도하기 위해 최대 5만 유로의 '스프린트' 보너스를 제공한다.",
-     "보너스는 2027년 6월 30일까지 유효하며, 소득과 근속 기간에 따라 조건이 적용된다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "cnbc.com",
-    "coverage": 5
-   },
-   {
-    "title": "Volkswagen shares rise after 'step forward' in turnaround plan",
-    "link": "https://www.reuters.com/markets/stocks/volkswagen-shares-gain-after-group-flags-38-billion-job-cut-costs-2026-12-09/",
-    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNqTWE5b250OXVGSkpwLU9uODdiVTdJMEN5S0I2ZTZvb2U4UmgtOU5Pdl9fNm9rNHdrTElSeXJZUUNoZnV1c3BRd3NWVGsyaEVRV2RydmZ3b0FFMHgzX1dDNkxlbk03TjdwQkZxVHprcUFqNzE5MWlPRDV1Vk13LUNaOTJCWXQzb2xDaGVGNVhId1ZRNURuY0xhMlZLVDBzbVBTbWl4ZVdBRE43YXN4NnpueFBVdnc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T19:02:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐 주가, 감원 비용 35억 유로 달성 후 상승",
-    "translated": true,
-    "summary_ko": "폭스바겐의 주가는 감원 가속화와 관련된 비용이 35억 유로(38억 달러)에 이른 후 수요일 1% 상승했다고 도이체방크 분석가들은 말했습니다.",
-    "points": [
-     "폭스바겐 주가는 감원 비용 35억 유로 달성 후 1% 상승했다.",
-     "도이체방크 분석가들이 감원 가속화 관련 주가 상승을 분석했다."
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1
    }
   ]
  },
  "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests"
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker: HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
