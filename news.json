@@ -1,18 +1,78 @@
 {
- "updated": "2026-12-11T10:11:50.604053+09:00",
+ "updated": "2026-12-11T12:25:11.114982+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "양평소방서, 전기차 화재대응 2차 교육ㆍ훈련 - FPN-소방방재신문",
-    "link": "http://www.fpn119.co.kr/260751",
-    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1rcmpLQldVYWotLVBrMW1ncXFDN0hhd2YwYlFGcmt0OWNxb1dxVVpWNjdUUVNWTFZuN1dmd0tDQ25PYXNk?oc=5",
-    "source": "FPN-소방방재신문",
-    "published": "2026-12-11T10:07:00+09:00",
+    "title": "품질 검사부터 재고 관리까지…車 부품업계도 AX 바람",
+    "link": "https://www.ddaily.co.kr/page/view/2026121110513630272",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtaUtEeGZGLWlUall0b0Q4ZzByTFZxODNiTU5iOWNJbWRvR1kwd2pTRkYzcHI2TV9EWGNrc2V6ZkhiVWZWVFZ6ODdmeHFlTDVMeDhBU0l1SmtlX2RkR2paWS1sdmQ?oc=5",
+    "source": "디지털데일리",
+    "published": "2026-12-11T12:00:07+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
+    "topic": null,
+    "domain": "ddaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "제네시스, 美 JD파워 차량 모바일 앱 평가 공동 1위",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/202612111125154135112616b072_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1R4Y053R204MzUzYWMyXzA0OU5CVnBYcHFlaklSMHVNTHZaalpQd2NpNjdtVnZWMDFETnFUZmVsM1JNYTZZOEtSUHUyNWZJQWRVYzlCa04yR3Ntd2xJd3NaOEZpRy1qdW1VYllhSkNQUnp6d1E1dWVObllGajVJOV9WWHY?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-11T11:28:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "g-enews.com",
+    "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8736397",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeERwTHMxaDVmRF9pYWkzRFVfQkNwMktlUlJCaWNwd1l0S2dkNU83OU1GWDdQZHdlZEpEcE5rYjB1RW5FZEE0ZTZyZHJ1QjMtd3Boa1Flc3UySVk?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-11T11:01:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 미래차 생태계 전환에 2030년까지 8조5000억원 투입",
+    "link": "https://www.etnews.com/20261211000103",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhVHIxSjJGa3YtYW5USGwxLUNCNWNKRGZLT1hmUmduWG80VWswbk5CekpLZUxyYW0yaVp6MWRzQWNHeVVaaExBdnFxQmZ6QQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-11T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "etnews.com",
+    "coverage": 26
+   },
+   {
+    "title": "드론 품은 전기차 나왔다…BYD, 3세대 ‘탕’ 화제",
+    "link": "https://zdnet.co.kr/view/?no=20261211092321",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SUGdCSmhETlZ1bEtfRkZudHNmbVIwLWg3TExIVDRZQW42V1RQQ29fNWc0SjZCSzYwaXA0TzlwQzBLelcySHRRVWZHbE41YTBJTWYzWEVB?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-11T10:08:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
     "topic": "전기차·배터리",
-    "domain": "fpn119.co.kr",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -42,19 +102,6 @@
     "coverage": 1
    },
    {
-    "title": "서산 자동차 산업, 기업 목소리에서 해법 찾는다, 민관 소통 본격화",
-    "link": "http://m.joongdo.co.kr/view.php?key=20261211010003928",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94OV93ZW52djFzN2dXX1dkMlB0Y1MxNk1sNGc0X0dQZHl2R201WVJsRzlGdXF2YlVmeXJ5TFJhblRXSGFZczhTcHgwNkxjckJra2s0aGg0ZUVVazNqVDRUaWhxRQ?oc=5",
-    "source": "중도일보",
-    "published": "2026-12-11T08:06:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "m.joongdo.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개",
     "link": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzRuVEhrRzltTmV0UkRFY3dMcWp2cE0xS0l5ZmxhSWRkUEhaYWJxbVJjSjI5UWtlbmZYQUdCQS1NRGF4Nk1QZWRZVHdyeDlqTjJDRVdNNlJCeUxIUkUtck1KSmV3dTZSZ1I0TExubHpTeFRRVS0tT25uNHQwRXdNek1oelNtN1VsaXRwOVBjaUpRUjYtVlRRNg?oc=5",
@@ -67,7 +114,7 @@
     ],
     "topic": "신차·제품",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 11
+    "coverage": 4
    },
    {
     "title": "수입차가 키운 PHEV 시장…신차 공세 속 보조금 부재에 업계 '딜레마'",
@@ -83,19 +130,6 @@
     "coverage": 1
    },
    {
-    "title": "中 설 자리 잃은 자동차 부품사들, ‘마지막 보루’ 인도로 대이동",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121019322018550c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlZBNXNvX1Jpd0xiby1EQnZQOUpiQkd4dTl4YlZWanNUeGJBZnBEdWMtWWJYR00zQ2R2cmo2S1dpZ2RWRUZWcVA4bHpGanZkeU1WYzhlUzZjX25UZlMtc1AtNGxoSTN4R2ZpdjJlMXg1cWtnY0VXTlFyOE02TEtTTFZn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-11T05:35:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "미국, 중국 자동차 2042년까지 진입 금지 추진…한국 자동차업계 기회와 과제",
     "link": "http://www.nvp.co.kr/news/articleView.html?idxno=320020",
     "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GWllPcnd4a3VYQ1BxZGdKWHF5NmQ1WTd0VkVLNGkyalZvWGN0TTVUVHhiNnVoMGh2VEZBSnc0WDkzX2RLY3l2NVhiam1nRVJBWTl6Qy1kTXRuSG5GRTdxQUtsNVdKdw?oc=5",
@@ -107,38 +141,6 @@
     "topic": null,
     "domain": "nvp.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "\"벤츠보다 좋다\" \"미쳤다\" 극찬…현대차 주주들 '화색' [분석+]",
-    "link": "https://www.hankyung.com/article/2026121022856",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNDRyZFU5UGJTSm1MVzZocFh4cHJ4RGpmaUtYdExybEExV3IxZjZBeVhQTXlvYy1MT2ZUZ1kzcE9BakxLMmdCekNocU84SjRabF80MkJYMlhMQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-10T20:00:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠",
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려\" 동일 지급 요구",
-    "link": "https://www.newsis.com/view/NISX20261210_0003904089",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRmdWQXozRG5iM1VfVHhrOXF6YUZiOXNIVENodk9xc25QSzNaOEtRS3ZHTC1TTmlmY3pyRzRZR0V3NjR4dXdXZ3VvdEVSUnBPUWE3WENTa05RTkJaSWNnadIBeEFVX3lxTE1nMGFmYVJucmF1QVdrUHRuTjVXNE5DZHdIWC14T3JadGItbWN2RVVleGV2aFRIWkNfajVzOExDMnBPbEVhVXd0N1lwbXNzVkc5TlJ4WTNzRlhnbUV4V0lucklyYjhtZFYxaDh0cmZibTFoYloyd2NMNg?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-10T16:27:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "newsis.com",
-    "coverage": 2
    }
   ],
   "global": [
@@ -183,7 +185,7 @@
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
@@ -228,31 +230,11 @@
     "coverage": 4
    },
    {
-    "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
-    "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZGRG56RFhfelZKbzcwb21TakVqeHpac1BBbnBjcm1Mem14TGViRWMtekExa1pndmVUY3JBeHF1WUZvRVVUZTdLTG5aU1prWlBYb25ZOHlQT1hZME13X1RZWkJDeVZTNURoNnhUYmpEbkJjci1QWFd2YTU5SW1mUWhaQkpBWHRXQ0NyM0RXTVNsRVRC?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-10T09:01:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "글로벌 EV 판매량 2026년 최고치 기록",
-    "translated": true,
-    "summary_ko": "11월 글로벌 EV 판매량은 BEV 판매량이 20% 이상 증가하고 PHEV 판매량이 13% 감소하면서 2026년 최고치인 226만 대를 기록했습니다.",
-    "points": [
-     "11월 전 세계 EV 판매량은 226만 대로 2026년 최고치를 기록했다.",
-     "유럽은 11월 EV 판매량 55만 대로 전년 대비 34% 증가하며 두 번째로 좋은 달을 기록했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 2
-   },
-   {
     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
     "link": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
     "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
     "source": "Reuters",
-    "published": "2026-12-10T06:31:00+09:00",
+    "published": "2026-12-10T16:43:41+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "미국 하원, 중국 자동차 금지 법안 통과",
@@ -266,6 +248,29 @@
     "topic": "정책·규제",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+    "link": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3JfZGpTT3RxLWwyem9RVWVmMGZncXBrVlQtLTltcHg2MjM0XzZCa0t2Z3plUlp3R2xGX2VfdEZJd0FoSWZ0cDdkdEk3Z2pOOVVObW56LVF2cXMtUHZTVlJRelppTWhodGlBaWtWclFsWUZ1WXZTNEgxeFpFWG5XdnU5MlVfanNfME9xc0NmNWtYVTVhVmUwVW00enl6MFh0SmxPY193YzBXdw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-10T04:34:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대차 수소전기차, 912마일 주행해 토요타 세계기록 경신",
+    "translated": true,
+    "summary_ko": "현대차는 수소전기차 넥쏘를 주유를 위해 멈추지 않고 912마일(1468.95km)을 주행하며 신기네스 월드를 세웠다.",
+    "points": [
+     "현대차 넥쏘가 912마일(1,468.95km) 주행해 토요타의 기네스 세계 기록을 경신했다.",
+     "3대 넥쏘가 일반 충전소에서 주유 후 2박 3일 동안 시즈오카에서 가고시마까지 주행했다."
+    ],
+    "companies": [
+     "현대차",
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
    },
    {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -353,7 +358,7 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
