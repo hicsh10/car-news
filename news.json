@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T12:15:24.625475+09:00",
+ "updated": "2026-12-12T14:08:23.005281+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "美 상무부, 수입 배터리 등 ’국가안보 조사’ 착수",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR2026121213415155G",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTS1UczJ4NGJFeHlsdXRzUHBpS2lYYThQdlViNEd1OXZiY2loSXh5cFdYOVFLbTB6SFpSd3BTRE9YSG5CMTRxNXVDMjV3MjNWcUptWnFhb1pvRlY0M1ZnTmZTYXhYNE0?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-12T13:41:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 2
+   },
    {
     "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
     "link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224513378025&redirect=Dlog",
@@ -46,19 +59,6 @@
     "coverage": 1
    },
    {
-    "title": "AI 투자 불안에 구리값 급락…전기차·배터리 핵심광물 리튬·니켈은 상승 전망",
-    "link": "https://www.ekn.kr/web/view.php?key=20261211026142126",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tTmF2MzQ2RnJUY3VORW9rZUE4eHFUNWV3UnRSS2FzT0Q4U3Y2WGgwaWl5aXRPSm9ZMngtNWxmcUVudXFHeXFSVEFteUV4dmliZEI2WjBMY3V1XzBWMFF2X1FuSQ?oc=5",
-    "source": "에너지경제신문",
-    "published": "2026-12-12T09:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "ekn.kr",
-    "coverage": 1
-   },
-   {
     "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
     "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
@@ -75,10 +75,10 @@
    },
    {
     "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
+    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425726",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0HSAXZBVV95cUxOQTYzVFZhQTZFVmlNUmotWUdmV0pkQmV0UUpYYVlLbVJHaTR2OHE4dHhWZTRKNTkzZWJpM0JYc1BaVDFsdGJIUzdQbWs5c1Vmc3VIREhJb1NJMFJROVRqLV9ERkxmNXpHNklZbGxMal80UVVKbGdB?oc=5",
     "source": "시사저널e",
-    "published": "2026-12-12T07:00:00+09:00",
+    "published": "2026-12-12T07:28:25+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -99,7 +99,22 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 3
+   },
+   {
+    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
+    "link": "https://www.chosun.com/economy/industry-company/2026/12/12/NNXJY7ZEFBFVRGCWDNROOR3L3U/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-12T00:43:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "chosun.com",
+    "coverage": 12
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -115,34 +130,17 @@
     "coverage": 2
    },
    {
-    "title": "현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명",
-    "link": "https://www.chosun.com/national/regional/2026/12/11/45KEJVSO2FDPTCVQ26ASGDGKA4/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0t6VFNxdVI1OS14R0kyb1lQdzVmMDBtWEg4azVZVDlwN182dnJyYmdGcU1GVTRSZml6SGc1bjJYNkZYQm55NFQyQ29YWTlSMU9KX1VUR25rLTJROHhudEVodEo2eDRJV0xVc3Jrc0oyWGJDU0pkWmFnOUthcGNlb1NuYkNFQQ?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-11T20:23:00+09:00",
+    "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
+    "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
+    "source": "교통일보",
+    "published": "2026-12-11T16:35:38+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "chosun.com",
-    "coverage": 8
-   },
-   {
-    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T11:31:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
+    "companies": [],
     "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 6
+    "domain": "tdaily.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
@@ -191,24 +189,24 @@
     "coverage": 2
    },
    {
-    "title": "Polestar first automaker to join Meta’s Muse AI agent",
-    "link": "https://www.automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUNVMnQwR1dHeGY1aGdYeTVlRVRZdUVaMDRpVmVUMHdZckJ2c0w4NlhGQUZwZzlzemVFdkZqSjNBWmZwUHhYZ1h5VndMNHhCanFRTVJYQVI2RFZMcnRtYTEzODFpbXJxVWdfTVBwUE5WazBUNzhOaDVtbTYwRnJ5LXEyWFM2VlJhcXpHUTd1c1ZCREti?oc=5",
-    "source": "Automotive World",
-    "published": "2026-12-11T15:20:39+09:00",
+    "title": "Major automaker has to recall popular SUV because they were made with the wrong engine",
+    "link": "https://www.cleveland.com/nation/2026/12/major-automaker-has-to-recall-popular-suv-because-they-were-made-with-the-wrong-engine.html",
+    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1lenZDa0MyN1Fxc2VVMGxBZ3lub21GTnFPM2h0bmJzZndYZ3dZUXFnUEdNWnBIMnhrY2ZUN2FJb2FLVmxqVVVNSGl3cGhGMHNQSzlycUdNVHRfbjFsNERUb1FIcUlTT2Z6SzlPdjFfbzcyTTZ6MWZVY2hvMVh3U190emRsNkJ6Rm1GY1pBRFhBYWVQbGxwSTVuQzkyTXlfM3huZ1BTVFZyc1dWdWtBQmFwdEJGS2FKbE01aHViVkR0cVRKb1Nlc1ItSW4?oc=5",
+    "source": "Cleveland.com",
+    "published": "2026-12-12T02:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폴스타, Meta Muse AI 에이전트에 합류",
+    "title_ko": "인기 SUV, 잘못된 엔진으로 리콜",
     "translated": true,
-    "summary_ko": "Polestar는 AI 에이전트가 구매자를 위한 자동차 후보 목록을 작성하는 미래를 준비하고 있으며 이러한 대화에 참여하기를 원합니다.",
+    "summary_ko": "SUV는 잘못된 차량 파워트레인 구성으로 인해 구동력이 손실될 수 있습니다.",
     "points": [
-     "폴스타가 Meta의 Muse AI 에이전트에 처음으로 참여한다.",
-     "AI 에이전트가 소비자에게 차량 추천 목록을 제공하는 방식을 준비한다."
+     "인기 SUV가 잘못된 엔진으로 제작되어 리콜 대상이다.",
+     "SUV의 파워트레인 구성 오류로 구동력 손실 위험이 있다."
     ],
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "automotiveworld.com",
-    "coverage": 2
+    "topic": null,
+    "domain": "cleveland.com",
+    "coverage": 3
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
@@ -314,7 +312,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
