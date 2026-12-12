@@ -1,17 +1,32 @@
 {
- "updated": "2026-12-13T03:52:01.121421+09:00",
+ "updated": "2026-12-13T05:11:15.021897+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中 전기차 보급에 하루 원유 87만배럴 대체 효과",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121300022168109a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDJUS3JYbWxOOHUwNVU4YTdlVnBLNlRrY2E3dWVyV29sOEp3OGkwTWF1UllxY2FoYmNZYzl2blRXd28tZThmcmVUbUxlVWhDdkt5cjFDdWthWFlJa0I0TXhNa1lEYUtpdS1UT3F1MDVQcGRRNzJNczhBYnVuZ3VqT0ln?oc=5",
+    "title": "기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친 배경",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121222465930902bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3Z0Y1otTnM5aURkcmsta1hvd19pcVc1TC1UU0JDLVpLRlJfMFJuS25QOXJQd1VSNVNXUzduNlFPVGtpbUtKVnF2cDVYRlMzcVpJR3MtR1F5cVRQMmlOLXRhaXdKdkwtLUwzX3NSNlljdzc3LXlBaWxmY3U2N2RKMG93?oc=5",
     "source": "글로벌이코노믹",
-    "published": "2026-12-13T02:00:00+09:00",
+    "published": "2026-12-13T04:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
+    "link": "https://www.g-enews.com/article/World/2026/12/202612121848117732bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNRSHFlSHJGNXl0N0NUV1RwNVFRNFBYZlFLXzNxMm9LZkYxaXAyaG9KMDNBNE01dzI3MFY0WURKUEtIbEtXNDNBMEowLUdFWDJPZmZTUzhhbEgwWFpyLUJmNzhTMTJyOVBoMjNtYjZCM2lnUTk4RW9pbHpjLUxXdQ?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-13T03:50:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
+    "topic": "정책·규제",
     "domain": "g-enews.com",
     "coverage": 1
    },
@@ -44,33 +59,17 @@
     "coverage": 1
    },
    {
-    "title": "시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하",
-    "link": "https://www.mt.co.kr/stock/2026/12/11/2026121110165963637",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1za1ExUGc5RmtBaUNYN0c4ZE4zcFA1aFZvVHpENTNEX19PcU9icUxUbl84eXRwQk9iNmRyZDlRQklMT21JZmpMSHdqaDg3bnlXX2g5QXNmd2cteE5VX1ZFQy1qVkZ3dkxw0gFuQVVfeXFMTmNyOGo5TkZ5d0tXQW9iYWtRcUdON3Vld3QtWDJuOWc2N0VLSEJlOVdUV0pRYzdjVlNlWUVFekZadFVGVjNpYjFhZ1J3RkFNX2JHU1ZVeHE5dG4xQ3p6QlVoZ0hwQTl6Z2pWYUM3X1E?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-12T22:55:24+09:00",
+    "title": "미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥",
+    "link": "https://www.newstomato.com/readnews.aspx?no=1323928",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96T2ZmeUZtSEdQNVUteUMwcWtoQ0N5bzFwQTAtdmVtVllaVDFiV003dVVXYmlxMjdkOEFOcHRuREJHSmRFZWd0dWpBODloY1lXX3dmOXVtd0ZLbWlBbGRIVw?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-12T17:00:09+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
+    "topic": "정책·규제",
+    "domain": "newstomato.com",
     "coverage": 3
-   },
-   {
-    "title": "현대차·기아, 주차장 불길 감지하면 차가 스스로 피하는 무인 대피 특허 출원",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121221021490882bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3BJSkhKRkY5UTdiSjNvYVlXT25hZFdpeEtSSjkxeUthbGR0N0tJN3lOX3lsQ3Y5R3F2UXlselRPM3lOcm5uNTA1N0Z4bnBKbWY3ZlR0Y1JIenhPbm9pd2VSTFRMQk95X0xMbnZ5YXgxVS1ydE52VWkwdmg3WkdkRnpB?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-12T22:33:29+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
    },
    {
     "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
@@ -143,7 +142,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 8
+    "coverage": 9
    }
   ],
   "global": [
@@ -190,6 +189,24 @@
     "coverage": 1
    },
    {
+    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
+    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T06:55:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타의 대형 전기 SUV, 일부 지역에서 최대 6,500달러 할인",
+    "translated": true,
+    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
     "link": "https://apnews.com/article/canada-ontario-brampton-stellantis-plant-68ab87bcbf8532a8a0ee998fce9bf196",
     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
@@ -231,28 +248,6 @@
     ],
     "topic": "생산·공장",
     "domain": "caranddriver.com",
-    "coverage": 1
-   },
-   {
-    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T03:47:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
-    "translated": true,
-    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
-    "points": [
-     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
-     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
-    ],
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
