@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:51:34.315527+09:00",
+ "updated": "2026-12-12T20:55:43.303903+09:00",
  "categories": {
   "domestic": [
    {
@@ -18,6 +18,21 @@
     "coverage": 2
    },
    {
+    "title": "정부, 현대차와 미래차 전환에 8조 5천억원 투입...2·3차 협력사까지 ‘상생’",
+    "link": "https://news.jtbc.co.kr/video/NB12332576",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FbDZ5N1BKc1ZaS3d2aGo5YTR1cFgzczhWZTFOQTRsQXNpRTFsS25DX01fUmNsSkJwSzNJNDYxZGVJVzMxZ0NmODZON2lCZ0l1SUE?oc=5",
+    "source": "JTBC",
+    "published": "2026-12-12T17:41:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "news.jtbc.co.kr",
+    "coverage": 13
+   },
+   {
     "title": "정의선 현대차그룹, 전기차 생산 확대했지만…수출 18만대 세액공제 사각지대",
     "link": "https://newsfield.net/%EC%A0%95%EC%9D%98%EC%84%A0-%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EC%83%9D%EC%82%B0-%ED%99%95%EB%8C%80%ED%96%88%EC%A7%80%EB%A7%8C%EC%88%98%EC%B6%9C-18/",
     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWlFEekxkcXFfelFPTlFUVTYyNW1xR3RxSjVpSllhRTdKeEplcmZlYU1LempmOEJqUTBOcEpsRzloNjlvVjFmUURNR0VMYWI3UlhyYW9VeU5HZ2xxbElDQnF0NFUyNTFqVXV4TjRJWEtfX0VUU0hqQ2dmaTB3Sk5ac3lZM2lreFdFVXdXRzA5QXBheWdFX3hfMTB1ODhUcFcydnhCLUhQZGNrZzk5YllSaXFBWW9UZkdnVmM4eTRzdlRDTE00dWk5NWJab0ppNWVhMnRZZlNpYXFqTnZkNzRyaEZhdF9Ba3ZLc3gxaThZU1lPUXdXaEVZekliU0tMVWxQbEJqTWFNVWxVUF9kN2ZvLWF1X3I4VWpMRl9vVjh3aURtX2cyTmNYV1R3VjFHTlZtUG5wcw?oc=5",
@@ -33,32 +48,17 @@
     "coverage": 1
    },
    {
-    "title": "전기차 배터리 이상 감지부터 초기 진압까지···교통안전공단 실제 차 시험",
-    "link": "https://dgmbc.com/NewsArticle/878354",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rTHZHZUFsYmdzNWVXYmZGeEFEaVFmejBiRF9CUjB1ZWptQlVzeHhqVUk4Uk5UMENtZVhpc1o3UWRLOTFyUGYzcnBiV2w?oc=5",
-    "source": "대구MBC",
-    "published": "2026-12-12T14:00:00+09:00",
+    "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
+    "link": "https://www.yna.co.kr/view/AKR20261212027400009",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-12T11:09:05+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "dgmbc.com",
-    "coverage": 2
-   },
-   {
-    "title": "현대차 울산공장서 50대 관리자 기계에 끼여 이틀째 의식불명",
-    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323924",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-12T11:41:40+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "생산·공장",
-    "domain": "newstomato.com",
-    "coverage": 7
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 4
    },
    {
     "title": "로봇도 '24시간 근무' 준비…배터리 자동교체 기술 개발 활발",
@@ -90,10 +90,10 @@
    },
    {
     "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
+    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425726",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0HSAXZBVV95cUxOQTYzVFZhQTZFVmlNUmotWUdmV0pkQmV0UUpYYVlLbVJHaTR2OHE4dHhWZTRKNTkzZWJpM0JYc1BaVDFsdGJIUzdQbWs5c1Vmc3VIREhJb1NJMFJROVRqLV9ERkxmNXpHNklZbGxMal80UVVKbGdB?oc=5",
     "source": "시사저널e",
-    "published": "2026-12-12T07:00:00+09:00",
+    "published": "2026-12-12T07:28:25+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -114,7 +114,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -130,19 +130,17 @@
     "coverage": 2
    },
    {
-    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T11:31:00+09:00",
+    "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
+    "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
+    "source": "교통일보",
+    "published": "2026-12-11T16:35:38+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
+    "companies": [],
     "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 8
+    "domain": "tdaily.co.kr",
+    "coverage": 1
    }
   ],
   "global": [
@@ -223,16 +221,16 @@
     "title_ko": "닛산, 미국 공장에 14억 달러 투자…EV는 단 한 대도 없음",
     "translated": true,
     "summary_ko": "닛산은 EV가 없는 가스 및 하이브리드 SUV, 트럭, V6 Xterra를 위한 미국 공장에 14억 달러를 투자하고 있으며, 전 세계 대부분은 전기 자동차로 전환하고 있습니다.",
+    "points": [
+     "닛산은 미국 공장에 14억 달러를 투자해 가스 엔진·하이브리드 차량 생산에 집중한다.",
+     "2030년까지 약 1,500개의 일자리가 추가되고, 각 주에 약 7억 달러가 투입될 예정이다."
+    ],
     "companies": [
      "닛산"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "닛산은 미국 공장에 14억 달러를 투자해 가스 엔진·하이브리드 차량 생산에 집중한다.",
-     "2030년까지 약 1,500개의 일자리가 추가되고, 각 주에 약 7억 달러가 투입될 예정이다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
