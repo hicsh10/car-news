@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:44:04.661382+09:00",
+ "updated": "2026-12-13T08:53:11.262383+09:00",
  "categories": {
   "domestic": [
    {
@@ -128,7 +128,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
@@ -143,7 +143,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 8
+    "coverage": 9
    }
   ],
   "global": [
@@ -158,14 +158,14 @@
     "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
     "translated": true,
     "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
      "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
@@ -184,28 +184,6 @@
     ],
     "companies": [],
     "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T06:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
-    "translated": true,
-    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
-    "points": [
-     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
-     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
    },
@@ -251,6 +229,28 @@
     ],
     "topic": "생산·공장",
     "domain": "caranddriver.com",
+    "coverage": 1
+   },
+   {
+    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
+    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T03:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
+    "translated": true,
+    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
+    "points": [
+     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
+     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
+    ],
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -361,7 +361,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
