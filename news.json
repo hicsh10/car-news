@@ -175,7 +175,7 @@
     "published": "2026-12-12T04:58:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스, 지프 생산 계획을 미국으로 이전했음에도 불구하고 유휴 캐나다 자동차 공장 매각 취소",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 취소",
     "translated": true,
     "summary_ko": "자동차 제조사 스텔란티스(Stellantis)는 1년여 동안 최대 4억7700만캐나다달러(3억3300만달러)에 달하는 정부 자금 지원을 받아 금요일 토론토 근처의 유휴 조립 공장 매각을 취소했다.",
     "companies": [
@@ -183,7 +183,11 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 9
+    "coverage": 9,
+    "points": [
+     "스텔란티스가 4억7700만캐나다달러 지원을 받으며 캐나다 공장 매각을 철회했다.",
+     "지프 생산 계획을 미국으로 이전했음에도 공장 매각을 중단했다."
+    ]
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -281,7 +285,7 @@
     "published": "2026-12-11T18:00:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산, 새로운 하이브리드 SUV, 트럭을 위한 미국 공장에 14억 달러 투자",
+    "title_ko": "닛산, 하이브리드 SUV·트럭 생산을 위한 미국 공장에 14억 달러 투자",
     "translated": true,
     "summary_ko": "이 계획은 테네시 공장 2곳에 7억 달러를 할당하고 미시시피주 캔턴에 있는 닛산 조립 공장에 7억 달러를 할당합니다.",
     "companies": [
@@ -289,7 +293,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "닛산은 2030년까지 미국 공장에 14억 달러를 투자해 하이브리드 SUV와 트럭 생산을 확대한다.",
+     "투자로 2028년부터 2029년까지 Xterra SUV와 Frontier 트럭 생산을 재개하며 1,500개 일자리 창출 예정이다."
+    ]
    },
    {
     "title": "Republican senator blocks fast-track approval of US Chinese car ban",
