@@ -154,7 +154,7 @@
     "published": "2026-12-12T16:48:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis, 유휴 캐나다 자동차 공장 매각 취소 - Northwest Arkansas Democratic-Gazette",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 취소",
     "translated": true,
     "summary_ko": "자동차 제조업체 스텔란티스(Stellantis)는 자동차 제조업체가 이전한 지 1년여가 지난 금요일에 정부 자금 지원을 통해 최대 3억 3300만 달러에 달하는 거래에 따라 토론토 인근에 있는 유휴 조립 공장 매각을 취소했습니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": "생산·공장",
     "domain": "nwaonline.com",
-    "coverage": 8
+    "coverage": 8,
+    "points": [
+     "스텔란티스, 정부 지원 계약에 따라 캐나다 Brampton 공장 매각을 취소했다.",
+     "정부는 3년간 연간 최대 1억 1100만 달러를 지원해 공장 재활용을 추진한다."
+    ]
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
@@ -172,13 +176,17 @@
     "published": "2026-12-12T07:48:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "완전 전기 자동차는 12개월 동안 중국에서 ICE 자동차보다 많이 팔렸습니다.",
+    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
     "translated": true,
     "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+    ]
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -232,7 +240,7 @@
     "published": "2026-12-11T20:53:46+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, '실리콘 색소니' 허브에서 자체 자동차 칩 개발",
+    "title_ko": "폭스바겐, 실리콘 색소니에 자동차 칩 개발 기반 마련",
     "translated": true,
     "summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
     "companies": [
@@ -240,7 +248,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
+     "실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
+    ]
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",

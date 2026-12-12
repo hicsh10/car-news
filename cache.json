@@ -21,7 +21,15 @@
 "summary_en": "Automaker Stellantis called off the sale of its idled assembly plant near Toronto on Friday under a deal worth up to $333 million in government funding, more than a year after the automaker shifted …",
 "title_ko": "Stellantis, 유휴 캐나다 자동차 공장 매각 취소 - Northwest Arkansas Democratic-Gazette",
 "summary_ko": "자동차 제조업체 스텔란티스(Stellantis)는 자동차 제조업체가 이전한 지 1년여가 지난 금요일에 정부 자금 지원을 통해 최대 3억 3300만 달러에 달하는 거래에 따라 토론토 인근에 있는 유휴 조립 공장 매각을 취소했습니다.",
-"url": "https://www.nwaonline.com/news/2026/dec/12/stellantis-reverses-sale-of-idled-canadian-auto/"
+"url": "https://www.nwaonline.com/news/2026/dec/12/stellantis-reverses-sale-of-idled-canadian-auto/",
+"ai": {
+"title": "스텔란티스, 캐나다 공장 매각 취소",
+"points": [
+"스텔란티스, 정부 지원 계약에 따라 캐나다 Brampton 공장 매각을 취소했다.",
+"정부는 3년간 연간 최대 1억 1100만 달러를 지원해 공장 재활용을 추진한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5": {
 "t": "2026-12-12T18:10:41.836150+09:00",
@@ -72,7 +80,15 @@
 "summary_en": "Fully electric cars outsold gas, diesel, and conventional hybrids in China over 12 months and took over half of November’s sales.",
 "title_ko": "완전 전기 자동차는 12개월 동안 중국에서 ICE 자동차보다 많이 팔렸습니다.",
 "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
-"url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+"url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+"ai": {
+"title": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+"points": [
+"2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+"11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5": {
 "t": "2026-12-12T12:15:32.006877+09:00",
@@ -409,7 +425,15 @@
 "summary_en": "Volkswagen plans to set up a semiconductor research and development hub in Dresden, joining the 'Silicon Saxony' cluster as the carmaker's German sites face …",
 "title_ko": "폭스바겐, '실리콘 색소니' 허브에서 자체 자동차 칩 개발",
 "summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
-"url": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/"
+"url": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
+"ai": {
+"title": "폭스바겐, 실리콘 색소니에 자동차 칩 개발 기반 마련",
+"points": [
+"폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
+"실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1JPVHRYRVBfR3J1OUVtZHJMWHEtWFlwQVpKc3lTTk4tNTAtc3NwS0JoajRDSWw2UEtsb3BiZl9TT2ZLdklxVGh0YkFGZWlRUjEzNnpSekxFTjMwaGJhbWNSTEJUODdvNFBTd2ZzRGpKbmRZdmt4NlJEVE9KYVhOQkdPRm1CYy1ySmp1Zi01anFicExmT0hCMGhqMUFxR01KWTVXMGRHNm04OUphWHh4T0pRbw?oc=5": {
 "t": "2026-12-12T00:22:37.114826+09:00",
