@@ -1,19 +1,21 @@
 {
- "updated": "2026-12-12T14:08:23.005281+09:00",
+ "updated": "2026-12-12T16:07:16.286978+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "美 상무부, 수입 배터리 등 ’국가안보 조사’ 착수",
-    "link": "https://www.yonhapnewstv.co.kr/news/AKR2026121213415155G",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTS1UczJ4NGJFeHlsdXRzUHBpS2lYYThQdlViNEd1OXZiY2loSXh5cFdYOVFLbTB6SFpSd3BTRE9YSG5CMTRxNXVDMjV3MjNWcUptWnFhb1pvRlY0M1ZnTmZTYXhYNE0?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-12T13:41:00+09:00",
+    "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
+    "link": "https://elec4.co.kr/contents/article_detail?article_idx=38877",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5",
+    "source": "elec4",
+    "published": "2026-12-12T14:12:38+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 2
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "elec4.co.kr",
+    "coverage": 17
    },
    {
     "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
@@ -44,6 +46,19 @@
     "topic": "전기차·배터리",
     "domain": "newsfield.net",
     "coverage": 1
+   },
+   {
+    "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
+    "link": "https://www.yna.co.kr/view/AKR20261212027400009",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-12T11:09:05+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 3
    },
    {
     "title": "로봇도 '24시간 근무' 준비…배터리 자동교체 기술 개발 활발",
@@ -99,22 +114,20 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 3
+    "coverage": 5
    },
    {
-    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
-    "link": "https://www.chosun.com/economy/industry-company/2026/12/12/NNXJY7ZEFBFVRGCWDNROOR3L3U/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-12T00:43:00+09:00",
+    "title": "中 자동차 수출 1000만대 첫 돌파… 신에너지차 비중 절반 넘어",
+    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003227",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYzNiYTFNM01JUTBPWnZlaGNmY052S0E3Y05sWEhJck9OejkzcXc5VHVGNVU2bU5RSUZCMmhlbndnMTdMYWx2VURLOUoxQ19LRGtWU2JuR1BlemVTUkYxM29qVk4yVW0xSHlvV25haldNa2gw0gF0QVVfeXFMTWljM2JhMU0zTUlRME9admVoY2ZjTnZLQTdjTmxYSElyT056OTNxdzlUdUY1VTZtTlFJRkIyaGVud2cxN0xhbHZVREs5SjFDX0tEa1ZTYm5HUGV6ZVNSRjEzb2pWTjJVbTFIeW9XbmFqV01raDA?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-12T01:27:59+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "chosun.com",
-    "coverage": 12
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "it.chosun.com",
+    "coverage": 1
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -128,22 +141,31 @@
     "topic": "정책·규제",
     "domain": "radiokorea.com",
     "coverage": 2
-   },
-   {
-    "title": "부산 운수·자동차업계, 경영난 극복·공동 발전 힘 모은다",
-    "link": "https://www.tdaily.co.kr/news/view.php?idx=67567",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVWFPb2dpdjhWdEJSNjAtR0UyMlBTbGNnUmxPMFRqdDZpcDNyNEhhNk1odTZ4M2s2UkFCaEQtWXNwOFVlQkxkenRjQlVqRy1WZnAwR2d3VEJ1b21q?oc=5",
-    "source": "교통일보",
-    "published": "2026-12-11T16:35:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "tdaily.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Stellantis calls off sale of idled Canadian plant in deal worth up to $333 million",
+    "link": "https://www.cbsnews.com/detroit/news/stellantis-calls-off-sale-brampton-plant-canada-deal/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGFhaDkxWEFYZF9LU3ExeXNMdjNUNTZlSC14blZtc05yV1RSUmk3dmdkQzRteGhWUFpSdGZLZjI5SnFiT2xZNUNURVN0eEVZU2E2bU80RFQ5SWxwOGpKMzJuYTRyREVoZ2hudURoYlctcVpVMk92YXN5WEU4ZkFNS2NxZEg2ek1rSzJLdS1qYnF4UWFQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-12T05:06:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 계약 철회",
+    "translated": true,
+    "summary_ko": "스텔란티스(Stellantis)는 도널드 트럼프 대통령의 무역전쟁 중에 자동차 제조업체가 계획된 지프 생산을 일리노이주로 이전한 지 1년여 만에 토론토 근처의 유휴 조립 공장 매각을 취소했습니다.",
+    "points": [
+     "스텔란티스가 최대 3억 3300만 달러 규모의 캐나다 공장 매각 계약을 철회했다.",
+     "정부와 노조와의 3년 계약으로 공장 소유권을 유지하고 새로운 산업 용도를 모색한다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "cbsnews.com",
+    "coverage": 6
+   },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
     "link": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
@@ -187,26 +209,6 @@
     "topic": "생산·공장",
     "domain": "nytimes.com",
     "coverage": 2
-   },
-   {
-    "title": "Major automaker has to recall popular SUV because they were made with the wrong engine",
-    "link": "https://www.cleveland.com/nation/2026/12/major-automaker-has-to-recall-popular-suv-because-they-were-made-with-the-wrong-engine.html",
-    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1lenZDa0MyN1Fxc2VVMGxBZ3lub21GTnFPM2h0bmJzZndYZ3dZUXFnUEdNWnBIMnhrY2ZUN2FJb2FLVmxqVVVNSGl3cGhGMHNQSzlycUdNVHRfbjFsNERUb1FIcUlTT2Z6SzlPdjFfbzcyTTZ6MWZVY2hvMVh3U190emRsNkJ6Rm1GY1pBRFhBYWVQbGxwSTVuQzkyTXlfM3huZ1BTVFZyc1dWdWtBQmFwdEJGS2FKbE01aHViVkR0cVRKb1Nlc1ItSW4?oc=5",
-    "source": "Cleveland.com",
-    "published": "2026-12-12T02:42:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "인기 SUV, 잘못된 엔진으로 리콜",
-    "translated": true,
-    "summary_ko": "SUV는 잘못된 차량 파워트레인 구성으로 인해 구동력이 손실될 수 있습니다.",
-    "points": [
-     "인기 SUV가 잘못된 엔진으로 제작되어 리콜 대상이다.",
-     "SUV의 파워트레인 구성 오류로 구동력 손실 위험이 있다."
-    ],
-    "companies": [],
-    "topic": null,
-    "domain": "cleveland.com",
-    "coverage": 3
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
@@ -312,7 +314,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -354,7 +356,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    }
   ]
  },
