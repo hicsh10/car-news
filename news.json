@@ -220,7 +220,7 @@
     "published": "2026-12-11T22:43:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 미국 공장에 14억 달러를 투자하고 EV는 단 한 대도 투자하지 않습니다.",
+    "title_ko": "닛산, 미국 공장에 14억 달러 투자…EV는 단 한 대도 없음",
     "translated": true,
     "summary_ko": "닛산은 EV가 없는 가스 및 하이브리드 SUV, 트럭, V6 Xterra를 위한 미국 공장에 14억 달러를 투자하고 있으며, 전 세계 대부분은 전기 자동차로 전환하고 있습니다.",
     "companies": [
@@ -228,7 +228,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "닛산은 미국 공장에 14억 달러를 투자해 가스 엔진·하이브리드 차량 생산에 집중한다.",
+     "2030년까지 약 1,500개의 일자리가 추가되고, 각 주에 약 7억 달러가 투입될 예정이다."
+    ]
    },
    {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
