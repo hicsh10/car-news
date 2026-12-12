@@ -1,4 +1,19 @@
 {
+"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaEJWR1kzNzFHNTR0R2Fld2FQQUZEMElwd2VwWTlEYkM3UlJLNWtxUkVUZllNN21UWmpueU8yV2Zpa2pzOXpQUHhQRkZHM2NfNnRLOURkSTRxdlFMd0VwZGZQMTg?oc=5": {
+"t": "2026-12-13T01:53:33.084953+09:00",
+"v": 2,
+"url": "https://www.m-i.kr/news/articleView.html?idxno=2030119"
+},
+"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1za1ExUGc5RmtBaUNYN0c4ZE4zcFA1aFZvVHpENTNEX19PcU9icUxUbl84eXRwQk9iNmRyZDlRQklMT21JZmpMSHdqaDg3bnlXX2g5QXNmd2cteE5VX1ZFQy1qVkZ3dkxw0gFuQVVfeXFMTmNyOGo5TkZ5d0tXQW9iYWtRcUdON3Vld3QtWDJuOWc2N0VLSEJlOVdUV0pRYzdjVlNlWUVFekZadFVGVjNpYjFhZ1J3RkFNX2JHU1ZVeHE5dG4xQ3p6QlVoZ0hwQTl6Z2pWYUM3X1E?oc=5": {
+"t": "2026-12-13T01:53:31.836125+09:00",
+"v": 2,
+"url": "https://www.mt.co.kr/stock/2026/12/11/2026121110165963637"
+},
+"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQjNTQnR3WTZMYzhZd1RjbTk1dHdWcTNFekx5QlBkVkgxSENMTHd6cjRVcTIwYm9TZXdBOTJ5bTRBOWlTLTVsSTJxVEZmRXN6d000S3hpQWNBcW13emtyY0RDTzZ2M3c?oc=5": {
+"t": "2026-12-13T01:53:29.109887+09:00",
+"v": 2,
+"url": "https://www.nvp.co.kr/news/articleView.html?idxno=320030"
+},
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTctYVdTTzR3bm51UHA1QUZlR3VKM0gwbEdTVmc2WlJjYng4X0ZoYlZPcDdYN1IyUEsxalJSRDJ2M0FvWUY0TV9oazhkM3FUR0dsbmxUVERqTi1UWW41X2EtYURmeUUxV09tenFNVHFaNC1kTXBhZVJYbkYybVlOSXhYWVBEanJ0bllkODN6OWl6eE9ya2pUSDhoRVo?oc=5": {
 "t": "2026-12-13T00:49:48.277280+09:00",
 "v": 2,
@@ -3047,31 +3062,5 @@
 "title_ko": "포드, 브롱코 관련 미국 소송에 휘말려 이스케이프 SUV 리콜",
 "summary_ko": "포드는 최근 거의 80만 대에 달하는 브롱코(Bronco)와 이스케이프(Escape) 스포츠 유틸리티 차량을 리콜한 것과 관련하여 적어도 두 건의 집단 소송에 직면해 있습니다.",
 "url": "https://www.reuters.com/sustainability/boards-policy-regulation/ford-hit-with-us-lawsuits-over-bronco-escape-suv-recalls-2026-12-07/"
-},
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5": {
-"t": "2026-12-08T11:14:24.753586+09:00",
-"v": 2,
-"summary_en": "Many auto giants still lack deep supply chains for semiconductors following the pandemic-related crisis.",
-"title_ko": "AI 데이터 센터가 공급을 흡수함에 따라 자동차 제조업체는 또 다른 칩 부족에 대비합니다.",
-"summary_ko": "많은 자동차 거대 기업은 전염병 관련 위기 이후에도 여전히 반도체에 대한 깊은 공급망이 부족합니다.",
-"url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
-"ai": {
-"title": "자동차 제조사, 칩 부족에 또다른 위기 대비",
-"points": [
-"자동차 제조사가 칩 공급 부족으로 인한 또 다른 위기에 대비하고 있다.",
-"AI 데이터 센터가 반도체 공급을 흡수해 칩 부족이 지속되고 있다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMibEFVX3lxTE0tVDRRWFV1eDdjR2tscjlCcTlITjdobktSSWpFU3JvTlJFcXRqQ1hsdHZJNFB2TGVkcmVDaVF6c3VRTXNCdzQxY0lFa0RoRE5feVh1ZmR5MERzVktIOV9vS0g5b1Qya3EyQlRQRg?oc=5": {
-"t": "2026-12-08T11:14:21.505061+09:00",
-"v": 2,
-"url": "http://www.asiatoday.co.kr/kn/view.php?key=20261208010002953"
-},
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tREwwaEdtR1RXTDJLelNTanFmSnBJeG1TYTI3N1RIN0hRTXQ4bmY1YmVqcjRaVW5MSGZaQU1iMzNYdV92MExTLVQxNjk4ZVhpR0JsclY1NFVxdw?oc=5": {
-"t": "2026-12-08T11:14:20.323307+09:00",
-"v": 2,
-"url": "https://www.khan.co.kr/article/202612081030001"
 }
 }
