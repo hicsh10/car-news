@@ -1,32 +1,74 @@
 {
- "updated": "2026-12-13T05:11:15.021897+09:00",
+ "updated": "2026-12-13T06:56:25.369711+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친 배경",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121222465930902bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3Z0Y1otTnM5aURkcmsta1hvd19pcVc1TC1UU0JDLVpLRlJfMFJuS25QOXJQd1VSNVNXUzduNlFPVGtpbUtKVnF2cDVYRlMzcVpJR3MtR1F5cVRQMmlOLXRhaXdKdkwtLUwzX3NSNlljdzc3LXlBaWxmY3U2N2RKMG93?oc=5",
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/newcar/estimate?Model=4586&Trims=98945",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WlJQMUhZdVc5QjJHRGRsaHlTbENxMlhXZWJ1OG1JbjVjQlJqdFVWbTcxdktUV0FEcEdQNDFmb2trZ1pxZzJybUhYa2dxaHdJbGh1VXpWYjRSMW5fTW5IM3NLVGNyZm1KbHNQaXpPTQ?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-13T06:20:09+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121305483879552bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
     "source": "글로벌이코노믹",
-    "published": "2026-12-13T04:00:00+09:00",
+    "published": "2026-12-13T06:08:33+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
+     "현대차",
      "기아"
     ],
-    "topic": "실적·판매",
+    "topic": "정책·규제",
     "domain": "g-enews.com",
     "coverage": 1
    },
    {
-    "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
-    "link": "https://www.g-enews.com/article/World/2026/12/202612121848117732bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNRSHFlSHJGNXl0N0NUV1RwNVFRNFBYZlFLXzNxMm9LZkYxaXAyaG9KMDNBNE01dzI3MFY0WURKUEtIbEtXNDNBMEowLUdFWDJPZmZTUzhhbEgwWFpyLUJmNzhTMTJyOVBoMjNtYjZCM2lnUTk4RW9pbHpjLUxXdQ?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-13T03:50:00+09:00",
+    "title": "[정책 인사이트] 제조물책임법 개정안에 자동차·제약·조선업계 “수용” vs 가전업계 “반대”",
+    "link": "https://biz.chosun.com/policy/policy_sub/2026/12/13/4QFKG5TBUJGCNGDIZQVWZFI6EQ/",
+    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzdhSHh4LXNtRUdNcHVYckQ4VENTakpLM0h4MnNlNWllQTkzQmR1ZXVTUkVMcWJYZ2htdDVJR2FlNVllbHppWGdtZm9nZFF5LUV2cE1vMnc4VWp5QUNsRkRyZmpCU1NTLUJSb2FMeC1GN290U1RLeVJ0Zy1QUWN1cENvNDcxUdIBmgFBVV95cUxNSV9sRC1lenhQUkEzbHgwLW8zRjJnRVEzSnlPS2VmT3ZkRk1LaS12bllKRUd0LVFGNGQycDN6UmdlLWYxdk9QdEdHSFN5STh2aW0tT0hfNUptVVJvb0NJd0RyUW5zNXpVanIzUFhIQjl0eGRIYlZGcHN0NTdEWmx6YXl4YW0wWG9TRTNrQnNMeTY1Y2JLRW41ZnRn?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-13T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
+    "topic": "인사·경영",
+    "domain": "biz.chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
+    "link": "https://zdnet.co.kr/view/?no=20261213020503",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-13T05:57:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "CATL, 세계 최초 나트륨이온 배터리 ESS 출하… 리튬이온 둔화 돌파 승부수",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121217031921290c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlpqeVFjSEI3YlhMUElHM3ZINzcwQU8xaWlISVhvX1U3WU1nMDZJVURDcldLQ3p1QTRSNHA1UFp3V25uQ2pHanJVbGpMZGNlVXJoanljY1Nrb1lLVHVoOUhzTXM0b2NSODdjdm1HSVg1NDhURDVBSm11TzVuTUltQXRn?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-13T05:55:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "CATL"
+    ],
+    "topic": "전기차·배터리",
     "domain": "g-enews.com",
     "coverage": 1
    },
@@ -59,32 +101,19 @@
     "coverage": 1
    },
    {
-    "title": "미국, 수입 배터리 국가안보 조사…중국산 추가관세 겨냥",
-    "link": "https://www.newstomato.com/readnews.aspx?no=1323928",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96T2ZmeUZtSEdQNVUteUMwcWtoQ0N5bzFwQTAtdmVtVllaVDFiV003dVVXYmlxMjdkOEFOcHRuREJHSmRFZWd0dWpBODloY1lXX3dmOXVtd0ZLbWlBbGRIVw?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-12T17:00:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "newstomato.com",
-    "coverage": 3
-   },
-   {
-    "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
-    "link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224513378025&redirect=Dlog",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1GNVZELXhrZ0Q0blpENzhwREprbVpQYU80T2hobDJ3bHpIT1pEV01TWHdLaXNJT0hGZjRqTmdHeHFoaVNyRnltN3YwSFQ1OFY2aDR6a2dRTUF3b0FCQnRQYU4weENnWF9vcHQwcXNkOVRiYmlRV2VIVEFiaHl5UGVjU1dubHFaaUowVG96WQ?oc=5",
-    "source": "Naver Blog",
-    "published": "2026-12-12T12:05:26+09:00",
+    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
+    "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-12T21:56:54+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "기아"
     ],
     "topic": null,
-    "domain": "blog.naver.com",
-    "coverage": 2
+    "domain": "mt.co.kr",
+    "coverage": 4
    },
    {
     "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
@@ -102,34 +131,6 @@
     "coverage": 1
    },
    {
-    "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
-    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425726",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0HSAXZBVV95cUxOQTYzVFZhQTZFVmlNUmotWUdmV0pkQmV0UUpYYVlLbVJHaTR2OHE4dHhWZTRKNTkzZWJpM0JYc1BaVDFsdGJIUzdQbWs5c1Vmc3VIREhJb1NJMFJROVRqLV9ERkxmNXpHNklZbGxMal80UVVKbGdB?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-12T07:28:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
-    "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-12T06:23:21+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 4
-   },
-   {
     "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
     "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
@@ -142,32 +143,10 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 9
+    "coverage": 7
    }
   ],
   "global": [
-   {
-    "title": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
-    "link": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTlVtNm9CQWtZMzkyNTMxYzJTY296d1FDb183OUVua3VDMHk1WUlFRnFKRlF1dmtBaVROLUVOcWxkU0JiT1V4RHRiV0laNHpoNTQ0TkJjdDNtMUFwbkxBS1JVUEJBLVk0NHpqQWVWanF3cXhnNFNQVQ?oc=5",
-    "source": "CnEVPost",
-    "published": "2026-12-12T20:13:21+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, GM 등 미국 자동차사 소환 경고",
-    "translated": true,
-    "summary_ko": "이번 조치는 미국 법안에 대한 통찰력을 얻고 미국 자동차 제조사들에게 미중 경제 및 무역 관계의 안정성을 훼손하지 않도록 상기시키기 위한 것입니다.",
-    "points": [
-     "중국이 미국 자동차사에 중국 커넥티드 차량 제한 법안에 대한 경고를 발령했다.",
-     "미국이 중국산 차량 수입 제한 법안을 추진 중이며 중국은 이를 단호히 반대하고 있다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "정책·규제",
-    "domain": "cnevpost.com",
-    "coverage": 3
-   },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
     "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
@@ -189,28 +168,6 @@
     "coverage": 1
    },
    {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T06:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
-    "translated": true,
-    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
-     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
-    ]
-   },
-   {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
     "link": "https://apnews.com/article/canada-ontario-brampton-stellantis-plant-68ab87bcbf8532a8a0ee998fce9bf196",
     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
@@ -230,7 +187,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 9
+    "coverage": 10
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -255,28 +212,6 @@
     "coverage": 1
    },
    {
-    "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
-    "link": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-12T03:38:27+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산, 미국 3공장에 14억 달러 투자",
-    "translated": true,
-    "summary_ko": "닛산 자동차는 Rogue 생산을 늘리고 조립을 지원하기 위해 미국 자동차 공장 3곳에 14억 달러를 지출할 예정입니다.",
-    "points": [
-     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
-     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 3
-   },
-   {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
     "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
     "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
@@ -296,6 +231,62 @@
     ],
     "topic": "생산·공장",
     "domain": "nytimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
+    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T02:38:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
+    "translated": true,
+    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
+    "points": [
+     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
+     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volvo Cars shares fall as CEO says it faces critical situation",
+    "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-12T01:47:49+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보 자동차, CEO가 위기 상황에 직면했다고 말하면서 주가 하락",
+    "translated": true,
+    "summary_ko": "볼보 자동차는 이메일 유출로 인해 스웨덴 자동차 제조업체의 실적에 대한 우려가 제기된 후 강화된 턴어라운드 계획의 일환으로 비용을 절감한다고 금요일 밝혔습니다.",
+    "companies": [
+     "볼보"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 3
+   },
+   {
+    "title": "Volvo Car Flags More Cost Savings Efforts After Report",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-11T23:08:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보 자동차, CEO가 위기 회의에 직원 소집 보고에 빠졌다",
+    "translated": true,
+    "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
+    "companies": [
+     "볼보"
+    ],
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
     "coverage": 1
    },
    {
@@ -321,6 +312,28 @@
     "coverage": 2
    },
    {
+    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+    "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yZzZONGFiRjdvd0M4b3BkVy1fSUtaSzUwVWNpNnRfc0J3OUdONzMyOU0xdGQ0TEphWjNZYVZ1RHBtaDZQZnUzVG5qbVV3SU5TUXJoQjZrbU82SjlLdXZFRE1VX085NGJpWHltY3hMY1RGaTVhNWh0b00wWdIBgAFBVV95cUxQcGppRFpBTkh4Yk9wejYxY0pPWFpZSTVLY0QxMVYzX09HaGRMYVFmRGp5WkFNVVkyc253TGUzaTZhd0NqWG9JSEtPcGJKMGNaMzg0ZVdnQmJLNG5hTmtUb2JCQ2RPQm55LW4zVEdnalJ1UVZ0S0tUMENDM1ZMMWxteQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-11T18:00:01+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 하이브리드 SUV·트럭 생산을 위한 미국 공장에 14억 달러 투자",
+    "translated": true,
+    "summary_ko": "이 계획은 테네시 공장 2곳에 7억 달러를 할당하고 미시시피주 캔턴에 있는 닛산 조립 공장에 7억 달러를 할당합니다.",
+    "points": [
+     "닛산은 2030년까지 미국 공장에 14억 달러를 투자해 하이브리드 SUV와 트럭 생산을 확대한다.",
+     "투자로 2028년부터 2029년까지 Xterra SUV와 Frontier 트럭 생산을 재개하며 1,500개 일자리 창출 예정이다."
+    ],
+    "companies": [
+     "닛산"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "cnbc.com",
+    "coverage": 3
+   },
+   {
     "title": "Republican senator blocks fast-track approval of US Chinese car ban",
     "link": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
     "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2g2NGtiZWE5T2VkTkJEaUVUS3I5TGRadUV0Ti1iVFJHdW9qdmVFWXlTY2VESzVrZUlLNlFYekY2N0xqWncyclJZdlUyRi01aTRoTEVmQlFtQkk4eERWakd4b0dQUmJvTW1uY1dhdzJld3pKMWFVS0V0Mkd2Z0w5bHYtODNjZ3VoaXVlSGg3TklCeThua2V6Rmh2UHBkWUE?oc=5",
@@ -338,26 +351,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Michigan auto industry under pressure from China, Southern states",
-    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T06:00:01+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미시간 자동차 산업, 경쟁 심화와 생산 감소로 위기",
-    "translated": true,
-    "summary_ko": "미시간은 '자동차 도시'의 본고장이지만, 새로운 보고서에 따르면 미시간주는 중국과 남부 주와의 경쟁이 치열해지면서 이에 대응하기 위해 더 빠르게 움직여야 한다고 합니다.",
-    "points": [
-     "미시간 자동차 산업이 경쟁 심화와 투자 감소로 위기에 처해 조정 필요하다.",
-     "남부 주와 중국의 생산량 증가로 미시간 생산량은 2004년 대비 25% 감소했다."
-    ],
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "cnbc.com",
     "coverage": 1
    }
   ]
