@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-13T07:53:31.416318+09:00",
+ "updated": "2026-12-13T08:44:04.661382+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "멕시코 車 생산 4.3% 줄었는데…기아는 2만대 생산 확대",
+    "link": "https://theguru.co.kr/news/article.html?no=110985",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYjRuRXdqWnRlN0RnMjJfZS1NSmFOZjB3dzNaZjNHVU5JVDNTbVlIVVQ5d3RfZ3RPdi1pLTBmVVZ2YnQtQ0otUTUtcXNKMDN0UVp4WFoyNTQzbzZxZ2c?oc=5",
+    "source": "더구루",
+    "published": "2026-12-13T08:39:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "생산·공장",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
    {
     "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
     "link": "https://www.g-enews.com/article/World/2026/12/2026121307391147432bd56fbc3c_1",
@@ -18,23 +33,10 @@
     "coverage": 1
    },
    {
-    "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
-    "link": "https://zdnet.co.kr/view/?no=20261213020503",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-13T07:09:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
-    "link": "https://stock.mk.co.kr/news/view/1216241",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84UlBibEw0Q2xYeTRJSlFOQWtaSi1xZk85bmhQQnBXcjYxRXRQbnl5bUd4N3V3ZndpbmdUMjl3ZHQ5WVdTMjdKRWRYVW8tUTgwZ3c?oc=5",
-    "source": "매일경제 마켓",
+    "link": "https://www.yna.co.kr/view/AKR20261211175400003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5",
+    "source": "연합뉴스",
     "published": "2026-12-13T07:01:00+09:00",
     "category": "domestic",
     "lang": "ko",
@@ -43,7 +45,7 @@
      "기아"
     ],
     "topic": "실적·판매",
-    "domain": "stock.mk.co.kr",
+    "domain": "yna.co.kr",
     "coverage": 4
    },
    {
@@ -60,22 +62,6 @@
     "coverage": 1
    },
    {
-    "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121305483879552bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-13T06:08:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 2
-   },
-   {
     "title": "[정책 인사이트] 제조물책임법 개정안에 자동차·제약·조선업계 “수용” vs 가전업계 “반대”",
     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/13/4QFKG5TBUJGCNGDIZQVWZFI6EQ/",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzdhSHh4LXNtRUdNcHVYckQ4VENTakpLM0h4MnNlNWllQTkzQmR1ZXVTUkVMcWJYZ2htdDVJR2FlNVllbHppWGdtZm9nZFF5LUV2cE1vMnc4VWp5QUNsRkRyZmpCU1NTLUJSb2FMeC1GN290U1RLeVJ0Zy1QUWN1cENvNDcxUdIBmgFBVV95cUxNSV9sRC1lenhQUkEzbHgwLW8zRjJnRVEzSnlPS2VmT3ZkRk1LaS12bllKRUd0LVFGNGQycDN6UmdlLWYxdk9QdEdHSFN5STh2aW0tT0hfNUptVVJvb0NJd0RyUW5zNXpVanIzUFhIQjl0eGRIYlZGcHN0NTdEWmx6YXl4YW0wWG9TRTNrQnNMeTY1Y2JLRW41ZnRn?oc=5",
@@ -86,6 +72,19 @@
     "companies": [],
     "topic": "인사·경영",
     "domain": "biz.chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
+    "link": "https://zdnet.co.kr/view/?no=20261213020503",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-13T05:57:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -129,7 +128,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
@@ -144,10 +143,68 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 9
+    "coverage": 8
    }
   ],
   "global": [
+   {
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-13T02:23:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Ferquiastur는 30대의 새로운 1,142hp IVECO 전기 세미 트럭으로 친환경을 추구합니다.",
+    "translated": true,
+    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T07:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
+    "points": [
+     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
+    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T06:55:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
+    "translated": true,
+    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
+    "points": [
+     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
+     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
+    ],
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
     "link": "https://apnews.com/article/canada-ontario-brampton-stellantis-plant-68ab87bcbf8532a8a0ee998fce9bf196",
@@ -193,25 +250,25 @@
     "coverage": 1
    },
    {
-    "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
-    "link": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVlpqbjR2a2N4bF96Nl9ORDM2aUFJUEpRSmN2TjctU053ekNyVE9pMUotMF91TGNHcENiRTZJXzhabUFzMWpHdGcyX3VDT1FTRHlxaGJzTHo0S3JsSkY2OUVaLW9yTkxfdzJDWUhDYTNLb1I3TEs0bmpsUQ?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-12T03:49:00+09:00",
+    "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+    "link": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-12T03:38:27+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보, 수익성 악화 위기 직면",
+    "title_ko": "닛산, 미국 3공장에 14억 달러 투자",
     "translated": true,
-    "summary_ko": "볼보의 EV 판매는 호황을 누리고 있지만 수익성이 더 높은 가스 구동 모델의 판매가 급격히 감소하면서 수익성이 악화되고 있습니다.",
+    "summary_ko": "닛산 자동차는 Rogue 생산을 늘리고 조립을 지원하기 위해 미국 자동차 공장 3곳에 14억 달러를 지출할 예정입니다.",
     "points": [
-     "볼보의 EV 판매 호황 속 수익성 악화 발생",
-     "가스 구동 모델 판매 급감으로 수익성 악화"
+     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
+     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
     ],
     "companies": [
-     "볼보"
+     "닛산"
     ],
-    "topic": "인사·경영",
-    "domain": "insideevs.com",
+    "topic": "생산·공장",
+    "domain": "reuters.com",
     "coverage": 3
    },
    {
@@ -237,24 +294,26 @@
     "coverage": 1
    },
    {
-    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
-    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-12T02:38:00+09:00",
+    "title": "Volvo Cars shares fall as CEO says it faces critical situation",
+    "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-12T01:47:49+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
+    "title_ko": "볼보 자동차, 비용 절감 발표하며 주가 하락",
     "translated": true,
-    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
+    "summary_ko": "볼보 자동차는 이메일 유출로 인해 스웨덴 자동차 제조업체의 실적에 대한 우려가 제기된 후 강화된 턴어라운드 계획의 일환으로 비용을 절감한다고 금요일 밝혔습니다.",
     "points": [
-     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
-     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+     "볼보 자동차가 비용 절감을 발표하며 턴어라운드 계획을 강화했다.",
+     "이메일 유출로 인해 실적 우려가 제기되어 주가가 하락했다."
     ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1
+    "companies": [
+     "볼보"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 3
    },
    {
     "title": "Volvo Car Flags More Cost Savings Efforts After Report",
@@ -279,28 +338,6 @@
     "coverage": 1
    },
    {
-    "title": "India's Tata Motors to hike prices by up to 2% from January 1",
-    "link": "https://www.reuters.com/world/india/indias-tata-motors-hike-prices-by-up-2-january-1-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTctYVdTTzR3bm51UHA1QUZlR3VKM0gwbEdTVmc2WlJjYng4X0ZoYlZPcDdYN1IyUEsxalJSRDJ2M0FvWUY0TV9oazhkM3FUR0dsbmxUVERqTi1UWW41X2EtYURmeUUxV09tenFNVHFaNC1kTXBhZVJYbkYybVlOSXhYWVBEanJ0bllkODN6OWl6eE9ya2pUSDhoRVo?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T21:01:18+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "타타자동차, 1월 1일 상용차 가격 2% 인상",
-    "translated": true,
-    "summary_ko": "인도의 타타 자동차(Tata Motors)는 금요일에 2027년 1월 1일부터 상용차 가격을 최대 2% 인상할 것이라고 밝혔습니다. • 자동차 제조업체는 가격을 부분적으로 인상할 것이라고 밝혔습니다.",
-    "companies": [
-     "타타"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "타타자동차는 2027년 1월 1일부터 상용차 가격을 최대 2% 인상한다고 발표했다.",
-     "자동차 제조업체는 가격 인상이 부분적일 것이라고 밝혔다."
-    ]
-   },
-   {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
     "link": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
@@ -321,48 +358,6 @@
     "topic": null,
     "domain": "reuters.com",
     "coverage": 3
-   },
-   {
-    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-    "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yZzZONGFiRjdvd0M4b3BkVy1fSUtaSzUwVWNpNnRfc0J3OUdONzMyOU0xdGQ0TEphWjNZYVZ1RHBtaDZQZnUzVG5qbVV3SU5TUXJoQjZrbU82SjlLdXZFRE1VX085NGJpWHltY3hMY1RGaTVhNWh0b00wWdIBgAFBVV95cUxQcGppRFpBTkh4Yk9wejYxY0pPWFpZSTVLY0QxMVYzX09HaGRMYVFmRGp5WkFNVVkyc253TGUzaTZhd0NqWG9JSEtPcGJKMGNaMzg0ZVdnQmJLNG5hTmtUb2JCQ2RPQm55LW4zVEdnalJ1UVZ0S0tUMENDM1ZMMWxteQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T18:00:01+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산, 하이브리드 SUV·트럭 생산을 위한 미국 공장에 14억 달러 투자",
-    "translated": true,
-    "summary_ko": "이 계획은 테네시 공장 2곳에 7억 달러를 할당하고 미시시피주 캔턴에 있는 닛산 조립 공장에 7억 달러를 할당합니다.",
-    "points": [
-     "닛산은 2030년까지 미국 공장에 14억 달러를 투자해 하이브리드 SUV와 트럭 생산을 확대한다.",
-     "투자로 2028년부터 2029년까지 Xterra SUV와 Frontier 트럭 생산을 재개하며 1,500개 일자리 창출 예정이다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "cnbc.com",
-    "coverage": 3
-   },
-   {
-    "title": "Republican senator blocks fast-track approval of US Chinese car ban",
-    "link": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2g2NGtiZWE5T2VkTkJEaUVUS3I5TGRadUV0Ti1iVFJHdW9qdmVFWXlTY2VESzVrZUlLNlFYekY2N0xqWncyclJZdlUyRi01aTRoTEVmQlFtQkk4eERWakd4b0dQUmJvTW1uY1dhdzJld3pKMWFVS0V0Mkd2Z0w5bHYtODNjZ3VoaXVlSGg3TklCeThua2V6Rmh2UHBkWUE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T08:04:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "랜드 폴, 중국산 자동차 금지 법안 저지",
-    "translated": true,
-    "summary_ko": "공화당 상원의원인 랜드 폴(Rand Paul)은 목요일 적어도 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 저지했으며, 국회의원들이…",
-    "points": [
-     "랜드 폴이 2042년까지 중국산 자동차 금지 법안의 빠른 승인을 막았다.",
-     "법안은 미국 상무부가 제안한 중국 자동차 수입 제한 조치를 반영한 것으로 보인다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 1
    }
   ]
  },
