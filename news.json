@@ -176,7 +176,7 @@
     "published": "2026-12-12T03:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW는 이제 400마일 이상의 장거리 EV를 제공합니다.",
+    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
     "translated": true,
     "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
     "companies": [
@@ -184,7 +184,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
+     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
+    ]
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -216,13 +220,17 @@
     "published": "2026-12-12T02:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "주요 자동차 제조사는 인기 SUV를 잘못된 엔진으로 제작했기 때문에 리콜해야 함",
+    "title_ko": "인기 SUV, 잘못된 엔진으로 리콜",
     "translated": true,
     "summary_ko": "SUV는 잘못된 차량 파워트레인 구성으로 인해 구동력이 손실될 수 있습니다.",
     "companies": [],
     "topic": null,
     "domain": "cleveland.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "인기 SUV가 잘못된 엔진으로 제작되어 리콜 대상이다.",
+     "SUV의 파워트레인 구성 오류로 구동력 손실 위험이 있다."
+    ]
    },
    {
     "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
