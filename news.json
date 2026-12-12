@@ -196,7 +196,7 @@
     "published": "2026-12-12T06:55:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타의 대형 전기 SUV, 일부 지역에서 최대 6,500달러 할인",
+    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
     "translated": true,
     "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
     "companies": [
@@ -204,7 +204,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
+     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
+    ]
    },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
