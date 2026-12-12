@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:52:51.010320+09:00",
+ "updated": "2026-12-13T03:52:01.121421+09:00",
  "categories": {
   "domestic": [
    {
@@ -54,7 +54,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "현대차·기아, 주차장 불길 감지하면 차가 스스로 피하는 무인 대피 특허 출원",
@@ -158,16 +158,36 @@
     "title_ko": "중국, GM 등 미국 자동차사 소환 경고",
     "translated": true,
     "summary_ko": "이번 조치는 미국 법안에 대한 통찰력을 얻고 미국 자동차 제조사들에게 미중 경제 및 무역 관계의 안정성을 훼손하지 않도록 상기시키기 위한 것입니다.",
-    "companies": [
-     "GM"
-    ],
-    "topic": null,
-    "domain": "cnevpost.com",
-    "coverage": 3,
     "points": [
      "중국이 미국 자동차사에 중국 커넥티드 차량 제한 법안에 대한 경고를 발령했다.",
      "미국이 중국산 차량 수입 제한 법안을 추진 중이며 중국은 이를 단호히 반대하고 있다."
-    ]
+    ],
+    "companies": [
+     "GM"
+    ],
+    "topic": "정책·규제",
+    "domain": "cnevpost.com",
+    "coverage": 3
+   },
+   {
+    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T07:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
+    "points": [
+     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
@@ -214,26 +234,26 @@
     "coverage": 1
    },
    {
-    "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
-    "link": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVlpqbjR2a2N4bF96Nl9ORDM2aUFJUEpRSmN2TjctU053ekNyVE9pMUotMF91TGNHcENiRTZJXzhabUFzMWpHdGcyX3VDT1FTRHlxaGJzTHo0S3JsSkY2OUVaLW9yTkxfdzJDWUhDYTNLb1I3TEs0bmpsUQ?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-12T03:49:00+09:00",
+    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
+    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T03:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보, 수익성 악화 위기 직면",
+    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
     "translated": true,
-    "summary_ko": "볼보의 EV 판매는 호황을 누리고 있지만 수익성이 더 높은 가스 구동 모델의 판매가 급격히 감소하면서 수익성이 악화되고 있습니다.",
-    "companies": [
-     "볼보"
-    ],
-    "topic": "인사·경영",
-    "domain": "insideevs.com",
-    "coverage": 3,
+    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
     "points": [
-     "볼보의 EV 판매 호황 속 수익성 악화 발생",
-     "가스 구동 모델 판매 급감으로 수익성 악화"
-    ]
+     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
+     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
+    ],
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
@@ -246,16 +266,16 @@
     "title_ko": "닛산, 미국 3공장에 14억 달러 투자",
     "translated": true,
     "summary_ko": "닛산 자동차는 Rogue 생산을 늘리고 조립을 지원하기 위해 미국 자동차 공장 3곳에 14억 달러를 지출할 예정입니다.",
+    "points": [
+     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
+     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
+    ],
     "companies": [
      "닛산"
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 3,
-    "points": [
-     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
-     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
-    ]
+    "coverage": 3
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -277,26 +297,6 @@
     ],
     "topic": "생산·공장",
     "domain": "nytimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
-    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-12T02:38:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
-    "translated": true,
-    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
-    "points": [
-     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
-     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
     "coverage": 1
    },
    {
