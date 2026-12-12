@@ -155,7 +155,7 @@
     "published": "2026-12-12T20:13:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국, GM 등 미국 자동차 제조사 소환",
+    "title_ko": "중국, GM 등 미국 자동차사 소환 경고",
     "translated": true,
     "summary_ko": "이번 조치는 미국 법안에 대한 통찰력을 얻고 미국 자동차 제조사들에게 미중 경제 및 무역 관계의 안정성을 훼손하지 않도록 상기시키기 위한 것입니다.",
     "companies": [
@@ -163,7 +163,11 @@
     ],
     "topic": null,
     "domain": "cnevpost.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "중국이 미국 자동차사에 중국 커넥티드 차량 제한 법안에 대한 경고를 발령했다.",
+     "미국이 중국산 차량 수입 제한 법안을 추진 중이며 중국은 이를 단호히 반대하고 있다."
+    ]
    },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
@@ -217,7 +221,7 @@
     "published": "2026-12-12T03:49:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보 CEO, 직원들에게 '위기' 상황에 직면했다고 말했다",
+    "title_ko": "볼보, 수익성 악화 위기 직면",
     "translated": true,
     "summary_ko": "볼보의 EV 판매는 호황을 누리고 있지만 수익성이 더 높은 가스 구동 모델의 판매가 급격히 감소하면서 수익성이 악화되고 있습니다.",
     "companies": [
@@ -225,7 +229,11 @@
     ],
     "topic": "인사·경영",
     "domain": "insideevs.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "볼보의 EV 판매 호황 속 수익성 악화 발생",
+     "가스 구동 모델 판매 급감으로 수익성 악화"
+    ]
    },
    {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
@@ -235,7 +243,7 @@
     "published": "2026-12-12T03:38:27+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 닛산, 미국 자동차 공장 3곳에 14억 달러 투자",
+    "title_ko": "닛산, 미국 3공장에 14억 달러 투자",
     "translated": true,
     "summary_ko": "닛산 자동차는 Rogue 생산을 늘리고 조립을 지원하기 위해 미국 자동차 공장 3곳에 14억 달러를 지출할 예정입니다.",
     "companies": [
@@ -243,7 +251,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
+     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
+    ]
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
