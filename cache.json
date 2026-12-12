@@ -580,7 +580,15 @@
 "summary_en": "Volvo Cars said on Friday it is cutting costs as part of a reinforced turnaround plan, after a leaked email caused concerns over the Swedish automaker's performance, …",
 "title_ko": "볼보 자동차, CEO가 위기 상황에 직면했다고 말하면서 주가 하락",
 "summary_ko": "볼보 자동차는 이메일 유출로 인해 스웨덴 자동차 제조업체의 실적에 대한 우려가 제기된 후 강화된 턴어라운드 계획의 일환으로 비용을 절감한다고 금요일 밝혔습니다.",
-"url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/"
+"url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+"ai": {
+"title": "볼보 자동차, 비용 절감 발표하며 주가 하락",
+"points": [
+"볼보 자동차가 비용 절감을 발표하며 턴어라운드 계획을 강화했다.",
+"이메일 유출로 인해 실적 우려가 제기되어 주가가 하락했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Q1NHQ1ZHZHFaVmo5Wmpsc2RPU1oyRUZKLUlDMkZveUFiVFVaU3JrNHhFN1kwa3VpS3B3aTRiemNkOUQ0YmFQSkNtbUJDLTR5NFNJdlJlYkdXc2hjUk02UkgtNHJVNlNZNnU1VEJlZzB4MUxP?oc=5": {
 "t": "2026-12-12T07:55:06.173642+09:00",
@@ -739,7 +747,15 @@
 "summary_en": "Volvo Car AB is a Sweden-based company primarily engaged in the automobile manufacturing industry. The Company focuses on the design, development, manufacturing, marketing, and sa …",
 "title_ko": "볼보 자동차, CEO가 위기 회의에 직원 소집 보고에 빠졌다",
 "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting"
+"url": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
+"ai": {
+"title": "볼보 자동차, 비용 절감 노력 확대",
+"points": [
+"볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
+"CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HRUtIMEM2SldxQi1qZlpHOXJ5NkV3VHBYdzYwTHZNcXdDU0tGaWVWNUw3ZklFT1JYY1loMkc3czQ3LWdoMFR1N3JxSzdfQl9JWDkta3c5WmZwTXZxYWRNRnFERlowV0piQnFEVUdJZ2VXS0xFYnZnS0d3?oc=5": {
 "t": "2026-12-12T00:22:49.414729+09:00",

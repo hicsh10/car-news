@@ -261,7 +261,7 @@
     "published": "2026-12-12T01:47:49+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보 자동차, CEO가 위기 상황에 직면했다고 말하면서 주가 하락",
+    "title_ko": "볼보 자동차, 비용 절감 발표하며 주가 하락",
     "translated": true,
     "summary_ko": "볼보 자동차는 이메일 유출로 인해 스웨덴 자동차 제조업체의 실적에 대한 우려가 제기된 후 강화된 턴어라운드 계획의 일환으로 비용을 절감한다고 금요일 밝혔습니다.",
     "companies": [
@@ -269,7 +269,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "볼보 자동차가 비용 절감을 발표하며 턴어라운드 계획을 강화했다.",
+     "이메일 유출로 인해 실적 우려가 제기되어 주가가 하락했다."
+    ]
    },
    {
     "title": "Volvo Car Flags More Cost Savings Efforts After Report",
@@ -279,7 +283,7 @@
     "published": "2026-12-11T23:08:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보 자동차, CEO가 위기 회의에 직원 소집 보고에 빠졌다",
+    "title_ko": "볼보 자동차, 비용 절감 노력 확대",
     "translated": true,
     "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
     "companies": [
@@ -287,7 +291,11 @@
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
+     "CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
+    ]
    },
    {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
