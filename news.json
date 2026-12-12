@@ -1,28 +1,13 @@
 {
- "updated": "2026-12-12T16:07:16.286978+09:00",
+ "updated": "2026-12-12T18:10:36.766303+09:00",
  "categories": {
   "domestic": [
-   {
-    "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
-    "link": "https://elec4.co.kr/contents/article_detail?article_idx=38877",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5",
-    "source": "elec4",
-    "published": "2026-12-12T14:12:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "elec4.co.kr",
-    "coverage": 17
-   },
    {
     "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
     "link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224513378025&redirect=Dlog",
     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1GNVZELXhrZ0Q0blpENzhwREprbVpQYU80T2hobDJ3bHpIT1pEV01TWHdLaXNJT0hGZjRqTmdHeHFoaVNyRnltN3YwSFQ1OFY2aDR6a2dRTUF3b0FCQnRQYU4weENnWF9vcHQwcXNkOVRiYmlRV2VIVEFiaHl5UGVjU1dubHFaaUowVG96WQ?oc=5",
     "source": "Naver Blog",
-    "published": "2026-12-12T12:02:26+09:00",
+    "published": "2026-12-12T18:02:26+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -33,19 +18,34 @@
     "coverage": 2
    },
    {
-    "title": "현대차 아이오닉5, 배터리 결함에 외장 부품 오조립 의혹까지…품질관리 도마",
-    "link": "https://newsfield.net/%ED%98%84%EB%8C%80%EC%B0%A8-%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B2%B0%ED%95%A8%EC%97%90-%EC%99%B8%EC%9E%A5-%EB%B6%80%ED%92%88-%EC%98%A4%EC%A1%B0%EB%A6%BD-%EC%9D%98/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5",
+    "title": "정의선 현대차그룹, 전기차 생산 확대했지만…수출 18만대 세액공제 사각지대",
+    "link": "https://newsfield.net/%EC%A0%95%EC%9D%98%EC%84%A0-%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EC%83%9D%EC%82%B0-%ED%99%95%EB%8C%80%ED%96%88%EC%A7%80%EB%A7%8C%EC%88%98%EC%B6%9C-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWlFEekxkcXFfelFPTlFUVTYyNW1xR3RxSjVpSllhRTdKeEplcmZlYU1LempmOEJqUTBOcEpsRzloNjlvVjFmUURNR0VMYWI3UlhyYW9VeU5HZ2xxbElDQnF0NFUyNTFqVXV4TjRJWEtfX0VUU0hqQ2dmaTB3Sk5ac3lZM2lreFdFVXdXRzA5QXBheWdFX3hfMTB1ODhUcFcydnhCLUhQZGNrZzk5YllSaXFBWW9UZkdnVmM4eTRzdlRDTE00dWk5NWJab0ppNWVhMnRZZlNpYXFqTnZkNzRyaEZhdF9Ba3ZLc3gxaThZU1lPUXdXaEVZekliU0tMVWxQbEJqTWFNVWxVUF9kN2ZvLWF1X3I4VWpMRl9vVjh3aURtX2cyTmNYV1R3VjFHTlZtUG5wcw?oc=5",
     "source": "뉴스필드",
-    "published": "2026-12-12T11:51:42+09:00",
+    "published": "2026-12-12T16:46:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "정책·규제",
+    "domain": "newsfield.net",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 울산공장서 50대 관리자 기계에 끼여 이틀째 의식불명",
+    "link": "https://www.newstomato.com/ReadNews.aspx?no=1323924",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-12T11:41:40+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "전기차·배터리",
-    "domain": "newsfield.net",
-    "coverage": 1
+    "topic": "생산·공장",
+    "domain": "newstomato.com",
+    "coverage": 7
    },
    {
     "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
@@ -90,10 +90,10 @@
    },
    {
     "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
-    "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425726",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0HSAXZBVV95cUxOQTYzVFZhQTZFVmlNUmotWUdmV0pkQmV0UUpYYVlLbVJHaTR2OHE4dHhWZTRKNTkzZWJpM0JYc1BaVDFsdGJIUzdQbWs5c1Vmc3VIREhJb1NJMFJROVRqLV9ERkxmNXpHNklZbGxMal80UVVKbGdB?oc=5",
+    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
     "source": "시사저널e",
-    "published": "2026-12-12T07:28:25+09:00",
+    "published": "2026-12-12T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -114,20 +114,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 5
-   },
-   {
-    "title": "中 자동차 수출 1000만대 첫 돌파… 신에너지차 비중 절반 넘어",
-    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003227",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYzNiYTFNM01JUTBPWnZlaGNmY052S0E3Y05sWEhJck9OejkzcXc5VHVGNVU2bU5RSUZCMmhlbndnMTdMYWx2VURLOUoxQ19LRGtWU2JuR1BlemVTUkYxM29qVk4yVW0xSHlvV25haldNa2gw0gF0QVVfeXFMTWljM2JhMU0zTUlRME9admVoY2ZjTnZLQTdjTmxYSElyT056OTNxdzlUdUY1VTZtTlFJRkIyaGVud2cxN0xhbHZVREs5SjFDX0tEa1ZTYm5HUGV6ZVNSRjEzb2pWTjJVbTFIeW9XbmFqV01raDA?oc=5",
-    "source": "IT조선",
-    "published": "2026-12-12T01:27:59+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "it.chosun.com",
-    "coverage": 1
+    "coverage": 4
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -141,30 +128,57 @@
     "topic": "정책·규제",
     "domain": "radiokorea.com",
     "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-11T11:31:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 8
    }
   ],
   "global": [
    {
-    "title": "Stellantis calls off sale of idled Canadian plant in deal worth up to $333 million",
-    "link": "https://www.cbsnews.com/detroit/news/stellantis-calls-off-sale-brampton-plant-canada-deal/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGFhaDkxWEFYZF9LU3ExeXNMdjNUNTZlSC14blZtc05yV1RSUmk3dmdkQzRteGhWUFpSdGZLZjI5SnFiT2xZNUNURVN0eEVZU2E2bU80RFQ5SWxwOGpKMzJuYTRyREVoZ2hudURoYlctcVpVMk92YXN5WEU4ZkFNS2NxZEg2ek1rSzJLdS1qYnF4UWFQ?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-12T05:06:19+09:00",
+    "title": "Stellantis reverses sale of idled Canadian auto plant - Northwest Arkansas Democrat-Gazette",
+    "link": "https://www.nwaonline.com/news/2026/dec/12/stellantis-reverses-sale-of-idled-canadian-auto/",
+    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVh5OUwtZ3NDUmEtSVptZVNpanl0d2NWSnpSeDBmeWhUdHlyc2JWcTlXaVZxQTZ3czRKcnUyQ0NLenprVWE5bk9zT1dwMUVtZzNXMUtOb0RCZXhGdTBTa2tjOEZsY21rQ1Zucnk1dmtzVy1mZ3QtY3gwaUs5NENxVGFjdnVKRGZwZUYxSGF2dElvU0s3Q3c?oc=5",
+    "source": "Northwest Arkansas Democrat-Gazette",
+    "published": "2026-12-12T16:48:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스, 캐나다 공장 매각 계약 철회",
+    "title_ko": "Stellantis, 유휴 캐나다 자동차 공장 매각 취소 - Northwest Arkansas Democratic-Gazette",
     "translated": true,
-    "summary_ko": "스텔란티스(Stellantis)는 도널드 트럼프 대통령의 무역전쟁 중에 자동차 제조업체가 계획된 지프 생산을 일리노이주로 이전한 지 1년여 만에 토론토 근처의 유휴 조립 공장 매각을 취소했습니다.",
-    "points": [
-     "스텔란티스가 최대 3억 3300만 달러 규모의 캐나다 공장 매각 계약을 철회했다.",
-     "정부와 노조와의 3년 계약으로 공장 소유권을 유지하고 새로운 산업 용도를 모색한다."
-    ],
+    "summary_ko": "자동차 제조업체 스텔란티스(Stellantis)는 자동차 제조업체가 이전한 지 1년여가 지난 금요일에 정부 자금 지원을 통해 최대 3억 3300만 달러에 달하는 거래에 따라 토론토 인근에 있는 유휴 조립 공장 매각을 취소했습니다.",
     "companies": [
      "스텔란티스"
     ],
-    "topic": "실적·판매",
-    "domain": "cbsnews.com",
-    "coverage": 6
+    "topic": "생산·공장",
+    "domain": "nwaonline.com",
+    "coverage": 8
+   },
+   {
+    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T07:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "완전 전기 자동차는 12개월 동안 중국에서 ICE 자동차보다 많이 팔렸습니다.",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -211,6 +225,24 @@
     "coverage": 2
    },
    {
+    "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
+    "link": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-11T20:53:46+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐, '실리콘 색소니' 허브에서 자체 자동차 칩 개발",
+    "translated": true,
+    "summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
     "title": "Michigan auto industry under pressure from China, Southern states",
     "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
     "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
@@ -249,28 +281,6 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 6
-   },
-   {
-    "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
-    "link": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU0dPakNBaG93TDI4Uk1RdFNRdWtMM09hQkMyOFRzZ1Ayd1RaZ25PUk5oWmNDWTFzbjhWVnVTcEZrSzNWeUZtYVBnbFZ6LXNRQ2hmdHNXbllHVVZTYmZDRFpmbGVvS1UzbzZxaEdjQWI5NGZSX0tsQlk5dEJ5TXc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-11T00:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2027년 캐나다 출시 예정인 지리 E5",
-    "translated": true,
-    "summary_ko": "Geely는 2027년형 E5 전기 SUV를 캐나다 최초의 모델로 확정했습니다. 사양, 글로벌 가격 및 얻을 수 없는 리베이트는 다음과 같습니다.",
-    "points": [
-     "지리는 캐나다에 E5를 2027년에 출시할 계획이다.",
-     "E5는 중국에서 판매량 23만대 이상 기록한 베스트셀러 전기 SUV이다."
-    ],
-    "companies": [
-     "지리"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
@@ -314,7 +324,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -335,28 +345,6 @@
     "topic": "전기차·배터리",
     "domain": "techcrunch.com",
     "coverage": 4
-   },
-   {
-    "title": "Turkish automaker Tofas signs 670 million euro SUV deal with Stellantis, shares jump",
-    "link": "https://www.reuters.com/business/turkish-automaker-tofas-signs-670-million-euro-deal-with-stellantis-produce-two-2026-12-10/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHNyR19UZXk1OHZnc2RvQVBPV0Z5V0Ywb3lGLXpobHJPcDVzZGhtd3FWRFE2RkR3V1hBcjR4RU15S3lvLVdKNEZKZU8wbTNURU00VEJ0LUtXUkp3NkVUdE03M1VxUV9pRkpTZ2VKQU50bjMwMDluekxPaXBQSXY0QXY3c2pyZE01VmNndU1QOWUxTzg4Q1ZTZ2taU0NNdEYtbkdJUTkycU1jYU1SLXMza1RIZURCc1l2ZnlkQWtSb0gtQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T17:25:17+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Tofas, Stellantis와 SUV 제조 계약 체결",
-    "translated": true,
-    "summary_ko": "Tofas Turk Otomobil Fabrikasi의 주가는 Stellantis Europe S.P.A.와 두 건의 제조 계약을 체결한 후 목요일 급등했습니다. 생산과 유통에 대해…",
-    "points": [
-     "Tofas, Stellantis와 6억 7천만 유로 규모의 SUV 제조 계약을 체결했다.",
-     "계약 체결로 Tofas 주가가 급등했다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 5
    }
   ]
  },
