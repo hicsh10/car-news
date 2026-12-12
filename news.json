@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:10:36.766303+09:00",
+ "updated": "2026-12-12T19:51:34.315527+09:00",
  "categories": {
   "domestic": [
    {
@@ -33,6 +33,19 @@
     "coverage": 1
    },
    {
+    "title": "전기차 배터리 이상 감지부터 초기 진압까지···교통안전공단 실제 차 시험",
+    "link": "https://dgmbc.com/NewsArticle/878354",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rTHZHZUFsYmdzNWVXYmZGeEFEaVFmejBiRF9CUjB1ZWptQlVzeHhqVUk4Uk5UMENtZVhpc1o3UWRLOTFyUGYzcnBiV2w?oc=5",
+    "source": "대구MBC",
+    "published": "2026-12-12T14:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "dgmbc.com",
+    "coverage": 2
+   },
+   {
     "title": "현대차 울산공장서 50대 관리자 기계에 끼여 이틀째 의식불명",
     "link": "https://www.newstomato.com/ReadNews.aspx?no=1323924",
     "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5",
@@ -46,19 +59,6 @@
     "topic": "생산·공장",
     "domain": "newstomato.com",
     "coverage": 7
-   },
-   {
-    "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
-    "link": "https://www.yna.co.kr/view/AKR20261212027400009",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-12T11:09:05+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 3
    },
    {
     "title": "로봇도 '24시간 근무' 준비…배터리 자동교체 기술 개발 활발",
@@ -114,7 +114,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -157,36 +157,16 @@
     "title_ko": "스텔란티스, 캐나다 공장 매각 취소",
     "translated": true,
     "summary_ko": "자동차 제조업체 스텔란티스(Stellantis)는 자동차 제조업체가 이전한 지 1년여가 지난 금요일에 정부 자금 지원을 통해 최대 3억 3300만 달러에 달하는 거래에 따라 토론토 인근에 있는 유휴 조립 공장 매각을 취소했습니다.",
+    "points": [
+     "스텔란티스, 정부 지원 계약에 따라 캐나다 Brampton 공장 매각을 취소했다.",
+     "정부는 3년간 연간 최대 1억 1100만 달러를 지원해 공장 재활용을 추진한다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "생산·공장",
     "domain": "nwaonline.com",
-    "coverage": 8,
-    "points": [
-     "스텔란티스, 정부 지원 계약에 따라 캐나다 Brampton 공장 매각을 취소했다.",
-     "정부는 3년간 연간 최대 1억 1100만 달러를 지원해 공장 재활용을 추진한다."
-    ]
-   },
-   {
-    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T07:48:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
-    "translated": true,
-    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
-     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
-    ]
+    "coverage": 9
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -233,6 +213,24 @@
     "coverage": 2
    },
    {
+    "title": "Nissan invests $1.4 billion in US factories — and not a single EV",
+    "link": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkhZckNKMlVUXzVJcVZXTHBKVnZ6LS0xUzlzWWt5U0d6LTVXS0d4allJVHBvb3A3NFN6XzZWMG0tRkxLMWt1U1ZHZUdGdFVjRjRvNERHVV9EeExQZW45Y3JwN19qSG41X183cVhNRjdvUmhRckI4X2NzRFMzakhLMmhqUDFuLXhkd1NOYVBn?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-11T22:43:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국 공장에 14억 달러를 투자하고 EV는 단 한 대도 투자하지 않습니다.",
+    "translated": true,
+    "summary_ko": "닛산은 EV가 없는 가스 및 하이브리드 SUV, 트럭, V6 Xterra를 위한 미국 공장에 14억 달러를 투자하고 있으며, 전 세계 대부분은 전기 자동차로 전환하고 있습니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
     "link": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
@@ -243,16 +241,16 @@
     "title_ko": "폭스바겐, 실리콘 색소니에 자동차 칩 개발 기반 마련",
     "translated": true,
     "summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
+    "points": [
+     "폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
+     "실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
+    ],
     "companies": [
      "폭스바겐"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
-     "실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
