@@ -155,13 +155,17 @@
     "published": "2026-12-13T02:23:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Ferquiastur는 30대의 새로운 1,142hp IVECO 전기 세미 트럭으로 친환경을 추구합니다.",
+    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
     "translated": true,
     "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
+     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
+    ]
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
