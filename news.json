@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-12T08:54:22.260465+09:00",
+ "updated": "2026-12-12T10:01:58.444638+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까",
-    "link": "https://www.munhwa.com/article/11638177",
-    "gnews": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNDVwRHk5M3ZVMVh6V1huWXkyY2hWX2hGb2xHWWgwUXFZTWc4cFYxemJEanRGQU9aUVFXVUZTQ2VJcjgxbmkzd051UDNLTDd3?oc=5",
-    "source": "문화일보",
-    "published": "2026-12-12T07:59:06+09:00",
+    "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121208554325792bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGFRMlA1YVhUeHI4OW1mZlNBTGl3ZkdNVm5PQ1NtNmlDUURFQ2pfRmhlOEdudUF1M2o3Q2F0eExoOEw0RmE0dTBBU1BISjNOXzRrMXdHV09rNnJpR3RwNUt1cGpTWWlTWnE0cHdGQ2pXTG1FNDg4VnVqZXZra1F3SkJ3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-12T09:04:43+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "기아"
     ],
     "topic": "정책·규제",
-    "domain": "munhwa.com",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "로봇도 '24시간 근무' 준비…배터리 자동교체 기술 개발 활발",
+    "link": "https://www.etnews.com/20261211000242",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xeXA2am54RTBGS1diTDV6dDg4bk1xa2VjbzRsTHFscE82NjZvLXl2WVk3dlRBc0d3RVNkc1NqRTBYMllrTDVLQ2FxU014QQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-12T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "etnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "AI 투자 불안에 구리값 급락…전기차·배터리 핵심광물 리튬·니켈은 상승 전망",
+    "link": "https://www.ekn.kr/web/view.php?key=20261211026142126",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tTmF2MzQ2RnJUY3VORW9rZUE4eHFUNWV3UnRSS2FzT0Q4U3Y2WGgwaWl5aXRPSm9ZMngtNWxmcUVudXFHeXFSVEFteUV4dmliZEI2WjBMY3V1XzBWMFF2X1FuSQ?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-12T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "ekn.kr",
     "coverage": 1
    },
    {
@@ -48,34 +74,6 @@
     "coverage": 1
    },
    {
-    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
-    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-12T07:43:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "100만 운전자 데이터 품은 차봇, 신차 커머스 AI 전환 속도",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425726",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDTmNqbXl6amMtQXB0VW5WN01idmp6aUpGRDVDNzJ6cnZ3T3NwX1ExMXNLWGhQazBVU1dVbkdVdk4xcEJzWHVQd1hRLWRHR2w3RTJwWldzbFBIX0xtZ1pDVXVMdTQxbnZoblpkc29TbU9OQdIBdkFVX3lxTE5BNjNUVmFBNkVWaU1Sai1ZR2ZXSmRCZXRRSlhhWUttUkdpNHY4cTh0eFZlNEo1OTNlYmkzQlhzUFpUMWx0YkhTN1BtazlzVWZzdUhESElvU0kwUlE5VGotX0RGTGY1ekc2SVlsbExqXzRRVUpsZ0E?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-12T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
     "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
@@ -88,7 +86,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 5
+    "coverage": 4
    },
    {
     "title": "미 무역대표 \"한국 자동차업계, 중국산 부품 원산지 세탁\"",
@@ -149,28 +147,6 @@
   ],
   "global": [
    {
-    "title": "Stellantis calls off sale of idled Canadian plant in deal worth up to $333 million",
-    "link": "https://www.cbsnews.com/detroit/news/stellantis-calls-off-sale-brampton-plant-canada-deal/",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGFhaDkxWEFYZF9LU3ExeXNMdjNUNTZlSC14blZtc05yV1RSUmk3dmdkQzRteGhWUFpSdGZLZjI5SnFiT2xZNUNURVN0eEVZU2E2bU80RFQ5SWxwOGpKMzJuYTRyREVoZ2hudURoYlctcVpVMk92YXN5WEU4ZkFNS2NxZEg2ek1rSzJLdS1qYnF4UWFQ?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-12T05:06:19+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 캐나다 공장 매각 계약 철회",
-    "translated": true,
-    "summary_ko": "스텔란티스(Stellantis)는 도널드 트럼프 대통령의 무역전쟁 중에 자동차 제조업체가 계획된 지프 생산을 일리노이주로 이전한 지 1년여 만에 토론토 근처의 유휴 조립 공장 매각을 취소했습니다.",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "cbsnews.com",
-    "coverage": 7,
-    "points": [
-     "스텔란티스가 최대 3억 3300만 달러 규모의 캐나다 공장 매각 계약을 철회했다.",
-     "정부와 노조와의 3년 계약으로 공장 소유권을 유지하고 새로운 산업 용도를 모색한다."
-    ]
-   },
-   {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
     "link": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUszQV94cksyTVdFWWNhb0Q1ZWt6MV9KaUQzZVdDaU5Md0d4UUlORmJRb3hLbFpJcFhjWlZlSzhrd2RwTVprRXAxa0FLSTZ2M3VBcUl1aTVwRnZGTUZQNVJ2X3VEbFRuTG5ZZjdOV1JocUFCSWZENXV1MURDTGE3UF9lbC0?oc=5",
@@ -191,6 +167,24 @@
     "topic": "생산·공장",
     "domain": "caranddriver.com",
     "coverage": 1
+   },
+   {
+    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
+    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T03:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW는 이제 400마일 이상의 장거리 EV를 제공합니다.",
+    "translated": true,
+    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -215,6 +209,22 @@
     "coverage": 2
    },
    {
+    "title": "Major automaker has to recall popular SUV because they were made with the wrong engine",
+    "link": "https://www.cleveland.com/nation/2026/12/major-automaker-has-to-recall-popular-suv-because-they-were-made-with-the-wrong-engine.html",
+    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1lenZDa0MyN1Fxc2VVMGxBZ3lub21GTnFPM2h0bmJzZndYZ3dZUXFnUEdNWnBIMnhrY2ZUN2FJb2FLVmxqVVVNSGl3cGhGMHNQSzlycUdNVHRfbjFsNERUb1FIcUlTT2Z6SzlPdjFfbzcyTTZ6MWZVY2hvMVh3U190emRsNkJ6Rm1GY1pBRFhBYWVQbGxwSTVuQzkyTXlfM3huZ1BTVFZyc1dWdWtBQmFwdEJGS2FKbE01aHViVkR0cVRKb1Nlc1ItSW4?oc=5",
+    "source": "Cleveland.com",
+    "published": "2026-12-12T02:42:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "주요 자동차 제조사는 인기 SUV를 잘못된 엔진으로 제작했기 때문에 리콜해야 함",
+    "translated": true,
+    "summary_ko": "SUV는 잘못된 차량 파워트레인 구성으로 인해 구동력이 손실될 수 있습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "cleveland.com",
+    "coverage": 3
+   },
+   {
     "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
     "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
     "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
@@ -225,34 +235,34 @@
     "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
     "translated": true,
     "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
     "points": [
      "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
      "Green NCAP가 21대 전기차를 테스트해 결과 도출"
-    ]
-   },
-   {
-    "title": "Michigan auto industry under pressure from China, Southern states",
-    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T06:00:01+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미시간 자동차 산업, 경쟁 심화와 생산 감소로 위기",
-    "translated": true,
-    "summary_ko": "미시간은 '자동차 도시'의 본고장이지만, 새로운 보고서에 따르면 미시간주는 중국과 남부 주와의 경쟁이 치열해지면서 이에 대응하기 위해 더 빠르게 움직여야 한다고 합니다.",
-    "points": [
-     "미시간 자동차 산업이 경쟁 심화와 투자 감소로 위기에 처해 조정 필요하다.",
-     "남부 주와 중국의 생산량 증가로 미시간 생산량은 2004년 대비 25% 감소했다."
     ],
     "companies": [],
-    "topic": "생산·공장",
-    "domain": "cnbc.com",
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
     "coverage": 1
+   },
+   {
+    "title": "Polestar first automaker to join Meta’s Muse AI agent",
+    "link": "https://www.automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUNVMnQwR1dHeGY1aGdYeTVlRVRZdUVaMDRpVmVUMHdZckJ2c0w4NlhGQUZwZzlzemVFdkZqSjNBWmZwUHhYZ1h5VndMNHhCanFRTVJYQVI2RFZMcnRtYTEzODFpbXJxVWdfTVBwUE5WazBUNzhOaDVtbTYwRnJ5LXEyWFM2VlJhcXpHUTd1c1ZCREti?oc=5",
+    "source": "Automotive World",
+    "published": "2026-12-11T15:20:39+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폴스타, Meta Muse AI 에이전트에 합류",
+    "translated": true,
+    "summary_ko": "Polestar는 AI 에이전트가 구매자를 위한 자동차 후보 목록을 작성하는 미래를 준비하고 있으며 이러한 대화에 참여하기를 원합니다.",
+    "points": [
+     "폴스타가 Meta의 Muse AI 에이전트에 처음으로 참여한다.",
+     "AI 에이전트가 소비자에게 차량 추천 목록을 제공하는 방식을 준비한다."
+    ],
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "automotiveworld.com",
+    "coverage": 2
    },
    {
     "title": "Maserati seeks revival with Chinese partners, additional models and new CEO",
@@ -272,29 +282,7 @@
     "companies": [],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 5
-   },
-   {
-    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-    "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-10T23:59:50+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "마세라티, 중국 제휴와 신차로 경영 전략 발표",
-    "translated": true,
-    "summary_ko": "마세라티는 2028년에 새로운 르반떼 SUV를, 2030년에는 콰트로포르테에서 영감을 받은 크로스오버를 계획하고 있습니다.",
-    "points": [
-     "마세라티, 중국 자동차 제조사와 협력을 통해 생산 비용 20% 절감 및 투자 50% 감소 한다.",
-     "2028년 신형 레바nte SUV 출시로 턴어라운드 계획 본격화 한다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "신차·제품",
-    "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 4
    },
    {
     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
@@ -316,7 +304,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 5
    },
    {
     "title": "Uber launches EV charging features to get more drivers to go electric",
@@ -362,7 +350,10 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
