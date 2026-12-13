@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-14T00:53:09.366555+09:00",
+ "updated": "2026-12-14T01:54:55.125175+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[사진] 내일부터 상암동서 볼 자율주행택시",
+    "link": "https://www.joongang.co.kr/article/25487148",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96VkZJOEtnOC01c1kwSG95UzR1X0RVRkhsSHR2RWRCOTJ6M3l0NTZSMWJ2MlZnVGl6N3lLczJyeXRUUjMyVzltM1czYUZDT3VKNXNpR1hn?oc=5",
+    "source": "중앙일보",
+    "published": "2026-12-14T00:02:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "joongang.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "중국 C-IASI, 2026년 자동차 안전성 평가 결과 발표",
+    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94196",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reVRxNXFIMVR5SmY5VVl6Q0pUVXJ6OGpHSXlnZVJGbUptTTZYbFJhZnFmZGN2TTU3NDZ2b25hQklIYVdaYldlMjJIeEFqd3pMZnR6OUpXNElHSHpYdEpmZXJscUNWU2tDZUNj0gFvQVVfeXFMT01VTTVObzVreWw0TldlS18yR1JaVDVJcU8tRDlCTUxOOFpqMjJIbXcydUE5c1dXaFB2aUdPSG1PeEtKQW1qTzlyVzNOLXZQdkJPYWFzeV9CLVZVampiN2ZMclIyZnZKV3lUNjFPbG1F?oc=5",
+    "source": "한국보험신문",
+    "published": "2026-12-14T00:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "insnews.co.kr",
+    "coverage": 1
+   },
    {
     "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
     "link": "https://www.fntimes.com/html/view.php?ud=20261211230945344dd55077bc2_18",
@@ -15,6 +41,19 @@
     ],
     "topic": null,
     "domain": "fntimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "폐배터리서 리튬 뽑으면 ‘제조업’ 인정…막혔던 기업 투자 풀리나",
+    "link": "https://biz.chosun.com/industry/company/2026/12/13/RZAAWQLFJ5B5BN7RPLTYVZXCFY/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUxT1NYMUw2TVN3QkJ5blFpTk9tWl9YMDVxVlBDdHVUN1VZdi1vR2RVM05sbDlKcGJTbjh1VG1FbVFkdE5CUlpBb1l4dHAySlgwRWJjbXNoMmxRZHVQWk5USldJNTBtLTlxUHlWYzBwYXB1R2poaGJEM3h6UzdNWHU0MmbSAZgBQVVfeXFMT212Rko0elNEN08zWHdnemlxaWNhcFBqZ1VYLU1rVXEwU3Q2d2FDU0tNVE96SGk1Y203bFY4NHhPNjdMU3pieUM1ZlhFT0xkbWJFemVKNVR2MUROWEtnMUhJMGpZSFZoUnpObWJEN1YzNDFabXY1Y3BudUg2X1dBYmFTc2owNTBuY192NVZZc0dvSGN0N3ZEYUg?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-13T23:01:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "biz.chosun.com",
     "coverage": 1
    },
    {
@@ -49,32 +88,6 @@
     "coverage": 3
    },
    {
-    "title": "[흔들리는 자동차 강국] 노후차 1000만대인데…쪼그라드는 신차 수요",
-    "link": "https://www.ajunews.com/view/20261209145737210",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CejdEV3F2YlBGNTVyMU8zSWg3SmVLdnFqNUlCcWZYVWRrYjEzSm8tNjFGYWR4WE1rS3JkejlVb2Y2eGZrdXZTM185WG5NVUpxZ08tMFNNaFc1Z9IBWEFVX3lxTE5zYWVwT0hyLUo5ekdjMVhZVHRUVXg3ckZvOU1TZnJkWGVoQk1wdGtLUDlTNmRlZDRvOXpfVWJxekd0UHhHbTBZMmU2empTUTFwODdTa1lZR1o?oc=5",
-    "source": "아주경제",
-    "published": "2026-12-13T18:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "ajunews.com",
-    "coverage": 1
-   },
-   {
-    "title": "“운전석 텅 빈 택시가 온다”…서울 상암서 자율주행택시 운행",
-    "link": "https://www.hani.co.kr/arti/area/capital/1291774.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RNDY4NmNnTEJGSnN3TTRmZ1d0aGhHdjNZQzJCU3drS1dlYnVDazFTRzl4RW51LUZaSzY5RzgzWlRub3IzSW13aVpweHdQaTRUY2NJZjNGclZETWFGVzR3U01kWQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-13T17:34:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "hani.co.kr",
-    "coverage": 21
-   },
-   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/newcar/estimate?Model=4435&Trims=95849",
     "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSVhfb0VNcENRRW1rdHBWc0l0TE9JTG1Eall2STc1Wk55bFpuWnZpOVFRRVlqb1MxVkdibE1WMGU2TjM0cjFoSHJjWThpLXdFeFkyZkpKc2NmMG55ZGxFQkFZc1JQcUh6OHlDVW81UQ?oc=5",
@@ -88,33 +101,19 @@
     "coverage": 1
    },
    {
-    "title": "중국차 세계시장 역습…미중 무역 긴장감↑",
-    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213131706lQS",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PdEpOcGdGSUJfbkRnd1ZxaHBkZGNIallZbkRfdmNwenFzRmYtZy1aSFlDQ1Y0QTBIcm5veEJHZlZlN1F6b3FtVXlmLVRPY25fbUJKdGpZVWtvSk9nVE5Ob1V3SzVFNVk?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-13T13:17:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용",
-    "link": "https://www.etnews.com/20261213000073",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSTNpVW1GVXI1aERKdFBSY3R1blpCN1YtMEpPVHFhdV9NYzlUaGpmQXZjdWFSQ2x6MVA3MmMyNHdCRjFmRG5xLWpndHFkdw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-13T12:02:39+09:00",
+    "title": "[KG 턴어라운드 딜②] KGM…신차 앞두고 3분기 적자",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9964",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQU5CMjREaF9hMjNhT2dyN0pLS3NPM2RkbFd6MmUzRWtveThCSnpXa2xGeUZVT2kwcGhZeEN0dE13cXBPdHdkMUtlX2xDUk8zS01zVUtmQWlNZWh4WWxHZE83M0FzMTA?oc=5",
+    "source": "자본시장뉴스",
+    "published": "2026-12-13T13:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "KGM"
     ],
-    "topic": "자율주행·SW",
-    "domain": "etnews.com",
-    "coverage": 17
+    "topic": "실적·판매",
+    "domain": "jabon.co.kr",
+    "coverage": 1
    },
    {
     "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
@@ -167,6 +166,26 @@
     "coverage": 1
    },
    {
+    "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+    "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGY5bEduQ2sweUdQWFl3SHYxNzlMUFltcmY4am01NEdxMVFXZmtPZGxza1VTbk92aGR3WjNqalFyMDQteFVIV2h3MXJrOHRDX2JjY0twT1Bvd3dqOVdNQjN1T2VrUmxmUDlOT181a2tFeE4yT0pudWVaek1OZzJUQ0w2MmY2QjRxbVRGVzhScUd6TWtuSW4xVjNldkNtYkVoR3RDZ1NyUFZFOWlP0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5",
+    "source": "South China Morning Post",
+    "published": "2026-12-13T20:06:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 미국 자동차 제조사 소환해 기술 금지 법안 반발",
+    "translated": true,
+    "summary_ko": "미국 법안은 중국, 러시아, 이란, 북한과 관련된 차량, 하드웨어, 소프트웨어를 최소 15년 동안 금지하는 것을 목표로 하고 있다.",
+    "points": [
+     "중국 정부가 미국 자동차 제조사 대표들을 소환해 중국산 차량과 기술 금지 법안에 반발했다.",
+     "미국 하원은 2026년부터 중국 등과 연계된 차량 수입·제조·판매를 금지하는 법안을 통과시켰다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "scmp.com",
+    "coverage": 6
+   },
+   {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
     "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YTNscDJVQ0NhQWlyUm1vdVRVZ0UweVZGakF3X3k5blc4b2RVWnRQeE1HQ0kwYlNWZG83eUhqSFczTkY0Qk50LTlTMHRvSlV6RTNIZTlheFBPWEpDX3U1VDNZOGdhNTRXMUVhNtIBckFVX3lxTE92cVFvQndYdjJjQk1ja09ZN1VhdnBpa3FyWm5BOFJyLW1SVXhzdUl5clR2NFdHVkJQcjJIS1o2RHIta29jM2FLVUVtU18zb2RDa0p6MlNJLWlRd3JkZExPTUp4eUVjWE1WclQwaGczS0hzQQ?oc=5",
@@ -197,14 +216,16 @@
     "title_ko": "차세대 코롤라 하이브리드 전용으로 가지 않을 것",
     "translated": true,
     "summary_ko": "Toyota의 11월 판매량 중 60% 이상이 하이브리드였지만, Toyota는 아직 가스 엔진을 포기할 준비가 되어 있지 않습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "motor1.com",
-    "coverage": 1,
     "points": [
      "토요타는 차세대 코롤라에 하이브리드 전용 옵션을 제외할 계획이다.",
      "11월 판매량의 60% 이상이 하이브리드였음에도 가스 엔진 포기 않겠다."
-    ]
+    ],
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
@@ -226,7 +247,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 8
+    "coverage": 7
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -251,25 +272,25 @@
     "coverage": 1
    },
    {
-    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T03:47:00+09:00",
+    "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
+    "link": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVlpqbjR2a2N4bF96Nl9ORDM2aUFJUEpRSmN2TjctU053ekNyVE9pMUotMF91TGNHcENiRTZJXzhabUFzMWpHdGcyX3VDT1FTRHlxaGJzTHo0S3JsSkY2OUVaLW9yTkxfdzJDWUhDYTNLb1I3TEs0bmpsUQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T03:49:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
+    "title_ko": "볼보, 수익성 악화 위기 직면",
     "translated": true,
-    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
+    "summary_ko": "볼보의 EV 판매는 호황을 누리고 있지만 수익성이 더 높은 가스 구동 모델의 판매가 급격히 감소하면서 수익성이 악화되고 있습니다.",
     "points": [
-     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
-     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
+     "볼보의 EV 판매 호황 속 수익성 악화 발생",
+     "가스 구동 모델 판매 급감으로 수익성 악화"
     ],
     "companies": [
-     "BMW"
+     "볼보"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
+    "topic": "인사·경영",
+    "domain": "insideevs.com",
     "coverage": 1
    },
    {
@@ -335,28 +356,6 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 1
-   },
-   {
-    "title": "Volvo Cars shares fall as CEO says it faces critical situation",
-    "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-12T01:47:49+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "볼보 자동차, 비용 절감 발표하며 주가 하락",
-    "translated": true,
-    "summary_ko": "볼보 자동차는 이메일 유출로 인해 스웨덴 자동차 제조업체의 실적에 대한 우려가 제기된 후 강화된 턴어라운드 계획의 일환으로 비용을 절감한다고 금요일 밝혔습니다.",
-    "points": [
-     "볼보 자동차가 비용 절감을 발표하며 턴어라운드 계획을 강화했다.",
-     "이메일 유출로 인해 실적 우려가 제기되어 주가가 하락했다."
-    ],
-    "companies": [
-     "볼보"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 2
    }
   ]
  },
