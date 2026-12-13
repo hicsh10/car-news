@@ -231,7 +231,7 @@
     "published": "2026-12-13T15:24:29+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중고 쉐보레 블레이저 EV 가격이 절벽에서 떨어졌습니다",
+    "title_ko": "중고 쉐보레 블레이저 EV 가격 급락",
     "translated": true,
     "summary_ko": "중고 쉐보레 블레이저 EV는 거친 다이아몬드가 되었습니다. 감가상각으로 인해 Chevy의 Tesla Model Y 라이벌은 큰 타격을 입었고 중고 모델의 가격은 새 모델의 절반도 안 됩니다. 최저가 모델…",
     "companies": [
@@ -239,7 +239,11 @@
     ],
     "topic": "실적·판매",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중고 쉐보레 블레이저 EV 가격이 새 모델의 절반 수준으로 하락했다.",
+     "감가상각으로 인해 Tesla Model Y와의 경쟁에서 큰 손실을 입었다."
+    ]
    },
    {
     "title": "Auto industry slump gives booming defense sector a hiring boost",

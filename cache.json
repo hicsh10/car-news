@@ -302,7 +302,8 @@
 "summary_en": "The two will share a body-on-frame platform with another rugged SUV.",
 "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
 "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
-"url": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/"
+"url": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXNYcGpoUUFjS25HbXFTdnVqTWdpMEtfN2dWMng3dWpXZGJPZk9IanF5aHBnMXBDY3lQUGtVd1hQRjJBeXg4X1hPWFVrVTEyLWU2NWs2Mk5KZzhoNFREeUJuamlqb0NaWVJIOEFzSG9aQUpaMy1rY0pGa0xsZmhpb1I0OU5MaUJVdzlaTVFLS1k0ckNDR1p3Q1NPbm1BTG45UUt2OG5qSk1PZ1pwWktTWExoTURFR1ZmbzFHLXVmYw?oc=5": {
 "t": "2026-12-13T18:32:38.926814+09:00",
@@ -682,7 +683,15 @@
 "summary_en": "Used Chevrolet Blazer EVs have become a diamond in the rough. Depreciation has hit Chevy’s Tesla Model Y rival hard, with used models costing less than half of a new one. The lowest-priced models …",
 "title_ko": "중고 쉐보레 블레이저 EV 가격이 절벽에서 떨어졌습니다",
 "summary_ko": "중고 쉐보레 블레이저 EV는 거친 다이아몬드가 되었습니다. 감가상각으로 인해 Chevy의 Tesla Model Y 라이벌은 큰 타격을 입었고 중고 모델의 가격은 새 모델의 절반도 안 됩니다. 최저가 모델…",
-"url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/"
+"url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+"ai": {
+"title": "중고 쉐보레 블레이저 EV 가격 급락",
+"points": [
+"중고 쉐보레 블레이저 EV 가격이 새 모델의 절반 수준으로 하락했다.",
+"감가상각으로 인해 Tesla Model Y와의 경쟁에서 큰 손실을 입었다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTlVtNm9CQWtZMzkyNTMxYzJTY296d1FDb183OUVua3VDMHk1WUlFRnFKRlF1dmtBaVROLUVOcWxkU0JiT1V4RHRiV0laNHpoNTQ0TkJjdDNtMUFwbkxBS1JVUEJBLVk0NHpqQWVWanF3cXhnNFNQVQ?oc=5": {
 "t": "2026-12-13T02:52:58.684644+09:00",
