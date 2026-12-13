@@ -1,22 +1,48 @@
 {
- "updated": "2026-12-13T18:32:25.051007+09:00",
+ "updated": "2026-12-13T20:04:42.241474+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "상암 자율주행택시, 현대차·기아 ‘셔클’로 호출",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131515503220073",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLd0w1MUZjeVlHTmE0bVA0SVNoakh5LU1YcDRkdjVoSkJyRmFoOVJ2aEpJSGN1TVBQSjBLUlcxYl9UZk5OaXlwYThhaVJwMlg1ZEtOcjF4TTNTRHB4SkhsWkV6aHVyd09DVXFtVlFiSUZhZU91?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-13T16:47:03+09:00",
+    "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-13T18:34:02+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차",
      "기아"
     ],
+    "topic": null,
+    "domain": "m-i.kr",
+    "coverage": 3
+   },
+   {
+    "title": "[흔들리는 자동차 강국] 노후차 1000만대인데…쪼그라드는 신차 수요",
+    "link": "https://www.ajunews.com/view/20261209145737210",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CejdEV3F2YlBGNTVyMU8zSWg3SmVLdnFqNUlCcWZYVWRrYjEzSm8tNjFGYWR4WE1rS3JkejlVb2Y2eGZrdXZTM185WG5NVUpxZ08tMFNNaFc1Z9IBWEFVX3lxTE5zYWVwT0hyLUo5ekdjMVhZVHRUVXg3ckZvOU1TZnJkWGVoQk1wdGtLUDlTNmRlZDRvOXpfVWJxekd0UHhHbTBZMmU2empTUTFwODdTa1lZR1o?oc=5",
+    "source": "아주경제",
+    "published": "2026-12-13T18:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "ajunews.com",
+    "coverage": 1
+   },
+   {
+    "title": "“운전석 텅 빈 택시가 온다”…서울 상암서 자율주행택시 운행",
+    "link": "https://www.hani.co.kr/arti/area/capital/1291774.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RNDY4NmNnTEJGSnN3TTRmZ1d0aGhHdjNZQzJCU3drS1dlYnVDazFTRzl4RW51LUZaSzY5RzgzWlRub3IzSW13aVpweHdQaTRUY2NJZjNGclZETWFGVzR3U01kWQ?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-13T17:34:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
     "topic": "자율주행·SW",
-    "domain": "dnews.co.kr",
-    "coverage": 11
+    "domain": "hani.co.kr",
+    "coverage": 18
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -30,22 +56,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 인도서 연간 판매 90만대 첫 돌파",
-    "link": "https://biz.chosun.com/industry/company/2026/12/13/P4PTHT4W55DKFHMU5ZYPKPA7WA/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXdZS2t0STl2cnhaa3dKblFvM2VxbDZfcDd4SVdKZWNaREVuanVyclBET0taZ2VDSzFuZlREZ0xFU1NnYTY5OThnRUppcmw3RjI4eHJuRUdMMERUSDdXa19xNHlRRUl3ZUdfblMwSXc3Tnl2Tmk3Uk81WGRtUnZDQWR1bi0?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-13T14:45:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "biz.chosun.com",
-    "coverage": 17
    },
    {
     "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
@@ -65,28 +75,15 @@
    },
    {
     "title": "중국차 세계시장 역습…미중 무역 긴장감↑",
-    "link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453459",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wM3lIVGI4WU5MeHkwQlhDaXRnOVJSaHhzQkhPaUlCNFladGZuMGRSbWJERFdZRjhBV29NOVJMcmozWExGS1ZPOGlLRzdhNTFQbldJeGJIQUR6TXNQN1YxWTlmVHdLS3FER243Zm90ZkV2ZDZj?oc=5",
-    "source": "연합뉴스 한민족센터",
-    "published": "2026-12-13T13:17:19+09:00",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213131706lQS",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PdEpOcGdGSUJfbkRnd1ZxaHBkZGNIallZbkRfdmNwenFzRmYtZy1aSFlDQ1Y0QTBIcm5veEJHZlZlN1F6b3FtVXlmLVRPY25fbUJKdGpZVWtvSk9nVE5Ob1V3SzVFNVk?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-13T13:17:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "koreancenter.or.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美 중국차 봉쇄 추진, 韓 완성차 한숨 돌리나…‘풍선효과’ 우려도",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030023",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDktTktxeThaTWl4bEFsc3BZRXdrMFdVdGJEWnF2QXNkaTFEVVZSeVNjTWptUmkzX2MtdHpXZGJrWFJNU0oxenJPellsRlpJeW5EX2lWUWNOTU5IX2dIdERwUzA?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-13T13:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "m-i.kr",
+    "domain": "yonhapnewstv.co.kr",
     "coverage": 1
    },
    {
@@ -103,20 +100,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "etnews.com",
-    "coverage": 15
-   },
-   {
-    "title": "엘리베이터로만 출입차 지하주차장, 전기차 충전기 설치 제한",
-    "link": "https://www.yna.co.kr/view/AKR20261212029600530",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JNXFzY1R1dFgwS3EzblpzUTA0RERrRHRES0swVTRVU191SlZSTF9oUC01V1lraWNCeG54UGQ2Q2daWHNNUHBqc2x1VV9uaDlUMnNwX0hGTFV1NmfSAWBBVV95cUxPbTdKMEttZ3d4X2U2Y0RuR0VlV0twWEk0SHByRFJKU0p3aEMyOTJNc0JkSGdCaWRKaC1yaTBvRi13ZGtMVzZtNTNvdlUzbElKcWlvRFo2cUhwS3BteDd5NnU?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-13T12:00:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 6
+    "coverage": 16
    },
    {
     "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
@@ -143,6 +127,21 @@
     "topic": null,
     "domain": "imnews.imbc.com",
     "coverage": 2
+   },
+   {
+    "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
+    "link": "https://www.hankyung.com/article/202612115034g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIU051a3hNSElVY25IZFY4ai1wQnA3TEtZbFRzSjRoN29jSTdZVDhrMnBIdmVJT3RRWWlheVU2MnY3c1g1LTFsN00ydXZoT1otbEdYbGpub24xUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-13T10:30:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
+    "coverage": 1
    }
   ],
   "global": [
@@ -177,16 +176,16 @@
     "title_ko": "중국, GM 등 미국 자동차 제조사 소환",
     "translated": true,
     "summary_ko": "중국은 제너럴모터스(GM)와 다른 미국 자동차 제조업체들을 소환하여 중국 내 커넥티드 카(인터넷에 연결된 자동차)를 제한하는 법안 제안에 대해 논의했습니다.",
+    "points": [
+     "중국은 커넥티드카 보안 법안 관련 GM 등 미국 자동차 제조사를 소환했다.",
+     "중국이 제출한 법안은 커넥티드 차량을 제한하는 내용을 담고 있다."
+    ],
     "companies": [
      "GM"
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "중국은 커넥티드카 보안 법안 관련 GM 등 미국 자동차 제조사를 소환했다.",
-     "중국이 제출한 법안은 커넥티드 차량을 제한하는 내용을 담고 있다."
-    ]
+    "coverage": 6
    },
    {
     "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
@@ -250,7 +249,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 3
+    "coverage": 10
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -319,25 +318,25 @@
     "coverage": 1
    },
    {
-    "title": "Volvo Car Flags More Cost Savings Efforts After Report",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-11T23:08:50+09:00",
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
+    "source": "The New York Times",
+    "published": "2026-12-12T03:38:08+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보 자동차, 비용 절감 노력 확대",
+    "title_ko": "캐나다, 스텔란티스에 공장 유휴 유지 지원",
     "translated": true,
-    "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
+    "summary_ko": "캐나다와 온타리오 정부는 Stellantis에 수억 달러를 제공하여 향후 3년 동안 공장과 직원을 유휴 상태로 유지할 것입니다.",
     "points": [
-     "볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
-     "CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
+     "캐나다와 온타리오 정부가 스텔란티스에 수억 달러를 지원해 공장과 직원을 3년간 유휴 상태로 유지한다.",
+     "정부는 트럼프 대통령이 미국에서 떠날 때까지 직원들을 계속 고용할 것을 요구했다."
     ],
     "companies": [
-     "볼보"
+     "스텔란티스"
     ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
+    "topic": "생산·공장",
+    "domain": "nytimes.com",
     "coverage": 1
    },
    {
@@ -364,13 +363,7 @@
    }
   ]
  },
- "errors": [
-  "automaker OR carmaker: HTTP Error 429: Too Many Requests",
-  "번역(google): RuntimeError 한국어 결과 없음",
-  "번역(google): RuntimeError 한국어 결과 없음",
-  "번역(google): RuntimeError 한국어 결과 없음",
-  "번역(google): RuntimeError 한국어 결과 없음"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
