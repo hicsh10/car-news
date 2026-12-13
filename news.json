@@ -240,7 +240,7 @@
     "published": "2026-12-12T04:22:55+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독일 극우 주총리, 테슬라가 작센-안할트주에 투자하는 방안을 검토 중이라고 밝혀",
+    "title_ko": "테슬라, 작센안할트주 투자 검토 중",
     "translated": true,
     "summary_ko": "독일 동부 작센-안할트주의 신임 극우 정당인 독일을 위한 대안(AfD)의 울리히 지그문트 총리가 …에 밝힌 바에 따르면, 테슬라는 작센-안할트주에 투자하는 데 대해 예비적인 관심을 보였다고 합니다.",
     "companies": [
@@ -248,7 +248,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "극우 정당 AfD의 작센안할트 주총리가 테슬라의 투자 검토를 언급했다.",
+     "테슬라가 작센안할트주에 대한 예비 투자 관심을 보이고 있다."
+    ]
    },
    {
     "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
