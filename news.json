@@ -1,64 +1,106 @@
 {
- "updated": "2026-12-13T10:13:09.542241+09:00",
+ "updated": "2026-12-13T12:32:13.812082+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "다카이치, G20서 EU·伊 정상에 '日전기차 우대' 호소 방침",
-    "link": "https://www.yna.co.kr/view/AKR20261213015900073",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdVpFanN0WXJiR01jYlRTbjZPOEZ2M1dHUHk5c1plZk9PaWFnVG1GaUJlbk93Q3RaamFFcElRR3BDS19WZi01UHVqSlFqQXBJaTJmbjdSOUUyeEnSAWBBVV95cUxOTHI1Rm1OY2ZvTFpiUEpVWnlDTTF4MDEzdWFQMXFIeThydllZdFdWN2otOGRrSk5pVF95Vzg2OFprbS1IV2Z4dEZYMENhZi1xOW83bGhlT093bENpc0JlQi0?oc=5",
+    "title": "현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용",
+    "link": "https://www.etnews.com/20261213000073",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSTNpVW1GVXI1aERKdFBSY3R1blpCN1YtMEpPVHFhdV9NYzlUaGpmQXZjdWFSQ2x6MVA3MmMyNHdCRjFmRG5xLWpndHFkdw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-13T12:02:39+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "etnews.com",
+    "coverage": 6
+   },
+   {
+    "title": "2억 넘는 SUV 내놓더니 이번엔…제네시스가 확 바꾼 '야심작' [최수진의 모빌리티톡]",
+    "link": "https://www.hankyung.com/article/202612115034g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIU051a3hNSElVY25IZFY4ai1wQnA3TEtZbFRzSjRoN29jSTdZVDhrMnBIdmVJT3RRWWlheVU2MnY3c1g1LTFsN00ydXZoT1otbEdYbGpub24xUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-13T11:50:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
+    "link": "https://www.yna.co.kr/view/AKR20261213024800003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5",
     "source": "연합뉴스",
-    "published": "2026-12-13T09:58:21+09:00",
+    "published": "2026-12-13T11:48:23+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
+    "topic": null,
     "domain": "yna.co.kr",
     "coverage": 1
    },
    {
-    "title": "독일 자동차 왕국의 몰락…벤츠 노조도 백기든 이유[시사쇼]",
-    "link": "https://www.asiae.co.kr/article/2026121308534986541",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mN0ppRGR6M2xNSG42NVJWZFlsenl6Q0FkZXZFeWx0aWFJTzV1UXBTY01ZMFZGVS1JUVlqNUliNzRNTVpUUjlGQzVxT0JjVVlDNFkxNXNsVkFYQWhEaU1LWQ?oc=5",
-    "source": "아시아경제",
-    "published": "2026-12-13T09:00:00+09:00",
+    "title": "中, G20 앞두고 美 자동차업체 소환..\"미중 관계 훼손 말라\"",
+    "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4amZtbjRpS2w5cnc1djF3TkhMQWNGdDBoMkc0VVhRMkZkNWpFOFY3MGtwYThuTlhzQ3BuZ3NJeWw5NnF3MDhzVWNYcjZfcGRMbFFXMTl1TklaZzV1cnMzTTFyTGx6bzRPWHhZTXZhaXkwX2YyQUHSAXZBVV95cUxNcFp4OHYyREw1RXlrZEw1UDZVTm1rTmNiQmFGbkZnd0xHVHhrTzdNZGNzQWlvS3FSZHEzTFpUTmlCeUtvNHJEOFpuMUE1d010bVh0S1dVRjVsWUdtek16QWtjWE9GSWt3endNNlcyM3RQSEVDUFl3?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-13T11:18:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "인사·경영",
-    "domain": "asiae.co.kr",
+    "companies": [],
+    "topic": null,
+    "domain": "imnews.imbc.com",
+    "coverage": 2
+   },
+   {
+    "title": "韓 자동차산업 설상가상 … USTR 대표, \"한국이 싼 중국산 써서 세탁\" 정조준",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350035.amp.html",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWU1wNW5VZnp0elllbEVjelhMaHpfY1ZIenVUNnFnSHlPZTYxdGI4aTFtWTF0azRFbUNlRmt4dGoycDhGdnk3blRYUzRSODN3TjR2SWpwR1NUc1BFMzhHZGJhTlY4c0JCRWZlRnRZazRMU19TOFlxeEpDZjN6RS1XV9IBgAFBVV95cUxNWU1wNW5VZnp0elllbEVjelhMaHpfY1ZIenVUNnFnSHlPZTYxdGI4aTFtWTF0azRFbUNlRmt4dGoycDhGdnk3blRYUzRSODN3TjR2SWpwR1NUc1BFMzhHZGJhTlY4c0JCRWZlRnRZazRMU19TOFlxeEpDZjN6RS1XVw?oc=5",
+    "source": "뉴데일리 경제",
+    "published": "2026-12-13T10:48:20+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "biz.newdaily.co.kr",
     "coverage": 1
    },
    {
-    "title": "BYD 이어 지커까지…중국 전기차, 한국 공세",
-    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213084533WWj",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JdlBBRmoxemg1TmY2d0wzZ0Fnb05vTV9FSy1NTDlzVDlka2xYNUxRRXBCd19oQmM0Z25Bd05GVnA3VTF6TVNMdFVjMDZxczdRNnlxVjN5S1JNN2cwdGtaMVdVanVyelU?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-13T08:45:00+09:00",
+    "title": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’",
+    "link": "https://www.khan.co.kr/article/202612131023001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTGV6cDNHdVkzNThJM2Jsd3pzZXZvN3Y1bmJIcHBCblA2cERpTDhVbTlzRHJWWVluUk83azRGcnpBVV9zcGp6MzJlanEydWVoLUd3Zk1hMVlXdw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-13T10:23:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "BYD",
-     "지리"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "멕시코 車 생산 4.3% 줄었는데…기아는 2만대 생산 확대",
-    "link": "https://theguru.co.kr/news/article.html?no=110985",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYjRuRXdqWnRlN0RnMjJfZS1NSmFOZjB3dzNaZjNHVU5JVDNTbVlIVVQ5d3RfZ3RPdi1pLTBmVVZ2YnQtQ0otUTUtcXNKMDN0UVp4WFoyNTQzbzZxZ2c?oc=5",
-    "source": "더구루",
-    "published": "2026-12-13T08:39:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
+     "현대차",
      "기아"
     ],
-    "topic": "생산·공장",
-    "domain": "theguru.co.kr",
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
+    "coverage": 10
+   },
+   {
+    "title": "中, '중국차 판매 금지' 추진에 GM 등 美 완성차업체 불러 경고",
+    "link": "https://www.asiae.co.kr/article/2026121310212250633",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41X2VyVU5HOEpOdy01d2IzQWZiZTNZRFRuYUcyR1NqMTBkbG0ydVlDQ2xia09OUWtNTHQxNXoyaTlMRjdLa1pNVEZXbVRGR1ZfRG5qWTl3OV9qTzJCMnI5Ug?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-13T10:21:22+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "GM"
+    ],
+    "topic": "실적·판매",
+    "domain": "asiae.co.kr",
     "coverage": 1
    },
    {
@@ -77,22 +119,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
-    "link": "https://www.yna.co.kr/view/AKR20261211175400003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-13T07:01:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 7
-   },
-   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/newcar/estimate?Model=4586&Trims=98945",
     "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WlJQMUhZdVc5QjJHRGRsaHlTbENxMlhXZWJ1OG1JbjVjQlJqdFVWbTcxdktUV0FEcEdQNDFmb2trZ1pxZzJybUhYa2dxaHdJbGh1VXpWYjRSMW5fTW5IM3NLVGNyZm1KbHNQaXpPTQ?oc=5",
@@ -103,32 +129,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "[정책 인사이트] 제조물책임법 개정안에 자동차·제약·조선업계 “수용” vs 가전업계 “반대”",
-    "link": "https://biz.chosun.com/policy/policy_sub/2026/12/13/4QFKG5TBUJGCNGDIZQVWZFI6EQ/",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzdhSHh4LXNtRUdNcHVYckQ4VENTakpLM0h4MnNlNWllQTkzQmR1ZXVTUkVMcWJYZ2htdDVJR2FlNVllbHppWGdtZm9nZFF5LUV2cE1vMnc4VWp5QUNsRkRyZmpCU1NTLUJSb2FMeC1GN290U1RLeVJ0Zy1QUWN1cENvNDcxUdIBmgFBVV95cUxNSV9sRC1lenhQUkEzbHgwLW8zRjJnRVEzSnlPS2VmT3ZkRk1LaS12bllKRUd0LVFGNGQycDN6UmdlLWYxdk9QdEdHSFN5STh2aW0tT0hfNUptVVJvb0NJd0RyUW5zNXpVanIzUFhIQjl0eGRIYlZGcHN0NTdEWmx6YXl4YW0wWG9TRTNrQnNMeTY1Y2JLRW41ZnRn?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-13T06:03:31+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "biz.chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
-    "link": "https://zdnet.co.kr/view/?no=20261213020503",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-13T05:57:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -144,7 +144,7 @@
     ],
     "topic": null,
     "domain": "mt.co.kr",
-    "coverage": 4
+    "coverage": 2
    }
   ],
   "global": [
@@ -185,28 +185,6 @@
     ],
     "companies": [],
     "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T06:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
-    "translated": true,
-    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
-    "points": [
-     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
-     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
    },
@@ -252,6 +230,24 @@
     ],
     "topic": "생산·공장",
     "domain": "caranddriver.com",
+    "coverage": 1
+   },
+   {
+    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
+    "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T04:22:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD의 새로운 SUV는 디펜더처럼 보이지만 더 많은 전력과 EV 범위로 더 저렴합니다.",
+    "translated": true,
+    "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -366,7 +362,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
