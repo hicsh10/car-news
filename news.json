@@ -192,7 +192,7 @@
     "published": "2026-12-13T23:07:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 마음을 바꾸었고 결국 Brampton 공장을 매각하지 않을 것입니다",
+    "title_ko": "스텔란티스, 브램pton 공장 매각 철회",
     "translated": true,
     "summary_ko": "방산업체 Roshel에 대한 매각 계획이 취소되었습니다.",
     "companies": [
@@ -200,7 +200,11 @@
     ],
     "topic": "생산·공장",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스텔란티스가 브램pton 공장 매각 계획을 철회했다.",
+     "방산업체 로셀과의 매각 협상이 무산되었다."
+    ]
    },
    {
     "title": "Ford No. 3 Most Common Carmaker On U.S. Roads In Q3 2026",
