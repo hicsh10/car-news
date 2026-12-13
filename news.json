@@ -149,7 +149,7 @@
     "published": "2026-12-14T02:04:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "새로운 제네시스 G90은 다른 모든 자동차 제조업체에 럭셔리에 대한 교훈을 가르쳤습니다.",
+    "title_ko": "제네시스 G90, 럭셔리 기준 재정의",
     "translated": true,
     "summary_ko": "이는 마세라티가 새로운 컨셉과 새로운 럭셔리 SUV를 출시하는 등 미래에 대한 야망을 내놓았을 때 더욱 분명해졌고, 그 모든 화려함과 환경이 어떻게든 제네시스를...",
     "companies": [
@@ -157,7 +157,11 @@
     ],
     "topic": "신차·제품",
     "domain": "carbuzz.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "제네시스 G90은 럭셔리의 본질을 다시 정의하며 경쟁 브랜드를 뛰어넘은 성과를 이뤘다.",
+     "마세라티의 화려한 발표에도 불구하고, 제네시스의 조용한 리프레시가 더 강렬하게 다가왔다."
+    ]
    },
    {
     "title": "Ford No. 3 Most Common Carmaker On U.S. Roads In Q3 2026",
