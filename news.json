@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:04:42.241474+09:00",
+ "updated": "2026-12-13T21:55:21.898552+09:00",
  "categories": {
   "domestic": [
    {
@@ -32,17 +32,17 @@
     "coverage": 1
    },
    {
-    "title": "“운전석 텅 빈 택시가 온다”…서울 상암서 자율주행택시 운행",
-    "link": "https://www.hani.co.kr/arti/area/capital/1291774.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RNDY4NmNnTEJGSnN3TTRmZ1d0aGhHdjNZQzJCU3drS1dlYnVDazFTRzl4RW51LUZaSzY5RzgzWlRub3IzSW13aVpweHdQaTRUY2NJZjNGclZETWFGVzR3U01kWQ?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-13T17:34:00+09:00",
+    "title": "운전석 비운 자율주행택시…15일부터 상암 달린다",
+    "link": "https://www.hankyung.com/article/2026121368211",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoRHpWNU0zQjhVQWN0d1pqdjlzdkhOVk5JWTZNVFNrNUgxN2VOOFl2ZHRfQ2FKZUxEdjZ5U3QzdkJWR3pXdUFaYmdIQjM4VWFrc2VvY3kxV1ZwUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-13T17:57:28+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "hani.co.kr",
-    "coverage": 18
+    "domain": "hankyung.com",
+    "coverage": 14
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -58,6 +58,22 @@
     "coverage": 1
    },
    {
+    "title": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
+    "link": "https://zdnet.co.kr/view/?no=20261213154752",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWGZsX3NJZVVyb0h3YnNlVFJJYy1nNnhrVGVobUFXRHJiSWVvNjRVV0o3T0NBZk9nQ1FidFlKSTRlVTNER1VKX2VxT3hFTGs1bzJ6WDZB?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-13T15:47:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "zdnet.co.kr",
+    "coverage": 2
+   },
+   {
     "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
     "link": "https://www.mt.co.kr/industry/2026/12/13/2026121311493493670",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
@@ -71,7 +87,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "mt.co.kr",
-    "coverage": 2
+    "coverage": 4
    },
    {
     "title": "중국차 세계시장 역습…미중 무역 긴장감↑",
@@ -100,7 +116,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "etnews.com",
-    "coverage": 16
+    "coverage": 15
    },
    {
     "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
@@ -127,21 +143,6 @@
     "topic": null,
     "domain": "imnews.imbc.com",
     "coverage": 2
-   },
-   {
-    "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
-    "link": "https://www.hankyung.com/article/202612115034g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIU051a3hNSElVY25IZFY4ai1wQnA3TEtZbFRzSjRoN29jSTdZVDhrMnBIdmVJT3RRWWlheVU2MnY3c1g1LTFsN00ydXZoT1otbEdYbGpub24xUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-13T10:30:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hankyung.com",
-    "coverage": 1
    }
   ],
   "global": [
@@ -185,49 +186,7 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 6
-   },
-   {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
-    "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
-    "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T06:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
-    "translated": true,
-    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
-    "points": [
-     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
-     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 7
    },
    {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
@@ -249,7 +208,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 10
+    "coverage": 9
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -274,26 +233,44 @@
     "coverage": 1
    },
    {
-    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-    "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T04:22:00+09:00",
+    "title": "German far-right state premier says Tesla considering investment in Saxony-Anhalt",
+    "link": "https://www.reuters.com/business/german-far-right-state-premier-says-tesla-considering-investment-saxony-anhalt-2026-12-11/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2d3Q0ttaFdnQmZwWk1jRjQ2bTJieUtrQ19lMkxGdVFvNF96YkdZTEo3b0t5T1pHNEFxUjgycHlEcHh0N19KNVljalRKVGRsaWxhUnRZT3M0OUFxSGhFMy1NQUs1NDBMcFdrQVF5a2dWYXlmRnYxMGVwalVNN3E1aHp4dHA2cTRSU2VKYmUzRGNMRzh4MHByenVWX0ZpS2UxR1pKN2diWFRQbGEwRGhkdERzM1NtcUZkYlhIZlhOWng?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-12T04:22:55+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD Ti 7, 디펜더 유사 디자인으로 영국 출시",
+    "title_ko": "독일 극우 주총리, 테슬라가 작센-안할트주에 투자하는 방안을 검토 중이라고 밝혀",
     "translated": true,
-    "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
+    "summary_ko": "독일 동부 작센-안할트주의 신임 극우 정당인 독일을 위한 대안(AfD)의 울리히 지그문트 총리가 …에 밝힌 바에 따르면, 테슬라는 작센-안할트주에 투자하는 데 대해 예비적인 관심을 보였다고 합니다.",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
+    "link": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVlpqbjR2a2N4bF96Nl9ORDM2aUFJUEpRSmN2TjctU053ekNyVE9pMUotMF91TGNHcENiRTZJXzhabUFzMWpHdGcyX3VDT1FTRHlxaGJzTHo0S3JsSkY2OUVaLW9yTkxfdzJDWUhDYTNLb1I3TEs0bmpsUQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T03:49:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보, 수익성 악화 위기 직면",
+    "translated": true,
+    "summary_ko": "볼보의 EV 판매는 호황을 누리고 있지만 수익성이 더 높은 가스 구동 모델의 판매가 급격히 감소하면서 수익성이 악화되고 있습니다.",
     "points": [
-     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
-     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
+     "볼보의 EV 판매 호황 속 수익성 악화 발생",
+     "가스 구동 모델 판매 급감으로 수익성 악화"
     ],
     "companies": [
-     "BYD"
+     "볼보"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "topic": "인사·경영",
+    "domain": "insideevs.com",
+    "coverage": 3
    },
    {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
@@ -340,30 +317,53 @@
     "coverage": 1
    },
    {
-    "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
-    "link": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T20:53:46+09:00",
+    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
+    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T02:38:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 실리콘 색소니에 자동차 칩 개발 기반 마련",
+    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
     "translated": true,
-    "summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
+    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
     "points": [
-     "폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
-     "실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
+     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
+     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volvo Car Flags More Cost Savings Efforts After Report",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-11T23:08:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보 자동차, 비용 절감 노력 확대",
+    "translated": true,
+    "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
+    "points": [
+     "볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
+     "CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
     ],
     "companies": [
-     "폭스바겐"
+     "볼보"
     ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): RuntimeError 한국어 결과 없음",
+  "번역(google): RuntimeError 한국어 결과 없음"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",

@@ -1,4 +1,38 @@
 {
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUVoNUhEWk1xYU11Rlk5ZFp5YVAwdlZhNERVZDBDT3R1VFI3LS0ya19XSlcySmtlYWIyVzBQOG5kb0tENERsajlLbUg0bDJWOHRtcGpXLXdYUjFYZ21ETzZCaERhNy1fc2ZfYXhkeFZGSHFyLVFIRk5JWU9lT2lnbGhQY2ltQnFlQm5CdFROam1LVVV1TE41VU5KdUVTXzdhRFNwUWk4NXVCOVFsTHh2bXJR?oc=5": {
+"t": "2026-12-13T21:55:39.458658+09:00",
+"v": 2,
+"summary_en": "Tesla has approximately 200 Cybercabs in Miami for the launch, with the company offering a flat rate of $5 to celebrate. But the affordability of the price could be driving up wait times, with …",
+"title_ko": "마이애미에서 Tesla Cybercab 출시 후 오랜 대기 시간이 보고되었습니다.",
+"summary_ko": "Tesla는 출시를 위해 마이애미에 약 200개의 사이버캡을 보유하고 있으며, 회사는 축하를 위해 5달러의 고정 요금을 제공하고 있습니다. 하지만 저렴한 가격으로 인해 대기 시간이 길어질 수 있습니다.",
+"url": "https://www.theverge.com/transportation/1055195/long-wait-times-reported-after-launch-of-tesla-cybercab-in-miami"
+},
+"https://news.google.com/rss/articles/CBMiggFBVV95cUxOazN2UVo5NUk3dENaZFV6SGpPbUFNT2pnZ3c1SlNnY01ZbHJuVXEtODJZamU1bk9mYjYtLV9HSUxUa1F0YWNqME1LZklRVlptTndVbkZSMUVUYUdzNjZqTEYybjJoeXhPb21TeUR6SUdNdnpGQUNFUG5FNlhHYmZ6LUt3?oc=5": {
+"t": "2026-12-13T21:55:36.195771+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "또 다른 자동차 제조업체가 EV 출시를 연기하고 있습니다.",
+"summary_ko": null,
+"url": "https://www.motor1.com/news/796196/subaru-delays-in-house-electric-vehicles/"
+},
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2d3Q0ttaFdnQmZwWk1jRjQ2bTJieUtrQ19lMkxGdVFvNF96YkdZTEo3b0t5T1pHNEFxUjgycHlEcHh0N19KNVljalRKVGRsaWxhUnRZT3M0OUFxSGhFMy1NQUs1NDBMcFdrQVF5a2dWYXlmRnYxMGVwalVNN3E1aHp4dHA2cTRSU2VKYmUzRGNMRzh4MHByenVWX0ZpS2UxR1pKN2diWFRQbGEwRGhkdERzM1NtcUZkYlhIZlhOWng?oc=5": {
+"t": "2026-12-13T21:55:31.453925+09:00",
+"v": 2,
+"summary_en": "Tesla has shown preliminary interest in investing in Saxony-Anhalt, the new far-right Alternative for Germany (AfD) premier of the eastern state, Ulrich Siegmund, said on …",
+"title_ko": "독일 극우 주총리, 테슬라가 작센-안할트주에 투자하는 방안을 검토 중이라고 밝혀",
+"summary_ko": "독일 동부 작센-안할트주의 신임 극우 정당인 독일을 위한 대안(AfD)의 울리히 지그문트 총리가 …에 밝힌 바에 따르면, 테슬라는 작센-안할트주에 투자하는 데 대해 예비적인 관심을 보였다고 합니다.",
+"url": "https://www.reuters.com/business/german-far-right-state-premier-says-tesla-considering-investment-saxony-anhalt-2026-12-11/"
+},
+"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWGZsX3NJZVVyb0h3YnNlVFJJYy1nNnhrVGVobUFXRHJiSWVvNjRVV0o3T0NBZk9nQ1FidFlKSTRlVTNER1VKX2VxT3hFTGs1bzJ6WDZB?oc=5": {
+"t": "2026-12-13T21:55:28.263434+09:00",
+"v": 2,
+"url": "https://zdnet.co.kr/view/?no=20261213154752"
+},
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoRHpWNU0zQjhVQWN0d1pqdjlzdkhOVk5JWTZNVFNrNUgxN2VOOFl2ZHRfQ2FKZUxEdjZ5U3QzdkJWR3pXdUFaYmdIQjM4VWFrc2VvY3kxV1ZwUQ?oc=5": {
+"t": "2026-12-13T21:55:23.629077+09:00",
+"v": 2,
+"url": "https://www.hankyung.com/article/2026121368211"
+},
 "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fc3YwdUtXREF4N0pxY0ZFaTVacmJBR3h0R0V2ME1ZZnYxal8zbnVScTVQRlFNbWozeWI0TnNUT3BvUVZSS0JqNk5KT0o3OXpybDRBbzdIX0dpaElNV2JRaWhxa0VicGhEWWxMWEdQSQ?oc=5": {
 "t": "2026-12-13T20:05:02.751691+09:00",
 "v": 2,
@@ -3017,55 +3051,5 @@
 "title_ko": "엔진 개발자에서 소프트웨어 전문가로 변신한 혼다의 CEO 후계자 마히토 시카마는 누구인가?",
 "summary_ko": null,
 "url": "https://www.autonews.com/honda/an-honda-who-is-mahito-shikama-1207/"
-},
-"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YLVVManM3eXd0U3dMR1JfSFRFVkYxcm9Qc0R1UnJpRDhweHJvbkkwaFZBMjVTaXJNNV9MX1JnalBDWUNoZVc5clFnN3k0MjhiZGdXcGZoWmdlYWJQOGlqcmU5MVB3eVU?oc=5": {
-"t": "2026-12-09T07:46:36.215441+09:00",
-"v": 2,
-"summary_en": "VW’s electric Golf will replace the ID.3 Neo. It could use motors and battery tech developed for China, while a separate gas-powered Golf is also in the works.",
-"title_ko": "VW는 중국을 위해 EV 기술을 개발했습니다. 전기 골프도 이를 사용할 수 있다",
-"summary_ko": "폭스바겐의 전기차 골프가 ID.3 네오를 대체할 예정이다. 중국을 위해 개발된 모터와 배터리 기술을 사용할 수 있으며 별도의 가스 구동 골프도 작업 중입니다.",
-"url": "https://insideevs.com/news/818048/vw-golf-ev-china-tech/"
-},
-"https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcTRvSEFJd01FX0pieEZxWk1nemh1ZUY0TUt2eV9LOFl5WkxrckVnYTV4T29venFqd0I0MF9Rck1jczhGYWNEQTRpY3psNG5jNXhTRm9DYVo4eUdCX3EtYjlHZVFVckxOY1ltdnhVNUhPdEVwT0FTbXEtajk?oc=5": {
-"t": "2026-12-09T07:46:33.527913+09:00",
-"v": 2,
-"summary_en": "The proposed lawsuits claim Ford knew its 1.5-liter-powered SUVs could expose occupants to carbon monoxide but continued selling them. The allegations raise fresh questions about the automaker's …",
-"title_ko": "포드, 2명 사망과 관련된 리콜 관련 집단 소송 직면",
-"summary_ko": "제안된 소송에서는 포드가 자사의 1.5리터 SUV가 탑승자를 일산화탄소에 노출시킬 수 있다는 것을 알고 있었지만 계속해서 판매했다고 주장합니다. 이러한 주장은 자동차 제조업체에 대한 새로운 질문을 제기합니다.",
-"url": "https://www.autonews.com/ford/an-ford-lawsuits-bronco-sport-recall-1208/",
-"ai": {
-"title": "포드, 2명 사망 리콜 소송에 직면",
-"points": [
-"포드가 1.5리터 SUV의 일산화탄소 누출 가능성을 알고도 계속 판매했다고 주장받고 있다.",
-"이 소송은 자동차 제조업체의 책임 문제를 다시 제기하고 있다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubXhwU3dQanhwbjVlT3lNTVFiYlhORFNLNGxDTnJzVXNvdDhlcjlxNWk4WUlCRFFYWEJLd2dwZVJORlRlamx4QWpkOUotNlNnd0diZ3praDd3YWU3OXhlQnYxRU1qTVg2TUplR004SjA?oc=5": {
-"t": "2026-12-09T07:46:29.285280+09:00",
-"v": 2,
-"url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141"
-},
-"https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Y3Mxemw5bEhTVzNRRG1GQkFVTjVoZGpKeldkbFlqZm5MT3VsQVhGTEVPVnVWNDFPQnJTUF9ialE0djYtT3ppVnBjTHhmUWdJR21FcHoxQVdoX1ZkSGVYdXpSeVdxdw?oc=5": {
-"t": "2026-12-09T07:46:25.684614+09:00",
-"v": 2,
-"url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733709"
-},
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDhvMzAyOXpHQmJmdTF2ZENmYlV6cDVOeUc4RUhWWXliSGtPZ3ZlRDlUdUx3cm5BckoyMG1ndEpCZjU3OGVjSGFxZEhrZTJMWXBsQ25Yb19XNW1hSzluLW1oa3JKVVR1WURzOHJtZ0s0OVV4RHF1cVEtTTZPTU54VVZlS05odGxKWXdJVFd5M0pXcHVzZHc?oc=5": {
-"t": "2026-12-09T06:43:18.771633+09:00",
-"v": 2,
-"summary_en": "BYD's revenue slipped while Tesla's grew, yet the two stocks trade at sharply different valuations, and the balance sheets tell their own story.",
-"title_ko": "BYD vs. Tesla: 2027년에는 어떤 EV 자동차 제조업체 거대 주식이 더 나은 구매입니까?",
-"summary_ko": "Tesla가 성장하는 동안 BYD의 수익은 감소했지만 두 주식은 크게 다른 가치 평가로 거래되며 대차대조표는 그 자체의 이야기를 말해줍니다.",
-"url": "https://www.nasdaq.com/articles/byd-vs-tesla-which-ev-automaker-giant-stock-better-buy-2027",
-"ai": {
-"title": "BYD vs. Tesla 주식 2027년 비교",
-"points": [
-"Tesla는 성장 중이지만 BYD의 수익은 감소 중이다.",
-"두 회사 주식은 큰 차이로 거래되고 있다."
-],
-"v": 2
-}
 }
 }
