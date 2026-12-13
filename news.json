@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-13T23:18:31.474640+09:00",
+ "updated": "2026-12-14T00:53:09.366555+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
+    "link": "https://www.fntimes.com/html/view.php?ud=20261211230945344dd55077bc2_18",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUZDZlQXVrUm5yQXUtRXpYVHltc2o1MEIwbjRFWmNtQXJvcDdCVV90QXBScDJQRWpCdUdUeW80Q2p2cW9ZdWh1WU1CaU8xdnV6M2ZZa1F3N0tVX1FzTWY0amppd0xKR2tsYzZMemlTdzRPZzkxcWYydEQ2bw?oc=5",
+    "source": "한국금융신문",
+    "published": "2026-12-14T00:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "fntimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
+    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-13T22:24:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
    {
     "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
@@ -42,7 +72,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "hani.co.kr",
-    "coverage": 20
+    "coverage": 21
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -56,37 +86,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
-   },
-   {
-    "title": "현대차 넥쏘, 기네스 세계기록 뒷이야기 들어보니",
-    "link": "https://www.econovill.com/news/articleView.html?idxno=760621",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMYWRzTUIxM0MySEhJVmQzWDcxejlfWklNbzJWT1VzSlc0TzNFSDVhZi1FVng5TnBtVnF4T3RkVUM3R1lKQVdOX3JSTWkyWGpPREw4UVNTajh0NFFqRnlRUG9TdF91dWJuSDR1Sw?oc=5",
-    "source": "ER 이코노믹리뷰",
-    "published": "2026-12-13T15:23:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "econovill.com",
-    "coverage": 2
-   },
-   {
-    "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
-    "link": "https://www.mt.co.kr/industry/2026/12/13/2026121311493493670",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-13T13:40:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "mt.co.kr",
-    "coverage": 4
    },
    {
     "title": "중국차 세계시장 역습…미중 무역 긴장감↑",
@@ -156,36 +155,16 @@
     "title_ko": "포드, 2026년 3분기 미국 도로 3위 자동차 제조사",
     "translated": true,
     "summary_ko": "새로운 데이터에 따르면 포드는 2026년 3분기 미국 도로에서 세 번째로 가장 흔한 자동차 제조업체였지만, 포드 브랜드는 이 점에서 계속해서 다른 모든 브랜드보다 우위에 있습니다.",
+    "points": [
+     "포드는 2026년 3분기 미국 도로에서 세 번째로 가장 흔한 자동차 제조사로 나타났다.",
+     "포드 브랜드는 다른 모든 브랜드보다 우위를 점하고 있다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": null,
     "domain": "fordauthority.com",
-    "coverage": 1,
-    "points": [
-     "포드는 2026년 3분기 미국 도로에서 세 번째로 가장 흔한 자동차 제조사로 나타났다.",
-     "포드 브랜드는 다른 모든 브랜드보다 우위를 점하고 있다."
-    ]
-   },
-   {
-    "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
-    "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGY5bEduQ2sweUdQWFl3SHYxNzlMUFltcmY4am01NEdxMVFXZmtPZGxza1VTbk92aGR3WjNqalFyMDQteFVIV2h3MXJrOHRDX2JjY0twT1Bvd3dqOVdNQjN1T2VrUmxmUDlOT181a2tFeE4yT0pudWVaek1OZzJUQ0w2MmY2QjRxbVRGVzhScUd6TWtuSW4xVjNldkNtYkVoR3RDZ1NyUFZFOWlP0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5",
-    "source": "South China Morning Post",
-    "published": "2026-12-13T20:06:19+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, 미국 자동차 제조사 소환해 기술 금지 법안 반발",
-    "translated": true,
-    "summary_ko": "미국 법안은 중국, 러시아, 이란, 북한과 관련된 차량, 하드웨어, 소프트웨어를 최소 15년 동안 금지하는 것을 목표로 하고 있다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "scmp.com",
-    "coverage": 5,
-    "points": [
-     "중국 정부가 미국 자동차 제조사 대표들을 소환해 중국산 차량과 기술 금지 법안에 반발했다.",
-     "미국 하원은 2026년부터 중국 등과 연계된 차량 수입·제조·판매를 금지하는 법안을 통과시켰다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
@@ -208,23 +187,19 @@
     "coverage": 1
    },
    {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
+    "title": "'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only",
+    "link": "https://www.motor1.com/news/817981/toyota-keeps-gas-engines-alive/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80ZTN4TGJPaWRjQkZIM2ZXcU1BNHhBcU41clpxOVgtNTE4Y1dRclZCUWNib2YwcDlwRVJ3d3RWaWlyci01MVVzbzRiTEttOGFGUmlxYWZFYU4zX1RSMWgzTzU3cDNrZUJ1TDVsdDRteS1LZXI4?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-13T02:59:52+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
+    "title_ko": "'우리는 합리적인 가격을 유지하고 싶었습니다:' 차세대 코롤라는 하이브리드 전용으로 가지 않을 것입니다",
     "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
-    "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ],
+    "summary_ko": "Toyota의 11월 판매량 중 60% 이상이 하이브리드였지만, Toyota는 아직 가스 엔진을 포기할 준비가 되어 있지 않습니다.",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
+    "topic": "실적·판매",
+    "domain": "motor1.com",
     "coverage": 1
    },
    {
@@ -247,7 +222,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 9
+    "coverage": 8
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -272,44 +247,22 @@
     "coverage": 1
    },
    {
-    "title": "German far-right state premier says Tesla considering investment in Saxony-Anhalt",
-    "link": "https://www.reuters.com/business/german-far-right-state-premier-says-tesla-considering-investment-saxony-anhalt-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2d3Q0ttaFdnQmZwWk1jRjQ2bTJieUtrQ19lMkxGdVFvNF96YkdZTEo3b0t5T1pHNEFxUjgycHlEcHh0N19KNVljalRKVGRsaWxhUnRZT3M0OUFxSGhFMy1NQUs1NDBMcFdrQVF5a2dWYXlmRnYxMGVwalVNN3E1aHp4dHA2cTRSU2VKYmUzRGNMRzh4MHByenVWX0ZpS2UxR1pKN2diWFRQbGEwRGhkdERzM1NtcUZkYlhIZlhOWng?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-12T04:22:55+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, 작센안할트주 투자 검토 중",
-    "translated": true,
-    "summary_ko": "독일 동부 작센-안할트주의 신임 극우 정당인 독일을 위한 대안(AfD)의 울리히 지그문트 총리가 …에 밝힌 바에 따르면, 테슬라는 작센-안할트주에 투자하는 데 대해 예비적인 관심을 보였다고 합니다.",
-    "points": [
-     "극우 정당 AfD의 작센안할트 주총리가 테슬라의 투자 검토를 언급했다.",
-     "테슬라가 작센안할트주에 대한 예비 투자 관심을 보이고 있다."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-    "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
+    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
+    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
     "source": "Electrek",
-    "published": "2026-12-12T04:22:00+09:00",
+    "published": "2026-12-12T03:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD Ti 7, 디펜더 유사 디자인으로 영국 출시",
+    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
     "translated": true,
-    "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
+    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
     "points": [
-     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
-     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
+     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
+     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
     ],
     "companies": [
-     "BYD"
+     "BMW"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
@@ -338,6 +291,48 @@
     "coverage": 1
    },
    {
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5",
+    "source": "The New York Times",
+    "published": "2026-12-12T03:38:08+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐나다, 스텔란티스에 공장 유휴 유지 지원",
+    "translated": true,
+    "summary_ko": "캐나다와 온타리오 정부는 Stellantis에 수억 달러를 제공하여 향후 3년 동안 공장과 직원을 유휴 상태로 유지할 것입니다.",
+    "points": [
+     "캐나다와 온타리오 정부가 스텔란티스에 수억 달러를 지원해 공장과 직원을 3년간 유휴 상태로 유지한다.",
+     "정부는 트럼프 대통령이 미국에서 떠날 때까지 직원들을 계속 고용할 것을 요구했다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "nytimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
+    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T02:38:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
+    "translated": true,
+    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
+    "points": [
+     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
+     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
     "title": "Volvo Cars shares fall as CEO says it faces critical situation",
     "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
@@ -357,7 +352,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
