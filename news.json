@@ -151,13 +151,17 @@
     "published": "2026-12-13T15:00:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 산업 침체로 호황을 누리고 있는 방위산업 부문에 고용 촉진",
+    "title_ko": "자동차 침체로 방위산업 인력 채용 확대",
     "translated": true,
     "summary_ko": "독일의 자동차 경기 침체로 인해 방위산업체들이 생산 확대를 위해 경쟁하면서 숙련된 인력을 찾는 데 도움이 되고 있다고 탱크 변속기 제조업체인 RENK의 CEO가 CNBC에 말했습니다.",
     "companies": [],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "자동차 산업 해고로 방위산업에 숙련된 인력 채용이 쉬워졌다.",
+     "RENK는 2026년 주문 34% 증가와 함께 2028년 매출 급증을 예상했다."
+    ]
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
