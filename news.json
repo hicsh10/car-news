@@ -293,7 +293,7 @@
     "published": "2026-12-13T00:18:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Zeekr는 남미 확장 계획으로 100만 개 납품을 축하합니다.",
+    "title_ko": "Zeekr, 100만 대 판매 달성하며 남미 진출 준비",
     "translated": true,
     "summary_ko": "이번 주 Geely 소유의 Zeekr 브랜드는 YTD 판매량이 80% 이상 급증하면서 전 세계 배송 100만 건을 넘어섰습니다.",
     "companies": [
@@ -301,7 +301,11 @@
     ],
     "topic": "실적·판매",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Zeekr, 올해까지 100만 대 판매를 달성하며 글로벌 성장 가속화",
+     "르노와 협력해 브라질 시장 진출, Zeekr 유통 확대 계획 발표"
+    ]
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
