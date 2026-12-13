@@ -1,18 +1,48 @@
 {
- "updated": "2026-12-14T05:12:14.060349+09:00",
+ "updated": "2026-12-14T06:51:07.441278+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
-    "link": "https://www.koreadaily.com/article/20261213120049096",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVdtaE5KLV9JQjR1SHZMTmx3eWZWSFd2TjRJWG9lRlp1MlhzQWx3eDhsM2dZeDVoR0VJRHZfdk5mQzYwWUJWU2RTU0VmSTdzYnQ1b01pbC1LeGhYY0tEVkln?oc=5",
-    "source": "미주중앙일보",
-    "published": "2026-12-14T05:00:00+09:00",
+    "title": "기아, 2027년 유럽 시장서 K4 풀하이브리드와 대형 전기밴 PV7 공세 본격화",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121406375436232bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1JCaGVHRjJ6QXhyMTJzaTdFUWNUbUR1V0diLUhQUnV2NU14M1l1NDAtMUtDb3VfR2xtckR6bWZyUHEtQ2lVS3lUZ3lhZTJTb1BHZzFuZl8tY1RuMTBiLU5HSnR4UVY2NjhnWTNiQXVsNkZmWUZrcDRSYzE5Y0hNSGxR?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-14T06:45:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "NHN 클라우드 뚫리자 기아·SKT·日 프로야구까지… 현실이 된 ‘해킹 도미노’",
+    "link": "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGVONm9CWXE5a0J4ZzFRbnlrXzZzQld2UzZpak4tNkFBYy1Vb2JOMHlkMlp4NGZMbXl5STRsdkp1NlhjcFNCMGtPN3gycGY1dlNxVTBVNlpVNzZMN3FycVJxMnB3VThvR2dWM3diWW1JZXhoWXlRblNSWVJEYU1aUmFPdw?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-14T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "chosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "'자동차'라 부르지 못하는 '산업차량'[기자수첩]",
+    "link": "https://www.mt.co.kr/opinion/2026/12/14/2026121113440971701",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bkE2M2hobE5TOEx4aW5UNzJKUVRVOUdXcDRFMTNxbFVNLVAzeEt1ejJ4Z2xCUUNvbzRSZW9GdFYyZ1Jlb0FwSFFZMS1QZmZLTXFlNnBieXlpVkxaRDVDbHVld1FwRTlvdFlB0gFwQVVfeXFMUGE1VkpNbjVmRHFzZ2g2YlQ3dEwyakU4VExCRkZqT1NhdVFZOGlnY1NxS1pmd0RxV0l3elZWckpuUUdTTlNCVXFXNzFEaVBqXzBuNEd4OHBBOVdDMGg1THE1QW1SSjJCYklVWDRfWkx6cw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-14T05:50:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "koreadaily.com",
+    "topic": null,
+    "domain": "mt.co.kr",
     "coverage": 1
    },
    {
@@ -42,60 +72,33 @@
     "coverage": 1
    },
    {
-    "title": "서울 상암서 운전석 비운 자율주행택시 달린다… 국내 최초",
-    "link": "https://www.donga.com/news/Society/article/all/20261214/135192271/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IWDZmQlZHQjZEYlJaNDhPdGV1anc3SEw3RnJ3MEoxS3Z1Rl9IMjVHa3lINDZjdEQ0WUZzNk53anpNUUgwcU13UDhwNGdoZnZPNVZnQ1hxcnlWYmpVVU1XbDdXZ3E0ZkJ6aVNSZmZyNllIaVlNQkHSAWZBVV95cUxOYVlZa040TXprRGFzaUY5ZTRNTXBpSFJQZGtDQUlzRkNRSFAzeGxKMHFWVjNZT1dqeEtKM2FlSEV0NjhhVURoR3dkNmM5cDNzWXVPUHprS2Y4eGw3aFRBTFRMalI5Wnc?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-14T04:30:00+09:00",
+    "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
+    "link": "https://www.koreadaily.com/article/20261213120049096",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVdtaE5KLV9JQjR1SHZMTmx3eWZWSFd2TjRJWG9lRlp1MlhzQWx3eDhsM2dZeDVoR0VJRHZfdk5mQzYwWUJWU2RTU0VmSTdzYnQ1b01pbC1LeGhYY0tEVkln?oc=5",
+    "source": "미주중앙일보",
+    "published": "2026-12-14T05:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "koreadaily.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아 ‘셔클’, 상암 무인 자율주행택시 호출·관제 맡는다",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=376009",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yYmhrakFJLUpoQ20tWFRZTVhvU3Rqd1BXZmVBdjg0bXhucGpYYzBoMkE4cFU1N2RGemwtT2RDM3VVZGdzRktZeGJmSHh2ODZnQkd3bVdKWTJudkthSG9Wb2d3OXRUS3ZvbHJfcNIBcEFVX3lxTE9hTFJ6UWJlQVUwOW5NcGw4Qk42dHN5OGV1NXc3STZRTUE4YjRWM2pUSXR3czdXUkZIMG5xclFDMVdEQ2EtNnJLVXFERmEybWRsTGhMYmYxeWJ3UjN6M1poTW1tVWxObk41akphT2dDaGw?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-14T04:22:05+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
     "topic": "자율주행·SW",
-    "domain": "donga.com",
-    "coverage": 19
-   },
-   {
-    "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
-    "link": "https://www.fntimes.com/html/view.php?ud=20261211230945344dd55077bc2_18",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUZDZlQXVrUm5yQXUtRXpYVHltc2o1MEIwbjRFWmNtQXJvcDdCVV90QXBScDJQRWpCdUdUeW80Q2p2cW9ZdWh1WU1CaU8xdnV6M2ZZa1F3N0tVX1FzTWY0amppd0xKR2tsYzZMemlTdzRPZzkxcWYydEQ2bw?oc=5",
-    "source": "한국금융신문",
-    "published": "2026-12-14T00:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "fntimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "중국 C-IASI, 2026년 자동차 안전성 평가 결과 발표",
-    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94196",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reVRxNXFIMVR5SmY5VVl6Q0pUVXJ6OGpHSXlnZVJGbUptTTZYbFJhZnFmZGN2TTU3NDZ2b25hQklIYVdaYldlMjJIeEFqd3pMZnR6OUpXNElHSHpYdEpmZXJscUNWU2tDZUNj0gFvQVVfeXFMT01VTTVObzVreWw0TldlS18yR1JaVDVJcU8tRDlCTUxOOFpqMjJIbXcydUE5c1dXaFB2aUdPSG1PeEtKQW1qTzlyVzNOLXZQdkJPYWFzeV9CLVZVampiN2ZMclIyZnZKV3lUNjFPbG1F?oc=5",
-    "source": "한국보험신문",
-    "published": "2026-12-14T00:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "insnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
-    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-13T22:24:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 1
+    "domain": "electimes.com",
+    "coverage": 8
    },
    {
     "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
@@ -111,7 +114,7 @@
     ],
     "topic": null,
     "domain": "m-i.kr",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -127,16 +130,16 @@
     "coverage": 1
    },
    {
-    "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
-    "link": "https://www.yna.co.kr/view/AKR20261213024800003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-13T11:48:23+09:00",
+    "title": "中, G20 앞두고 美 자동차업체 소환‥\"미중 관계 훼손 말라\"",
+    "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4amZtbjRpS2w5cnc1djF3TkhMQWNGdDBoMkc0VVhRMkZkNWpFOFY3MGtwYThuTlhzQ3BuZ3NJeWw5NnF3MDhzVWNYcjZfcGRMbFFXMTl1TklaZzV1cnMzTTFyTGx6bzRPWHhZTXZhaXkwX2YyQUHSAXZBVV95cUxNcFp4OHYyREw1RXlrZEw1UDZVTm1rTmNiQmFGbkZnd0xHVHhrTzdNZGNzQWlvS3FSZHEzTFpUTmlCeUtvNHJEOFpuMUE1d010bVh0S1dVRjVsWUdtek16QWtjWE9GSWt3endNNlcyM3RQSEVDUFl3?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-13T11:18:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "yna.co.kr",
+    "domain": "imnews.imbc.com",
     "coverage": 2
    }
   ],
@@ -182,6 +185,24 @@
     "coverage": 1
    },
    {
+    "title": "Stellantis Changes Its Mind, Won't Sell Brampton Plant After All",
+    "link": "https://www.motor1.com/news/818490/stellantis-cancels-brampton-plant-sale/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bk14VDh0MEFaeHl3THdwQUFZcjRGOS16VUJkNE9ROG02UEk2RTFZdVlZOGpoYUxtRUdtNFBzQVM4bG5qVmNEWjhpOG9zR1BhdFl1NVNsNTFBS0hncmM0YWhuNGE3cWE1N3FJMzVuSkdPR2hKdWVIaUxYS3RaWHc?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-13T23:07:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis는 마음을 바꾸었고 결국 Brampton 공장을 매각하지 않을 것입니다",
+    "translated": true,
+    "summary_ko": "방산업체 Roshel에 대한 매각 계획이 취소되었습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
     "title": "Ford No. 3 Most Common Carmaker On U.S. Roads In Q3 2026",
     "link": "https://fordauthority.com/2026/12/ford-no-3-most-common-carmaker-on-u-s-roads-in-q3-2026/",
     "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazBfRkNUaVEtRkFfWk1zbHAxeE93Y0JOQmVJUVFUUjZaV2xJNGJlNDQzemlJYm1kOWtGNkJtYXRDUG9saHFaMWd1eFVaR2M4YUhEOW4zOExCUUdzc255ZjVCS1JTdVQzeFAwcUctTmxNRkFDQlFsbWc4N19EZ0NuZFROOHlQMFROcGNmVHVCQ3JMYTg?oc=5",
@@ -202,26 +223,6 @@
     "topic": null,
     "domain": "fordauthority.com",
     "coverage": 1
-   },
-   {
-    "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
-    "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGY5bEduQ2sweUdQWFl3SHYxNzlMUFltcmY4am01NEdxMVFXZmtPZGxza1VTbk92aGR3WjNqalFyMDQteFVIV2h3MXJrOHRDX2JjY0twT1Bvd3dqOVdNQjN1T2VrUmxmUDlOT181a2tFeE4yT0pudWVaek1OZzJUQ0w2MmY2QjRxbVRGVzhScUd6TWtuSW4xVjNldkNtYkVoR3RDZ1NyUFZFOWlP0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5",
-    "source": "South China Morning Post",
-    "published": "2026-12-13T20:06:19+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, 미국 자동차 제조사 소환해 기술 금지 법안 반발",
-    "translated": true,
-    "summary_ko": "미국 법안은 중국, 러시아, 이란, 북한과 관련된 차량, 하드웨어, 소프트웨어를 최소 15년 동안 금지하는 것을 목표로 하고 있다.",
-    "points": [
-     "중국 정부가 미국 자동차 제조사 대표들을 소환해 중국산 차량과 기술 금지 법안에 반발했다.",
-     "미국 하원은 2026년부터 중국 등과 연계된 차량 수입·제조·판매를 금지하는 법안을 통과시켰다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "scmp.com",
-    "coverage": 6
    },
    {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
@@ -296,16 +297,17 @@
     "title_ko": "Zeekr, 100만 대 판매 달성하며 남미 진출 준비",
     "translated": true,
     "summary_ko": "이번 주 Geely 소유의 Zeekr 브랜드는 YTD 판매량이 80% 이상 급증하면서 전 세계 배송 100만 건을 넘어섰습니다.",
-    "companies": [
-     "지리"
-    ],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "Zeekr, 올해까지 100만 대 판매를 달성하며 글로벌 성장 가속화",
      "르노와 협력해 브라질 시장 진출, Zeekr 유통 확대 계획 발표"
-    ]
+    ],
+    "companies": [
+     "지리",
+     "르노"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
