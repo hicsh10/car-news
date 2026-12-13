@@ -1,35 +1,65 @@
 {
- "updated": "2026-12-14T06:51:07.441278+09:00",
+ "updated": "2026-12-14T07:53:39.844443+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아, 2027년 유럽 시장서 K4 풀하이브리드와 대형 전기밴 PV7 공세 본격화",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121406375436232bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1JCaGVHRjJ6QXhyMTJzaTdFUWNUbUR1V0diLUhQUnV2NU14M1l1NDAtMUtDb3VfR2xtckR6bWZyUHEtQ2lVS3lUZ3lhZTJTb1BHZzFuZl8tY1RuMTBiLU5HSnR4UVY2NjhnWTNiQXVsNkZmWUZrcDRSYzE5Y0hNSGxR?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-14T06:45:02+09:00",
+    "title": "美 USTR 대표, 한국 자동차업계 겨냥 \"중국산 부품 세탁\"⋯표적 관세 정당화",
+    "link": "https://www.etoday.co.kr/news/view/2659998",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Y1ZNbFl5T0g2T2FiQ3NkMWxqOC15VFVSc1dwdFNJZEtxRk0wY3V6bEJqTkVqZWM2WUUwRzVrLWhtUmZkYUF1TDdsNUNGX0Q1UjVodA?oc=5",
+    "source": "이투데이",
+    "published": "2026-12-14T07:36:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "etoday.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "7년 경력 쌓은 ‘셔클’ 플랫폼이 현대차·기아 레벨 4 자율주행 택시에 탑승",
+    "link": "http://www.osen.co.kr/article/G1112923139",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qeEt3LWNzOEdMYUxOR1BZRHFZV2dONTRfYXhNdk9EaThrMHdLblpSZ0dWdF9vZHFBY0VWNEdjYmw3WWFubXpJMDZmZk1adTgtemtR?oc=5",
+    "source": "OSEN",
+    "published": "2026-12-14T07:28:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
+     "현대차",
      "기아"
     ],
-    "topic": "전기차·배터리",
+    "topic": "자율주행·SW",
+    "domain": "osen.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차 체코 1.2조 투자 발표 이후 현지 반응과 연구 개발 현지화 과제",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121406573682092bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUVONXlGMVpXcDE0WFhJSnlVNEFvUmlXVHNDNEZMSFQtUEE4VzVaSnRrOTRrRHB0VzN0a0VhNnpZZVpaY0xuNjNsamxtZGVMUTRWT2Z1STNMc0ZLMkpMaEFIMWFOUlA4OTY3NzdsY2tob3R6UzRUMGJWUVN4LXBZdHpB?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-14T07:04:17+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
     "domain": "g-enews.com",
     "coverage": 1
    },
    {
-    "title": "NHN 클라우드 뚫리자 기아·SKT·日 프로야구까지… 현실이 된 ‘해킹 도미노’",
-    "link": "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGVONm9CWXE5a0J4ZzFRbnlrXzZzQld2UzZpak4tNkFBYy1Vb2JOMHlkMlp4NGZMbXl5STRsdkp1NlhjcFNCMGtPN3gycGY1dlNxVTBVNlpVNzZMN3FycVJxMnB3VThvR2dWM3diWW1JZXhoWXlRblNSWVJEYU1aUmFPdw?oc=5",
-    "source": "조선일보",
+    "title": "‘도심 핸즈프리 반값’ 리비안 vs ‘월 99달러’ 테슬라…자율주행 가격경쟁 막 올랐나",
+    "link": "https://www.khan.co.kr/article/202612140600061",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNjR6cEVUdXlTYzZSbjhYZ2dmSW42Y2dUOVM3V1V5ZU14MDgzSVpNdUdHR3NuYjE3R1Z0aGlQZXR2VFpwQ1ZvSndZQk1aUGhfRVRfWTR3YnF6Zw?oc=5",
+    "source": "경향신문",
     "published": "2026-12-14T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "리비안",
+     "테슬라"
     ],
-    "topic": null,
-    "domain": "chosun.com",
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
     "coverage": 1
    },
    {
@@ -59,19 +89,6 @@
     "coverage": 2
    },
    {
-    "title": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머노이드 상용화 시동]",
-    "link": "https://www.etoday.co.kr/news/view/2659881",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSVBITkc4Y2ZBSmJEUDg5WlpZQVhaRWszbElRTWlmSHJBWU52bDl6UU1NMmtubElrYUtXRUFxa3dHMFVRMWxlMWRMV2FPeExxdVZMMA?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-14T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "로봇·모빌리티",
-    "domain": "etoday.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
     "link": "https://www.koreadaily.com/article/20261213120049096",
     "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVdtaE5KLV9JQjR1SHZMTmx3eWZWSFd2TjRJWG9lRlp1MlhzQWx3eDhsM2dZeDVoR0VJRHZfdk5mQzYwWUJWU2RTU0VmSTdzYnQ1b01pbC1LeGhYY0tEVkln?oc=5",
@@ -98,23 +115,22 @@
     ],
     "topic": "자율주행·SW",
     "domain": "electimes.com",
-    "coverage": 8
+    "coverage": 12
    },
    {
-    "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-13T18:34:02+09:00",
+    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
+    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-13T22:24:23+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
      "기아"
     ],
-    "topic": null,
-    "domain": "m-i.kr",
-    "coverage": 2
+    "topic": "실적·판매",
+    "domain": "mt.co.kr",
+    "coverage": 1
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -128,37 +144,40 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
-   },
-   {
-    "title": "中, G20 앞두고 美 자동차업체 소환‥\"미중 관계 훼손 말라\"",
-    "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4amZtbjRpS2w5cnc1djF3TkhMQWNGdDBoMkc0VVhRMkZkNWpFOFY3MGtwYThuTlhzQ3BuZ3NJeWw5NnF3MDhzVWNYcjZfcGRMbFFXMTl1TklaZzV1cnMzTTFyTGx6bzRPWHhZTXZhaXkwX2YyQUHSAXZBVV95cUxNcFp4OHYyREw1RXlrZEw1UDZVTm1rTmNiQmFGbkZnd0xHVHhrTzdNZGNzQWlvS3FSZHEzTFpUTmlCeUtvNHJEOFpuMUE1d010bVh0S1dVRjVsWUdtek16QWtjWE9GSWt3endNNlcyM3RQSEVDUFl3?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-13T11:18:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "imnews.imbc.com",
-    "coverage": 2
    }
   ],
   "global": [
    {
-    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
-    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-14T04:38:56+09:00",
+    "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
+    "link": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnhmNndJbmh5aFRMalhpd3R2cG1HcUNRYnZZelN0YXhSQ3RkYTA5dWkzaVFJSzZMQzBRcUh0MGhTcEZnLUY1a0hTMXkwTUsySVlyN0xlMlRjaW15UXpXRTdDWk9HazQtSlNobUt4QkwtZkxrN3BJUDBuVGQyU2RpenhrY2c0ekRTdTZ0emp4b2UtWDFScHlQbkl4bWF5Wk5ETXNIVVhxMWlMT1VNS2J5RE1zeXJ4NjkzbUpqT29sT0xCQQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T07:07:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "title_ko": "Aston Martin F1 팀은 공격 드론 제조사 Ondas Inc.와 관계를 종료합니다.",
     "translated": true,
-    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "summary_ko": "모터 레이싱에 대해 자세히 알아보기-Aston Martin F1 팀이 Devdiscourse에서 공격 드론 제조업체 Ondas Inc.와 관계를 종료합니다…",
+    "companies": [],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
+    "link": "https://www.motor1.com/news/818130/toyota-sienna-hybrid-success/",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LWldmUGhRYkJBai10UFVFck9OSnkwbF9vS2xTRHVFLWxIeS1xelJ4VlU5aEJKQnlmWk9tT3U2OFdlTmx6bkxibFBCaFlFTXc4ektIa1FxNzF4bHhxb2tmc1BGOXdTeUI4OG1zSzdrYmpjdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-14T04:06:53+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타는 하이브리드 미니밴이 '위험하다'고 생각했습니다. 그러나 위험은 성과를 거두었습니다",
+    "translated": true,
+    "summary_ko": "Toyota는 Sienna를 하이브리드 전용으로 만드는 도박을 했습니다. 수요는 여전히 강세를 유지하고 있으며 딜러들은 미니밴의 재고를 유지하기 위해 고군분투하고 있습니다.",
     "companies": [
-     "닛산"
+     "도요타"
     ],
-    "topic": "신차·제품",
+    "topic": "전기차·배터리",
     "domain": "motor1.com",
     "coverage": 1
    },
@@ -195,16 +214,16 @@
     "title_ko": "스텔란티스, 브램pton 공장 매각 철회",
     "translated": true,
     "summary_ko": "방산업체 Roshel에 대한 매각 계획이 취소되었습니다.",
+    "points": [
+     "스텔란티스가 브램pton 공장 매각 계획을 철회했다.",
+     "방산업체 로셀과의 매각 협상이 무산되었다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "생산·공장",
     "domain": "motor1.com",
-    "coverage": 1,
-    "points": [
-     "스텔란티스가 브램pton 공장 매각 계획을 철회했다.",
-     "방산업체 로셀과의 매각 협상이 무산되었다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Ford No. 3 Most Common Carmaker On U.S. Roads In Q3 2026",
@@ -226,6 +245,24 @@
     ],
     "topic": null,
     "domain": "fordauthority.com",
+    "coverage": 1
+   },
+   {
+    "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",
+    "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EZzdDZm14ZjIxSlpZWEp0eXJJN2pSQ0hKbWhMNmJnQktIdlpOeVA0b21PQ0tiN0wtVDRIdnhQUHo1ODBzQXY4V1dkWGF6V25VOHJoQVN4NlJ1VExIZTZ6ZS1jYUJrVV9QQUViQlB3cml2NEp0amhWdg?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-13T19:35:48+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Rivian, 무인 Uber 탑승을 위해 특별히 제작된 R2인 D2 공개",
+    "translated": true,
+    "summary_ko": "R2 기반 D2에는 자동으로 닫히는 도어, 앞 유리 상단에 Lidar 센서가 있으며 글로브박스가 없습니다.",
+    "companies": [
+     "리비안"
+    ],
+    "topic": "신차·제품",
+    "domain": "insideevs.com",
     "coverage": 1
    },
    {
@@ -310,48 +347,6 @@
      "르노"
     ],
     "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T07:48:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
-    "translated": true,
-    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
-    "points": [
-     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
-     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T06:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
-    "translated": true,
-    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
-    "points": [
-     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
-     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
    }
