@@ -1,4 +1,58 @@
 {
+"https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUjZUdHdaWW41UFVJaHRJNG0wdUNWaVNaaXREZUhUcVZKbVp6WGVYTEJCdTlTLUdKak5fVmtFSjIxcHVNbWptZE9wN2JRUXFIN0l2dW52WU9GQWpEdVQzMG5sNmFqNV9Oc2Jn?oc=5": {
+"t": "2026-12-13T14:52:26.606100+09:00",
+"v": 2,
+"summary_en": "Rust in peace to models like the CT5-V Blackwing, Tesla Cybertruck, and many, many more.",
+"title_ko": "이 40대의 자동차는 2027년까지 가지 못할 것입니다. 우리가 잃고 있는 것은 다음과 같습니다.",
+"summary_ko": "CT5-V Blackwing, Tesla Cybertruck 등과 같은 모델에 평화를 누리십시오.",
+"url": "https://www.motor1.com/features/818251/dead-cars-2027-list/"
+},
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZkt1NDRDRE9YcHRwMnFZTlhtdjZxenptSlpTQWVIbTBXTExKb0Y3Q182aVZLUHFydTVsZnhJZkZueUJrMU1vX1UyZUJUTy00eENOSnVxNXdRLUNkNGpZbHItTWlKUmJTQXJLS0N3RWsxR3I0WDRkS2VhUndzUENPOTl5S1B6Ty1PRDRFb21TdVRYYkltM0FhNms0c0vSAZwBQVVfeXFMTmZLdTQ0Q0RPWHB0cDJxWU5YbXY2cXp6bUpaU0FlSG0wV0xMSm9GN0NfNmlWS1BxcnU1bGZ4SWZGbnlCazFNb19VMmVCVE8tNHhDTkp1cTV3US1DZDRqWWxyLU1pSlJiU0FyS0tDd0VrMUdyNFg0ZEtlYVJ3c1BDTzk5eUtQek8tT0Q0RW9tU3VUWGJJbTNBYTZrNHNL?oc=5": {
+"t": "2026-12-13T14:52:21.770634+09:00",
+"v": 2,
+"summary_en": "The Chinese government objects to the \"2026 Connected Vehicle Security Act\" being considered in the United States. The bill would ban sales of Chinese-made cars connected to communications networks in …",
+"title_ko": "중국, 중국산 자동차 금지 지지를 위해 미국 자동차 제조사 소환",
+"summary_ko": "중국 정부는 미국에서 '2026년 커넥티드 차량 보안법'을 검토하는 데 반대하고 있다. 이 법안은 통신망에 연결된 중국산 자동차의 판매를 금지하는 내용을 담고 있다.",
+"url": "https://biz.chosun.com/en/en-international/2026/12/13/SFPYBSLU7BCG7L2D2CMDIH2RVU/?outputType=amp"
+},
+"https://news.google.com/rss/articles/CBMie0FVX3lxTFBodkpLSHp5OHY5cWdNN2tFZ1dKdjR6N24tU2dodGZ6RXNSQ00xb1duM2NZVkZkdUNhY2t0VlBVNXpaVzhxWUhmMVlaMHNkY1dFc2FyMEhEbVNiZklIZm9qODQwUWRKeU9OcHpvVFlVRDVySE42WHc3MTBYWQ?oc=5": {
+"t": "2026-12-13T14:52:19.362275+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "현대자동차는 하이브리드 전용 자동차 제조사가 될 수 있습니다",
+"summary_ko": null,
+"url": "https://www.motor1.com/news/800081/hyundai-toyota-hybrid-only-strategy/"
+},
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVkl4SExnNmY5UTNFNnU1RUktMU02b0UwZ2R0d0pRUHU5RWdfd25wNTFYem5ENkJrcjZreWVESkxlSVRRSDlXVUFRRmpRQnNUYmFQa2R5NlBOcmRqQ1l2ZFpmaFNNdy1USWpxOGFnNGdsRURJ0gF0QVVfeXFMTVNWSXhITGc2ZjlRM0U2dTVFSS0xTTZvRTBnZHR3SlFQdTlFZ193bnA1MVh6bkQ2QmtyNmt5ZURKTGVJVFFIOVdVQVFGalFCc1RiYVBrZHk2UE5yZGpDWXZkWmZoU013LVRJanE4YWc0Z2xFREk?oc=5": {
+"t": "2026-12-13T14:52:16.145554+09:00",
+"v": 2,
+"url": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003249"
+},
+"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDktTktxeThaTWl4bEFsc3BZRXdrMFdVdGJEWnF2QXNkaTFEVVZSeVNjTWptUmkzX2MtdHpXZGJrWFJNU0oxenJPellsRlpJeW5EX2lWUWNOTU5IX2dIdERwUzA?oc=5": {
+"t": "2026-12-13T14:52:14.901086+09:00",
+"v": 2,
+"url": "https://www.m-i.kr/news/articleView.html?idxno=2030023"
+},
+"https://news.google.com/rss/articles/CBMidEFVX3lxTFBIX3JPSy0wRGRNa3VFa0RQZ2lxclFQRzlnRUN0NWRheUNRbnpVMUNiaG1EekktT01zandQVzZIRjFnSmRQVWpfR3Zsa1RxOC1BM0NSVUZHRUZLLWwxZDF0bm1yYzgtNkpSTnp4Vmg0TE02TGhB?oc=5": {
+"t": "2026-12-13T14:52:13.628477+09:00",
+"v": 2,
+"url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4449331"
+},
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DeExESEgtVFhnYXNJT0xON2R5Z0JibS1MNDJJcGtnLUJDR294X3lHckdXS1J5RWpzdlNxWlZMSURlMGlIVnAxY09hc1RJM0xDZ243Q3pYT1Nldw?oc=5": {
+"t": "2026-12-13T14:52:12.356036+09:00",
+"v": 2,
+"url": "https://www.khan.co.kr/article/202612131115001"
+},
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEU9IBYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEUw?oc=5": {
+"t": "2026-12-13T14:52:11.137991+09:00",
+"v": 2,
+"url": "https://www.yna.co.kr/amp/view/AKR20261213024800003"
+},
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5": {
+"t": "2026-12-13T14:52:08.065066+09:00",
+"v": 2,
+"url": "https://www.mt.co.kr/industry/2026/12/13/2026121311493493670"
+},
 "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41X2VyVU5HOEpOdy01d2IzQWZiZTNZRFRuYUcyR1NqMTBkbG0ydVlDQ2xia09OUWtNTHQxNXoyaTlMRjdLa1pNVEZXbVRGR1ZfRG5qWTl3OV9qTzJCMnI5Ug?oc=5": {
 "t": "2026-12-13T12:32:24.985979+09:00",
 "v": 2,
@@ -3054,70 +3108,5 @@
 ],
 "v": 2
 }
-},
-"https://news.google.com/rss/articles/CBMihAFBVV95cUxOekZyNXk0VnhRcURzd3R3Z3kxZVYzaFk3ZVQxblhtSVVFLWJ4a280aXk3YU40MGZQdmIyUGdjZGxfQUJTZ1dJU0lkRFg3SE9VTENWM05vN3dkQmpHWFJnOEN0bVRfeG5jOWhXQlFVSGFwWXZKTTJQVnBuUm1Zc0pZRmJzQlU?oc=5": {
-"t": "2026-12-09T00:51:39.010695+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "BMW, 메르세데스 공동개발 오픈소스 소프트웨어 플랫폼 이달 출시 예정",
-"summary_ko": null,
-"url": "https://www.autonews.com/technology/ane-sdv-open-source-eclipse-software-1208/"
-},
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE56SXloemJJTlNGZm5YZWhWcTQtWERxU2tlbTVjRDYzWVVNZjVraE9iWWJkOXc3VUxWMHNXWnlxOW5mbENRZEtNRmxIV2dCTWtKVzlvQVJjQ3BhalhDSl8wVjJkZGNnR3RlZDQ5RV81ak1WQ0tL?oc=5": {
-"t": "2026-12-09T00:51:35.400625+09:00",
-"v": 2,
-"url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448526"
-},
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HTHRVWFdhSUZSNmVnUzgtY3ZxdUZoT3VULW9VNnNDWTdYRzhubG9yVjk3MmtMckN0TkJtTXMyTFl5UDBlRXh1bFJqS1NWT2p1NmRTM0p4VXlQZw?oc=5": {
-"t": "2026-12-09T00:51:32.279176+09:00",
-"v": 2,
-"url": "https://www.hankyung.com/article/2026120874661"
-},
-"https://news.google.com/rss/articles/CBMic0FVX3lxTE11WVRmUjEzdG9DcEc3VEMyTTlhbnQzME5iSW1YZS1FN0dBLVhNc21ZSk1NNF9jUmkxMDVXY3l4eVJsT3pCblFnQm1NUDZyalpEWmp4UUdOdzd5Y2dQZ0E1RnFhdVdDVzBEczl1Zllhclk0NTA?oc=5": {
-"t": "2026-12-08T23:13:27.633476+09:00",
-"v": 2,
-"summary_en": "Automakers are racing to secure memory chips as AI data center demand tightens semiconductor supplies and raises vehicle production costs.",
-"title_ko": "AI 수요 심화에 자동차 제조사들이 반도체 공급 확보 경쟁",
-"summary_ko": "인공지능(AI) 데이터센터 수요로 반도체 공급이 긴축되고, 차량 생산원가도 높아지면서 자동차 제조사들이 메모리칩 확보에 경쟁하고 있다.",
-"url": "https://www.cbtnews.com/automakers-to-secure-semiconductor-chips/"
-},
-"https://news.google.com/rss/articles/CBMid0FVX3lxTE0wWTNFZHV3eW1pY3MwVTlYRFYwdjZSeXJQdUVqQnRJalpyRHktTHozOXVSUk1kTENEZnBhN3I3aVprdjVaTVdkazVQTVoxb2xkSkFiYmpNTDJ6TUkzN19nbjhSbzVzVURsQkFwakY4OE5zVjIwX2VN?oc=5": {
-"t": "2026-12-08T23:13:24.137853+09:00",
-"v": 2,
-"summary_en": "November incentives are expected to rise 5.6 percent year over year to $3,589 per vehicle, up $235 from October.",
-"title_ko": "도요타 파이낸셜 서비스(Toyota Financial Services) CEO 알렉 하게이(Alec Hagey)가 은퇴한다. 텔리스 베델, 12개월 만에 3번째 CEO로 취임",
-"summary_ko": "11월 인센티브는 10월보다 235달러 오른 차량당 3,589달러로 전년 대비 5.6% 증가할 것으로 예상됩니다.",
-"url": "https://www.autonews.com/toyota/an-toyota-financial-alec-hagey-1207/",
-"ai": {
-"title": "도요타 파이낸셜 서비스 CEO 하게이 은퇴, 베델 3번째 CEO로 취임",
-"points": [
-"도요타 파이낸셜 서비스 CEO 알렉 하게이가 은퇴한다.",
-"텔리스 베델이 12개월 만에 3번째 CEO로 취임한다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiakFVX3lxTE82eHpNQkVWLWItVUxiR3A0d21SV1dYX1pvV1J2MFBsTXJxT0NTd1pmQTFoWUVJci13bURfbkx4Y0ZOaThqcGZuMTJSaUI4dllMUHY2c1ZYREg1SUNXRDF6d0g5dUtpeTZtRHfSAW9BVV95cUxQYzZ1bGJaU0lVQnhySHdxZW9qWm5XaXRzZUZuZm1qVU5ya0RKVmdoVU9mTGFHNmJaLTd1QWYzQ1BxU0RBSl9EVDU5OHN3VnVwZ2xmeVpjT2ZueFpUQWI3Z01uLTFwb01JcnpPeS1uYlE?oc=5": {
-"t": "2026-12-08T23:13:19.132896+09:00",
-"v": 2,
-"url": "https://www.mt.co.kr/future/2026/12/08/2026120810315996270"
-},
-"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWhhZEJkQTl6VDYyS05nZDdpd1ExQ2JuSEFqZnBFYVhpN05sSkhnWUxiMzFWLTBuYXVyMG94RUFQa3hDUGRFUHdUWUNiVmpqc1FLcE5EOXV0bnBhTUpXWV9aNlFVRHdybnhVUEVCalo2MThMNFY3NE1UN25jT1BweTlPdWVaaDBkLTZfY1o1bzNZQ1oxeV9vZm5yMVQyWXZwM1N5eVUta3JqaGlOVGROOG9GbzFmM0NETkJBM3hsdUpZM3ZxMGNRVzVlQQ?oc=5": {
-"t": "2026-12-08T21:58:23.685668+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "미국 내 중국산 자동차 금지 계획은 보호무역주의를 불러일으킨다",
-"summary_ko": null,
-"url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns"
-},
-"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZE1wcGlNbVBiXzFfWFdyZFBGWUpicl9ZRWNiYkZvcy1DZGtwU1VjWEd2aGcyUThBOFZXaUg4STJoZG1yRnptQTkzZHFiVm9vTkpaLWNkSzBBQTczNjQ4UFhxNF9RdEU?oc=5": {
-"t": "2026-12-08T21:58:20.677353+09:00",
-"v": 2,
-"url": "https://www.jabon.co.kr/news/articleView.html?idxno=9845"
-},
-"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wa1BZNExYNk16Yk83MTd6Qmczbm41cXRkOVFfeURPM0owRGNEcGJDdjZoS2pQaklGVWZPQVZjNUtFRVpzWjFkZXZjbkE3Um9VRnoyNkszNDTSAVhBVV95cUxOcGtQWTRMWDZNemJPNzE3ekJnM25uNXF0ZDlRX3lETzNKMERjRHBiQ3Y2aEtqUGpJRlVmT0FWYzVLRUVac1oxZGV2Y25BN1JvVUZ6MjZLMzQ0?oc=5": {
-"t": "2026-12-08T21:58:19.517505+09:00",
-"v": 2,
-"url": "https://biz.sbs.co.kr/amp/article/20000351545"
 }
 }

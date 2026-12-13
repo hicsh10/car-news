@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-13T12:32:13.812082+09:00",
+ "updated": "2026-12-13T14:52:06.302842+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용",
-    "link": "https://www.etnews.com/20261213000073",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSTNpVW1GVXI1aERKdFBSY3R1blpCN1YtMEpPVHFhdV9NYzlUaGpmQXZjdWFSQ2x6MVA3MmMyNHdCRjFmRG5xLWpndHFkdw?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-13T12:02:39+09:00",
+    "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
+    "link": "https://www.mt.co.kr/industry/2026/12/13/2026121311493493670",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-13T13:40:15+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -15,28 +15,57 @@
      "기아"
     ],
     "topic": "자율주행·SW",
-    "domain": "etnews.com",
-    "coverage": 6
+    "domain": "mt.co.kr",
+    "coverage": 2
    },
    {
-    "title": "2억 넘는 SUV 내놓더니 이번엔…제네시스가 확 바꾼 '야심작' [최수진의 모빌리티톡]",
-    "link": "https://www.hankyung.com/article/202612115034g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIU051a3hNSElVY25IZFY4ai1wQnA3TEtZbFRzSjRoN29jSTdZVDhrMnBIdmVJT3RRWWlheVU2MnY3c1g1LTFsN00ydXZoT1otbEdYbGpub24xUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-13T11:50:00+09:00",
+    "title": "美 중국차 봉쇄 추진, 韓 완성차 한숨 돌리나…‘풍선효과’ 우려도",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030023",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDktTktxeThaTWl4bEFsc3BZRXdrMFdVdGJEWnF2QXNkaTFEVVZSeVNjTWptUmkzX2MtdHpXZGJrWFJNU0oxenJPellsRlpJeW5EX2lWUWNOTU5IX2dIdERwUzA?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-13T13:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "hankyung.com",
+    "companies": [],
+    "topic": null,
+    "domain": "m-i.kr",
     "coverage": 1
    },
    {
+    "title": "현대차 '셔클' 앱으로 서울시 자율주행 택시 부른다",
+    "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4449331",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIX3JPSy0wRGRNa3VFa0RQZ2lxclFQRzlnRUN0NWRheUNRbnpVMUNiaG1EekktT01zandQVzZIRjFnSmRQVWpfR3Zsa1RxOC1BM0NSVUZHRUZLLWwxZDF0bm1yYzgtNkpSTnp4Vmg0TE02TGhB?oc=5",
+    "source": "연합인포맥스",
+    "published": "2026-12-13T12:59:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "news.einfomax.co.kr",
+    "coverage": 7
+   },
+   {
+    "title": "현대차·기아, 인도 연간 판매 90만대…“진출 30년만”",
+    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003249",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVkl4SExnNmY5UTNFNnU1RUktMU02b0UwZ2R0d0pRUHU5RWdfd25wNTFYem5ENkJrcjZreWVESkxlSVRRSDlXVUFRRmpRQnNUYmFQa2R5NlBOcmRqQ1l2ZFpmaFNNdy1USWpxOGFnNGdsRURJ0gF0QVVfeXFMTVNWSXhITGc2ZjlRM0U2dTVFSS0xTTZvRTBnZHR3SlFQdTlFZ193bnA1MVh6bkQ2QmtyNmt5ZURKTGVJVFFIOVdVQVFGalFCc1RiYVBrZHk2UE5yZGpDWXZkWmZoU013LVRJanE4YWc0Z2xFREk?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-13T12:02:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "it.chosun.com",
+    "coverage": 12
+   },
+   {
     "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
-    "link": "https://www.yna.co.kr/view/AKR20261213024800003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261213024800003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEU9IBYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEUw?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-13T11:48:23+09:00",
     "category": "domestic",
@@ -44,10 +73,10 @@
     "companies": [],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
-    "title": "中, G20 앞두고 美 자동차업체 소환..\"미중 관계 훼손 말라\"",
+    "title": "中, G20 앞두고 美 자동차업체 소환‥\"미중 관계 훼손 말라\"",
     "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
     "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4amZtbjRpS2w5cnc1djF3TkhMQWNGdDBoMkc0VVhRMkZkNWpFOFY3MGtwYThuTlhzQ3BuZ3NJeWw5NnF3MDhzVWNYcjZfcGRMbFFXMTl1TklaZzV1cnMzTTFyTGx6bzRPWHhZTXZhaXkwX2YyQUHSAXZBVV95cUxNcFp4OHYyREw1RXlrZEw1UDZVTm1rTmNiQmFGbkZnd0xHVHhrTzdNZGNzQWlvS3FSZHEzTFpUTmlCeUtvNHJEOFpuMUE1d010bVh0S1dVRjVsWUdtek16QWtjWE9GSWt3endNNlcyM3RQSEVDUFl3?oc=5",
     "source": "MBC 뉴스",
@@ -58,6 +87,19 @@
     "topic": null,
     "domain": "imnews.imbc.com",
     "coverage": 2
+   },
+   {
+    "title": "‘운전자 없는’ 자율주행택시, 국내 최초로 상암 DMC 달린다",
+    "link": "https://www.khan.co.kr/article/202612131115001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DeExESEgtVFhnYXNJT0xON2R5Z0JibS1MNDJJcGtnLUJDR294X3lHckdXS1J5RWpzdlNxWlZMSURlMGlIVnAxY09hc1RJM0xDZ243Q3pYT1Nldw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-13T11:15:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "khan.co.kr",
+    "coverage": 12
    },
    {
     "title": "韓 자동차산업 설상가상 … USTR 대표, \"한국이 싼 중국산 써서 세탁\" 정조준",
@@ -73,49 +115,18 @@
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 인도 진출 30년 만에 첫 연간 90만대…현대차는 ‘점유율 숙제’",
-    "link": "https://www.khan.co.kr/article/202612131023001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTGV6cDNHdVkzNThJM2Jsd3pzZXZvN3Y1bmJIcHBCblA2cERpTDhVbTlzRHJWWVluUk83azRGcnpBVV9zcGp6MzJlanEydWVoLUd3Zk1hMVlXdw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-13T10:23:00+09:00",
+    "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
+    "link": "https://www.hankyung.com/article/202612115034g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIU051a3hNSElVY25IZFY4ai1wQnA3TEtZbFRzSjRoN29jSTdZVDhrMnBIdmVJT3RRWWlheVU2MnY3c1g1LTFsN00ydXZoT1otbEdYbGpub24xUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-13T10:30:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "제네시스"
     ],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
-    "coverage": 10
-   },
-   {
-    "title": "中, '중국차 판매 금지' 추진에 GM 등 美 완성차업체 불러 경고",
-    "link": "https://www.asiae.co.kr/article/2026121310212250633",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41X2VyVU5HOEpOdy01d2IzQWZiZTNZRFRuYUcyR1NqMTBkbG0ydVlDQ2xia09OUWtNTHQxNXoyaTlMRjdLa1pNVEZXbVRGR1ZfRG5qWTl3OV9qTzJCMnI5Ug?oc=5",
-    "source": "아시아경제",
-    "published": "2026-12-13T10:21:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "GM"
-    ],
-    "topic": "실적·판매",
-    "domain": "asiae.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121307391147432bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDl5MUZQQThIUWV0Q0VBdVRiOTJpT2RIemVOMFpxb3l6SFFpTE0zbV9WV3pqNDBwbklvdFFnbUduOXNMOV9hY0xoLUxyNEFhTjJDaENHUVVSanF4Vnd0ajc0NjBuLWtBaHZKTUMxQU5iRlpOcDZUSGxzMGkyOFI5NG9n?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-13T07:43:34+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "GM"
-    ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
     "coverage": 1
    },
    {
@@ -130,21 +141,6 @@
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
-   },
-   {
-    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
-    "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-12T21:56:54+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 2
    }
   ],
   "global": [
@@ -169,22 +165,24 @@
     "coverage": 1
    },
    {
-    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
+    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
     "source": "Electrek",
-    "published": "2026-12-12T07:48:00+09:00",
+    "published": "2026-12-12T06:55:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
     "translated": true,
-    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
+    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
     "points": [
-     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
-     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
+     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
     ],
-    "companies": [],
-    "topic": "실적·판매",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
    },
@@ -243,16 +241,16 @@
     "title_ko": "BYD Ti 7, 디펜더 유사 디자인으로 영국 출시",
     "translated": true,
     "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
+    "points": [
+     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
+     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
+    ],
     "companies": [
      "BYD"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
-     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
-    ]
+    "coverage": 1
    },
    {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
@@ -324,7 +322,7 @@
     "title": "Volvo Car Flags More Cost Savings Efforts After Report",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-11T23:08:50+09:00",
     "category": "global",
     "lang": "en",
@@ -362,13 +360,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    }
   ]
  },
- "errors": [
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
