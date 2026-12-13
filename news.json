@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T02:54:19.956859+09:00",
+ "updated": "2026-12-14T03:54:23.140501+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상",
+    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322071",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzREFVVnlkdjJxbWo2akZqaUMwVk9PR19EODY5VTNWUjRUZmlFSDE4WGp3N1JCV3lubmxWWHBzYklEN2lPVlRfd2tsanV5UC1jVFZmdkJma1NaeGROME5TeG4wWGxTbE0tZWc?oc=5",
+    "source": "월요신문",
+    "published": "2026-12-14T03:30:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "wolyo.co.kr",
+    "coverage": 1
+   },
    {
     "title": "[사진] 내일부터 상암동서 볼 자율주행택시",
     "link": "https://www.joongang.co.kr/article/25487148",
@@ -13,7 +26,7 @@
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "joongang.co.kr",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
@@ -28,19 +41,6 @@
     ],
     "topic": null,
     "domain": "fntimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "중국 C-IASI, 2026년 자동차 안전성 평가 결과 발표",
-    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94196",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reVRxNXFIMVR5SmY5VVl6Q0pUVXJ6OGpHSXlnZVJGbUptTTZYbFJhZnFmZGN2TTU3NDZ2b25hQklIYVdaYldlMjJIeEFqd3pMZnR6OUpXNElHSHpYdEpmZXJscUNWU2tDZUNj0gFvQVVfeXFMT01VTTVObzVreWw0TldlS18yR1JaVDVJcU8tRDlCTUxOOFpqMjJIbXcydUE5c1dXaFB2aUdPSG1PeEtKQW1qTzlyVzNOLXZQdkJPYWFzeV9CLVZVampiN2ZMclIyZnZKV3lUNjFPbG1F?oc=5",
-    "source": "한국보험신문",
-    "published": "2026-12-14T00:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "insnews.co.kr",
     "coverage": 1
    },
    {
@@ -72,22 +72,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-13T18:34:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "m-i.kr",
-    "coverage": 3
-   },
-   {
     "title": "[흔들리는 자동차 강국] 노후차 1000만대인데…쪼그라드는 신차 수요",
     "link": "https://www.ajunews.com/view/20261209145737210",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CejdEV3F2YlBGNTVyMU8zSWg3SmVLdnFqNUlCcWZYVWRrYjEzSm8tNjFGYWR4WE1rS3JkejlVb2Y2eGZrdXZTM185WG5NVUpxZ08tMFNNaFc1Z9IBWEFVX3lxTE5zYWVwT0hyLUo5ekdjMVhZVHRUVXg3ckZvOU1TZnJkWGVoQk1wdGtLUDlTNmRlZDRvOXpfVWJxekd0UHhHbTBZMmU2empTUTFwODdTa1lZR1o?oc=5",
@@ -99,6 +83,22 @@
     "topic": "신차·제품",
     "domain": "ajunews.com",
     "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 인도서 연 90만대 판매… 글로벌 거점 키운다",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005162",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1pnd1gzSWFIbHJXemFtWkJhczEzS19uNk9XMGd4eGJrWFYzajJvMGhfMll3THA3VFZkRmFiTUNLenh2YkVDekpoSlVKTHVsTE9qRnltdG9RU2QwcnJ2UEtQNW0wMnNjSzA0RjJ3?oc=5",
+    "source": "아시아투데이",
+    "published": "2026-12-13T17:17:58+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "asiatoday.co.kr",
+    "coverage": 5
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -152,16 +152,16 @@
     "title_ko": "제네시스 G90, 럭셔리 기준 재정의",
     "translated": true,
     "summary_ko": "이는 마세라티가 새로운 컨셉과 새로운 럭셔리 SUV를 출시하는 등 미래에 대한 야망을 내놓았을 때 더욱 분명해졌고, 그 모든 화려함과 환경이 어떻게든 제네시스를...",
+    "points": [
+     "제네시스 G90은 럭셔리의 본질을 다시 정의하며 경쟁 브랜드를 뛰어넘은 성과를 이뤘다.",
+     "마세라티의 화려한 발표에도 불구하고, 제네시스의 조용한 리프레시가 더 강렬하게 다가왔다."
+    ],
     "companies": [
      "제네시스"
     ],
     "topic": "신차·제품",
     "domain": "carbuzz.com",
-    "coverage": 1,
-    "points": [
-     "제네시스 G90은 럭셔리의 본질을 다시 정의하며 경쟁 브랜드를 뛰어넘은 성과를 이뤘다.",
-     "마세라티의 화려한 발표에도 불구하고, 제네시스의 조용한 리프레시가 더 강렬하게 다가왔다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Ford No. 3 Most Common Carmaker On U.S. Roads In Q3 2026",
@@ -183,6 +183,62 @@
     ],
     "topic": null,
     "domain": "fordauthority.com",
+    "coverage": 1
+   },
+   {
+    "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+    "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGY5bEduQ2sweUdQWFl3SHYxNzlMUFltcmY4am01NEdxMVFXZmtPZGxza1VTbk92aGR3WjNqalFyMDQteFVIV2h3MXJrOHRDX2JjY0twT1Bvd3dqOVdNQjN1T2VrUmxmUDlOT181a2tFeE4yT0pudWVaek1OZzJUQ0w2MmY2QjRxbVRGVzhScUd6TWtuSW4xVjNldkNtYkVoR3RDZ1NyUFZFOWlP0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5",
+    "source": "South China Morning Post",
+    "published": "2026-12-13T20:06:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 미국 자동차 제조사 소환해 기술 금지 법안 반발",
+    "translated": true,
+    "summary_ko": "미국 법안은 중국, 러시아, 이란, 북한과 관련된 차량, 하드웨어, 소프트웨어를 최소 15년 동안 금지하는 것을 목표로 하고 있다.",
+    "points": [
+     "중국 정부가 미국 자동차 제조사 대표들을 소환해 중국산 차량과 기술 금지 법안에 반발했다.",
+     "미국 하원은 2026년부터 중국 등과 연계된 차량 수입·제조·판매를 금지하는 법안을 통과시켰다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "scmp.com",
+    "coverage": 5
+   },
+   {
+    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
+    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-13T17:39:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "translated": true,
+    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
+    "link": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YczFhajk2NlFjRVRKUkZ0aVF2azJWdGFjZFQydVRGTTJuRTQ5TEZWT1RvNzI5M292bDJmRTNQaHFjMkFHX0ZvMmliN3djS0MyMkpPUUlpUUdKcFpfTlZqYUdaQ2tqUWotLXB0S2NoLW0tMjltS0tKN2M3QQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-13T15:24:29+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중고 쉐보레 블레이저 EV 가격이 절벽에서 떨어졌습니다",
+    "translated": true,
+    "summary_ko": "중고 쉐보레 블레이저 EV는 거친 다이아몬드가 되었습니다. 감가상각으로 인해 Chevy의 Tesla Model Y 라이벌은 큰 타격을 입었고 중고 모델의 가격은 새 모델의 절반도 안 됩니다. 최저가 모델…",
+    "companies": [
+     "GM"
+    ],
+    "topic": "실적·판매",
+    "domain": "insideevs.com",
     "coverage": 1
    },
    {
@@ -225,26 +281,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
-    "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
-    "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -311,50 +347,6 @@
     ],
     "topic": "생산·공장",
     "domain": "caranddriver.com",
-    "coverage": 1
-   },
-   {
-    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-    "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T04:22:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD Ti 7, 디펜더 유사 디자인으로 영국 출시",
-    "translated": true,
-    "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
-    "points": [
-     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
-     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
-    "link": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-12T03:38:27+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산, 미국 3공장에 14억 달러 투자",
-    "translated": true,
-    "summary_ko": "닛산 자동차는 Rogue 생산을 늘리고 조립을 지원하기 위해 미국 자동차 공장 3곳에 14억 달러를 지출할 예정입니다.",
-    "points": [
-     "닛산이 미국 자동차 공장 3곳에 14억 달러를 투자한다.",
-     "Rogue 차량 생산을 확대하고 조립을 지원하기 위해 투자한다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
     "coverage": 1
    }
   ]
