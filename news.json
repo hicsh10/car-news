@@ -1,32 +1,58 @@
 {
- "updated": "2026-12-14T03:54:23.140501+09:00",
+ "updated": "2026-12-14T05:12:14.060349+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322071",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzREFVVnlkdjJxbWo2akZqaUMwVk9PR19EODY5VTNWUjRUZmlFSDE4WGp3N1JCV3lubmxWWHBzYklEN2lPVlRfd2tsanV5UC1jVFZmdkJma1NaeGROME5TeG4wWGxTbE0tZWc?oc=5",
-    "source": "월요신문",
-    "published": "2026-12-14T03:30:59+09:00",
+    "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
+    "link": "https://www.koreadaily.com/article/20261213120049096",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVdtaE5KLV9JQjR1SHZMTmx3eWZWSFd2TjRJWG9lRlp1MlhzQWx3eDhsM2dZeDVoR0VJRHZfdk5mQzYwWUJWU2RTU0VmSTdzYnQ1b01pbC1LeGhYY0tEVkln?oc=5",
+    "source": "미주중앙일보",
+    "published": "2026-12-14T05:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "wolyo.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "koreadaily.com",
     "coverage": 1
    },
    {
-    "title": "[사진] 내일부터 상암동서 볼 자율주행택시",
-    "link": "https://www.joongang.co.kr/article/25487148",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96VkZJOEtnOC01c1kwSG95UzR1X0RVRkhsSHR2RWRCOTJ6M3l0NTZSMWJ2MlZnVGl6N3lLczJyeXRUUjMyVzltM1czYUZDT3VKNXNpR1hn?oc=5",
+    "title": "안방 뚫린 전기차, 중국산이 44%…“로봇청소기 꼴 난다” 패닉",
+    "link": "https://www.joongang.co.kr/article/25487197",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoc2ZJalJOZURLOVVKOWdRcGhvekZQdWFyaWJkR2VqRUVYTlBFWEhmc0RmS2k5dVN1VEhEZDRJRzFEZ051ZGtJYVQ2dDVWQkRGVzRDT0VR?oc=5",
     "source": "중앙일보",
-    "published": "2026-12-14T00:02:00+09:00",
+    "published": "2026-12-14T05:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "joongang.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머노이드 상용화 시동]",
+    "link": "https://www.etoday.co.kr/news/view/2659881",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSVBITkc4Y2ZBSmJEUDg5WlpZQVhaRWszbElRTWlmSHJBWU52bDl6UU1NMmtubElrYUtXRUFxa3dHMFVRMWxlMWRMV2FPeExxdVZMMA?oc=5",
+    "source": "이투데이",
+    "published": "2026-12-14T05:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "로봇·모빌리티",
+    "domain": "etoday.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "서울 상암서 운전석 비운 자율주행택시 달린다… 국내 최초",
+    "link": "https://www.donga.com/news/Society/article/all/20261214/135192271/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IWDZmQlZHQjZEYlJaNDhPdGV1anc3SEw3RnJ3MEoxS3Z1Rl9IMjVHa3lINDZjdEQ0WUZzNk53anpNUUgwcU13UDhwNGdoZnZPNVZnQ1hxcnlWYmpVVU1XbDdXZ3E0ZkJ6aVNSZmZyNllIaVlNQkHSAWZBVV95cUxOYVlZa040TXprRGFzaUY5ZTRNTXBpSFJQZGtDQUlzRkNRSFAzeGxKMHFWVjNZT1dqeEtKM2FlSEV0NjhhVURoR3dkNmM5cDNzWXVPUHprS2Y4eGw3aFRBTFRMalI5Wnc?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-14T04:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "joongang.co.kr",
-    "coverage": 3
+    "domain": "donga.com",
+    "coverage": 19
    },
    {
     "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
@@ -44,16 +70,16 @@
     "coverage": 1
    },
    {
-    "title": "폐배터리서 리튬 뽑으면 ‘제조업’ 인정…막혔던 기업 투자 풀리나",
-    "link": "https://biz.chosun.com/industry/company/2026/12/13/RZAAWQLFJ5B5BN7RPLTYVZXCFY/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUxT1NYMUw2TVN3QkJ5blFpTk9tWl9YMDVxVlBDdHVUN1VZdi1vR2RVM05sbDlKcGJTbjh1VG1FbVFkdE5CUlpBb1l4dHAySlgwRWJjbXNoMmxRZHVQWk5USldJNTBtLTlxUHlWYzBwYXB1R2poaGJEM3h6UzdNWHU0MmbSAZgBQVVfeXFMT212Rko0elNEN08zWHdnemlxaWNhcFBqZ1VYLU1rVXEwU3Q2d2FDU0tNVE96SGk1Y203bFY4NHhPNjdMU3pieUM1ZlhFT0xkbWJFemVKNVR2MUROWEtnMUhJMGpZSFZoUnpObWJEN1YzNDFabXY1Y3BudUg2X1dBYmFTc2owNTBuY192NVZZc0dvSGN0N3ZEYUg?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-13T23:01:00+09:00",
+    "title": "중국 C-IASI, 2026년 자동차 안전성 평가 결과 발표",
+    "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94196",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reVRxNXFIMVR5SmY5VVl6Q0pUVXJ6OGpHSXlnZVJGbUptTTZYbFJhZnFmZGN2TTU3NDZ2b25hQklIYVdaYldlMjJIeEFqd3pMZnR6OUpXNElHSHpYdEpmZXJscUNWU2tDZUNj0gFvQVVfeXFMT01VTTVObzVreWw0TldlS18yR1JaVDVJcU8tRDlCTUxOOFpqMjJIbXcydUE5c1dXaFB2aUdPSG1PeEtKQW1qTzlyVzNOLXZQdkJPYWFzeV9CLVZVampiN2ZMclIyZnZKV3lUNjFPbG1F?oc=5",
+    "source": "한국보험신문",
+    "published": "2026-12-14T00:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "biz.chosun.com",
+    "topic": null,
+    "domain": "insnews.co.kr",
     "coverage": 1
    },
    {
@@ -72,33 +98,20 @@
     "coverage": 1
    },
    {
-    "title": "[흔들리는 자동차 강국] 노후차 1000만대인데…쪼그라드는 신차 수요",
-    "link": "https://www.ajunews.com/view/20261209145737210",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CejdEV3F2YlBGNTVyMU8zSWg3SmVLdnFqNUlCcWZYVWRrYjEzSm8tNjFGYWR4WE1rS3JkejlVb2Y2eGZrdXZTM185WG5NVUpxZ08tMFNNaFc1Z9IBWEFVX3lxTE5zYWVwT0hyLUo5ekdjMVhZVHRUVXg3ckZvOU1TZnJkWGVoQk1wdGtLUDlTNmRlZDRvOXpfVWJxekd0UHhHbTBZMmU2empTUTFwODdTa1lZR1o?oc=5",
-    "source": "아주경제",
-    "published": "2026-12-13T18:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "ajunews.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 인도서 연 90만대 판매… 글로벌 거점 키운다",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005162",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1pnd1gzSWFIbHJXemFtWkJhczEzS19uNk9XMGd4eGJrWFYzajJvMGhfMll3THA3VFZkRmFiTUNLenh2YkVDekpoSlVKTHVsTE9qRnltdG9RU2QwcnJ2UEtQNW0wMnNjSzA0RjJ3?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-13T17:17:58+09:00",
+    "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030378",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-13T18:34:02+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차",
      "기아"
     ],
-    "topic": "실적·판매",
-    "domain": "asiatoday.co.kr",
-    "coverage": 5
+    "topic": null,
+    "domain": "m-i.kr",
+    "coverage": 3
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -125,22 +138,27 @@
     "topic": null,
     "domain": "yna.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "中, G20 앞두고 美 자동차업체 소환‥\"미중 관계 훼손 말라\"",
-    "link": "https://imnews.imbc.com/news/2026/world/article/10000161_36925.html",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4amZtbjRpS2w5cnc1djF3TkhMQWNGdDBoMkc0VVhRMkZkNWpFOFY3MGtwYThuTlhzQ3BuZ3NJeWw5NnF3MDhzVWNYcjZfcGRMbFFXMTl1TklaZzV1cnMzTTFyTGx6bzRPWHhZTXZhaXkwX2YyQUHSAXZBVV95cUxNcFp4OHYyREw1RXlrZEw1UDZVTm1rTmNiQmFGbkZnd0xHVHhrTzdNZGNzQWlvS3FSZHEzTFpUTmlCeUtvNHJEOFpuMUE1d010bVh0S1dVRjVsWUdtek16QWtjWE9GSWt3endNNlcyM3RQSEVDUFl3?oc=5",
-    "source": "MBC 뉴스",
-    "published": "2026-12-13T11:18:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "imnews.imbc.com",
-    "coverage": 2
    }
   ],
   "global": [
+   {
+    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
+    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-14T04:38:56+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "translated": true,
+    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
    {
     "title": "The New Genesis G90 Just Taught Every Other Automaker A Lesson In Luxury",
     "link": "https://carbuzz.com/opinion-genesis-g90-realized-luxury-isnt-screens/",
@@ -203,47 +221,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "scmp.com",
-    "coverage": 5
-   },
-   {
-    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
-    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-13T17:39:19+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
-    "translated": true,
-    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
-    "companies": [
-     "닛산"
-    ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
-    "link": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YczFhajk2NlFjRVRKUkZ0aVF2azJWdGFjZFQydVRGTTJuRTQ5TEZWT1RvNzI5M292bDJmRTNQaHFjMkFHX0ZvMmliN3djS0MyMkpPUUlpUUdKcFpfTlZqYUdaQ2tqUWotLXB0S2NoLW0tMjltS0tKN2M3QQ?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-13T15:24:29+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중고 쉐보레 블레이저 EV 가격 급락",
-    "translated": true,
-    "summary_ko": "중고 쉐보레 블레이저 EV는 거친 다이아몬드가 되었습니다. 감가상각으로 인해 Chevy의 Tesla Model Y 라이벌은 큰 타격을 입었고 중고 모델의 가격은 새 모델의 절반도 안 됩니다. 최저가 모델…",
-    "companies": [
-     "GM"
-    ],
-    "topic": "실적·판매",
-    "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "중고 쉐보레 블레이저 EV 가격이 새 모델의 절반 수준으로 하락했다.",
-     "감가상각으로 인해 Tesla Model Y와의 경쟁에서 큰 손실을 입었다."
-    ]
+    "coverage": 6
    },
    {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
@@ -288,6 +266,64 @@
     "coverage": 1
    },
    {
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-13T02:23:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
+    "translated": true,
+    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
+    "points": [
+     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
+     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+    "link": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0R3ZmVqV0lCb05GSFpIampJLUx3aWh1OWV3OXdBNzgwNXo4eTJBcXBKR2Z3bVFudEZkY1NyWnZuS3Q1TjBvVmRhanJISTdUcUQyWVR6cXBMOVNqeTZTcUx6M2xLSWthRkFUN2RkNTg1c05tVlNBX0tHSHRkRmNkaGF6S1RBeGduQjExRjdBTjFkRjFJNE45VjZNWnhBeVktSFF2aVZkcXZLQQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-13T00:18:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Zeekr는 남미 확장 계획으로 100만 개 납품을 축하합니다.",
+    "translated": true,
+    "summary_ko": "이번 주 Geely 소유의 Zeekr 브랜드는 YTD 판매량이 80% 이상 급증하면서 전 세계 배송 100만 건을 넘어섰습니다.",
+    "companies": [
+     "지리"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T07:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
+    "points": [
+     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
     "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
     "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
@@ -307,50 +343,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
-    "link": "https://apnews.com/article/canada-ontario-brampton-stellantis-plant-68ab87bcbf8532a8a0ee998fce9bf196",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
-    "source": "AP News",
-    "published": "2026-12-12T04:58:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 캐나다 공장 매각 취소",
-    "translated": true,
-    "summary_ko": "자동차 제조사 스텔란티스(Stellantis)는 1년여 동안 최대 4억7700만캐나다달러(3억3300만달러)에 달하는 정부 자금 지원을 받아 금요일 토론토 근처의 유휴 조립 공장 매각을 취소했다.",
-    "points": [
-     "스텔란티스가 4억7700만캐나다달러 지원을 받으며 캐나다 공장 매각을 철회했다.",
-     "지프 생산 계획을 미국으로 이전했음에도 공장 매각을 중단했다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "apnews.com",
-    "coverage": 4
-   },
-   {
-    "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
-    "link": "https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUszQV94cksyTVdFWWNhb0Q1ZWt6MV9KaUQzZVdDaU5Md0d4UUlORmJRb3hLbFpJcFhjWlZlSzhrd2RwTVprRXAxa0FLSTZ2M3VBcUl1aTVwRnZGTUZQNVJ2X3VEbFRuTG5ZZjdOV1JocUFCSWZENXV1MURDTGE3UF9lbC0?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-12T04:49:54+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산, Xterra 복귀 연기 최소 2029년으로",
-    "translated": true,
-    "summary_ko": "오랫동안 기다려온 Xterra의 복귀가 지연된 것은 자동차 제조업체가 미국 제조 시설에 10억 달러 이상을 투자했기 때문입니다.",
-    "points": [
-     "닛산은 Xterra 복귀를 2029년 여름으로 연기하고 2030년형 모델로 출시할 가능성이 높다.",
-     "미국 제조에 14억 달러 투자하며 Xterra 생산을 캔톤 공장에서 진행할 계획이다."
-    ],
-    "companies": [
-     "닛산"
-    ],
-    "topic": "생산·공장",
-    "domain": "caranddriver.com",
     "coverage": 1
    }
   ]
