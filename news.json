@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-13T08:53:11.262383+09:00",
+ "updated": "2026-12-13T10:13:09.542241+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "다카이치, G20서 EU·伊 정상에 '日전기차 우대' 호소 방침",
+    "link": "https://www.yna.co.kr/view/AKR20261213015900073",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdVpFanN0WXJiR01jYlRTbjZPOEZ2M1dHUHk5c1plZk9PaWFnVG1GaUJlbk93Q3RaamFFcElRR3BDS19WZi01UHVqSlFqQXBJaTJmbjdSOUUyeEnSAWBBVV95cUxOTHI1Rm1OY2ZvTFpiUEpVWnlDTTF4MDEzdWFQMXFIeThydllZdFdWN2otOGRrSk5pVF95Vzg2OFprbS1IV2Z4dEZYMENhZi1xOW83bGhlT093bENpc0JlQi0?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-13T09:58:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "yna.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "독일 자동차 왕국의 몰락…벤츠 노조도 백기든 이유[시사쇼]",
+    "link": "https://www.asiae.co.kr/article/2026121308534986541",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mN0ppRGR6M2xNSG42NVJWZFlsenl6Q0FkZXZFeWx0aWFJTzV1UXBTY01ZMFZGVS1JUVlqNUliNzRNTVpUUjlGQzVxT0JjVVlDNFkxNXNsVkFYQWhEaU1LWQ?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-13T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "인사·경영",
+    "domain": "asiae.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "BYD 이어 지커까지…중국 전기차, 한국 공세",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213084533WWj",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JdlBBRmoxemg1TmY2d0wzZ0Fnb05vTV9FSy1NTDlzVDlka2xYNUxRRXBCd19oQmM0Z25Bd05GVnA3VTF6TVNMdFVjMDZxczdRNnlxVjN5S1JNN2cwdGtaMVdVanVyelU?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-13T08:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD",
+     "지리"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 1
+   },
    {
     "title": "멕시코 車 생산 4.3% 줄었는데…기아는 2만대 생산 확대",
     "link": "https://theguru.co.kr/news/article.html?no=110985",
@@ -46,7 +90,7 @@
     ],
     "topic": "실적·판매",
     "domain": "yna.co.kr",
-    "coverage": 4
+    "coverage": 7
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
@@ -66,7 +110,7 @@
     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/13/4QFKG5TBUJGCNGDIZQVWZFI6EQ/",
     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzdhSHh4LXNtRUdNcHVYckQ4VENTakpLM0h4MnNlNWllQTkzQmR1ZXVTUkVMcWJYZ2htdDVJR2FlNVllbHppWGdtZm9nZFF5LUV2cE1vMnc4VWp5QUNsRkRyZmpCU1NTLUJSb2FMeC1GN290U1RLeVJ0Zy1QUWN1cENvNDcxUdIBmgFBVV95cUxNSV9sRC1lenhQUkEzbHgwLW8zRjJnRVEzSnlPS2VmT3ZkRk1LaS12bllKRUd0LVFGNGQycDN6UmdlLWYxdk9QdEdHSFN5STh2aW0tT0hfNUptVVJvb0NJd0RyUW5zNXpVanIzUFhIQjl0eGRIYlZGcHN0NTdEWmx6YXl4YW0wWG9TRTNrQnNMeTY1Y2JLRW41ZnRn?oc=5",
     "source": "Chosunbiz",
-    "published": "2026-12-13T06:00:00+09:00",
+    "published": "2026-12-13T06:03:31+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -88,34 +132,6 @@
     "coverage": 1
    },
    {
-    "title": "CATL, 세계 최초 나트륨이온 배터리 ESS 출하… 리튬이온 둔화 돌파 승부수",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121217031921290c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlpqeVFjSEI3YlhMUElHM3ZINzcwQU8xaWlISVhvX1U3WU1nMDZJVURDcldLQ3p1QTRSNHA1UFp3V25uQ2pHanJVbGpMZGNlVXJoanljY1Nrb1lLVHVoOUhzTXM0b2NSODdjdm1HSVg1NDhURDVBSm11TzVuTUltQXRn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-13T05:55:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "CATL"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[이슈IN] 중국산 전기차의 무서운 진격…글로벌 자동차 시장의 판도를 바꾼다",
-    "link": "https://www.nvp.co.kr/news/articleView.html?idxno=320030",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iQjNTQnR3WTZMYzhZd1RjbTk1dHdWcTNFekx5QlBkVkgxSENMTHd6cjRVcTIwYm9TZXdBOTJ5bTRBOWlTLTVsSTJxVEZmRXN6d000S3hpQWNBcW13emtyY0RDTzZ2M3c?oc=5",
-    "source": "뉴스비전e",
-    "published": "2026-12-13T00:14:46+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "nvp.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
     "link": "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5",
@@ -129,21 +145,6 @@
     "topic": null,
     "domain": "mt.co.kr",
     "coverage": 4
-   },
-   {
-    "title": "현대차그룹, 자동차 산업 강화 위해 8조 5천억 원 규모 상생 지원 \"협력사와 함께 미래차 경쟁력 높인다\"",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-automotive-industry-win-win-support-partners",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJFRWU5aDFqTWJfOEVPUktYUk1PSFJSTGptVm9mU2FKSWZva05TZGtVT0ZTc1NUSnl3UXRTWWdDaWJtSzFQY0NZdjhyaGlYR3ZUdVdJanFtSEZlUUxHb0cwc1VqNno0WWxZdTJfLVlQYTdXeDkycEltNVFVZW5fVlhUZ0t5bE5iYjVBclVNLUdhX1lBVEVsX2EyUXV0cW9PTjJuc184WmhTQQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-11T11:31:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 9
    }
   ],
   "global": [
@@ -188,6 +189,28 @@
     "coverage": 1
    },
    {
+    "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
+    "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rbzFRLXZ1OE9ackFSZml3SVoyX243QVNZQkZfT1ZPWlh0eFVDMlJDZW5zM1ViMEFWdnQ4SFphYktvZjZSZGFHT0FzUFpWczBfWkNMc2o1a2YwNFdVcUd4WDhnZkJ0RGVDTUk3ZDNEa0VPQjhpR3NLRjBUem1RanM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T06:55:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 2026 bZ Woodland 일부 지역에서 최대 6,500달러 할인 제공",
+    "translated": true,
+    "summary_ko": "조지아, 플로리다, 앨라배마, 노스캐롤라이나, 사우스캐롤라이나를 포함한 남동부 지역에서는 Toyota가 72개월 동안 0% APR 융자를 제공하고 추가로 $1,000의 휴일 APR 보너스 캐시를 제공합니다. 토요타는 말했다…",
+    "points": [
+     "일부 지역에서 2026 bZ Woodland 임대 시 최대 6,500달러 할인 혜택 제공",
+     "기본 모델은 월 399달러로 임대 가능하며, 39개월 계약 시 3,999달러 지불"
+    ],
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
     "link": "https://apnews.com/article/canada-ontario-brampton-stellantis-plant-68ab87bcbf8532a8a0ee998fce9bf196",
     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
@@ -207,7 +230,7 @@
     ],
     "topic": "생산·공장",
     "domain": "apnews.com",
-    "coverage": 10
+    "coverage": 11
    },
    {
     "title": "Nissan Is Pushing the Xterra’s Return to At Least 2029 While Building Out American Manufacturing",
@@ -232,28 +255,6 @@
     "coverage": 1
    },
    {
-    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-    "link": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVGZlUUY3RGhtdUVISEJuRDB0d212Y2M4UHdyQ19mdGhkeElIWlNndXBiXzE0ODhXSDAwOEhQQVVjQWF1ZzlwR2RnSnl5Nzh5Y3VhOV9pZFRmYUpRdTNPQ0o2cXJwUE5BTXIyVGhKaWFqUXZkX1VXaVpB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T03:47:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW, 400마일 이상 주행 가능한 신형 EV 출시",
-    "translated": true,
-    "summary_ko": "새로운 i3와 iX3를 포함한 BMW의 Neue Klasse 전기 자동차는 대부분의 자동차보다 더 멀리 주행하고 더 빠르게 충전할 수 있습니다.",
-    "points": [
-     "BMW 신형 i3 및 iX3는 400마일 이상 주행 가능하며 충전 속도도 30% 빨라졌다.",
-     "Gen6 배터리가 765Wh/L 에너지 밀도를 제공해 주행 거리와 효율성 향상에 기여한다."
-    ],
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
     "link": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
@@ -273,7 +274,7 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 2
    },
    {
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -361,7 +362,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 3
    }
   ]
  },
