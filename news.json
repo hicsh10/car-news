@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T14:52:06.302842+09:00",
+ "updated": "2026-12-13T16:39:37.547963+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/newcar/estimate?Model=4435&Trims=95849",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSVhfb0VNcENRRW1rdHBWc0l0TE9JTG1Eall2STc1Wk55bFpuWnZpOVFRRVlqb1MxVkdibE1WMGU2TjM0cjFoSHJjWThpLXdFeFkyZkpKc2NmMG55ZGxFQkFZc1JQcUh6OHlDVW81UQ?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-13T16:17:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
    {
     "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
     "link": "https://www.mt.co.kr/industry/2026/12/13/2026121311493493670",
@@ -19,16 +32,18 @@
     "coverage": 2
    },
    {
-    "title": "美 중국차 봉쇄 추진, 韓 완성차 한숨 돌리나…‘풍선효과’ 우려도",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2030023",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDktTktxeThaTWl4bEFsc3BZRXdrMFdVdGJEWnF2QXNkaTFEVVZSeVNjTWptUmkzX2MtdHpXZGJrWFJNU0oxenJPellsRlpJeW5EX2lWUWNOTU5IX2dIdERwUzA?oc=5",
-    "source": "매일일보",
+    "title": "[KG 턴어라운드 딜②] KGM…신차 앞두고 3분기 적자",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=9964",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQU5CMjREaF9hMjNhT2dyN0pLS3NPM2RkbFd6MmUzRWtveThCSnpXa2xGeUZVT2kwcGhZeEN0dE13cXBPdHdkMUtlX2xDUk8zS01zVUtmQWlNZWh4WWxHZE83M0FzMTA?oc=5",
+    "source": "자본시장뉴스",
     "published": "2026-12-13T13:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "m-i.kr",
+    "companies": [
+     "KGM"
+    ],
+    "topic": "실적·판매",
+    "domain": "jabon.co.kr",
     "coverage": 1
    },
    {
@@ -44,28 +59,25 @@
     ],
     "topic": "자율주행·SW",
     "domain": "news.einfomax.co.kr",
-    "coverage": 7
+    "coverage": 6
    },
    {
-    "title": "현대차·기아, 인도 연간 판매 90만대…“진출 30년만”",
-    "link": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003249",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TVkl4SExnNmY5UTNFNnU1RUktMU02b0UwZ2R0d0pRUHU5RWdfd25wNTFYem5ENkJrcjZreWVESkxlSVRRSDlXVUFRRmpRQnNUYmFQa2R5NlBOcmRqQ1l2ZFpmaFNNdy1USWpxOGFnNGdsRURJ0gF0QVVfeXFMTVNWSXhITGc2ZjlRM0U2dTVFSS0xTTZvRTBnZHR3SlFQdTlFZ193bnA1MVh6bkQ2QmtyNmt5ZURKTGVJVFFIOVdVQVFGalFCc1RiYVBrZHk2UE5yZGpDWXZkWmZoU013LVRJanE4YWc0Z2xFREk?oc=5",
-    "source": "IT조선",
-    "published": "2026-12-13T12:02:04+09:00",
+    "title": "\"오피스텔 비상\"…카리프트 지하 전기차 충전 막는다",
+    "link": "https://www.hankyung.com/article/202612136344i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVkpYLVYxRWdRMGQ4REUtaldrTGVIZjh6dWp0YjkyZXB0dVExRFVmakpBSHZWMzJhVjRCelplSjFFbWZzODF2WE5wMjhQcXVlbFZlV3R3eFhrdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-13T12:00:10+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "it.chosun.com",
-    "coverage": 12
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hankyung.com",
+    "coverage": 1
    },
    {
     "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261213024800003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEU9IBYEFVX3lxTFBzVlYwNlFRWUt1MFZUMUszSkdkbXg1U19SQ3ptNFZJcVR1SzM4Y2hia3c2M1lYQU9CcklsNEVnaGVQeGdQTWpTTldMUXo3WHBkeDVjOVo1d2ZZbFVpTVpEUw?oc=5",
+    "link": "https://www.yna.co.kr/view/AKR20261213024800003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-13T11:48:23+09:00",
     "category": "domestic",
@@ -89,17 +101,17 @@
     "coverage": 2
    },
    {
-    "title": "‘운전자 없는’ 자율주행택시, 국내 최초로 상암 DMC 달린다",
-    "link": "https://www.khan.co.kr/article/202612131115001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DeExESEgtVFhnYXNJT0xON2R5Z0JibS1MNDJJcGtnLUJDR294X3lHckdXS1J5RWpzdlNxWlZMSURlMGlIVnAxY09hc1RJM0xDZ243Q3pYT1Nldw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-13T11:15:00+09:00",
+    "title": "서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째",
+    "link": "https://www.yna.co.kr/view/AKR20261213003100004",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50eVB5Sk9oRE0wcjAxeDlhMk40YkM0VS1RTExSS2p3NzNKQTZiNmVPWk41THY0ank1SVdvaHlybElDQWxsN21HZTduQURCYTlxMFBXc056U0tqa1nSAWBBVV95cUxQaTJsaEs1MnJ0dERCb19OcGhDSFNONE0zOFV5SDA1RHBEMDFTSG5VMFVHZW5EVWlyZTVmWEFqSU9zUEpvdU1qekpaVTlIeEkwQmNfdHJKMzVfX3N2c2wxa1Y?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-13T11:15:03+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "khan.co.kr",
-    "coverage": 12
+    "domain": "yna.co.kr",
+    "coverage": 21
    },
    {
     "title": "韓 자동차산업 설상가상 … USTR 대표, \"한국이 싼 중국산 써서 세탁\" 정조준",
@@ -112,7 +124,7 @@
     "companies": [],
     "topic": null,
     "domain": "biz.newdaily.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
@@ -128,39 +140,42 @@
     "topic": "로봇·모빌리티",
     "domain": "hankyung.com",
     "coverage": 1
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/newcar/estimate?Model=4586&Trims=98945",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WlJQMUhZdVc5QjJHRGRsaHlTbENxMlhXZWJ1OG1JbjVjQlJqdFVWbTcxdktUV0FEcEdQNDFmb2trZ1pxZzJybUhYa2dxaHdJbGh1VXpWYjRSMW5fTW5IM3NLVGNyZm1KbHNQaXpPTQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-13T06:20:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
+    "title": "Auto industry slump gives booming defense sector a hiring boost",
+    "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YTNscDJVQ0NhQWlyUm1vdVRVZ0UweVZGakF3X3k5blc4b2RVWnRQeE1HQ0kwYlNWZG83eUhqSFczTkY0Qk50LTlTMHRvSlV6RTNIZTlheFBPWEpDX3U1VDNZOGdhNTRXMUVhNtIBckFVX3lxTE92cVFvQndYdjJjQk1ja09ZN1VhdnBpa3FyWm5BOFJyLW1SVXhzdUl5clR2NFdHVkJQcjJIS1o2RHIta29jM2FLVUVtU18zb2RDa0p6MlNJLWlRd3JkZExPTUp4eUVjWE1WclQwaGczS0hzQQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-13T15:00:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
+    "title_ko": "자동차 산업 침체로 호황을 누리고 있는 방위산업 부문에 고용 촉진",
     "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
+    "summary_ko": "독일의 자동차 경기 침체로 인해 방위산업체들이 생산 확대를 위해 경쟁하면서 숙련된 인력을 찾는 데 도움이 되고 있다고 탱크 변속기 제조업체인 RENK의 CEO가 CNBC에 말했습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQblc4VnhGSlJUYi03YzBLM2d4VTUydklaU1I0dHJpMWNYNWkxbnJlMG1aMUxrR0dEc2p2MWZVdmdxVnZTNHF4bjhoZ21IWlJhb0hsNnZqNlNocmduMmRpRDhhQ1VBWW14M2pMbjZMN0tGNFNFWU9sczBURGxRUTJtcXRlNFFqbkN3WGFfX19MT0EzSWhsdUlKV1BSQUtHZw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-12T07:48:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국, 전기차 12개월 동안 ICE 차량보다 많이 판매",
+    "translated": true,
+    "summary_ko": "완전 전기 자동차는 12개월 동안 중국에서 휘발유, 디젤, 기존 하이브리드 자동차보다 많이 팔렸고 11월 판매량의 절반 이상을 차지했습니다.",
     "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
+     "2026년 11월까지 BEV는 신차 등록의 41%를 차지해 ICE 차량을 앞섰다.",
+     "11월 BEV 판매량은 휘발유·디젤·기존 하이브리드의 약 두 배에 달했다."
     ],
     "companies": [],
-    "topic": "전기차·배터리",
+    "topic": "실적·판매",
     "domain": "electrek.co",
     "coverage": 1
    },
@@ -231,28 +246,6 @@
     "coverage": 1
    },
    {
-    "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-    "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDkzZW0wWFRBSlhXUFh2ZDdKUEJnT2tkZlpPOGdoODhlLS13ZDc4MWdaV0pqV3FndzNKVm1yLVpkVWp0ZkFrSlBtaHItYlduR1J2QTRqQWtVaHBacHJIYjhKUzhrV1k2bW1UeE1ISjE2cTVaejBhckNzVVNJaTNJbXdabFBhVGtVZmo0eHlFanhpVXl6TUt1dXJxQXM?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-12T04:22:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD Ti 7, 디펜더 유사 디자인으로 영국 출시",
-    "translated": true,
-    "summary_ko": "BYD는 또한 멕시코에서 바다 건너 디펜더 같은 SUV를 출시했습니다. Ti 7은 MXN 118만 달러(약 59,500달러)부터 시작하며, 순수 전기 NEDC 범위는 115km, 결합된 NEDC…",
-    "points": [
-     "BYD Ti 7은 유럽 판매 금지 대상 차량이지만 영국에서 출시해 경쟁력 강조",
-     "플러그인 하이브리드 파워트레인으로 402hp 출력과 4.8초 0-62mph 성능 제공"
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
     "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
     "link": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
@@ -297,6 +290,26 @@
     "coverage": 1
    },
    {
+    "title": "How Much Winter Range Can You Save By Preheating Your EV? Quite A Bit",
+    "link": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY3doSmNqY2dZRDRQVVpHU3U4X0JYYk1ZYkpiemFwSHV2V01nS3d3ZHJ3azZubjh3alRMeVEzZzVHR0NTcENFWlJaZVE0bF9tZTZoMXYxZ0lrZldxcWR1c0k3blUzdVFxTlRLOFhJYVJUR3Bv?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T02:38:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EV 예열로 겨울 주행 거리 88마일 늘어",
+    "translated": true,
+    "summary_ko": "Green NCAP는 영하의 온도에서 21대의 전기 자동차를 테스트한 결과, 예열을 통해 반복적인 짧은 여행을 통해 예상 겨울 주행 거리가 최대 88마일까지 추가될 수 있다는 사실을 발견했습니다.",
+    "points": [
+     "영하의 온도에서 전기차 예열 시 겨울 주행 거리 최대 88마일 증가",
+     "Green NCAP가 21대 전기차를 테스트해 결과 도출"
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
     "title": "Volvo Cars shares fall as CEO says it faces critical situation",
     "link": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
     "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
@@ -317,28 +330,6 @@
     "topic": "인사·경영",
     "domain": "reuters.com",
     "coverage": 3
-   },
-   {
-    "title": "Volvo Car Flags More Cost Savings Efforts After Report",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-11T23:08:50+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "볼보 자동차, 비용 절감 노력 확대",
-    "translated": true,
-    "summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
-    "points": [
-     "볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
-     "CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
-    ],
-    "companies": [
-     "볼보"
-    ],
-    "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 1
    },
    {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
