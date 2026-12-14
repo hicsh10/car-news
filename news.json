@@ -1,28 +1,81 @@
 {
- "updated": "2026-12-14T16:50:15.733010+09:00",
+ "updated": "2026-12-14T19:14:16.408001+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차증권, 소비자중심경영CCM 사업자 재지정",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-securities-ccm-certification-renewal",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkZqVmVZcm9jSi1JdmctakJPT0gtY25YYWlTUHRkRFpOTjFRYzBWbjAwdmlOdGczODFDSEN1SEkzTkRxMWZPVG10VVlsTmlQVUMyM21vVU81VS1QUUExM0dfVENyT2JqOFIwLU1WM0dYMExOVWRyNGJVbGZWdW5XNXdQOUQzRjBISWR6WFpJVG13N19obzZz?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-14T16:43:14+09:00",
+    "title": "\"전기차 세액공제 효과 전해지도록\"… 현대차·기아, 정부·업계와 이행 약속",
+    "link": "https://www.hankookilbo.com/news/article/amp/A2026121411510002018",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pRW56RnVrbnNvT1d3Z0ZnbDZZMFRMYzBHc2RMVzgtbjhVVElCamFLS2xrQU1ZcFhmMGphQjlaQUdHZXFHc3YxbXhCZXFtQkxpSGpmQUFhWVI2c0xKOVM2RllrREZpN2xSRDZqbW9NbVVRdEHSAXNBVV95cUxNaUVuekZ1a25zb09Xd2dGZ2w2WTBUTGMwR3NkTFc4LW44VVRJQmphS0tsa0FNWXBYZjBqYUI5WkFHR2VxR3N2MW14QmVxbUJMaUhqZkFBYVlSNnNMSjlTNkZZa0RGaTdsUkQ2am1vTW1VUXRB?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-14T17:20:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "현대차",
+     "기아"
     ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 4
+    "topic": "정책·규제",
+    "domain": "hankookilbo.com",
+    "coverage": 1
    },
    {
-    "title": "전기차 구매부담 덜고 생태계 키운다…현대차·기아 8.5조 풀어 '상생'",
-    "link": "https://www.mt.co.kr/industry/2026/12/14/2026121413354146501",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJEbVRFSnFRZFZ0TjFNY0JOQklFcXhZc19BMDA5NlZwTTdzMmx1eWlxTnloWjlFbkVQS21KR0NXS3BnbHlvbDRuZ0dFeXJpc25JN2VOSnpFRFJ4M211VjZWRmMyYXZ3ZHBXTtIBckFVX3lxTE1sNTBNMHRjVFFZaFVXQ3Y1SHU3dW5JRHhBcEp6RVptQlRFMFEzNVU2WllKUldZeXdJLWUtd0N1cDRDcm01YXVHQzlxbjh5ZXFXZWVqbVN5QnBfTnZzVjdTcXRzSkdvZ1FZMFpoSEhyWXZ2dw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-14T16:23:55+09:00",
+    "title": "오토노머스에이투지, ‘하이브리드 E2E’로 2028년 무인 자율주행",
+    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612141710228720253",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxZnJRdUhVa1YxdHl1VTlOM3MycTV1cmxxbGJyN3JrbXBxc1d3c1pHNlo1VER6eUtaeWdUTzBrQTlhcktVWE9SbUxISTFITGJUWVBKRzRDMjh0VGYzUVJ5UXFVd1pEVTdMOEtlamVKaHN3Y0k?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-14T17:11:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "m.dnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "운전석이 텅~ 상암서 '무인 자율주행택시' 무료 운행",
+    "link": "https://mediahub.seoul.go.kr/archives/2020354",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44LUdZdEJEUy1icV83ZFh4MEkwMnRhVllaRFJNYnVVUllzbWdpMkp1cElBRTRjZE9neDB2M3V2VXhkdG1fUnZhN2pkY3VOQUpBRS1YZU9VT0M?oc=5",
+    "source": "서울특별시",
+    "published": "2026-12-14T17:05:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "mediahub.seoul.go.kr",
+    "coverage": 2
+   },
+   {
+    "title": "​[2026 산업결산] 해외 생산 확대 속 K자동차…국내 생산·수출 경쟁력 확보 과제",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/202612141332196522112616b072_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnRZcHE2bXEyYk02Y3E3T0l0bXlsNzRYRzVzYkZaWjF3SkI4YW4xTXBZZm1qUkRYU01iZUtfZ1l6OEdfVlIydVk5NmlmYnk3ZXU1Nm9kcWlQMnJYZHpCT2otUnY5Rzg4dkpHSGRJMndSUmIxdzJQdGU5blpFTnhxNTJOU2U?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-14T17:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "한국지엠 미래대응위 첫발··· \"내년 신차 확약이 미래의 가늠자\"",
+    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327749",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTTURzOVJMd1pLUHVkU1YxWEdFUXVTUHQ2RFRIRmpvdjRIQjhUcFdmMGhBMExVNnFyQlFLU01VV3FGdGlEQnhIVnhwQkVMR19JeFEtekoxdDB1RG5JeDZhb3BmajBZWWlWN3RxakZBRWg?oc=5",
+    "source": "인천투데이",
+    "published": "2026-12-14T16:47:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "incheontoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 산업통상부, KAMA 전기차 생태계 경쟁력 강화 이행 MOU 체결",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-kama-ev-ecosystem-competitiveness-mou",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0xNSFY3T3pKVzQwR0UzdWFZaXlpSDRIbGQyZXdmM3JHdWI3UkFCMnA4OHJrWERvYzFtQVZCaFFneGQxTE10M3dQQnhhejhYTGFHQmJjOTBza3dxdW1ZQU11Xzhhalg5aVAwaFBEUDJYbkNoNXo3Mng5RTRXV0VSQzFCdDFIVHNiMnRaLWhsNzJlV2wxUEFsTWNBMGNGZ1FHSHdvbDZUMGo?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-14T16:44:27+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -30,8 +83,8 @@
      "기아"
     ],
     "topic": "전기차·배터리",
-    "domain": "mt.co.kr",
-    "coverage": 1
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 25
    },
    {
     "title": "중국차 막으면서 기술은 필요…美 자동차 산업의 역설",
@@ -47,81 +100,31 @@
     "coverage": 1
    },
    {
-    "title": "中 자동차 공세에 좁아지는 설 자리…현대차그룹 ‘700만대 방어’ 과제로",
-    "link": "https://www.ddaily.co.kr/page/view/2026121413471333039",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TzA3YUczWjM3dGZZYWxlMW9XMmh1OWV3T0tta1UwRURnaVUxanNvNlRDcFhnd3NCUmlCMUxvdV9GREtpb1VwWk5FNmtaeTRPa0JsUUtNNHdNSWg0dGxXejFlVks?oc=5",
-    "source": "디지털데일리",
-    "published": "2026-12-14T15:54:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "ddaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아·테슬라 중 뭘 사지…사양·출고시간·가격이 갈랐다",
-    "link": "https://www.hani.co.kr/arti/economy/car/1291901.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QT1NzejFqQ2NoMnpCT0EzT0pjTGV1UWpybmpFUlFFSm1sVE82SjBZSnNneTU3NVBhNHM0eUlnT25PNlNZNUJ1S3U2aGJJenUwRXhYWUxJVzYxRkFNNHRrMWNB?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-14T15:25:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아",
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "hani.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차에 뺏기는 안방…정부, 현대차에 가격 경쟁력 압박",
-    "link": "https://news.mtn.co.kr/article/2026121414443091800",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRlhxNHVyWF9tQU85bFZCVzFmb2xaV2lLd1A1NDNVN2trd2pRcWRaYUVzNHQ2dDI3WkFERkRmcDI2UmU2R3oyQVdSWHNRR2k2S1llRWxFTi1ST2NmQ0tZ?oc=5",
-    "source": "MTN 머니투데이방송",
-    "published": "2026-12-14T15:08:37+09:00",
+    "title": "“향후 2~3년이 골든타임”…현대차ㆍ산업부 손잡고 전기차 구매 부담 낮춘다",
+    "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612141330151410178",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yNWVURmhQVEpSb0FYbjVKbFBzc0RFeHB1QmF3QXBWbHROZk4xdTVaZDNvemVNekYyZEh4VkQtYmp5cGdzVWdOMnFCN25mVHJzVEZoOWhWVDlxcWZmbnJIUzdJSlFkSFdEeUdWY2NCOWdTUlU?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-14T16:08:05+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": "정책·규제",
-    "domain": "news.mtn.co.kr",
-    "coverage": 2
+    "topic": "전기차·배터리",
+    "domain": "m.dnews.co.kr",
+    "coverage": 4
    },
    {
-    "title": "현대차·기아, 서울시 자율주행택시에 ‘셔클’ 플랫폼 적용",
-    "link": "https://www.autoview.co.kr/ko-kr/articles/102916",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qbVdmbl9MQVpJZEtCektGTUh1MXZmaGVZZU9oUnMyb0hxdkZ0WW5HNU1mYjNwSjd3LWR0dWZCYkFqdTV4UVlzeEZzMDJ4a3NCXzB3cnZuNTJla2Z2?oc=5",
-    "source": "오토뷰",
-    "published": "2026-12-14T14:59:00+09:00",
+    "title": "글로벌 AI 속도전 밀린 독일 자동차 업계, Tier-2 데이터 공백에 ‘자율형 공급망’ 난항",
+    "link": "https://www.techdaily.co.kr/news/curationView.html?idxno=30635",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FYkF1bHVXb0ZzcjUxVmtsZkItWURVUnVfUDIxRW1LV01KV3R6eDlnM29JMElXQi05aXFEdHl3cGVkZEZHZUY0Qm9ldENKZGJQdlN3WWlKSWJfM21wSTg1RDVpNm1PUVE0Vzh5bEFEVQ?oc=5",
+    "source": "테크데일리",
+    "published": "2026-12-14T15:35:24+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
+    "companies": [],
     "topic": "자율주행·SW",
-    "domain": "autoview.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "전기차 다음은 SDV…정부, 현대차와 자동차 산업 체질 바꾼다",
-    "link": "https://www.greened.kr/news/articleView.html?idxno=357395",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52eUh1TGJ5RWx6NWNzaUNuV2dqRFVueVloOHpoYi11QVlreFVuTnRLYVNMWDVWczJsZlV0RlF3d0pTZTVxQnBvUklHdWVYaU8tTU9mQVZYQlB6N0V1dk15dzQ2eWYxcUFF?oc=5",
-    "source": "녹색경제신문",
-    "published": "2026-12-14T14:29:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "정책·규제",
-    "domain": "greened.kr",
+    "domain": "techdaily.co.kr",
     "coverage": 1
    },
    {
@@ -136,39 +139,45 @@
     "topic": "전기차·배터리",
     "domain": "electimes.com",
     "coverage": 1
-   },
-   {
-    "title": "현대車 , 베트남 신차 판매 두 자릿수 증가…11월 3,800여 대 전월比 12.1%↑",
-    "link": "https://www.insidevina.com/news/articleView.html?idxno=44740",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LalJPLTUtRDhIZHV1dGFCWlN3dUlqM25XdnF2ZW84RG04bHhjZEtqUEFvV0QyVFdQZjBxUzFwSVZXV3FzYVdKVklNMUhMdGNYSFEyTmVCRVdOSHNEYTR1VDRuUFl2a3dIUVVRRA?oc=5",
-    "source": "인사이드비나",
-    "published": "2026-12-14T10:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "insidevina.com",
-    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
-    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-14T15:50:50+09:00",
+    "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVlJbUpxSWNTVy1TNkhyenpQQzhxd2owZnJ4M3JDdV9QNDdOS3lTb3hHMGc5Qlh0Qm14UklWeTN1WlRjVnVUTnp3cU9mME05R2ladEZkbzItdEFCQVFTOUI4b0hfYlVpQ1JtbTdGbWNXa2JHMkVnQXlnQ0lHTnY2SmE3Q2xLdlJLVWpheVJNRE5aSVJfWl8yMnNyRWtJRTNiQVlNTUVkR1RDdjMwUDlXdQ?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-14T17:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "title_ko": "닛산, 자동차 제조사가 턴어라운드를 추구함에 따라 개선된 스카이라인 공개",
     "translated": true,
-    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "summary_ko": "닛산 자동차(Nissan Motor Co.)는 궁지에 몰린 일본 자동차 제조업체가 상징적인 스포츠 세단이 수십 년 만에 최악의 금융 위기를 극복하는 데 도움이 될 수 있기를 희망하면서 스카이라인의 새로운 모델을 출시했습니다.",
     "companies": [
      "닛산"
     ],
     "topic": "신차·제품",
-    "domain": "motor1.com",
-    "coverage": 1
+    "domain": "bloomberg.com",
+    "coverage": 3
+   },
+   {
+    "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hails-tesla-rival-073815405.html",
+    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhkRDJHSklWaG1CRUpRNk5sa041Nml5OHNiWGVUUnE4SENUX1NCRFRjMWpzc0NQaTVRV0pRN2hydGtDeFN2T2dsNlZYT01kNmFnNTB3S2dRNXdReF9vNzBEMHBKWVczOG5FWVFCMHVvbVZRQ29vNG9oU1IzVF9xeVQwUGdFTXRPd2ozRC1XTWFVRXk5X01wTGp0ZXY?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T16:38:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Michael Burry는 Tesla의 라이벌 BYD를 세계에서 '가장 유리한' 자동차 제조업체로 환영합니다. 그의 최고 홍콩 베팅에서 '엄청난 상승세'를 확인했습니다",
+    "translated": true,
+    "summary_ko": "'빅쇼트' 투자자 마이클 버리(Michael Burry)는 홍콩 주가가 52주 최고가의 절반 수준으로 거래되면서 테슬라(TSLA)의 라이벌 BYD(BYDDY)를 세계에서 \"가장 유리한\" 자동차 제조업체라고 불렀습니다. 그는 또한 \"엄청난 ...",
+    "companies": [
+     "테슬라",
+     "BYD"
+    ],
+    "topic": null,
+    "domain": "finance.yahoo.com",
+    "coverage": 2
    },
    {
     "title": "Great Wall’s US$624 million rebate sends shares in Chinese carmakers higher",
@@ -186,7 +195,7 @@
     ],
     "topic": null,
     "domain": "scmp.com",
-    "coverage": 2
+    "coverage": 3
    },
    {
     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
@@ -209,46 +218,44 @@
     "coverage": 1
    },
    {
-    "title": "Hyundai Motor India hikes vehicle prices by up to 30,000 rupees",
-    "link": "https://www.reuters.com/world/india/hyundai-motor-india-hikes-vehicle-prices-by-up-30000-rupees-2026-12-14/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjE3Y0ZWbE9iVUN3YS1vYXhmMkM2b2Q2SGRBRklvUGFydmJQT1pEWXlROTFfQzlaQVh3a0JIcVNobExLYTZuSDBPYWU2cElQYlFlOVpTbXBnZTdxRFphOWROZGkzRm4zcTVROWR5NG5lcURyVmR2VHRPS2ItcFNJOUJIbDBNLWNqb09zSlZHZnZYWVVjZlJyMEN5NXQ2MWhCZ0J2WThVdDRESlk?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-14T14:09:43+09:00",
+    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
+    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-14T12:27:30+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차 인도법인, 차량 가격 3만 루피 인상",
+    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
     "translated": true,
-    "summary_ko": "현대차 인도법인은 월요일부터 2027년 1월부터 차량 가격을 최대 3만 루피 인상했는데, 이는 자동차 제조업체들이 비용 상승을 전가하려고 노력함에 따라 올해 6번째 가격 인상을 기록했습니다.",
+    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
     "companies": [
-     "현대차"
+     "닛산"
     ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "현대차 인도법인은 2027년 1월까지 차량 가격을 최대 3만 루피 인상했다.",
-     "이번 인상은 자동차 제조사들이 비용 상승을 전가하려는 움직임에 따른 올해 6번째 조치이다."
-    ]
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
-    "title": "Lamborghini Recalls 47 Temerarios Over Potential Fuel Leak Risk",
-    "link": "https://www.motor1.com/news/818353/lamborghini-recalls-47-temerarios-over-potential-fuel-leak-risk/",
-    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUN4ZUYySmFaWkxEaFpIVnY3UXY5b0l1V0o2NS1zbkozbDdJcFE3ZmMzS2IyV2FTSjAtMlZqUUlPNXEwZnl3eWZmems2ZHIwU3RuTFdIbzIyM3NfZkEzeTY2dFo0TjNUV2NhNHVYMkFVUlNNbzdpcTBuNGgxbjVOVjZkVGNWeGRqQ0s0bGFNWGRkWTlQYWNwSU1Ua3MyMzl4?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-14T09:09:31+09:00",
+    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGpFeU1xcjRUNTdHa2k2Y0tsM0lxR3dlVFhhbFVoVEFPYmo5Y2JvX2hlR2VIcWpkaVpRbkdya05KZXZuaWdRNEdhdjFzUTZLcC1ybnpkSERmTHB2UXBhZnNENDdxaEJqTnhqMmJ2Z2g4cFMtZ0FvNWx3Rkw3cm9yRkRYcDZpMHhBRGxpQWQ2VzNCa3JnWVBldWRzV1N6Tjc4RDRsXw?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-12-14T02:05:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "람보르기니, 연료 누출 위험으로 테메라리오 47대 리콜",
+    "title_ko": "Rivian, 자율주행 기술 개선에 성과 나타나",
     "translated": true,
-    "summary_ko": "소유자 통지는 2027년 1월부터 시작되며, 람보르기니 딜러는 47개의 테메라리오의 연료 시스템 연결을 무료로 점검합니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "motor1.com",
-    "coverage": 1,
+    "summary_ko": "미래 교통의 허브이자 그 어느 때보다 AI가 그 안에서 수행하는 역할인 TechCrunch Mobility에 다시 오신 것을 환영합니다.",
     "points": [
-     "람보르기니가 연료 누출 위험으로 테메라리오 47대를 리콜한다.",
-     "소유자 공지에 따라 딜러가 연료 시스템 연결을 무료로 점검한다."
-    ]
+     "Rivian, Point to Point 기능을 다음 주 조기 액세스 고객 대상으로 출시 예정",
+     "Rivian, AI 기반 운전 모델 개발로 2028년 로봇택시 배포 목표 설정"
+    ],
+    "companies": [
+     "리비안"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "techcrunch.com",
+    "coverage": 5
    },
    {
     "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",
@@ -312,49 +319,29 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 9
+    "coverage": 10
    },
    {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
+    "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
+    "link": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YczFhajk2NlFjRVRKUkZ0aVF2azJWdGFjZFQydVRGTTJuRTQ5TEZWT1RvNzI5M292bDJmRTNQaHFjMkFHX0ZvMmliN3djS0MyMkpPUUlpUUdKcFpfTlZqYUdaQ2tqUWotLXB0S2NoLW0tMjltS0tKN2M3QQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-12T22:03:41+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
+    "title_ko": "중고 쉐보레 블레이저 EV 가격 급락",
     "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
+    "summary_ko": "중고 쉐보레 블레이저 EV는 거친 다이아몬드가 되었습니다. 감가상각으로 인해 Chevy의 Tesla Model Y 라이벌은 큰 타격을 입었고 중고 모델의 가격은 새 모델의 절반도 안 됩니다. 최저가 모델…",
     "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-    "link": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0R3ZmVqV0lCb05GSFpIampJLUx3aWh1OWV3OXdBNzgwNXo4eTJBcXBKR2Z3bVFudEZkY1NyWnZuS3Q1TjBvVmRhanJISTdUcUQyWVR6cXBMOVNqeTZTcUx6M2xLSWthRkFUN2RkNTg1c05tVlNBX0tHSHRkRmNkaGF6S1RBeGduQjExRjdBTjFkRjFJNE45VjZNWnhBeVktSFF2aVZkcXZLQQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T00:18:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Zeekr, 100만 대 판매 달성하며 남미 진출 준비",
-    "translated": true,
-    "summary_ko": "이번 주 Geely 소유의 Zeekr 브랜드는 YTD 판매량이 80% 이상 급증하면서 전 세계 배송 100만 건을 넘어섰습니다.",
-    "points": [
-     "Zeekr, 올해까지 100만 대 판매를 달성하며 글로벌 성장 가속화",
-     "르노와 협력해 브라질 시장 진출, Zeekr 유통 확대 계획 발표"
+     "중고 쉐보레 블레이저 EV 가격이 새 모델의 절반 수준으로 하락했다.",
+     "감가상각으로 인해 Tesla Model Y와의 경쟁에서 큰 손실을 입었다."
     ],
     "companies": [
-     "지리",
-     "르노"
+     "GM",
+     "테슬라"
     ],
     "topic": "실적·판매",
-    "domain": "electrek.co",
+    "domain": "insideevs.com",
     "coverage": 1
    }
   ]
