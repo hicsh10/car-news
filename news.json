@@ -1,31 +1,89 @@
 {
- "updated": "2026-12-14T21:27:33.493176+09:00",
+ "updated": "2026-12-15T08:54:12.291584+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "전기차 배터리 잔여수명 내후년 표시 의무화…중고차 시장 활성화 기대",
-    "link": "https://edata.ekn.kr/article/view/ekn202612140006",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95QTlxSFBIUUxPanU4Um1aTzVSOHVZT3U0aURjb1lERXRGQi1nVVNKbnJfQXFyNVhaYUVLNjVQRWZkMXFOQWtwWUx5bWpLVjV3TUpUU0U0RHBVUjdKUGc?oc=5",
-    "source": "기후에너지데이터뱅크",
-    "published": "2026-12-14T21:10:02+09:00",
+    "title": "차봇, 신차 추천부터 금융 비교까지…‘AI 카파인더’ 출시",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01987686645678848&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0xxdlNQT3cwUWlpZFpqaXBORDZ2QlRGVktYT3RGQ3lGcFB3UDUyVjFMTms0Ymt6Zm5rTnlHMEFubW9IT1c4di1uOVBVU3pWTWNxM2RMQnFDZEwtZjFVYVNaX21YWV9RdnVOSUpreTc2c01aZVo1ZFdkYUo0d1JrQw?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-15T08:44:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "edaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "리비안 최고경영자, 5년 내 자율주행이 차량 구매 기준 좌우 예고",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121507285580942bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUlVTnNWM3ZpZXg5eUtobWw2MHZIMGFPVUwwZEx0eERVeWtBeDkwS3FNbXlOV0xneWdaQVRLdENZanN4anRrVTFtemJsRXFZcXVidDRMczJINm5yQm04S3ZrOUxDU0NWaUdrQUc2LVN5ei1RUHpucDJzTFQ2c0JjUXBB?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-15T07:32:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "리비안"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "[초점] 전기차 120만대 시대, 보급 넘어 산업 경쟁력·안전·에너지 융합으로 대전환",
+    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206138",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QUmlDTWxZTllMQXBqZ2FfWGVpekJ5ejBYWHZhLWhDOHBfbDRNNnNib1JPRGVNZ2wwWG1iUU5rSnU4MkZqOFZJZ0dRZ090OTRzcGIxamJCNGQyT1gtQnc5OUpmcXM4dzVUdjBiblhVdG1vZw?oc=5",
+    "source": "에너지데일리",
+    "published": "2026-12-15T07:00:06+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "edata.ekn.kr",
+    "domain": "energydaily.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "[글로벌 이슈K] 볼보, 전기차 매출 늘고도 '적자'…현대차·기아에 던진 경고",
+    "link": "https://www.newspim.com/news/view/20261214000768",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PM1RrcXRKR1VsWjB3TjdZTkZ1Z2pJemdjVVZzcldpWkF2OW80a1JybEpUcENMSzVRcG9SM3F5U1FETnJMa2RDN0ptdU9xdlhZWU5OX0tvcDg5cUZn?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-15T06:04:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "볼보",
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "newspim.com",
     "coverage": 1
    },
    {
-    "title": "'부품 세탁 지적'에 완성차 업계 긴장…공급망 경쟁력 숙제",
-    "link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1454044",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OeHlMaG9QRjVjcWVfVWNxVDl6dDg0dnY2ZnBpZllWVDdwSWZ6N2JkVW5tM3NyOUpYVm9EY28yMVNkczdlNHR0VWpLVlg3WlRuOU9iQU5GTGxMeVNxTHFqVjZCS3kzS0xqcEJwRjdRT1YzTnlS?oc=5",
-    "source": "연합뉴스 한민족센터",
-    "published": "2026-12-14T20:06:12+09:00",
+    "title": "'100만원 더 내고 타겠네'…연말 다가오자 계약 몰리는 車",
+    "link": "https://www.hankyung.com/article/202612148965g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhQjhlMWZaQ0tveDFxdkpTV3BNcFdZNWRhMjd6TzcxZlprVjM4UzRwLV9Rc016U184NzVHZE5hSl9ocXNEeUlZMzdQMVIxbExQTWdYX1BlQ3ZOZw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-15T06:00:11+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "koreancenter.or.kr",
+    "topic": "실적·판매",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇 올인",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121421560188032bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUlNlVzBpLTYwbDFxSUN2NUpKREx1U0wtMFIzbUpJMmIxcDRUWTBFVFpNNFQ4SU1sN3lIakZOZnExSEVmZ0JLQTIyajh3QVhJV3kwLXVRaWU5anVxd1gzMkQ1OUJxWGk2RGRUTklvQW05MlFxeWFYZHA5RWY0ZFBDcTF3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-15T04:10:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -42,40 +100,11 @@
     "coverage": 1
    },
    {
-    "title": "거세지는 중국 전기차 글로벌 공세, 국내 자동차 산업 경쟁력 강화 시급",
-    "link": "https://kidd.co.kr/news/248481",
-    "gnews": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qSE5zUFd4NnpSUVp4RkVpclNnY0JqaEhvUHZKUTR5TG04SjUyTjhrSGo1SHBNNzVEcEZtb3lodzc1MmJo?oc=5",
-    "source": "산업일보",
-    "published": "2026-12-14T17:39:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "kidd.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 전기차 생태계 상생 지원 늘린다",
-    "link": "https://www.hankyung.com/article/2026121491921",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlUFM2RnJVQVp1Z0JmeVo1UUVwZVBhbUI3RlNVMjZOLW9UT3owLXgtUHJjTUhkTUlRUDl4bE9BdHJaRTdCcW9EY0lRR1VrSUo0ZUdFNzdQWWt0UQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-14T17:38:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
-    "coverage": 6
-   },
-   {
-    "title": "현대차, 기아에 밀리고 테슬라에 치이고…내수 경쟁력 시험대",
-    "link": "https://zdnet.co.kr/view/?no=20261214165218",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vZlZNQWtEV1BIYWF1Q0JUenlicFBlR3lBeFh3RURVR0w4Ty1WVkZlR2tkWTB6cXJoekV6dnlPVTU2M21vZjZSTVJkOW1uZl9nVDVCSDJn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-14T17:21:23+09:00",
+    "title": "현대차·기아·테슬라 중 뭘 사지…사양·출고시간·가격이 갈랐다",
+    "link": "https://www.hani.co.kr/arti/economy/car/1291901.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QT1NzejFqQ2NoMnpCT0EzT0pjTGV1UWpybmpFUlFFSm1sVE82SjBZSnNneTU3NVBhNHM0eUlnT25PNlNZNUJ1S3U2aGJJenUwRXhYWUxJVzYxRkFNNHRrMWNB?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-14T19:33:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
@@ -83,50 +112,9 @@
      "기아",
      "테슬라"
     ],
-    "topic": null,
-    "domain": "zdnet.co.kr",
+    "topic": "실적·판매",
+    "domain": "hani.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "운전석이 텅~ 상암서 '무인 자율주행택시' 무료 운행",
-    "link": "https://mediahub.seoul.go.kr/archives/2020354",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44LUdZdEJEUy1icV83ZFh4MEkwMnRhVllaRFJNYnVVUllzbWdpMkp1cElBRTRjZE9neDB2M3V2VXhkdG1fUnZhN2pkY3VOQUpBRS1YZU9VT0M?oc=5",
-    "source": "서울특별시",
-    "published": "2026-12-14T17:05:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "mediahub.seoul.go.kr",
-    "coverage": 3
-   },
-   {
-    "title": "한국지엠 미래대응위 첫발··· \"내년 신차 확약이 미래의 가늠자\"",
-    "link": "https://www.incheontoday.com/news/articleView.html?idxno=327749",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTTURzOVJMd1pLUHVkU1YxWEdFUXVTUHQ2RFRIRmpvdjRIQjhUcFdmMGhBMExVNnFyQlFLU01VV3FGdGlEQnhIVnhwQkVMR19JeFEtekoxdDB1RG5JeDZhb3BmajBZWWlWN3RxakZBRWg?oc=5",
-    "source": "인천투데이",
-    "published": "2026-12-14T16:47:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "incheontoday.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차증권, 소비자중심경영CCM 사업자 재지정",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-securities-ccm-certification-renewal",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkZqVmVZcm9jSi1JdmctakJPT0gtY25YYWlTUHRkRFpOTjFRYzBWbjAwdmlOdGczODFDSEN1SEkzTkRxMWZPVG10VVlsTmlQVUMyM21vVU81VS1QUUExM0dfVENyT2JqOFIwLU1WM0dYMExOVWRyNGJVbGZWdW5XNXdQOUQzRjBISWR6WFpJVG13N19obzZz?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-14T16:43:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 5
    },
    {
     "title": "중국차 막으면서 기술은 필요…美 자동차 산업의 역설",
@@ -140,48 +128,161 @@
     "topic": null,
     "domain": "zdnet.co.kr",
     "coverage": 1
+   },
+   {
+    "title": "[단독]제네시스 GV90, 20일 만에 1500대 계약…절반 '2억원' 네오룬",
+    "link": "https://www.news1.kr/industry/auto-industry/6386017",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96b0lERzVHdGVxZVg3RVpQWEZCYjg3S0tHYmN6bTRfYnFZUkZna0tCRHp2b0d6Zmx1aE5LbUxEZlZzd1BuQTNadFRYazgtWnRRdXpqQVlaVUtieElxQXk4WQ?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-14T15:10:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": "실적·판매",
+    "domain": "news1.kr",
+    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
-    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-14T21:12:29+09:00",
+    "title": "Lucid vs. Ferrari: Which Luxury Automaker Stock Is a Better Buy for 2027?",
+    "link": "https://www.fool.com/coverage/better-buy/2026/12/14/lucid-vs-ferrari-which-luxury-automaker-stock-is-a-better-buy-for-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGRVY0VUS1hOV19pLXBYQUREZzMtNVh4dExERUxVaGU5dUhxOE9VTTlqRDZqQW5UeFdpNl9rYTZsZ0EwSmxwcDllQmVSLVlmeVdyWFR3Tmh6WEV2eEhtWXoxRnctY3FvMEVzVlAtMUR6STBqQWRlb19nbE9aY2VxT3pTOEd4U2M4R3E3R2sxR001TV9ORlVvZDdPWFg5UU85WkhkWXJGTEFPZEdZajN6Z1MwLUZIWXBsTGhjb29jalM?oc=5",
+    "source": "The Motley Fool",
+    "published": "2026-12-15T04:47:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "title_ko": "루시드 대 페라리: 2027년에는 어느 럭셔리 자동차 제조업체 주식이 더 나은 매수인가?",
     "translated": true,
-    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "summary_ko": "Lucid의 수익은 지난 한 해 동안 약 47% 증가한 반면 Ferrari의 순이익은 거의 23%에 달해 성장과 이익의 뚜렷한 대조를 이루고 있습니다.",
     "companies": [
-     "닛산"
+     "루시드"
     ],
-    "topic": "신차·제품",
-    "domain": "motor1.com",
+    "topic": null,
+    "domain": "fool.com",
     "coverage": 1
    },
    {
-    "title": "Lexus LFA II May Ditch Japanese Automaker's EV-Only Plan for Twin-Turbo PHEV Setup",
-    "link": "https://www.autoevolution.com/news/lexus-lfa-ii-may-ditch-japanese-automaker-s-ev-only-plan-for-twin-turbo-phev-setup-279856.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXl6VnUwZy1zT29ua0NhMVA3MHJicG9RdkQ1ck1MU29lNHRDYktPbFpZVlFYcUttU3h0N0hrYWJqMEFmaXBtWXFxdU1adWtmbnVjVjQ1X2dZVTZOSWJQSkZGR0QxTGwyWl9heFB0akljMG5pY0JkOUpXTHo4OURhZEhSYklOM2xvbGN4S3oycS1MWHRSSjdwUEw1OEQ5c2xrSFhsU0tLY3BSZnZSSHFZTk4zM1FIMm5QODQtNUY5VGZ0RVRBMG9zMA?oc=5",
-    "source": "autoevolution",
-    "published": "2026-12-14T20:18:15+09:00",
+    "title": "EU lawmakers back including British EVs, Asian auto parts as 'Made in Europe'",
+    "link": "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjZUXy1EUEdDWEFvYlYyQVpxUnpsc19VVWx3STdrckxpSER1QjlLa3VWRmp3Z1dSUW5NaEN5V1h0N2c2VEpnMkh0bHRndWZ0OXhYdDdYRnYwUWtyeExDLU11TGtPdzVEMEZyODRERWJLblNUaHhTYVdJdE1tVHIxaXFUNkd2djVMVmVPcDZrU3NKNFo2OXJKNl90NXJRUllrWHBBOWgwc1RBd0YzLV9qVU1wTQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-15T04:00:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "LFA II, 전기 전용 계획에서 트윈 터보 PHEV로 방향 전환",
+    "title_ko": "EU 의원들, 영국 전기차·아시아 자동차 부품 포함 '메이드 인 유럽'으로 복귀",
     "translated": true,
-    "summary_ko": "Lexus 사업부는 트윈 터보 및 플러그인 하이브리드 근육을 고려하고 있는 것으로 알려졌으며, 차세대 LFA에 Toyota의 GR GT와는 다른 특성을 부여합니다.",
+    "summary_ko": "유럽 ​​의회의 3개 위원회는 월요일에 전기 자동차 및 기타 제품에 대한 현지 콘텐츠 규칙을 설정하는 법안 초안을 승인했습니다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Vay is bringing its remotely driven cars to robotaxi country",
+    "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+    "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHJtZ0tKcnExcGRKbkJ3b1FXTlE2aVA1cV9vWkw1a0RTbVM0YktCVm85WjJDRHZuQTlHb2lOV2NfM1ZWRDJTYUwwRW1zd1hOd1lQenBQQzlDSS02Q0FodEdHemhlYnlWRUkwbW9oWUN0Y3cwWHl6N045VGZiRU5RWlh6al9NRmdzbWFiRmRCY3dxZEtWOTVlMDRSSQ?oc=5",
+    "source": "TechCrunch",
+    "published": "2026-12-15T01:42:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Vay는 로봇택시 국가에 원격으로 운전되는 자동차를 가져오고 있습니다.",
+    "translated": true,
+    "summary_ko": "이 스타트업은 라스베이거스를 넘어 오스틴까지 무인 자동차 공유 사업을 확장하고 있습니다.",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "techcrunch.com",
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+    "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVmh3YnR6MDA2SkR5Qy1aTXh3R3hpVHFZeEJnNkNwY0ZPNGh2aG5QZnpROG43blRIR19BWEs3Nk9PSFgxTHZheDBYMnJ0cndpSWttU3hiWEhpaGM1SE5Db1dEaHJ5elBkZVBkUkxoLXBJYWI2WDZ5dFA2X0QwWU3SAYQBQVVfeXFMT25LQlNLNzZ5SzBnR2ZVa3dRUmpEZFNYbXdMVk5WSUZraFN5eWhMTHB1YVBmdkFjZVlxc3Noall4alNSXzhVUUd4VFlxY21UaUxMYjZCb3FtUlRKcDJZNlIydnRWSlozTHQwcWVmTktNS0VMR1o2UWVZZ2phejV3U2U1aWl4?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-15T00:13:18+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis 주가는 자동차 제조업체가 재고와 비용을 줄이기 위해 북미 생산량을 줄임에 따라 하락합니다.",
+    "translated": true,
+    "summary_ko": "Stellantis는 회사가 재고를 낮추고 비용을 절감하기 위해 다양한 기간 동안 북미 조립 공장을 가동하지 않을 계획입니다.",
     "companies": [
-     "도요타"
+     "스텔란티스"
     ],
+    "topic": "생산·공장",
+    "domain": "cnbc.com",
+    "coverage": 8
+   },
+   {
+    "title": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars",
+    "link": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkFPS2U2RzM1dHRkcEpQNGplcFNNQ2FHTzB2aVI5bk91bkZBWGdIZUgzSExBb0puUkNNbUpSM3NtNEx3SDA4d0RzRDZTbDdNcE5xVjhhbU5tclFVaVFLOENEOWNTZWdQbWRMakJZN2w5dGZ5OWZFMVg2X3FLWEVhUnd1cGg?oc=5",
+    "source": "Fortune",
+    "published": "2026-12-14T23:28:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국은 메리 바라 CEO가 미국의 중국산 자동차 금지를 지지하자 GM을 소환했다.",
+    "translated": true,
+    "summary_ko": "하원은 2042년까지 중국 자동차를 금지하는 법안을 통과시켰고, GM은 중국 SAIC와 20년 합작 회사를 갱신한 후 몇 달 동안 꼼짝 못하게 되었습니다.",
+    "companies": [
+     "GM"
+    ],
+    "topic": "정책·규제",
+    "domain": "fortune.com",
+    "coverage": 3
+   },
+   {
+    "title": "This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun",
+    "link": "https://insideevs.com/news/818769/inti-solar-lsv-ev/",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMUm9keHY1WXNTUVlFczJ2X1lLQUl5dUFPc0hNWEY0RldwMG1Qa2Ywbkx3YW1RT0RENFdoeEFFMnk4dGtMZFhva1YxVE1BSi1GVmdMTHBWQ1JrSi1hcWVFN3l3?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-14T23:23:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "이 작은 2인승 EV는 태양으로부터 하루 최대 35마일의 주행 거리를 약속합니다.",
+    "translated": true,
+    "summary_ko": "기본 모델은 최대 70마일의 주행 거리를 약속하는 반면, 확장 범위 모델은 완전 충전 시 최대 100마일을 주행할 수 있다고 광고합니다. 태양광 자동차는 오랫동안 자동차 산업의 꿈이었으며…",
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "autoevolution.com",
-    "coverage": 1,
-    "points": [
-     "LFA II는 전기 전용 계획 대신 트윈 터보 PHEV 파워트레인을 검토 중이다.",
-     "3.5리터 V6 엔진을 기반으로 6기통 및 8기통 옵션도 고려되고 있다."
-    ]
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis to make only 51,000 Fiat 500s this year, union says",
+    "link": "https://www.reuters.com/business/autos-transportation/stellantis-make-only-51000-fiat-500s-this-year-union-says-2026-12-14/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTElBZHRjYS1ER1ozMnc2UGJMQjdHWnNGM0NodUZpbXU5VWpWVGI3MERaRXRPNWNWTzg0THFUQUlKZFBodlA5UmlGRjRieUxwbklha3VRcW9aWUVrMHN4N1hTRVJ3MWNES3dtOUZzZ1ZycnpJMHV3T3R3b3RZM3BESW9QMWpnV3E1Qk15eUNtNGtXdV84V2tNa19qS2VWaEtoV1JUcVUtRVEtMUZZQnBBMzZZc0ExOFNOY0pQbGVYZTU?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T20:38:24+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스, 올해 피아트 500 5만1000대만 생산",
+    "translated": true,
+    "summary_ko": "Stellantis는 올해 51,000대가 조금 넘는 Fiat 500을 생산할 예정이며, 이는 처음 판매가 부진한 도시형 자동차에 대해 예상했던 것의 절반 정도라고 이탈리아 FIM Cisl 노조가 말했습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "How India says Volkswagen evaded $1.2 billion in import taxes",
+    "link": "https://www.reuters.com/world/china/how-india-says-volkswagen-evaded-12-billion-in-import-taxes-2026-12-14/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2dWRkpsSHdXSlNyN1JrUEsxOVRpRXhSNDYwSlpvUm90cTdUMG1xS1YwVzZNNUVUMEg0NmgxUTBjaF9RTWdQZzBJM2hVVTdoNmlJUTNxZG9GUHVCRmdXVHBBSklvNGNwY3RuU25uTHJlTzlWN0JOSFVIWTNsWENDZTZpQ3JjRWRUV3FtYVF2LU1adDdRYjI5RWlDMUNEM2V6RGlvZ3hsWi1mSXc?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T19:07:41+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "인도는 폭스바겐이 12억 달러의 수입관세를 회피했다고 주장했다.",
+    "translated": true,
+    "summary_ko": "월요일 인도 법원은 더 높은 관세를 피하기 위해 수입품을 잘못 분류한 혐의로 12억 달러의 세금 요구에 대한 폭스바겐의 이의를 기각했습니다.",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
@@ -206,89 +307,6 @@
     "coverage": 4
    },
    {
-    "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hails-tesla-rival-073815405.html",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhkRDJHSklWaG1CRUpRNk5sa041Nml5OHNiWGVUUnE4SENUX1NCRFRjMWpzc0NQaTVRV0pRN2hydGtDeFN2T2dsNlZYT01kNmFnNTB3S2dRNXdReF9vNzBEMHBKWVczOG5FWVFCMHVvbVZRQ29vNG9oU1IzVF9xeVQwUGdFTXRPd2ozRC1XTWFVRXk5X01wTGp0ZXY?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T16:38:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "마이클 버리, BYD를 세계 최고 자동차 제조사로 평가",
-    "translated": true,
-    "summary_ko": "'빅쇼트' 투자자 마이클 버리(Michael Burry)는 홍콩 주가가 52주 최고가의 절반 수준으로 거래되면서 테슬라(TSLA)의 라이벌 BYD(BYDDY)를 세계에서 \"가장 유리한\" 자동차 제조업체라고 불렀습니다. 그는 또한 \"엄청난 ...",
-    "points": [
-     "마이클 버리가 BYD를 기술과 제조 우위를 갖춘 세계에서 가장 유리한 자동차 제조사로 평가했다.",
-     "BYD는 2026년 1~9월 전 세계 완전 전기 승용차 163만 대를 판매하며 테슬라를 앞섰다."
-    ],
-    "companies": [
-     "테슬라",
-     "BYD"
-    ],
-    "topic": "실적·판매",
-    "domain": "finance.yahoo.com",
-    "coverage": 3
-   },
-   {
-    "title": "Stock Movers: Great Wall Motor, TSMC, Woodside Energy",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-14/stock-movers-great-wall-motor-tsmc-woodside-energy-podcast",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYk1RLUN3WFlyOFJaeVY5X3NlOHRYc0xoVFktSm5rcHlaam95dnZibFFYQmN1TVpzWU1kSGxDck1LR3FNMEFXM2hDYTNfd2J4RThsR1RMd3dYUG5tc3FtczVqOExhdWtMQnRVQzVQUjdWb29uWnRnT21PU1dDb2h4UXFhamJWMFFweFk3dGZOWDc3QmwtNEZhTl85V1lQaDR4NEpMdFlJRENLUQ?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-14T16:22:32+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "주식 변동자: Great Wall Motor, TSMC, Woodside Energy",
-    "translated": true,
-    "summary_ko": "Bloomberg 기자들은 오늘날 주식 시장에서 가장 큰 승자와 패자를 논합니다. 월스트리트에서 뉴스를 만드는 기업에 대한 분석을 들어보세요.",
-    "companies": [
-     "창청"
-    ],
-    "topic": null,
-    "domain": "bloomberg.com",
-    "coverage": 2
-   },
-   {
-    "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
-    "link": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnhmNndJbmh5aFRMalhpd3R2cG1HcUNRYnZZelN0YXhSQ3RkYTA5dWkzaVFJSzZMQzBRcUh0MGhTcEZnLUY1a0hTMXkwTUsySVlyN0xlMlRjaW15UXpXRTdDWk9HazQtSlNobUt4QkwtZkxrN3BJUDBuVGQyU2RpenhrY2c0ekRTdTZ0emp4b2UtWDFScHlQbkl4bWF5Wk5ETXNIVVhxMWlMT1VNS2J5RE1zeXJ4NjkzbUpqT29sT0xCQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-14T15:17:15+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "아ston Martin F1 팀, 공격 드론 제조사 Ondas Inc.와 관계 종료",
-    "translated": true,
-    "summary_ko": "모터 레이싱에 대해 자세히 알아보기-Aston Martin F1 팀이 Devdiscourse에서 공격 드론 제조업체 Ondas Inc.와 관계를 종료합니다…",
-    "points": [
-     "아ston Martin F1 팀이 공격 드론 제조사 Ondas Inc.와의 협력 관계를 종료했다.",
-     "이 결정은 기존 파트너십의 방향성 차이로 인한 것으로 보인다."
-    ],
-    "companies": [],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",
-    "link": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EZzdDZm14ZjIxSlpZWEp0eXJJN2pSQ0hKbWhMNmJnQktIdlpOeVA0b21PQ0tiN0wtVDRIdnhQUHo1ODBzQXY4V1dkWGF6V25VOHJoQVN4NlJ1VExIZTZ6ZS1jYUJrVV9QQUViQlB3cml2NEp0amhWdg?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-13T19:35:48+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Rivian, 무인 Uber용 R2 D2 공개",
-    "translated": true,
-    "summary_ko": "R2 기반 D2에는 자동으로 닫히는 도어, 앞 유리 상단에 Lidar 센서가 있으며 글로브박스가 없습니다.",
-    "points": [
-     "Rivian은 무인 Uber 탑승을 위한 R2 기반 D2를 공개했다.",
-     "D2에는 자동 닫히는 도어와 Lidar 센서가 장착되었다."
-    ],
-    "companies": [
-     "리비안"
-    ],
-    "topic": "신차·제품",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
     "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
     "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YTNscDJVQ0NhQWlyUm1vdVRVZ0UweVZGakF3X3k5blc4b2RVWnRQeE1HQ0kwYlNWZG83eUhqSFczTkY0Qk50LTlTMHRvSlV6RTNIZTlheFBPWEpDX3U1VDNZOGdhNTRXMUVhNtIBckFVX3lxTE92cVFvQndYdjJjQk1ja09ZN1VhdnBpa3FyWm5BOFJyLW1SVXhzdUl5clR2NFdHVkJQcjJIS1o2RHIta29jM2FLVUVtU18zb2RDa0p6MlNJLWlRd3JkZExPTUp4eUVjWE1WclQwaGczS0hzQQ?oc=5",
@@ -306,48 +324,6 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "cnbc.com",
-    "coverage": 1
-   },
-   {
-    "title": "China summons GM, other US automakers over connected-vehicle security bill",
-    "link": "https://www.reuters.com/business/autos-transportation/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-2026-12-12/",
-    "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-13T03:26:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, GM 등 미국 자동차 제조사 소환",
-    "translated": true,
-    "summary_ko": "중국은 제너럴모터스(GM)와 다른 미국 자동차 제조업체들을 소환하여 중국 내 커넥티드 카(인터넷에 연결된 자동차)를 제한하는 법안 제안에 대해 논의했습니다.",
-    "points": [
-     "중국은 커넥티드카 보안 법안 관련 GM 등 미국 자동차 제조사를 소환했다.",
-     "중국이 제출한 법안은 커넥티드 차량을 제한하는 내용을 담고 있다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 8
-   },
-   {
-    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEJEX09qWV9zN2cyVjBGMEtDVHJmVG1MZExJZEQ4TEVRdjhBcTkwOHozdEM5TmEtRVhjbFV3cEpiamQ3QUIzWkY3UFZBV05VVzFPNkllOWQ5YzJnaGxEM0ZHV1RTb0U4dG9ZWTA1Z3loVURacS16ZWNobXNQZF85RGpqV2Q4U2o2S3ZpM3pjQkVBcTBYNVd5Smsxclc4TG5fTlFF?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-13T02:23:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Ferquiastur, IVECO 전기 세미 트럭 30대 도입",
-    "translated": true,
-    "summary_ko": "스페인 물류 회사인 Ferquiastur는 30개의 새로운 전기 트럭을 배치하여 대형 트럭 차량을 전기화하는 것에 대해 진지하게 생각하고 있습니다.",
-    "points": [
-     "Ferquiastur, IVECO 전기 세미 트럭 30대를 도입해 대형 트럭 전기화에 나선다.",
-     "IVECO S-eWay는 1,142마력 출력과 600km 주행 거리, 350kW 고속 충전 기능을 갖춘다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    }
   ]
