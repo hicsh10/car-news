@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-14T10:02:40.516983+09:00",
+ "updated": "2026-12-14T12:25:03.703666+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "카랩, 신차 견적 '투싼' 1위…수입차는 BMW '5시리즈'",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=789681",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYWNlTnJISUpMUEk5Vjl1Tnh0UWEtUENISEVjTC1PbG1RRUVRaHFoNkxKMjBIaEZZdGRmN1FNY0x2aFJOSnRrYTVuOXJNUmUtZmdHdHdKUUtYd3hWcVdVTzRfN3pwZw?oc=5",
+    "source": "싱글리스트",
+    "published": "2026-12-14T11:59:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "신차·제품",
+    "domain": "slist.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[카드뉴스] 전기차 국내생산세액공제 국회 통과…자동차 부품업계 “환영”",
+    "link": "https://industryjournal.co.kr/news/248474",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yLXZ6UDdTcDFNcndOdUkxNjZER20tUGR6b3NDbVpqN0E4cE5sNTRkRmdkcUxwVjE2S2dNZVkwMG9saVFmVkt2RllIbDJyNWQ3b2g4?oc=5",
+    "source": "산업종합저널",
+    "published": "2026-12-14T11:09:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "industryjournal.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "세액공제 얻어낸 현대차·기아…전기차 가격 부담 낮춘다",
+    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/14/0004",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cmNORWU4T1NNTi12WXUwQkZzQ2ZwU1huejlzNUFfcVZkeVBIWnRWSEdyVUc0SUpfYkd1VDFnR3MwU0RmZ1hFdzdRbFB5eXFxNEZJU1dHeFZNVTBkTWN5VGVkS1BOMklyWnJLbg?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-14T11:00:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "전기차 생태계 경쟁력 높인다…산업부·현대차 등 맞손",
+    "link": "https://www.yna.co.kr/view/AKR20261214046800003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14OElsa09UTUxHcVdZekhEWFYxbDhhWFFjLTUzXzBXTjRKX05IYmY0X3QyT21sTjlJMDEwUmxrQm1pOURrdE0tQVdWMmdSSWk4aWw0OTNvQTdhbzTSAWBBVV95cUxNSWl4WW81WjN6MHk2RnZLQV82WWV0NjF2Q3Vxbl9xclZ4cnhZS29hUHZGMThZeUIteUxFU0o4akE1N0w2NlJjTDFFOFU5SGc1Z3VLQmxlQjZWeHYxM1JJTlM?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-14T11:00:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 17
+   },
+   {
+    "title": "현대차·기아, 전기차 세액공제 화답…\"고객 구매부담 덜겠다\"",
+    "link": "https://www.mt.co.kr/industry/2026/12/14/2026121409311197678",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11dnFlSmtHLVRmVVFwcHJyXzVNWVRXcFNFWF93eEpweWphTkNldGhpSDlRSUMxdDhiZXk3eldMZzBfMkZjUnZyUzZ5WnJMU3d6blVRa21USERZNzBSNkhXd0ZWVDllWnRwNm5XT9IBckFVX3lxTE5WNzgyVFdVV01fOW9nY0FGVWdoNV85Smd3dHRNOVo5c0VLN0doQmNTZjB6SGhCb2R2VDk1LUNEYkxrZlBEQTIyUzFIS1plMV9IY3p0a2NGQnFHa0k4WExIWkZPcXdoQVFVaWo0d3VlbDhSUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-14T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "‘도심 핸즈프리 반값’ 리비안 vs ‘월 99달러’ 테슬라…자율주행 가격경쟁 막 올랐나",
+    "link": "https://www.khan.co.kr/article/202612140600061",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNjR6cEVUdXlTYzZSbjhYZ2dmSW42Y2dUOVM3V1V5ZU14MDgzSVpNdUdHR3NuYjE3R1Z0aGlQZXR2VFpwQ1ZvSndZQk1aUGhfRVRfWTR3YnF6Zw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-14T10:12:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "리비안",
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
    {
     "title": "현대車 , 베트남 신차 판매 두 자릿수 증가…11월 3,800여 대 전월比 12.1%↑",
     "link": "https://www.insidevina.com/news/articleView.html?idxno=44740",
@@ -16,32 +107,30 @@
     "coverage": 1
    },
    {
-    "title": "서울시, 운전석 비운 자율주행택시 첫 운행",
-    "link": "https://www.ddmissue.com/news_view.jsp?news_cd=15600",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3OUl0RkFERTUxMmRYLUdDNGRnNlpNSFd2Y0o1eDBNZnhKVWY0ajdycUVySnBqZ1ROMUdDTk5NRVNsY0I4MkEtQ0VKaFRwS3NqUVVNcUtpZG9Wcml3SUNQOHRn?oc=5",
-    "source": "동대문 이슈",
-    "published": "2026-12-14T09:56:00+09:00",
+    "title": "美 그리어 \"한국서 중국산 부품 세탁 흔해\"…자동차 업계 겨냥",
+    "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85361",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUm50aFVYMlRLSGE0WkZwc3hJV1Q5amI4MlMwNElNS3ZuR3h0ZVhuRU0yOERYU094OGFLQmZKQUtxSmdzdjhRQlJNaEtadXNWNUV2OF80dVlZSk5fLUZjM0NHcGNuZnhMUUFR?oc=5",
+    "source": "솔루션뉴스",
+    "published": "2026-12-14T09:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "solnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "서울, 미국·중국 이어 운전자 없는 자율주행택시 운행…\"상암서 시작\"",
+    "link": "https://www.ytn.co.kr/_cs/_ln_0103_202612140848413899_005.html",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02SDJOMldNMnV2ZjhhZDcxcWRKaHZBRXFibVdJTHZReXJodTIyVkxmeWxJMnBFcWVaeWxoQU1IM0NwYU5wWDBQT2l3Z1ZCQlVHeG10Qnl5ek9ST2pjVTczVTNYbndQNUgweDhFWGdNQQ?oc=5",
+    "source": "YTN",
+    "published": "2026-12-14T08:48:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "ddmissue.com",
-    "coverage": 20
-   },
-   {
-    "title": "\"오리온, 채널 비용·원자재 부담…목표가 16만원으로↓\"-현대차",
-    "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408504788977",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QnAzNUpJdldybUhwemJkdjJGRHp0TFJhZ05ORGhsSVpjclZaa2IyWVhwYUFHM3pLZ3hfYWtBRkRRdDdTdWR1Yk1fRkhLZHZpZUxGSXZOeFhDS1pxVy1YcDJkWWd3MVdO0gFuQVVfeXFMUHdOWFpxZlMzY2FWZ1FfVGlwTzVWWng2bTk1SHJwUTBJTDBuY3NwX1JvTDRVdERQbERjNjZZdEZVdHo5RUVGZlpjcUZYSjI3T0MzUHpaSHlGVzBlMVZTUE9sT1NmQWtiRWo5aHNqS1E?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-14T09:00:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 2
+    "domain": "ytn.co.kr",
+    "coverage": 11
    },
    {
     "title": "美 USTR 대표, 한국 자동차업계 겨냥 \"중국산 부품 세탁\"⋯표적 관세 정당화",
@@ -55,92 +144,6 @@
     "topic": "정책·규제",
     "domain": "etoday.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "[분석] '중국 부품 세탁' 압박…한국 차, 대미 통상 리스크 이중고",
-    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306557",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCRDdrT1FPTmVqZTU5Q0VmNHRRUHVmV2VWQ0s4Mll5NEtLY1RUR1lSV2t5OWJiVlhkSkJydjVGeGM5M3JqbmNlck9rc2dralYyUlNaT29vUHVqZ3M3UmlaZmp4MnpYeGdGWEdJSWhTdWpjNi1X?oc=5",
-    "source": "파이낸셜포스트",
-    "published": "2026-12-14T07:06:13+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "financialpost.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 체코 1.2조 투자 발표 이후 현지 반응과 연구 개발 현지화 과제",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121406573682092bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUVONXlGMVpXcDE0WFhJSnlVNEFvUmlXVHNDNEZMSFQtUEE4VzVaSnRrOTRrRHB0VzN0a0VhNnpZZVpaY0xuNjNsamxtZGVMUTRWT2Z1STNMc0ZLMkpMaEFIMWFOUlA4OTY3NzdsY2tob3R6UzRUMGJWUVN4LXBZdHpB?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-14T07:04:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "‘도심 핸즈프리 반값’ 리비안 vs ‘월 99달러’ 테슬라…자율주행 가격경쟁 막 올랐나",
-    "link": "https://www.khan.co.kr/article/202612140600061",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNjR6cEVUdXlTYzZSbjhYZ2dmSW42Y2dUOVM3V1V5ZU14MDgzSVpNdUdHR3NuYjE3R1Z0aGlQZXR2VFpwQ1ZvSndZQk1aUGhfRVRfWTR3YnF6Zw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-14T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "리비안",
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 자율주행 생태계 선점 나서",
-    "link": "https://www.segye.com/newsView/20261213508121",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oTFZXLXlPWXhnNWQwQXVWdndkVzgxem85aFFEekpoYkx2QmxPeGdWWXQzUWJ1TWpKb3o4bDRFcFhJSnZuU3FWekdTN1ZxVnFGU2FEcXZjZFfSAVRBVV95cUxOZkFNUG1XczFxV2tWWklLOWhNT1ZNRl9YalVObWtvZ3dGNXVnYWI3N0lWTXZzQ1h2bmhDa1M2WTcwLUh6OGJGQW9BeVNWMmRZZ2k2TW4?oc=5",
-    "source": "세계일보",
-    "published": "2026-12-14T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "segye.com",
-    "coverage": 1
-   },
-   {
-    "title": "'자동차'라 부르지 못하는 '산업차량'[기자수첩]",
-    "link": "https://www.mt.co.kr/opinion/2026/12/14/2026121113440971701",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bkE2M2hobE5TOEx4aW5UNzJKUVRVOUdXcDRFMTNxbFVNLVAzeEt1ejJ4Z2xCUUNvbzRSZW9GdFYyZ1Jlb0FwSFFZMS1QZmZLTXFlNnBieXlpVkxaRDVDbHVld1FwRTlvdFlB0gFwQVVfeXFMUGE1VkpNbjVmRHFzZ2g2YlQ3dEwyakU4VExCRkZqT1NhdVFZOGlnY1NxS1pmd0RxV0l3elZWckpuUUdTTlNCVXFXNzFEaVBqXzBuNEd4OHBBOVdDMGg1THE1QW1SSjJCYklVWDRfWkx6cw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-14T05:50:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머노이드 상용화 시동]",
-    "link": "https://www.etoday.co.kr/news/view/2659881",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSVBITkc4Y2ZBSmJEUDg5WlpZQVhaRWszbElRTWlmSHJBWU52bDl6UU1NMmtubElrYUtXRUFxa3dHMFVRMWxlMWRMV2FPeExxdVZMMA?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-14T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "로봇·모빌리티",
-    "domain": "etoday.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -165,24 +168,42 @@
     "coverage": 1
    },
    {
-    "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
-    "link": "https://www.motor1.com/news/818130/toyota-sienna-hybrid-success/",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LWldmUGhRYkJBai10UFVFck9OSnkwbF9vS2xTRHVFLWxIeS1xelJ4VlU5aEJKQnlmWk9tT3U2OFdlTmx6bkxibFBCaFlFTXc4ektIa1FxNzF4bHhxb2tmc1BGOXdTeUI4OG1zSzdrYmpjdw?oc=5",
+    "title": "Stellantis Changes Its Mind, Won't Sell Brampton Plant After All",
+    "link": "https://www.motor1.com/news/818490/stellantis-cancels-brampton-plant-sale/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bk14VDh0MEFaeHl3THdwQUFZcjRGOS16VUJkNE9ROG02UEk2RTFZdVlZOGpoYUxtRUdtNFBzQVM4bG5qVmNEWjhpOG9zR1BhdFl1NVNsNTFBS0hncmM0YWhuNGE3cWE1N3FJMzVuSkdPR2hKdWVIaUxYS3RaWHc?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-14T04:06:53+09:00",
+    "published": "2026-12-14T06:07:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 하이브리드 시에나 도전 성공",
+    "title_ko": "스텔란티스, 브램pton 공장 매각 철회",
     "translated": true,
-    "summary_ko": "Toyota는 Sienna를 하이브리드 전용으로 만드는 도박을 했습니다. 수요는 여전히 강세를 유지하고 있으며 딜러들은 미니밴의 재고를 유지하기 위해 고군분투하고 있습니다.",
+    "summary_ko": "방산업체 Roshel에 대한 매각 계획이 취소되었습니다.",
     "points": [
-     "토요타가 하이브리드 전용 시에나를 출시하며 시장 반응을 얻었다.",
-     "딜러들은 하이브리드 시에나 재고를 관리하기 위해 노력하고 있다."
+     "스텔란티스가 브램pton 공장 매각 계획을 철회했다.",
+     "방산업체 로셀과의 매각 협상이 무산되었다."
     ],
     "companies": [
-     "도요타"
+     "스텔란티스"
     ],
-    "topic": "전기차·배터리",
+    "topic": "생산·공장",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
+    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-14T05:41:15+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "translated": true,
+    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
     "domain": "motor1.com",
     "coverage": 1
    },
@@ -206,28 +227,6 @@
     ],
     "topic": "신차·제품",
     "domain": "carbuzz.com",
-    "coverage": 1
-   },
-   {
-    "title": "Stellantis Changes Its Mind, Won't Sell Brampton Plant After All",
-    "link": "https://www.motor1.com/news/818490/stellantis-cancels-brampton-plant-sale/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bk14VDh0MEFaeHl3THdwQUFZcjRGOS16VUJkNE9ROG02UEk2RTFZdVlZOGpoYUxtRUdtNFBzQVM4bG5qVmNEWjhpOG9zR1BhdFl1NVNsNTFBS0hncmM0YWhuNGE3cWE1N3FJMzVuSkdPR2hKdWVIaUxYS3RaWHc?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-13T23:07:02+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 브램pton 공장 매각 철회",
-    "translated": true,
-    "summary_ko": "방산업체 Roshel에 대한 매각 계획이 취소되었습니다.",
-    "points": [
-     "스텔란티스가 브램pton 공장 매각 계획을 철회했다.",
-     "방산업체 로셀과의 매각 협상이 무산되었다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "motor1.com",
     "coverage": 1
    },
    {

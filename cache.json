@@ -1,4 +1,47 @@
 {
+"https://news.google.com/rss/articles/CBMid0FVX3lxTE45VW1SdzBHemZucGRiTHR1M3pUQ0JjZWp0ZzlCcFdZYWVzWEFfNUswRXhwOFZLM1VDSFdfcjhEMWFyY1JJMFhSUE8zMkdLeDNkM3pHcnR2WVIyZVNBWDY4WUp5V2FqbEpvRkRUN2ZwbVcxMmpicnln?oc=5": {
+"t": "2026-12-14T12:25:19.472837+09:00",
+"v": 2,
+"summary_en": "From BMW's four-cylinder tower to Ferrari's striking design, these automaker headquarters push architecture to unusual new heights. Automakers are known for designing cars that turn heads, but some …",
+"title_ko": "가장 이상한 본사를 갖고 있는 자동차 제조사들",
+"summary_ko": "BMW의 4기통 타워부터 Ferrari의 눈에 띄는 디자인까지, 이 자동차 제조업체 본사는 아키텍처를 색다른 새로운 차원으로 끌어올렸습니다. 자동차 제조업체는 시선을 사로잡는 자동차를 디자인하는 것으로 유명하지만 일부…",
+"url": "https://www.motor1.com/features/813044/weird-automaker-headquarters/"
+},
+"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yLXZ6UDdTcDFNcndOdUkxNjZER20tUGR6b3NDbVpqN0E4cE5sNTRkRmdkcUxwVjE2S2dNZVkwMG9saVFmVkt2RllIbDJyNWQ3b2g4?oc=5": {
+"t": "2026-12-14T12:25:16.035415+09:00",
+"v": 2,
+"url": "https://industryjournal.co.kr/news/248474"
+},
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE05cmNORWU4T1NNTi12WXUwQkZzQ2ZwU1huejlzNUFfcVZkeVBIWnRWSEdyVUc0SUpfYkd1VDFnR3MwU0RmZ1hFdzdRbFB5eXFxNEZJU1dHeFZNVTBkTWN5VGVkS1BOMklyWnJLbg?oc=5": {
+"t": "2026-12-14T12:25:14.759310+09:00",
+"v": 2,
+"url": "https://news.bizwatch.co.kr/article/industry/2026/12/14/0004"
+},
+"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYWNlTnJISUpMUEk5Vjl1Tnh0UWEtUENISEVjTC1PbG1RRUVRaHFoNkxKMjBIaEZZdGRmN1FNY0x2aFJOSnRrYTVuOXJNUmUtZmdHdHdKUUtYd3hWcVdVTzRfN3pwZw?oc=5": {
+"t": "2026-12-14T12:25:13.457994+09:00",
+"v": 2,
+"url": "https://www.slist.kr/news/articleView.html?idxno=789681"
+},
+"https://news.google.com/rss/articles/CBMib0FVX3lxTE02SDJOMldNMnV2ZjhhZDcxcWRKaHZBRXFibVdJTHZReXJodTIyVkxmeWxJMnBFcWVaeWxoQU1IM0NwYU5wWDBQT2l3Z1ZCQlVHeG10Qnl5ek9ST2pjVTczVTNYbndQNUgweDhFWGdNQQ?oc=5": {
+"t": "2026-12-14T12:25:12.176274+09:00",
+"v": 2,
+"url": "https://www.ytn.co.kr/_cs/_ln_0103_202612140848413899_005.html"
+},
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE14OElsa09UTUxHcVdZekhEWFYxbDhhWFFjLTUzXzBXTjRKX05IYmY0X3QyT21sTjlJMDEwUmxrQm1pOURrdE0tQVdWMmdSSWk4aWw0OTNvQTdhbzTSAWBBVV95cUxNSWl4WW81WjN6MHk2RnZLQV82WWV0NjF2Q3Vxbl9xclZ4cnhZS29hUHZGMThZeUIteUxFU0o4akE1N0w2NlJjTDFFOFU5SGc1Z3VLQmxlQjZWeHYxM1JJTlM?oc=5": {
+"t": "2026-12-14T12:25:10.893690+09:00",
+"v": 2,
+"url": "https://www.yna.co.kr/view/AKR20261214046800003"
+},
+"https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUm50aFVYMlRLSGE0WkZwc3hJV1Q5amI4MlMwNElNS3ZuR3h0ZVhuRU0yOERYU094OGFLQmZKQUtxSmdzdjhRQlJNaEtadXNWNUV2OF80dVlZSk5fLUZjM0NHcGNuZnhMUUFR?oc=5": {
+"t": "2026-12-14T12:25:09.585609+09:00",
+"v": 2,
+"url": "https://www.solnews.co.kr/news/articleView.html?idxno=85361"
+},
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE11dnFlSmtHLVRmVVFwcHJyXzVNWVRXcFNFWF93eEpweWphTkNldGhpSDlRSUMxdDhiZXk3eldMZzBfMkZjUnZyUzZ5WnJMU3d6blVRa21USERZNzBSNkhXd0ZWVDllWnRwNm5XT9IBckFVX3lxTE5WNzgyVFdVV01fOW9nY0FGVWdoNV85Smd3dHRNOVo5c0VLN0doQmNTZjB6SGhCb2R2VDk1LUNEYkxrZlBEQTIyUzFIS1plMV9IY3p0a2NGQnFHa0k4WExIWkZPcXdoQVFVaWo0d3VlbDhSUQ?oc=5": {
+"t": "2026-12-14T12:25:05.699042+09:00",
+"v": 2,
+"url": "https://www.mt.co.kr/industry/2026/12/14/2026121409311197678"
+},
 "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCRDdrT1FPTmVqZTU5Q0VmNHRRUHVmV2VWQ0s4Mll5NEtLY1RUR1lSV2t5OWJiVlhkSkJydjVGeGM5M3JqbmNlck9rc2dralYyUlNaT29vUHVqZ3M3UmlaZmp4MnpYeGdGWEdJSWhTdWpjNi1X?oc=5": {
 "t": "2026-12-14T10:02:48.654443+09:00",
 "v": 2,
@@ -3059,62 +3102,5 @@
 "t": "2026-12-09T23:43:02.502704+09:00",
 "v": 2,
 "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872187_37004.html"
-},
-"https://news.google.com/rss/articles/CBMiakFVX3lxTE9zUWxvNFRMN05Cb3ZfVlphYzEwRGlNMmk2WTBaVnpQN0JoMFlib2l2R1I1YVY3bWZLZENjdWM1UXpTbVpxV2M4WG13QnBrZnZsem5YTnRwOHlKLTFLbk9ELXFvM01ZNnBYcmc?oc=5": {
-"t": "2026-12-09T23:42:59.333184+09:00",
-"v": 2,
-"url": "https://www.aitimes.com/news/articleView.html?idxno=218258"
-},
-"https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTdjRGI2bUFrR2NVVi1yVnpIOTB6VWFleVExYlR3VXhtbFVQaF9zSjdVRE5oTnMyWFBaZDVudW9QcVhZUE80WmxLZGdPSUZsMDdOS0FNcmpqVkp2QmJjN3pUQTVoM1MxOGZNUWFMcG5GLTNwZHlwSHhlN2JLbXA0RA?oc=5": {
-"t": "2026-12-09T21:23:39.237484+09:00",
-"v": 2,
-"summary_en": "BYD sold 273,821 passenger NEVs at retail in November, giving it a 22.0% market share. Its sales rose 9.4% from October but fell 10.7% from a year earlier, according to the ranking released by the …",
-"title_ko": "11월 중국 NEV 시장에서 자동차 제조사 점유율: BYD가 22%로 선두, Tesla가 상위 10위로 복귀",
-"summary_ko": "BYD는 11월 소매점에서 273,821대의 승객용 NEV를 판매하여 22.0%의 시장 점유율을 기록했습니다. 매출은 10월보다 9.4% 늘었지만, 전년 동기보다 10.7% 감소했다.",
-"url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026/"
-},
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0NQTEsyWGVGeW40RGJSck92bEV4TlpxbUV2RWMxbWpuZEppcXdBbTBhRHdFYUFsQXl2NDRyVmtka0hBRFJ2QW1WM2M2dU5oQVY4djAxQkxkbmZfUVNzRnBlU3lQU3RlYV84WkRlVFhKTWtLcGFXVElrYURYUURzR1lyVXpxN0I3d0Y2Tk9nUmJwVDZSVnhuWVlVUGI2X0x5STRRaDVpSHlaazA0?oc=5": {
-"t": "2026-12-09T21:23:34.910954+09:00",
-"v": 2,
-"summary_en": "Workers to be given €50,000 in redundancy agreement as Europe’s largest carmaker undergoes radical change",
-"title_ko": "폭스바겐, 중국과의 경쟁 위해 직원들에게 '스프린트 보너스' 제공",
-"summary_ko": "유럽 ​​최대 자동차 제조업체가 급격한 변화를 겪으면서 근로자들에게 정리해고 계약으로 €50,000를 지급합니다",
-"url": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
-"ai": {
-"title": "폭스바겐, 중국 경쟁에 직원 해고 유도",
-"points": [
-"폭스바겐이 직원들에게 5만 유로 보너스를 지급해 조기에 퇴사 유도",
-"2030년까지 10만 명 이상 해고 예정, 조직 개편 통해 30억 유로 절감 목표"
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JTUVhcHlYdTkyS0xScm4tN2ttM1pQbmY1TkdhQWpoOTVOaV9kcGpvUXJySmFLbEZ1TFoyOUxCbXUyc1lmMzdES0VLSUhzSHJxSHVSY1lKMzNaNnBzY3EwcklvWFU?oc=5": {
-"t": "2026-12-09T21:23:30.410527+09:00",
-"v": 2,
-"url": "https://www.m-i.kr/news/articleView.html?idxno=2029167"
-},
-"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qN19Sby0xbWhKNzJwencwYW1udnpoVFJ1OUQzNUJzdmtBa3dwaE92QnA4clp4YzhtcjhnRkR4aEVVNWtOTXk1ak5jUzVxczRKZklUSFA0MS1QSWM2VTZjcw?oc=5": {
-"t": "2026-12-09T21:23:28.868839+09:00",
-"v": 2,
-"url": "https://www.newstomato.com/ReadNews.aspx?no=1323557"
-},
-"https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnFOTllKcWJ6Mm1SS0lRXzNaNnVvbTB2RVh2TW41Yno2a3Brb193elZza1JRaExteU1JSmtRZFJRcC1VQld2Y0l3by1UUlc3T1pMRFJiZk9CX3JBcDl4N1R4eURXaFYtNldYa3dSRnVYbnVwa25FcGhYRzFDdjlubVpCQljSAZgBQVVfeXFMT1lCU0FOZlZHa2FrMzVEaW1mZktfaTNhbUdqLUtQbUhESng1Y0NiYmlOMFBvMmEyT3hOclVSaTFWem4zc3N0a3hPUHRPY0xMRVlUX2MtVTB1VFh5Q25Cak4yWENVbFJiTnc3bUZNcmljbWU3YTVmSTlqXzdYX2xIOHdjQWptSGc5SUhVNXRMdTFtMHYwQ3RjQzk?oc=5": {
-"t": "2026-12-09T21:23:27.346102+09:00",
-"v": 2,
-"url": "https://biz.chosun.com/industry/company/2026/12/08/C3WRQZN32ND4RGPENETF5WQLL4/"
-},
-"https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2phWENTLXUyajJzNTJpS0hlaHE3ZjFKVzd3VzN0bW93S0hsWTJqeGl5b2JVZE1GQWNXRGpfOThXd0RVaVNhMWxiUUFOMDFfUlo3cEFXTDE4TUJKSG4xU0RhTzFSZmRhRjBwYmRrSGlZekJrSGViSlh1SzIzMDgwU1JiSTREaExoS1M2V1pvZTJwdUNCQ1hBbEFWRzM1R1U?oc=5": {
-"t": "2026-12-09T21:23:23.394779+09:00",
-"v": 2,
-"url": "https://www.hyundaimotorgroup.com/ko/news/kia-ocean-cleanup-always-on-2026-digital-ad-award-bronze"
-},
-"https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUprOUh3dUdpYVRjaHZoV2dGclRiMzQzSXR6Y1FzenpjdDVzSU5yR01QbzhTSnI0cmxPdVNLVmFFZmpuU0h5Z3hnWFVOV254d2IzQ3ktcWUyQ0VNOEtyQ0ppUGcxZTYxdC1VdnhLUkY5SC1zX3BhMUcwSDFzZThkNmhhYUI3aVRrZm80TmZxdjhkN1dOOXQzcDNMbU5fT2I2WjlaOXFsQ1c3VWtXeEFUTg?oc=5": {
-"t": "2026-12-09T19:36:54.723283+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "12월 10일로 예정된 마세라티의 턴어라운드 계획은 중국 파트너에 의존할 것으로 예상됩니다.",
-"summary_ko": null,
-"url": "https://www.autonews.com/stellantis/maserati/ane-stellantis-maserati-turnaround-plan-chinese-partnerships-1208/"
 }
 }
