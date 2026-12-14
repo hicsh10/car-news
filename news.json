@@ -1,35 +1,47 @@
 {
- "updated": "2026-12-14T08:48:24.820261+09:00",
+ "updated": "2026-12-14T10:02:40.516983+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차·기아, 서울시 자율주행택시에 ‘셔클’ 플랫폼 적용",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2RySFY1RVpiX0RmWnZUSEhVdVQ4STZybWtXaDZqbnRRVVVEMU9JUUpPVjU2UUk2bGVqN0N3NDdSbEhDT2FOVl9WSTE1bHJtbjQxa3FLUDFxSU0xV2hsUHQ4MG9ENHlVeHdGZzBjX0xuS2JLOHJKMFdaWFI2MG9RWGQ1VHJEbjY1NTFELUVBbmZpbEJvMHhaOURXcVNITlRhdnRFZDRHQjM?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-14T08:11:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 17
-   },
-   {
-    "title": "[차이나 브리프] 2027년 리튬배터리 설비 주문 급감, 일부 기업 인력 감축 계획",
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=65575",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5cmY3cm9NLUNTX0h0QngxeU1PaFJXVjZ6dXdSUUY3X0ZaR1NWRkVkdG5Ra284ZmlfUkN5bEw5TEp4TG9ISndnUVVRdUVyUm5FWXllZHc3cVk0WVBRNmtQZldPNlZ1Zw?oc=5",
-    "source": "디일렉",
-    "published": "2026-12-14T07:39:19+09:00",
+    "title": "현대車 , 베트남 신차 판매 두 자릿수 증가…11월 3,800여 대 전월比 12.1%↑",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44740",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LalJPLTUtRDhIZHV1dGFCWlN3dUlqM25XdnF2ZW84RG04bHhjZEtqUEFvV0QyVFdQZjBxUzFwSVZXV3FzYVdKVklNMUhMdGNYSFEyTmVCRVdOSHNEYTR1VDRuUFl2a3dIUVVRRA?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-14T10:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "인사·경영",
-    "domain": "thelec.kr",
+    "topic": "실적·판매",
+    "domain": "insidevina.com",
     "coverage": 1
+   },
+   {
+    "title": "서울시, 운전석 비운 자율주행택시 첫 운행",
+    "link": "https://www.ddmissue.com/news_view.jsp?news_cd=15600",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3OUl0RkFERTUxMmRYLUdDNGRnNlpNSFd2Y0o1eDBNZnhKVWY0ajdycUVySnBqZ1ROMUdDTk5NRVNsY0I4MkEtQ0VKaFRwS3NqUVVNcUtpZG9Wcml3SUNQOHRn?oc=5",
+    "source": "동대문 이슈",
+    "published": "2026-12-14T09:56:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "ddmissue.com",
+    "coverage": 20
+   },
+   {
+    "title": "\"오리온, 채널 비용·원자재 부담…목표가 16만원으로↓\"-현대차",
+    "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408504788977",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QnAzNUpJdldybUhwemJkdjJGRHp0TFJhZ05ORGhsSVpjclZaa2IyWVhwYUFHM3pLZ3hfYWtBRkRRdDdTdWR1Yk1fRkhLZHZpZUxGSXZOeFhDS1pxVy1YcDJkWWd3MVdO0gFuQVVfeXFMUHdOWFpxZlMzY2FWZ1FfVGlwTzVWWng2bTk1SHJwUTBJTDBuY3NwX1JvTDRVdERQbERjNjZZdEZVdHo5RUVGZlpjcUZYSjI3T0MzUHpaSHlGVzBlMVZTUE9sT1NmQWtiRWo5aHNqS1E?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-14T09:00:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "mt.co.kr",
+    "coverage": 2
    },
    {
     "title": "美 USTR 대표, 한국 자동차업계 겨냥 \"중국산 부품 세탁\"⋯표적 관세 정당화",
@@ -43,6 +55,19 @@
     "topic": "정책·규제",
     "domain": "etoday.co.kr",
     "coverage": 2
+   },
+   {
+    "title": "[분석] '중국 부품 세탁' 압박…한국 차, 대미 통상 리스크 이중고",
+    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306557",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCRDdrT1FPTmVqZTU5Q0VmNHRRUHVmV2VWQ0s4Mll5NEtLY1RUR1lSV2t5OWJiVlhkSkJydjVGeGM5M3JqbmNlck9rc2dralYyUlNaT29vUHVqZ3M3UmlaZmp4MnpYeGdGWEdJSWhTdWpjNi1X?oc=5",
+    "source": "파이낸셜포스트",
+    "published": "2026-12-14T07:06:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "financialpost.co.kr",
+    "coverage": 1
    },
    {
     "title": "현대차 체코 1.2조 투자 발표 이후 현지 반응과 연구 개발 현지화 과제",
@@ -116,34 +141,6 @@
     "topic": "로봇·모빌리티",
     "domain": "etoday.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "“50년 한우물 팠는데…” 전기차 시대가 두려운 2만 부품업체들",
-    "link": "https://www.koreadaily.com/article/20261213120049096",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVdtaE5KLV9JQjR1SHZMTmx3eWZWSFd2TjRJWG9lRlp1MlhzQWx3eDhsM2dZeDVoR0VJRHZfdk5mQzYwWUJWU2RTU0VmSTdzYnQ1b01pbC1LeGhYY0tEVkln?oc=5",
-    "source": "미주중앙일보",
-    "published": "2026-12-14T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "koreadaily.com",
-    "coverage": 2
-   },
-   {
-    "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
-    "link": "https://www.mt.co.kr/industry/2026/12/12/2026121113254613513",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-13T22:24:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "mt.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
@@ -165,7 +162,7 @@
     "companies": [],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
