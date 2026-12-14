@@ -216,7 +216,7 @@
     "published": "2026-12-14T14:09:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차 인도법인, 차량 가격 최대 3만루피 인상",
+    "title_ko": "현대차 인도법인, 차량 가격 3만 루피 인상",
     "translated": true,
     "summary_ko": "현대차 인도법인은 월요일부터 2027년 1월부터 차량 가격을 최대 3만 루피 인상했는데, 이는 자동차 제조업체들이 비용 상승을 전가하려고 노력함에 따라 올해 6번째 가격 인상을 기록했습니다.",
     "companies": [
@@ -224,7 +224,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대차 인도법인은 2027년 1월까지 차량 가격을 최대 3만 루피 인상했다.",
+     "이번 인상은 자동차 제조사들이 비용 상승을 전가하려는 움직임에 따른 올해 6번째 조치이다."
+    ]
    },
    {
     "title": "Lamborghini Recalls 47 Temerarios Over Potential Fuel Leak Risk",
@@ -234,13 +238,17 @@
     "published": "2026-12-14T09:09:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "람보르기니, 연료 누출 위험 우려로 47개 테메라리오 리콜",
+    "title_ko": "람보르기니, 연료 누출 위험으로 테메라리오 47대 리콜",
     "translated": true,
     "summary_ko": "소유자 통지는 2027년 1월부터 시작되며, 람보르기니 딜러는 47개의 테메라리오의 연료 시스템 연결을 무료로 점검합니다.",
     "companies": [],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "람보르기니가 연료 누출 위험으로 테메라리오 47대를 리콜한다.",
+     "소유자 공지에 따라 딜러가 연료 시스템 연결을 무료로 점검한다."
+    ]
    },
    {
     "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",

@@ -21,7 +21,15 @@
 "summary_en": "Hyundai Motor India on Monday hiked vehicle prices by up to 30,000 rupees, effective January 2027, marking its sixth price hike this year as automakers try to pass on rising costs …",
 "title_ko": "현대차 인도법인, 차량 가격 최대 3만루피 인상",
 "summary_ko": "현대차 인도법인은 월요일부터 2027년 1월부터 차량 가격을 최대 3만 루피 인상했는데, 이는 자동차 제조업체들이 비용 상승을 전가하려고 노력함에 따라 올해 6번째 가격 인상을 기록했습니다.",
-"url": "https://www.reuters.com/world/india/hyundai-motor-india-hikes-vehicle-prices-by-up-30000-rupees-2026-12-14/"
+"url": "https://www.reuters.com/world/india/hyundai-motor-india-hikes-vehicle-prices-by-up-30000-rupees-2026-12-14/",
+"ai": {
+"title": "현대차 인도법인, 차량 가격 3만 루피 인상",
+"points": [
+"현대차 인도법인은 2027년 1월까지 차량 가격을 최대 3만 루피 인상했다.",
+"이번 인상은 자동차 제조사들이 비용 상승을 전가하려는 움직임에 따른 올해 6번째 조치이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5": {
 "t": "2026-12-14T16:50:32.287478+09:00",
@@ -45,7 +53,8 @@
 "summary_en": "The carmaker said the rebate amounts to more than 40 per cent of last year's net profit but did not identify the government that paid it Shares in Hong Kong-listed mainland Chinese carmakers have …",
 "title_ko": "Great Wall의 6억 2400만 달러 리베이트, 중국 자동차 제조업체의 주가 상승",
 "summary_ko": "자동차 제조업체는 리베이트 금액이 지난해 순이익의 40% 이상에 달한다고 말했지만 이를 지불한 정부는 밝히지 않았습니다. 홍콩 상장 중국 본토 자동차 제조업체의 주식은…",
-"url": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher"
+"url": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TzA3YUczWjM3dGZZYWxlMW9XMmh1OWV3T0tta1UwRURnaVUxanNvNlRDcFhnd3NCUmlCMUxvdV9GREtpb1VwWk5FNmtaeTRPa0JsUUtNNHdNSWg0dGxXejFlVks?oc=5": {
 "t": "2026-12-14T16:50:23.837138+09:00",
@@ -520,7 +529,15 @@
 "summary_en": "Owner notices start in January 2027, with Lamborghini dealers checking fuel-system connections on 47 Temerarios at no cost.",
 "title_ko": "람보르기니, 연료 누출 위험 우려로 47개 테메라리오 리콜",
 "summary_ko": "소유자 통지는 2027년 1월부터 시작되며, 람보르기니 딜러는 47개의 테메라리오의 연료 시스템 연결을 무료로 점검합니다.",
-"url": "https://www.motor1.com/news/818353/lamborghini-recalls-47-temerarios-over-potential-fuel-leak-risk/"
+"url": "https://www.motor1.com/news/818353/lamborghini-recalls-47-temerarios-over-potential-fuel-leak-risk/",
+"ai": {
+"title": "람보르기니, 연료 누출 위험으로 테메라리오 47대 리콜",
+"points": [
+"람보르기니가 연료 누출 위험으로 테메라리오 47대를 리콜한다.",
+"소유자 공지에 따라 딜러가 연료 시스템 연결을 무료로 점검한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGY5bEduQ2sweUdQWFl3SHYxNzlMUFltcmY4am01NEdxMVFXZmtPZGxza1VTbk92aGR3WjNqalFyMDQteFVIV2h3MXJrOHRDX2JjY0twT1Bvd3dqOVdNQjN1T2VrUmxmUDlOT181a2tFeE4yT0pudWVaek1OZzJUQ0w2MmY2QjRxbVRGVzhScUd6TWtuSW4xVjNldkNtYkVoR3RDZ1NyUFZFOWlP0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5": {
 "t": "2026-12-13T23:18:44.204739+09:00",
