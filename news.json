@@ -169,7 +169,7 @@
     "published": "2026-12-14T20:18:15+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Lexus LFA II, 트윈 터보 PHEV 설정에 대한 일본 자동차 제조업체의 EV 전용 계획을 버릴 수 있음",
+    "title_ko": "LFA II, 전기 전용 계획에서 트윈 터보 PHEV로 방향 전환",
     "translated": true,
     "summary_ko": "Lexus 사업부는 트윈 터보 및 플러그인 하이브리드 근육을 고려하고 있는 것으로 알려졌으며, 차세대 LFA에 Toyota의 GR GT와는 다른 특성을 부여합니다.",
     "companies": [
@@ -177,7 +177,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "autoevolution.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "LFA II는 전기 전용 계획 대신 트윈 터보 PHEV 파워트레인을 검토 중이다.",
+     "3.5리터 V6 엔진을 기반으로 6기통 및 8기통 옵션도 고려되고 있다."
+    ]
    },
    {
     "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",

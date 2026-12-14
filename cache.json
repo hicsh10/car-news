@@ -13,7 +13,8 @@
 "summary_en": "Bloomberg journalists discuss today's biggest winners and losers in the stock market. Listen for analysis on the companies making news on Wall Street.",
 "title_ko": "주식 변동자: Great Wall Motor, TSMC, Woodside Energy",
 "summary_ko": "Bloomberg 기자들은 오늘날 주식 시장에서 가장 큰 승자와 패자를 논합니다. 월스트리트에서 뉴스를 만드는 기업에 대한 분석을 들어보세요.",
-"url": "https://www.bloomberg.com/news/audio/2026-12-14/stock-movers-great-wall-motor-tsmc-woodside-energy-podcast"
+"url": "https://www.bloomberg.com/news/audio/2026-12-14/stock-movers-great-wall-motor-tsmc-woodside-energy-podcast",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdXl6VnUwZy1zT29ua0NhMVA3MHJicG9RdkQ1ck1MU29lNHRDYktPbFpZVlFYcUttU3h0N0hrYWJqMEFmaXBtWXFxdU1adWtmbnVjVjQ1X2dZVTZOSWJQSkZGR0QxTGwyWl9heFB0akljMG5pY0JkOUpXTHo4OURhZEhSYklOM2xvbGN4S3oycS1MWHRSSjdwUEw1OEQ5c2xrSFhsU0tLY3BSZnZSSHFZTk4zM1FIMm5QODQtNUY5VGZ0RVRBMG9zMA?oc=5": {
 "t": "2026-12-14T21:27:47.348004+09:00",
@@ -21,7 +22,15 @@
 "summary_en": "The Lexus division is purportedly considering twin-turbo and plug-in hybrid muscle, giving the next LFA a distinct character from Toyota's GR GT …",
 "title_ko": "Lexus LFA II, 트윈 터보 PHEV 설정에 대한 일본 자동차 제조업체의 EV 전용 계획을 버릴 수 있음",
 "summary_ko": "Lexus 사업부는 트윈 터보 및 플러그인 하이브리드 근육을 고려하고 있는 것으로 알려졌으며, 차세대 LFA에 Toyota의 GR GT와는 다른 특성을 부여합니다.",
-"url": "https://www.autoevolution.com/news/lexus-lfa-ii-may-ditch-japanese-automaker-s-ev-only-plan-for-twin-turbo-phev-setup-279856.html"
+"url": "https://www.autoevolution.com/news/lexus-lfa-ii-may-ditch-japanese-automaker-s-ev-only-plan-for-twin-turbo-phev-setup-279856.html",
+"ai": {
+"title": "LFA II, 전기 전용 계획에서 트윈 터보 PHEV로 방향 전환",
+"points": [
+"LFA II는 전기 전용 계획 대신 트윈 터보 PHEV 파워트레인을 검토 중이다.",
+"3.5리터 V6 엔진을 기반으로 6기통 및 8기통 옵션도 고려되고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qSE5zUFd4NnpSUVp4RkVpclNnY0JqaEhvUHZKUTR5TG04SjUyTjhrSGo1SHBNNzVEcEZtb3lodzc1MmJo?oc=5": {
 "t": "2026-12-14T21:27:43.880652+09:00",
