@@ -21,7 +21,15 @@
 "summary_en": "The 'Big Short' investor Michael Burry called Tesla (TSLA) rival BYD (BYDDY) the world's \"most advantaged\" carmaker as its Hong Kong shares traded at half their 52-week high. He also sees \"tremendous …",
 "title_ko": "Michael Burry는 Tesla의 라이벌 BYD를 세계에서 '가장 유리한' 자동차 제조업체로 환영합니다. 그의 최고 홍콩 베팅에서 '엄청난 상승세'를 확인했습니다",
 "summary_ko": "'빅쇼트' 투자자 마이클 버리(Michael Burry)는 홍콩 주가가 52주 최고가의 절반 수준으로 거래되면서 테슬라(TSLA)의 라이벌 BYD(BYDDY)를 세계에서 \"가장 유리한\" 자동차 제조업체라고 불렀습니다. 그는 또한 \"엄청난 ...",
-"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hails-tesla-rival-073815405.html"
+"url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-hails-tesla-rival-073815405.html",
+"ai": {
+"title": "마이클 버리, BYD를 세계 최고 자동차 제조사로 평가",
+"points": [
+"마이클 버리가 BYD를 기술과 제조 우위를 갖춘 세계에서 가장 유리한 자동차 제조사로 평가했다.",
+"BYD는 2026년 1~9월 전 세계 완전 전기 승용차 163만 대를 판매하며 테슬라를 앞섰다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiggFBVV95cUxONktRZjRjUlA4cFVVRjhpTmJYRFRVUVNMU2xTbnZ1S2NvSW9Wd1daMEhiTzRNVmJXVHNpdTZ6blAtME5XM1dIbEJfTWVpTE14VnNFLW4tSDdtMEhBcmN3UmhHMEVuX1FVUC04NWpXZjdVeXhUVW43eXVmbHJlUHlzNHhR?oc=5": {
 "t": "2026-12-14T19:14:34.231785+09:00",
@@ -37,7 +45,15 @@
 "summary_en": "Nissan Motor Co. released a new model of the Skyline, as the embattled Japanese automaker hopes that the iconic sports sedan can help turn it around from its worst financial crisis in decades.",
 "title_ko": "닛산, 자동차 제조사가 턴어라운드를 추구함에 따라 개선된 스카이라인 공개",
 "summary_ko": "닛산 자동차(Nissan Motor Co.)는 궁지에 몰린 일본 자동차 제조업체가 상징적인 스포츠 세단이 수십 년 만에 최악의 금융 위기를 극복하는 데 도움이 될 수 있기를 희망하면서 스카이라인의 새로운 모델을 출시했습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround"
+"url": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+"ai": {
+"title": "닛산, 개선된 스카이라인 출시",
+"points": [
+"닛산은 자동차 제조사의 턴어라운드를 위해 스카이라인 신모델을 출시했다.",
+"스카이라인은 수십 년 만에 최악의 금융 위기를 극복하는 데 기여할 것으로 기대된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnRZcHE2bXEyYk02Y3E3T0l0bXlsNzRYRzVzYkZaWjF3SkI4YW4xTXBZZm1qUkRYU01iZUtfZ1l6OEdfVlIydVk5NmlmYnk3ZXU1Nm9kcWlQMnJYZHpCT2otUnY5Rzg4dkpHSGRJMndSUmIxdzJQdGU5blpFTnhxNTJOU2U?oc=5": {
 "t": "2026-12-14T19:14:28.688711+09:00",
@@ -134,7 +150,7 @@
 "title_ko": "Great Wall의 6억 2400만 달러 리베이트, 중국 자동차 제조업체의 주가 상승",
 "summary_ko": "자동차 제조업체는 리베이트 금액이 지난해 순이익의 40% 이상에 달한다고 말했지만 이를 지불한 정부는 밝히지 않았습니다. 홍콩 상장 중국 본토 자동차 제조업체의 주식은…",
 "url": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
-"ai_fail": 1
+"ai_fail": 2
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TzA3YUczWjM3dGZZYWxlMW9XMmh1OWV3T0tta1UwRURnaVUxanNvNlRDcFhnd3NCUmlCMUxvdV9GREtpb1VwWk5FNmtaeTRPa0JsUUtNNHdNSWg0dGxXejFlVks?oc=5": {
 "t": "2026-12-14T16:50:23.837138+09:00",
