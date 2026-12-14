@@ -1,65 +1,105 @@
 {
- "updated": "2026-12-14T12:25:03.703666+09:00",
+ "updated": "2026-12-14T14:33:49.677208+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "카랩, 신차 견적 '투싼' 1위…수입차는 BMW '5시리즈'",
-    "link": "https://www.slist.kr/news/articleView.html?idxno=789681",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYWNlTnJISUpMUEk5Vjl1Tnh0UWEtUENISEVjTC1PbG1RRUVRaHFoNkxKMjBIaEZZdGRmN1FNY0x2aFJOSnRrYTVuOXJNUmUtZmdHdHdKUUtYd3hWcVdVTzRfN3pwZw?oc=5",
-    "source": "싱글리스트",
-    "published": "2026-12-14T11:59:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "신차·제품",
-    "domain": "slist.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[카드뉴스] 전기차 국내생산세액공제 국회 통과…자동차 부품업계 “환영”",
-    "link": "https://industryjournal.co.kr/news/248474",
-    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yLXZ6UDdTcDFNcndOdUkxNjZER20tUGR6b3NDbVpqN0E4cE5sNTRkRmdkcUxwVjE2S2dNZVkwMG9saVFmVkt2RllIbDJyNWQ3b2g4?oc=5",
-    "source": "산업종합저널",
-    "published": "2026-12-14T11:09:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "industryjournal.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "세액공제 얻어낸 현대차·기아…전기차 가격 부담 낮춘다",
-    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/14/0004",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cmNORWU4T1NNTi12WXUwQkZzQ2ZwU1huejlzNUFfcVZkeVBIWnRWSEdyVUc0SUpfYkd1VDFnR3MwU0RmZ1hFdzdRbFB5eXFxNEZJU1dHeFZNVTBkTWN5VGVkS1BOMklyWnJLbg?oc=5",
-    "source": "비즈워치",
-    "published": "2026-12-14T11:00:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "news.bizwatch.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "전기차 생태계 경쟁력 높인다…산업부·현대차 등 맞손",
-    "link": "https://www.yna.co.kr/view/AKR20261214046800003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14OElsa09UTUxHcVdZekhEWFYxbDhhWFFjLTUzXzBXTjRKX05IYmY0X3QyT21sTjlJMDEwUmxrQm1pOURrdE0tQVdWMmdSSWk4aWw0OTNvQTdhbzTSAWBBVV95cUxNSWl4WW81WjN6MHk2RnZLQV82WWV0NjF2Q3Vxbl9xclZ4cnhZS29hUHZGMThZeUIteUxFU0o4akE1N0w2NlJjTDFFOFU5SGc1Z3VLQmxlQjZWeHYxM1JJTlM?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-14T11:00:01+09:00",
+    "title": "전기차 다음은 SDV…정부, 현대차와 자동차 산업 체질 바꾼다",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=357395",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52eUh1TGJ5RWx6NWNzaUNuV2dqRFVueVloOHpoYi11QVlreFVuTnRLYVNMWDVWczJsZlV0RlF3d0pTZTVxQnBvUklHdWVYaU8tTU9mQVZYQlB6N0V1dk15dzQ2eWYxcUFF?oc=5",
+    "source": "녹색경제신문",
+    "published": "2026-12-14T14:29:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
+    "topic": "정책·규제",
+    "domain": "greened.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아·테슬라 사이 고민…첨단사양, 출고시간, 가격이 갈랐다",
+    "link": "https://www.hani.co.kr/arti/economy/car/1291901.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QT1NzejFqQ2NoMnpCT0EzT0pjTGV1UWpybmpFUlFFSm1sVE82SjBZSnNneTU3NVBhNHM0eUlnT25PNlNZNUJ1S3U2aGJJenUwRXhYWUxJVzYxRkFNNHRrMWNB?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-14T14:16:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아",
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "hani.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "중국산 부품도 문제 삼은 미국…K자동차 공급망 변수",
+    "link": "https://www.newstomato.com/ReadNews.aspx?no=1324059",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JaEJxUnA1LXpUd190QzRsZmRmbXhlZVZoYV9iSEJrVVYtRmRMcVdKNk1KTWZNc2I1RHVCNmhIZjEyLUlFbjV2ajE1dFJ4cmhGNVpnelJkNENFM1h3QWxOTw?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-14T13:53:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "newstomato.com",
+    "coverage": 1
+   },
+   {
+    "title": "코리아넷뉴스 - 국내 최초 운전자 없는 자율주행택시 운행",
+    "link": "https://www.korean-culture.org/koreanet/view.do?seq=1056360&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1&cateCode=",
+    "gnews": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZU9ia1dtU0xfcFlJOXlqd0ZBS1F4b1kxVFBBX2FsaXN2NjhiNE9yWTdIX1NqVmVVZ0M5LVBORVZQaEl4NmM5TTltTV9HdV9UWUQzRHhldGZXc29halJQaUdkMWtnME9wMlg5UzBwdXdMUi1aMzN2WmRNWVQ1R05VV2IwMVJXUHVQTEJ1TWYza3FTNmFsZ2ZkXzJublF6VUVhT0R4TXJINjB5Ym9Ja1FTSE9DMkQxTFFObU1EaWNVSFA3dmRqcDlJTG51dlVneVBMcHFkUEV6c2k0eXItc2tjaVd0WnItaDJDQ0dHbDBJVkVlNU9ISGc?oc=5",
+    "source": "문화체육관광부 한국문화원",
+    "published": "2026-12-14T13:08:25+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "korean-culture.org",
+    "coverage": 8
+   },
+   {
+    "title": "‘안 팔린다’던 PHEV…완성차들이 다시 꺼내 드는 이유",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=376034",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDUnIzLTB1WExSeHA4TlRhSUVEeE82c0NTT2FNempVcGV2WEtxandLdVNXSXFJRHFMTVd2ektERWt1aThhbk51UWNkc2FORDJnems4NmNabjFienFIYnBfZ25meVJYa3gzSzhHMtIBcEFVX3lxTE9NRlJrM3NmcW8wZHRaSGZfTTJaTmg4dXpWRElkX3JHUFdOdzItMDd6N1VyeWJDdDJ0cWN2UHpjVTc0OC1jNDBZVllfdTZiMGtjMFoxVlFsa2ZDRUM0djVRR2Q1VWpLVkluVHdjMVRSV0c?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-14T12:53:59+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 17
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 세액공제 효과 키운다···현대차-정부, 협력 본격화",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=645724",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55NW9FdzlzU19ZTmY3bzRHSF9kd3ZzY3hjNzNRcUNsa2wyalNvajlHRmRsNmV4R2xJN0x0WHgtN2J0YlFBRVlKa1pQX0VZU0daQW1MQzZYZW9YRHByajJFZHRyM2FURGNZQWc?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-14T12:47:29+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "자동차용 엘리베이터 지하주차장, 전기차 충전기 설치 제한 - FPN-소방방재신문",
+    "link": "https://www.fpn119.co.kr/260821",
+    "gnews": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mX3B4NG43ZzYtVzRDX3RHdXRSU3F0Y2QtNTV0YTJ6eU5RMXhFVFFFenVYRnU1UU45ZEZZa2JlVjBnTmNUa3c?oc=5",
+    "source": "FPN-소방방재신문",
+    "published": "2026-12-14T12:16:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "fpn119.co.kr",
+    "coverage": 1
    },
    {
     "title": "현대차·기아, 전기차 세액공제 화답…\"고객 구매부담 덜겠다\"",
@@ -75,23 +115,22 @@
     ],
     "topic": "정책·규제",
     "domain": "mt.co.kr",
-    "coverage": 1
+    "coverage": 3
    },
    {
-    "title": "‘도심 핸즈프리 반값’ 리비안 vs ‘월 99달러’ 테슬라…자율주행 가격경쟁 막 올랐나",
-    "link": "https://www.khan.co.kr/article/202612140600061",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNjR6cEVUdXlTYzZSbjhYZ2dmSW42Y2dUOVM3V1V5ZU14MDgzSVpNdUdHR3NuYjE3R1Z0aGlQZXR2VFpwQ1ZvSndZQk1aUGhfRVRfWTR3YnF6Zw?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-14T10:12:00+09:00",
+    "title": "현대차증권, 소비자중심경영CCM 사업자 재지정",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-securities-ccm-certification-renewal",
+    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkZqVmVZcm9jSi1JdmctakJPT0gtY25YYWlTUHRkRFpOTjFRYzBWbjAwdmlOdGczODFDSEN1SEkzTkRxMWZPVG10VVlsTmlQVUMyM21vVU81VS1QUUExM0dfVENyT2JqOFIwLU1WM0dYMExOVWRyNGJVbGZWdW5XNXdQOUQzRjBISWR6WFpJVG13N19obzZz?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-14T10:19:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "리비안",
-     "테슬라"
+     "현대차"
     ],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
-    "coverage": 1
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 7
    },
    {
     "title": "현대車 , 베트남 신차 판매 두 자릿수 증가…11월 3,800여 대 전월比 12.1%↑",
@@ -105,48 +144,27 @@
     "topic": "실적·판매",
     "domain": "insidevina.com",
     "coverage": 1
-   },
-   {
-    "title": "美 그리어 \"한국서 중국산 부품 세탁 흔해\"…자동차 업계 겨냥",
-    "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85361",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUm50aFVYMlRLSGE0WkZwc3hJV1Q5amI4MlMwNElNS3ZuR3h0ZVhuRU0yOERYU094OGFLQmZKQUtxSmdzdjhRQlJNaEtadXNWNUV2OF80dVlZSk5fLUZjM0NHcGNuZnhMUUFR?oc=5",
-    "source": "솔루션뉴스",
-    "published": "2026-12-14T09:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "solnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "서울, 미국·중국 이어 운전자 없는 자율주행택시 운행…\"상암서 시작\"",
-    "link": "https://www.ytn.co.kr/_cs/_ln_0103_202612140848413899_005.html",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02SDJOMldNMnV2ZjhhZDcxcWRKaHZBRXFibVdJTHZReXJodTIyVkxmeWxJMnBFcWVaeWxoQU1IM0NwYU5wWDBQT2l3Z1ZCQlVHeG10Qnl5ek9ST2pjVTczVTNYbndQNUgweDhFWGdNQQ?oc=5",
-    "source": "YTN",
-    "published": "2026-12-14T08:48:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "ytn.co.kr",
-    "coverage": 11
-   },
-   {
-    "title": "美 USTR 대표, 한국 자동차업계 겨냥 \"중국산 부품 세탁\"⋯표적 관세 정당화",
-    "link": "https://www.etoday.co.kr/news/view/2659998",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Y1ZNbFl5T0g2T2FiQ3NkMWxqOC15VFVSc1dwdFNJZEtxRk0wY3V6bEJqTkVqZWM2WUUwRzVrLWhtUmZkYUF1TDdsNUNGX0Q1UjVodA?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-14T07:36:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "etoday.co.kr",
-    "coverage": 2
    }
   ],
   "global": [
+   {
+    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
+    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-14T08:41:11+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
+    "translated": true,
+    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "신차·제품",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
    {
     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
     "link": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
@@ -186,24 +204,6 @@
      "스텔란티스"
     ],
     "topic": "생산·공장",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "Nissan Teases New Xterra And Frontier As It Invests $1.4 Billion In America",
-    "link": "https://www.motor1.com/news/818456/new-nissan-xterra-frontier-teaser/",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZwdVBJckNMcXFPNC1FczQ0eGxCd19RYWVMamoyLWh0MjI5QktUYkF4YWR1SV9KdEd5c0pnSF9GdzFuYWhMcmMwMW1NX3ZkcDFuWE5mcVprTElTUXRKelBULTcwbFJod2d0d2dwWnZuVTNYZE1hdw?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-14T05:41:15+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산은 미국에 14억 달러를 투자하면서 새로운 Xterra와 Frontier를 선보입니다.",
-    "translated": true,
-    "summary_ko": "두 사람은 또 다른 견고한 SUV와 차체 플랫폼을 공유하게 됩니다.",
-    "companies": [
-     "닛산"
-    ],
-    "topic": "신차·제품",
     "domain": "motor1.com",
     "coverage": 1
    },
