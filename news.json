@@ -154,7 +154,7 @@
     "published": "2026-12-15T04:47:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "루시드 대 페라리: 2027년에는 어느 럭셔리 자동차 제조업체 주식이 더 나은 매수인가?",
+    "title_ko": "루시드 vs 페라리, 2027년 주식 투자 비교",
     "translated": true,
     "summary_ko": "Lucid의 수익은 지난 한 해 동안 약 47% 증가한 반면 Ferrari의 순이익은 거의 23%에 달해 성장과 이익의 뚜렷한 대조를 이루고 있습니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "루시드는 2025년 매출 16억 달러로 전년 대비 47% 성장했으나 순손실 39억 달러 기록",
+     "페라리는 고성능 스포츠카를 제한 수량 생산하며 수익성 높은 글로벌 딜러 네트워크를 확보"
+    ]
    },
    {
     "title": "EU lawmakers back including British EVs, Asian auto parts as 'Made in Europe'",
@@ -172,13 +176,17 @@
     "published": "2026-12-15T04:00:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EU 의원들, 영국 전기차·아시아 자동차 부품 포함 '메이드 인 유럽'으로 복귀",
+    "title_ko": "EU 의원들, 영국 전기차·아시아 부품 '메이드 인 유럽' 포함",
     "translated": true,
     "summary_ko": "유럽 ​​의회의 3개 위원회는 월요일에 전기 자동차 및 기타 제품에 대한 현지 콘텐츠 규칙을 설정하는 법안 초안을 승인했습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "유럽 의회 3개 위원회가 전기차 및 제품 현지 콘텐츠 규칙 법안 초안을 승인했다.",
+     "영국 전기차와 아시아 자동차 부품이 '메이드 인 유럽' 범위에 포함될 예정이다."
+    ]
    },
    {
     "title": "Vay is bringing its remotely driven cars to robotaxi country",
@@ -188,13 +196,17 @@
     "published": "2026-12-15T01:42:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Vay는 로봇택시 국가에 원격으로 운전되는 자동차를 가져오고 있습니다.",
+    "title_ko": "Vay, 텍사스 오스틴으로 원격 운전 차량 확장",
     "translated": true,
     "summary_ko": "이 스타트업은 라스베이거스를 넘어 오스틴까지 무인 자동차 공유 사업을 확장하고 있습니다.",
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "techcrunch.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Vay가 텍사스 오스틴으로 원격 운전 차량 서비스를 확장할 계획이다.",
+     "Vay는 현재 라스베이거스에서 200대 차량 운영 중이며 20만 회 이상의 고객 여행을 완료했다."
+    ]
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -204,7 +216,7 @@
     "published": "2026-12-15T00:13:18+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis 주가는 자동차 제조업체가 재고와 비용을 줄이기 위해 북미 생산량을 줄임에 따라 하락합니다.",
+    "title_ko": "스텔란티스, 북미 생산 줄여 재고·비용 줄이기",
     "translated": true,
     "summary_ko": "Stellantis는 회사가 재고를 낮추고 비용을 절감하기 위해 다양한 기간 동안 북미 조립 공장을 가동하지 않을 계획입니다.",
     "companies": [
@@ -212,7 +224,11 @@
     ],
     "topic": "생산·공장",
     "domain": "cnbc.com",
-    "coverage": 8
+    "coverage": 8,
+    "points": [
+     "스텔란티스, 1~8주간 9개 북미 조립공장 휴업 결정",
+     "주가 8.1% 하락하며 사상 최저 종가 기록"
+    ]
    },
    {
     "title": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars",
@@ -222,7 +238,7 @@
     "published": "2026-12-14T23:28:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국은 메리 바라 CEO가 미국의 중국산 자동차 금지를 지지하자 GM을 소환했다.",
+    "title_ko": "중국, GM 소환해 미국 중국산 차량 금지법 반발",
     "translated": true,
     "summary_ko": "하원은 2042년까지 중국 자동차를 금지하는 법안을 통과시켰고, GM은 중국 SAIC와 20년 합작 회사를 갱신한 후 몇 달 동안 꼼짝 못하게 되었습니다.",
     "companies": [
@@ -230,7 +246,11 @@
     ],
     "topic": "정책·규제",
     "domain": "fortune.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "중국은 미국의 중국산 차량 금지법안에 반발해 GM을 소환해 대응했다.",
+     "GM CEO 메리 바라가 법안에 강력히 지지하는 서신을 보낸 후 중국의 성명이 나왔다."
+    ]
    },
    {
     "title": "This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun",
@@ -240,13 +260,17 @@
     "published": "2026-12-14T23:23:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이 작은 2인승 EV는 태양으로부터 하루 최대 35마일의 주행 거리를 약속합니다.",
+    "title_ko": "태양광 차량, 하루 최대 35마일 주행 약속",
     "translated": true,
     "summary_ko": "기본 모델은 최대 70마일의 주행 거리를 약속하는 반면, 확장 범위 모델은 완전 충전 시 최대 100마일을 주행할 수 있다고 광고합니다. 태양광 자동차는 오랫동안 자동차 산업의 꿈이었으며…",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "확장 범위 모델은 완전 충전 시 최대 100마일 주행 가능하다.",
+     "기본 모델은 최대 70마일 주행 거리를 약속한다."
+    ]
    },
    {
     "title": "Stellantis to make only 51,000 Fiat 500s this year, union says",
@@ -264,7 +288,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스텔란티스가 올해 피아트 500 5만1000대만 생산한다.",
+     "노조는 판매 부진으로 생산량이 예상보다 절반 수준이라고 밝혔다."
+    ]
    },
    {
     "title": "How India says Volkswagen evaded $1.2 billion in import taxes",
@@ -274,7 +302,7 @@
     "published": "2026-12-14T19:07:41+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "인도는 폭스바겐이 12억 달러의 수입관세를 회피했다고 주장했다.",
+    "title_ko": "인도, 폭스바겐 수입관세 회피 혐의 기각",
     "translated": true,
     "summary_ko": "월요일 인도 법원은 더 높은 관세를 피하기 위해 수입품을 잘못 분류한 혐의로 12억 달러의 세금 요구에 대한 폭스바겐의 이의를 기각했습니다.",
     "companies": [
@@ -282,7 +310,11 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "인도 법원이 폭스바겐의 수입관세 회피 이의를 기각했다.",
+     "폭스바겐이 12억 달러의 세금을 회피했다고 인도가 주장했다."
+    ]
    },
    {
     "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",

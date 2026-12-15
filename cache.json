@@ -53,7 +53,15 @@
 "summary_en": "Three committees of the European Parliament approved draft legislation on Monday that will set local content rules for electric vehicles and other products to be eligible …",
 "title_ko": "EU 의원들, 영국 전기차·아시아 자동차 부품 포함 '메이드 인 유럽'으로 복귀",
 "summary_ko": "유럽 ​​의회의 3개 위원회는 월요일에 전기 자동차 및 기타 제품에 대한 현지 콘텐츠 규칙을 설정하는 법안 초안을 승인했습니다.",
-"url": "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/"
+"url": "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/",
+"ai": {
+"title": "EU 의원들, 영국 전기차·아시아 부품 '메이드 인 유럽' 포함",
+"points": [
+"유럽 의회 3개 위원회가 전기차 및 제품 현지 콘텐츠 규칙 법안 초안을 승인했다.",
+"영국 전기차와 아시아 자동차 부품이 '메이드 인 유럽' 범위에 포함될 예정이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkFPS2U2RzM1dHRkcEpQNGplcFNNQ2FHTzB2aVI5bk91bkZBWGdIZUgzSExBb0puUkNNbUpSM3NtNEx3SDA4d0RzRDZTbDdNcE5xVjhhbU5tclFVaVFLOENEOWNTZWdQbWRMakJZN2w5dGZ5OWZFMVg2X3FLWEVhUnd1cGg?oc=5": {
 "t": "2026-12-15T08:54:49.147600+09:00",
@@ -61,7 +69,15 @@
 "summary_en": "The House passed a bill to bar Chinese cars through 2042—leaving GM in a bind months after renewing its 20-year joint venture with China’s SAIC.",
 "title_ko": "중국은 메리 바라 CEO가 미국의 중국산 자동차 금지를 지지하자 GM을 소환했다.",
 "summary_ko": "하원은 2042년까지 중국 자동차를 금지하는 법안을 통과시켰고, GM은 중국 SAIC와 20년 합작 회사를 갱신한 후 몇 달 동안 꼼짝 못하게 되었습니다.",
-"url": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/"
+"url": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/",
+"ai": {
+"title": "중국, GM 소환해 미국 중국산 차량 금지법 반발",
+"points": [
+"중국은 미국의 중국산 차량 금지법안에 반발해 GM을 소환해 대응했다.",
+"GM CEO 메리 바라가 법안에 강력히 지지하는 서신을 보낸 후 중국의 성명이 나왔다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUdfWFVMVUxYOVNKaFdWNldqTDZvb3JHekZHMEVpYmo0OUVielVvbmEzZV9FMzRFSV9qVlNscHR0bzd5TWxGSVoyQ1JXRDl3YjhhbjJZVjVMWlhKam84SDVLTlJVNDY1dHBWeHRHeXBWRnVGQlpoaTVIODUzODdnUnJHbw?oc=5": {
 "t": "2026-12-15T08:54:46.730003+09:00",
@@ -77,7 +93,15 @@
 "summary_en": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
 "title_ko": "Vay는 로봇택시 국가에 원격으로 운전되는 자동차를 가져오고 있습니다.",
 "summary_ko": "이 스타트업은 라스베이거스를 넘어 오스틴까지 무인 자동차 공유 사업을 확장하고 있습니다.",
-"url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/"
+"url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+"ai": {
+"title": "Vay, 텍사스 오스틴으로 원격 운전 차량 확장",
+"points": [
+"Vay가 텍사스 오스틴으로 원격 운전 차량 서비스를 확장할 계획이다.",
+"Vay는 현재 라스베이거스에서 200대 차량 운영 중이며 20만 회 이상의 고객 여행을 완료했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSF9hMzNkRE1jWFZKN3dlV3Jjc2JyRm84QU9jYTFRelNXalFBTVN4SVJ4UlBBVHZoQkJaQ2RaeFRVdEtpQU1PN3BiMWlld2lkOUx2cHpBZmM3TGRkb19SZXJncHpnTDhaNTFGTlE1MjRRZi1KU3ZoQUNfdDNlNWxCTXJGb3NqMXo3cGpRMS1aMGJDb0FZdW01ak5GQ2V1T2s0REww?oc=5": {
 "t": "2026-12-15T08:54:42.776480+09:00",
@@ -93,7 +117,15 @@
 "summary_en": "The base model promises up to 70 miles of range, while the Extended Range model advertises up to 100 miles on a full charge. Solar cars have long been a dream of the automotive industry, and they’re …",
 "title_ko": "이 작은 2인승 EV는 태양으로부터 하루 최대 35마일의 주행 거리를 약속합니다.",
 "summary_ko": "기본 모델은 최대 70마일의 주행 거리를 약속하는 반면, 확장 범위 모델은 완전 충전 시 최대 100마일을 주행할 수 있다고 광고합니다. 태양광 자동차는 오랫동안 자동차 산업의 꿈이었으며…",
-"url": "https://insideevs.com/news/818769/inti-solar-lsv-ev/"
+"url": "https://insideevs.com/news/818769/inti-solar-lsv-ev/",
+"ai": {
+"title": "태양광 차량, 하루 최대 35마일 주행 약속",
+"points": [
+"확장 범위 모델은 완전 충전 시 최대 100마일 주행 가능하다.",
+"기본 모델은 최대 70마일 주행 거리를 약속한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGRVY0VUS1hOV19pLXBYQUREZzMtNVh4dExERUxVaGU5dUhxOE9VTTlqRDZqQW5UeFdpNl9rYTZsZ0EwSmxwcDllQmVSLVlmeVdyWFR3Tmh6WEV2eEhtWXoxRnctY3FvMEVzVlAtMUR6STBqQWRlb19nbE9aY2VxT3pTOEd4U2M4R3E3R2sxR001TV9ORlVvZDdPWFg5UU85WkhkWXJGTEFPZEdZajN6Z1MwLUZIWXBsTGhjb29jalM?oc=5": {
 "t": "2026-12-15T08:54:36.429950+09:00",
@@ -101,7 +133,15 @@
 "summary_en": "Lucid's revenue jumped about 47% over the past year, while Ferrari's net margin sits near 23%, a sharp contrast in growth versus profit.",
 "title_ko": "루시드 대 페라리: 2027년에는 어느 럭셔리 자동차 제조업체 주식이 더 나은 매수인가?",
 "summary_ko": "Lucid의 수익은 지난 한 해 동안 약 47% 증가한 반면 Ferrari의 순이익은 거의 23%에 달해 성장과 이익의 뚜렷한 대조를 이루고 있습니다.",
-"url": "https://www.fool.com/coverage/better-buy/2026/12/14/lucid-vs-ferrari-which-luxury-automaker-stock-is-a-better-buy-for-2027/"
+"url": "https://www.fool.com/coverage/better-buy/2026/12/14/lucid-vs-ferrari-which-luxury-automaker-stock-is-a-better-buy-for-2027/",
+"ai": {
+"title": "루시드 vs 페라리, 2027년 주식 투자 비교",
+"points": [
+"루시드는 2025년 매출 16억 달러로 전년 대비 47% 성장했으나 순손실 39억 달러 기록",
+"페라리는 고성능 스포츠카를 제한 수량 생산하며 수익성 높은 글로벌 딜러 네트워크를 확보"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGZJbV9idlNONkxwUG9KSml1cHk1TGNoWDRxaDBDWFJzXzVxTjZMUnhxODVsZlRiZGhxdTBvYlRUaEE1T3FLV2tYVXNQSll2U2d1VU9JU0JOTU9zV1NDeGtITjAtM1ZGejFGRUJ0QnFMNUJIMXREVW9LV1U4NVFoeTBvcnhaQQ?oc=5": {
 "t": "2026-12-15T08:54:33.913568+09:00",
@@ -125,7 +165,15 @@
 "summary_en": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
 "title_ko": "Stellantis 주가는 자동차 제조업체가 재고와 비용을 줄이기 위해 북미 생산량을 줄임에 따라 하락합니다.",
 "summary_ko": "Stellantis는 회사가 재고를 낮추고 비용을 절감하기 위해 다양한 기간 동안 북미 조립 공장을 가동하지 않을 계획입니다.",
-"url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+"url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+"ai": {
+"title": "스텔란티스, 북미 생산 줄여 재고·비용 줄이기",
+"points": [
+"스텔란티스, 1~8주간 9개 북미 조립공장 휴업 결정",
+"주가 8.1% 하락하며 사상 최저 종가 기록"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhQjhlMWZaQ0tveDFxdkpTV3BNcFdZNWRhMjd6TzcxZlprVjM4UzRwLV9Rc016U184NzVHZE5hSl9ocXNEeUlZMzdQMVIxbExQTWdYX1BlQ3ZOZw?oc=5": {
 "t": "2026-12-15T08:54:24.599808+09:00",
@@ -168,7 +216,15 @@
 "summary_en": "Stellantis is set to produce this year just over 51,000 Fiat 500, about half what it was initially expecting for the slow-selling city car, Italy's FIM Cisl union said on …",
 "title_ko": "스텔란티스, 올해 피아트 500 5만1000대만 생산",
 "summary_ko": "Stellantis는 올해 51,000대가 조금 넘는 Fiat 500을 생산할 예정이며, 이는 처음 판매가 부진한 도시형 자동차에 대해 예상했던 것의 절반 정도라고 이탈리아 FIM Cisl 노조가 말했습니다.",
-"url": "https://www.reuters.com/business/autos-transportation/stellantis-make-only-51000-fiat-500s-this-year-union-says-2026-12-14/"
+"url": "https://www.reuters.com/business/autos-transportation/stellantis-make-only-51000-fiat-500s-this-year-union-says-2026-12-14/",
+"ai": {
+"title": "스텔란티스, 올해 피아트 500 5만1000대만 생산",
+"points": [
+"스텔란티스가 올해 피아트 500 5만1000대만 생산한다.",
+"노조는 판매 부진으로 생산량이 예상보다 절반 수준이라고 밝혔다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYk1RLUN3WFlyOFJaeVY5X3NlOHRYc0xoVFktSm5rcHlaam95dnZibFFYQmN1TVpzWU1kSGxDck1LR3FNMEFXM2hDYTNfd2J4RThsR1RMd3dYUG5tc3FtczVqOExhdWtMQnRVQzVQUjdWb29uWnRnT21PU1dDb2h4UXFhamJWMFFweFk3dGZOWDc3QmwtNEZhTl85V1lQaDR4NEpMdFlJRENLUQ?oc=5": {
 "t": "2026-12-14T21:27:51.560641+09:00",
@@ -239,7 +295,15 @@
 "summary_en": "An Indian court on Monday rejected Volkswagen's challenge to a $1.2 billion tax demand for allegedly misclassifying imports to avoid higher duties, in a setback for the …",
 "title_ko": "인도는 폭스바겐이 12억 달러의 수입관세를 회피했다고 주장했다.",
 "summary_ko": "월요일 인도 법원은 더 높은 관세를 피하기 위해 수입품을 잘못 분류한 혐의로 12억 달러의 세금 요구에 대한 폭스바겐의 이의를 기각했습니다.",
-"url": "https://www.reuters.com/world/china/how-india-says-volkswagen-evaded-12-billion-in-import-taxes-2026-12-14/"
+"url": "https://www.reuters.com/world/china/how-india-says-volkswagen-evaded-12-billion-in-import-taxes-2026-12-14/",
+"ai": {
+"title": "인도, 폭스바겐 수입관세 회피 혐의 기각",
+"points": [
+"인도 법원이 폭스바겐의 수입관세 회피 이의를 기각했다.",
+"폭스바겐이 12억 달러의 세금을 회피했다고 인도가 주장했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhkRDJHSklWaG1CRUpRNk5sa041Nml5OHNiWGVUUnE4SENUX1NCRFRjMWpzc0NQaTVRV0pRN2hydGtDeFN2T2dsNlZYT01kNmFnNTB3S2dRNXdReF9vNzBEMHBKWVczOG5FWVFCMHVvbVZRQ29vNG9oU1IzVF9xeVQwUGdFTXRPd2ozRC1XTWFVRXk5X01wTGp0ZXY?oc=5": {
 "t": "2026-12-14T19:14:36.484331+09:00",
