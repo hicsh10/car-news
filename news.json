@@ -156,7 +156,7 @@
     "published": "2026-12-15T18:23:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 독일 감산 문제로 노동자들과 긴장된 대화 예정",
+    "title_ko": "폭스바겐, 독일 감산 문제로 노동자와 회담 예정",
     "translated": true,
     "summary_ko": "폭스바겐 관계자들은 비용 절감 조치를 중심으로 한 2차 회담을 위해 화요일에 노동계 대표들과 만날 예정이었습니다.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐이 비용 절감 조치 관련 2차 회담을 노동 대표와 논의할 예정이다.",
+     "비용 절감 조치가 중심이 될 2차 회담이 화요일에 진행된다."
+    ]
    },
    {
     "title": "Opinion | Without Chinese competition, US carmakers may lose more than they gain",
@@ -174,13 +178,17 @@
     "published": "2026-12-15T17:30:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "의견 | 중국과 경쟁하지 않으면 미국 자동차 제조업체는 얻는 것보다 잃는 것이 더 많을 수 있다",
+    "title_ko": "미국, 중국 자동차 제조사 진출 제한 법안 통과",
     "translated": true,
     "summary_ko": "국내 자동차 제조를 보호하기 위한 미국의 법안은 중국의 경쟁업체를 폐쇄하게 되지만, 이는 자동차 제조업체가 저렴하고 경쟁력 있는 EV를 만들기 위한 투자에 안주하게 만들 수 있습니다.",
     "companies": [],
     "topic": null,
     "domain": "scmp.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 하원은 2042년까지 중국 주요 자동차 제조사 진출을 제한하는 법안을 통과시켰다.",
+     "Tesla는 중국 데이터 보안 규칙을 준수하며 625,000대 이상 자동차를 판매했다."
+    ]
    },
    {
     "title": "Which Automakers Are Making a Year-End Sales Push?",
@@ -190,13 +198,17 @@
     "published": "2026-12-15T15:06:34+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "연말 판매에 박차를 가하는 자동차 제조사는 어디일까?",
+    "title_ko": "2026년 11월 자동차 도매 순위 현황",
     "translated": true,
     "summary_ko": "Gasgoo 뮌헨 - 2026년 11월 자동차 제조업체에 대한 도매 데이터는 기존의 연말 판매 추진 내러티브에서 뚜렷하게 벗어난 것처럼 보입니다. 상위 10개 도매…",
     "companies": [],
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD, Geely, Chery가 11월 도매량 49만3000대, 30만9000대, 26만6000대로 상위 3위를 차지했다.",
+     "상위 3개 업체 판매량이 전체 10개 업체 판매량의 절반 이상을 차지했다."
+    ]
    },
    {
     "title": "Lawmakers advance Made in Europe rules that include British EVs, Asian auto parts",
@@ -206,13 +218,17 @@
     "published": "2026-12-15T04:52:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "국회의원들은 영국 EV, 아시아 자동차 부품을 포함하는 Made in Europe 규정을 추진합니다.",
+    "title_ko": "유럽 의회, 전기차 및 제품 현지 콘텐츠 규칙 승인",
     "translated": true,
     "summary_ko": "유럽 ​​의회의 3개 위원회는 월요일에 전기 자동차 및 기타 제품에 대한 현지 콘텐츠 규칙을 설정하는 법안 초안을 승인했습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "autonews.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "유럽 의회 3개 위원회가 전기차 및 기타 제품 현지 콘텐츠 규칙 법안 초안을 승인했다.",
+     "영국 전기차와 아시아 자동차 부품도 해당 규칙에 포함된다."
+    ]
    },
    {
     "title": "Hyundai and Kia offer bigger EV incentives as Tesla and BYD shake up their home turf",
@@ -222,7 +238,7 @@
     "published": "2026-12-15T00:50:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla와 BYD가 안방을 뒤흔들면서 현대와 기아는 더 큰 EV 인센티브를 제공합니다.",
+    "title_ko": "현대·기아, 전기차 인센티브 확대로 경쟁력 강화",
     "translated": true,
     "summary_ko": "현대·기아차, 테슬라·중국 완성차 업체와 경쟁…",
     "companies": [
@@ -232,7 +248,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대·기아차는 2027년부터 신규 전기차 생산세액공제 혜택을 전수해 구매가격을 낮춘다.",
+     "정부와 전기차 생태계 경쟁력 강화를 위한 양해각서(MOU)를 체결했다."
+    ]
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -264,7 +284,7 @@
     "published": "2026-12-14T21:53:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타의 전기 자동차가 무너지는 가운데 디젤의 힘든 나날은 계속됩니다.",
+    "title_ko": "토요타 전기 Hilux, 디젤 대체 확대",
     "translated": true,
     "summary_ko": "Toyota의 전기 주력 제품이 아래로 내려감에 따라 디젤의 상황은 점점 더 악화됩니다. 호주 광산 대기업 Fortescue 발표…",
     "companies": [
@@ -272,7 +292,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포트스루는 1,000대 디젤 픽업을 전기 힐릭스로 교체할 계획이다.",
+     "전기 힐릭스는 NEDC 기준 최대 315km 주행이 가능하다."
+    ]
    },
    {
     "title": "Stellantis to make only 51,000 Fiat 500s this year, union says",
