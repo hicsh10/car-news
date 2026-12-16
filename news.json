@@ -200,7 +200,7 @@
     "published": "2026-12-16T05:43:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 영국 법원에서 JLR Defender의 디자인 권리에 대한 이의 제기",
+    "title_ko": "BYD, JLR 디펜더 디자인권 소송 제기",
     "translated": true,
     "summary_ko": "중국 자동차 제조사 BYD가 재규어랜드로버의 디펜더 SUV에 대한 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
     "companies": [
@@ -209,7 +209,11 @@
     ],
     "topic": "신차·제품",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "BYD가 JLR 디펜더의 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
+     "BYD는 디펜더의 디자인에 저작권 침해가 있다고 주장했다."
+    ]
    },
    {
     "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
@@ -261,7 +265,7 @@
     "published": "2026-12-15T22:30:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM, 바라 승계 의혹 속 앤더슨 제품 총괄, 로이스 사장 승진",
+    "title_ko": "GM, 앤더슨 제품 총괄 임명",
     "translated": true,
     "summary_ko": "GM은 화요일 마크 로이스(Mark Reuss)의 뒤를 이어 사장으로 스털링 앤더슨(Sterling Anderson)을 임명했습니다. Reuss가 부회장이 될 것입니다. 두 조치 모두 1월 11일부터 유효합니다.",
     "companies": [
@@ -269,7 +273,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "GM은 스털링 앤더슨을 차기 사장으로 임명해 제품 개발 감독권을 부여했다.",
+     "앤더슨은 2025년 6월 GM에 입사한 후 최대 4천만 달러 보상 패키지 수령 후 승진했다."
+    ]
    },
    {
     "title": "Tesla wins EU-wide approval for advanced self-driving system, ahead of BMW and Mercedes",
