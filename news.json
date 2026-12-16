@@ -153,13 +153,17 @@
     "published": "2026-12-17T02:14:34+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "남자가 버려진 재산을 탐색하고 상징적인 영국 자동차 제조업체가 만든 클래식 자동차를 발견합니다",
+    "title_ko": "버려진 자산에서 Triumph 클래식 자동차 발견",
     "translated": true,
     "summary_ko": "1980년대에 단계적으로 폐지된 Triumph는 영국의 가장 상징적인 스포츠카를 생산했습니다. 목록에는 TR6과 Stag가 포함되어 있습니다.",
     "companies": [],
     "topic": null,
     "domain": "autoevolution.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "버려진 자산에서 10대 이상의 Triumph 클래식 자동차가 발견되었다.",
+     "TR7 4대와 돌로미티 세단 3대가 모두 쿠페 모델로 상태가 좋지 않다."
+    ]
    },
    {
     "title": "Stellantis said to delay supplier payments into 2027 to preserve cash",
@@ -169,7 +173,7 @@
     "published": "2026-12-17T02:01:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 현금 보존을 위해 공급업체 지불을 2027년으로 연기할 것이라고 밝혔습니다.",
+    "title_ko": "Stellantis, 공급업체 지불 연기로 현금 보존 강화",
     "translated": true,
     "summary_ko": "이 문제에 정통한 소식통에 따르면 Stellantis NV에 서비스를 제공하는 최소 4개의 공급업체가 2027년까지 연말 지급이 지연되고 있다고 합니다. 이는 자동차 제조업체가 현금을 보존하라는 압력을 받고 있다는 신호입니다.",
     "companies": [
@@ -177,7 +181,11 @@
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "Stellantis, 최소 4개 공급업체에 2027년까지 연말 지불 연기 결정",
+     "자동차 제조업체가 현금 보존을 위해 공급업체 지불 지연 압력 증가"
+    ]
    },
    {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
@@ -187,7 +195,7 @@
     "published": "2026-12-17T01:00:36+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "호황도 불황도 없다: Cox가 2027년 판매 성장 둔화를 예측함에 따라 GM, Ford는 미국 점유율을 잃었습니다.",
+    "title_ko": "GM, Ford 미국 점유율 감소 예상",
     "translated": true,
     "summary_ko": "Cox Automotive는 2027년 미국의 신차 판매량이 1,620만 대로 2026년의 1,608만 대보다 약간 증가할 것으로 예상합니다.",
     "companies": [
@@ -196,7 +204,11 @@
     ],
     "topic": "실적·판매",
     "domain": "cnbc.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "콕스 오토모티브는 2027년 미국 신차 판매량이 1,620만 대로 0.8% 증가할 것으로 전망했다.",
+     "현대차, 기아차, 혼다차 등 아시아 제조사는 각각 0.6%포인트 상승한 미국 시장 점유율을 기록할 것으로 예상된다."
+    ]
    },
    {
     "title": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
@@ -206,7 +218,7 @@
     "published": "2026-12-17T00:45:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차, 신형 싼타페 공개, 곧 600마일 확장 주행 가능 EV 출시",
+    "title_ko": "현대차, 신형 싼타페 공개, 2027년 확장 주행 EV 출시",
     "translated": true,
     "summary_ko": "지난 주 신형 싼타페의 외장 디자인을 공개한 현대차는 이제 내부와 외부의 변화를 포함해 업데이트된 SUV에 대한 자세한 내용을 공유했습니다. 익숙한 박스형...",
     "companies": [
@@ -214,7 +226,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "현대차는 신형 싼타페의 외관과 인테리어를 업그레이드해 공개했다.",
+     "2027년에는 확장 주행 가능 EV 파워트레인을 제공할 계획이다."
+    ]
    },
    {
     "title": "The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice",
@@ -224,7 +240,7 @@
     "published": "2026-12-17T00:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Mercedes GLC EV는 완벽한 승리입니다. 이것이 바로 InsideEVs 편집자의 선택인 이유입니다.",
+    "title_ko": "메르세데스 GLC EV, 럭셔리 EV 신화 완성",
     "translated": true,
     "summary_ko": "Mercedes GLC Electric은 경이로운 EV이자 훨씬 더 나은 럭셔리 자동차입니다. 유연한 에어 서스펜션과 편안한 운전 경험이 저를 매료시켰습니다.",
     "companies": [
@@ -232,7 +248,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메르세데스 GLC EV는 유연한 에어 서스펜션과 편안한 운전 경험을 갖췄다.",
+     "경이로운 전기차로서 럭셔리 자동차의 기준을 높였다."
+    ]
    },
    {
     "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
@@ -262,13 +282,17 @@
     "published": "2026-12-16T19:53:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 산업에 있어서는 추악한 한 주였습니다",
+    "title_ko": "자동차 산업, 다양한 위기 직면",
     "translated": true,
     "summary_ko": "지난 주말은 서구의 레거시 자동차 제조업체들에게 특히 힘든 시기였습니다. 다음은 짜증나는 헤드라인 중 일부입니다.",
     "companies": [],
     "topic": null,
     "domain": "businessinsider.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "GM, 중국 시장 진출 제한 법안에 강력히 지지했으나 국방부 경고에 직면했다.",
+     "볼보, 17% 판매 감소에 직원들에 비용 절감 요청하며 재정 악화 우려 표명."
+    ]
    },
    {
     "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
@@ -322,7 +346,7 @@
     "published": "2026-12-15T20:24:59+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla, EU 전역에서 운전 보조 출시 승인 획득(TSLA)",
+    "title_ko": "테슬라, EU 전역 운전 보조 기술 출시 승인 받음",
     "translated": true,
     "summary_ko": "유럽연합(EU) 회원국들은 Tesla Inc가 27개국 블록에 걸쳐 운전 보조 기술을 출시할 수 있는 길을 열어주는 제안을 지지했습니다.",
     "companies": [
@@ -330,7 +354,11 @@
     ],
     "topic": "정책·규제",
     "domain": "bloomberg.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "EU 회원국들이 테슬라의 운전 보조 기술 전역 출시를 지지했다.",
+     "테슬라가 27개국 블록에 걸쳐 운전 보조 기술을 상용화할 수 있는 길 열어받음."
+    ]
    }
   ]
  },
