@@ -155,7 +155,7 @@
     "published": "2026-12-16T13:21:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "제너럴 모터스(General Motors) 또는 포드(Ford): 2027년에 어느 자동차 회사가 더 나은 구매인가?",
+    "title_ko": "2027년 자동차 투자 대상, GM과 포드 비교",
     "translated": true,
     "summary_ko": "GM의 더 높은 ROIC, 수익 전망 및 자사주 매입은 두 자동차 제조업체의 비용 압박에도 불구하고 2027년으로 향하는 Ford보다 우위를 점하고 있습니다.",
     "companies": [
@@ -164,7 +164,12 @@
     ],
     "topic": null,
     "domain": "theglobeandmail.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "GM과 포드는 2026년 9개월 동안 미국 판매량 각각 6.4%와 8.6% 감소했다.",
+     "GM은 디지털 수익 성장과 에너지 사업 확장으로 장기적 수익성 기대.",
+     "포드는 트럭·SUV 강점과 소프트웨어 사업을 통해 수익원 다각화 중이다."
+    ]
    },
    {
     "title": "From a broken headlight to remote carjacking, automaker breaches: connected cars face a new multi-layered attack chain",
@@ -174,13 +179,17 @@
     "published": "2026-12-16T09:47:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "헤드라이트 파손부터 원격 차량 탈취까지, 자동차 제조사 침해: 커넥티드 카는 새로운 다층 공격 체인에 직면해 있습니다.",
+    "title_ko": "커넥티드 차량, 다층 공격 위험에 노출",
     "translated": true,
     "summary_ko": "해커는 문을 열거나 키를 복제할 필요가 없을 수도 있습니다. 길가에 주차된 자동차의 조명을 손상시키는 것만으로도 차량을 제어할 수 있고 자동차 제조업체의 클라우드 백엔드에 침투할 수도 있습니다. 자동차는 점점 더 똑똑해지고, 고도로 연결된 모바일 플랫폼이 되었습니다. 지난 분기 동안 AI는 해커가 취약점을 찾는 속도도 가속화했습니다. 함께, 이것은 모든 것을 의미합니다…",
     "companies": [],
     "topic": "신차·제품",
     "domain": "digitimes.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "차량 조명 손상만으로도 해커가 차량 제어 및 클라우드 침투 가능하다",
+     "AI 기술로 해커의 취약점 탐지 속도가 빨라지고 있다"
+    ]
    },
    {
     "title": "China's Not Mad, Just Disappointed Over US Automaker Support For Chinese Car Ban",
@@ -190,13 +199,17 @@
     "published": "2026-12-16T06:30:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국은 화난 것이 아니라 중국 자동차 금지에 대한 미국 자동차 제조업체의 지원에 실망했을 뿐입니다.",
+    "title_ko": "중국, 미국 자동차 제조사 지원에 실망했다",
     "translated": true,
     "summary_ko": "GM을 비롯한 미국 자동차 제조사들은 미국 내 중국 자동차 금지 조치를 지지했다. 하지만 자동차를 만들고 판매하는 중국의 자동차 제조업체에는 어떤 일이 일어날 수 있을까요?",
     "companies": [],
     "topic": "정책·규제",
     "domain": "carbuzz.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "미국 자동차 제조사들이 중국산 차량 금지에 적극적으로 지지하자 중국 정부가 경고했다",
+     "GM과 포드 등 미국 자동차 회사가 중국에서 자동차를 생산 및 판매하고 있음이 재확인됨"
+    ]
    },
    {
     "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
@@ -206,13 +219,17 @@
     "published": "2026-12-16T03:55:44+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Microverdi는 슬레이트 트럭에 대한 유럽의 작고 저렴한 답변입니다.",
+    "title_ko": "유럽 소형차, 마이크로베르디 경제적 경쟁력 강화",
     "translated": true,
     "summary_ko": "하지만 이제 유럽의 한 소형 자동차 제조업체는 경제성, 귀여움, 작은 크기 측면에서 Slate를 능가할 수 있다고 생각합니다. 같은 회사에서 만든 전기 모듈형 마이크로 SUV인 마이크로베르디(Microverdi)에 들어가세요...",
     "companies": [],
     "topic": null,
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "마이크로베르디는 경제성과 작은 크기로 슬레이트 트럭과 경쟁할 수 있다고 보고 있습니다.",
+     "마이크로베르디는 전기 모듈형 마이크로 SUV로 개발되었습니다."
+    ]
    },
    {
     "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
@@ -222,7 +239,7 @@
     "published": "2026-12-16T03:18:38+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM, 최고 책임자를 개편하고 로이스(Reuss) 부회장과 앤더슨 사장을 임명",
+    "title_ko": "GM, 로이스 부회장과 앤더슨 사장 임명",
     "translated": true,
     "summary_ko": "제너럴 모터스(GM)는 화요일 마크 로이스(Mark Reuss) 부회장 겸 스털링 앤더슨(Sterling Anderson) 사장을 임명하고 두 명의 고위 임원을 임명했습니다.",
     "companies": [
@@ -230,7 +247,11 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "GM이 마크 로이스를 부회장 겸 스털링 앤더슨을 사장으로 임명했다.",
+     "두 명의 고위 임원을 새로 임명하며 조직 구조를 개편했다."
+    ]
    },
    {
     "title": "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027",
@@ -240,7 +261,7 @@
     "published": "2026-12-15T22:37:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "마루티 스즈키 인도, 2027년 1월부터 가격 최대 3만 루피 인상",
+    "title_ko": "마루티 스즈키 인도, 2027년 1월 일부 차량 가격 인상",
     "translated": true,
     "summary_ko": "마루티 스즈키 인도(Maruti Suzuki India)는 2027년 1월부터 일부 차량 모델의 ​​가격을 최대 3만 루피(326.12달러) 인상할 것이라고 화요일 밝혔다. o 가격 인상은 다양할 것…",
     "companies": [
@@ -248,7 +269,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "마루티 스즈키 인도는 2027년 1월 일부 차량 가격을 최대 3만 루피 인상할 예정이다.",
+     "가격 인상은 다양한 차량 모델에 적용될 예정이다."
+    ]
    },
    {
     "title": "Tesla wins EU-wide approval for advanced self-driving system, ahead of BMW and Mercedes",
@@ -258,7 +283,7 @@
     "published": "2026-12-15T21:18:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Tesla는 BMW와 Mercedes보다 앞서 첨단 자율주행 시스템에 대한 EU 전역의 승인을 획득했습니다.",
+    "title_ko": "메르세데스, 독일 반자율주행 소프트웨어 규제 승인 획득",
     "translated": true,
     "summary_ko": "Mercedes-Benz(MBGAF)가 Elon Musk의 Tesla(TSLA)를 제치고 반자율 주행 소프트웨어에 대해 독일 규제 승인을 받은 최초의 자동차 제조업체가 되었습니다. 독일 연방 자동차 운송 …",
     "companies": [
@@ -268,7 +293,11 @@
     ],
     "topic": "정책·규제",
     "domain": "autonews.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "메르세데스는 독일에서 반자율주행 소프트웨어 규제 승인을 받았다.",
+     "테슬라는 BMW보다 앞서 EU 전역 자율주행 시스템 승인을 받았다."
+    ]
    },
    {
     "title": "Faraday Future Is Done Building EVs",
@@ -278,13 +307,17 @@
     "published": "2026-12-15T20:41:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "패러데이 미래가 완성되었습니다. EV 구축",
+    "title_ko": "패러데이 미래, EV 제조 사업 매각",
     "translated": true,
     "summary_ko": "회사는 거의 10년 동안 20대 미만의 FF 91 EV를 납품한 후 전기 자동차 제조 사업을 매각합니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "패러데이 미래는 10년간 20대 미만 FF 91 EV를 납품한 후 사업을 매각했다.",
+     "전기 자동차 제조 사업을 완전히 종료하고 새로운 전략으로 전환한다."
+    ]
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",

@@ -77,7 +77,15 @@
 "summary_en": "Hackers may not need to pry open a door or clone a key. Damaging the lights of a car parked by the roadside could be enough to take control of the vehicle, and possibly to work their way into the automaker's cloud backend. Cars are getting smarter and have become highly connected mobile platforms. Over the past quarter, AI has also sped up the rate at which hackers find vulnerabilities. Together, this means every …",
 "title_ko": "헤드라이트 파손부터 원격 차량 탈취까지, 자동차 제조사 침해: 커넥티드 카는 새로운 다층 공격 체인에 직면해 있습니다.",
 "summary_ko": "해커는 문을 열거나 키를 복제할 필요가 없을 수도 있습니다. 길가에 주차된 자동차의 조명을 손상시키는 것만으로도 차량을 제어할 수 있고 자동차 제조업체의 클라우드 백엔드에 침투할 수도 있습니다. 자동차는 점점 더 똑똑해지고, 고도로 연결된 모바일 플랫폼이 되었습니다. 지난 분기 동안 AI는 해커가 취약점을 찾는 속도도 가속화했습니다. 함께, 이것은 모든 것을 의미합니다…",
-"url": "https://www.digitimes.com/news/a20261215PD229/mobile-security-worldwide.html"
+"url": "https://www.digitimes.com/news/a20261215PD229/mobile-security-worldwide.html",
+"ai": {
+"title": "커넥티드 차량, 다층 공격 위험에 노출",
+"points": [
+"차량 조명 손상만으로도 해커가 차량 제어 및 클라우드 침투 가능하다",
+"AI 기술로 해커의 취약점 탐지 속도가 빨라지고 있다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemlSNExwdmFLWUR0c05OenQ0cDl2cGlmeVRPenJyY0VnN19RT21nNGg2T0dDTTRwbF9CSWwtSHd4MzlhTnJvLUMyMnRSWE0zcnRfc2NZeXZoWjU2cjktd2tib1Y2dk5hX19MVEJyeUpZUF92OV9JbEV6dnVfWmxRY3ZiWDN5M3c?oc=5": {
 "t": "2026-12-16T13:54:47.910521+09:00",
@@ -85,7 +93,15 @@
 "summary_en": "Mercedes-Benz (MBGAF) has beaten Elon Musk's Tesla (TSLA) to be the first automaker to receive German regulatory ‌approval for its semi-autonomous driving software. The German Federal Motor Transport …",
 "title_ko": "Tesla는 BMW와 Mercedes보다 앞서 첨단 자율주행 시스템에 대한 EU 전역의 승인을 획득했습니다.",
 "summary_ko": "Mercedes-Benz(MBGAF)가 Elon Musk의 Tesla(TSLA)를 제치고 반자율 주행 소프트웨어에 대해 독일 규제 승인을 받은 최초의 자동차 제조업체가 되었습니다. 독일 연방 자동차 운송 …",
-"url": "https://www.autonews.com/tesla/ane-tesla-full-self-driving-europe-approved-1215/"
+"url": "https://www.autonews.com/tesla/ane-tesla-full-self-driving-europe-approved-1215/",
+"ai": {
+"title": "메르세데스, 독일 반자율주행 소프트웨어 규제 승인 획득",
+"points": [
+"메르세데스는 독일에서 반자율주행 소프트웨어 규제 승인을 받았다.",
+"테슬라는 BMW보다 앞서 EU 전역 자율주행 시스템 승인을 받았다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sN0V0VHktOEFrRDJpdlMyWHIyejV1YUpsRkRHTHJxdzJqLWdBS0IwbFhhZ0tqZlNsVHo0Zmg5Yjl4V05vOGZmZ2dTUExLWmplbHB0bkdUUXBjR240YWFrcEQ0enpxRklpSUhTWkJJNmw?oc=5": {
 "t": "2026-12-16T13:54:44.787879+09:00",
@@ -101,7 +117,15 @@
 "summary_en": "General Motors on Tuesday named Mark Reuss vice chair and Sterling Anderson president, elevating two senior executives as the automaker weighs its next phase amid growing pressure …",
 "title_ko": "GM, 최고 책임자를 개편하고 로이스(Reuss) 부회장과 앤더슨 사장을 임명",
 "summary_ko": "제너럴 모터스(GM)는 화요일 마크 로이스(Mark Reuss) 부회장 겸 스털링 앤더슨(Sterling Anderson) 사장을 임명하고 두 명의 고위 임원을 임명했습니다.",
-"url": "https://www.reuters.com/legal/transactional/gm-names-mark-reuss-vice-chair-sterling-anderson-president-2026-12-15/"
+"url": "https://www.reuters.com/legal/transactional/gm-names-mark-reuss-vice-chair-sterling-anderson-president-2026-12-15/",
+"ai": {
+"title": "GM, 로이스 부회장과 앤더슨 사장 임명",
+"points": [
+"GM이 마크 로이스를 부회장 겸 스털링 앤더슨을 사장으로 임명했다.",
+"두 명의 고위 임원을 새로 임명하며 조직 구조를 개편했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BRlZzZFlXNWlfSFQxdVdzOFprWmQxcGJVWW0zeHlUeVJ4VVdya29iUkMxRGNSeFRGX1NVOC1hUmpTR3dvNkxCaS1Ha1IzQWdsWkwwUktXekVvQkt0allkOXhwNVpkUXJ4WlM1Zg?oc=5": {
 "t": "2026-12-16T13:54:37.392253+09:00",
@@ -109,7 +133,15 @@
 "summary_en": "GM and other US automakers backed a China car ban in the US. But what could happen to these automakers in China, where they build and sell cars?",
 "title_ko": "중국은 화난 것이 아니라 중국 자동차 금지에 대한 미국 자동차 제조업체의 지원에 실망했을 뿐입니다.",
 "summary_ko": "GM을 비롯한 미국 자동차 제조사들은 미국 내 중국 자동차 금지 조치를 지지했다. 하지만 자동차를 만들고 판매하는 중국의 자동차 제조업체에는 어떤 일이 일어날 수 있을까요?",
-"url": "https://carbuzz.com/gm-china-government-warning-ban-support/"
+"url": "https://carbuzz.com/gm-china-government-warning-ban-support/",
+"ai": {
+"title": "중국, 미국 자동차 제조사 지원에 실망했다",
+"points": [
+"미국 자동차 제조사들이 중국산 차량 금지에 적극적으로 지지하자 중국 정부가 경고했다",
+"GM과 포드 등 미국 자동차 회사가 중국에서 자동차를 생산 및 판매하고 있음이 재확인됨"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnVjNWZUODFSdTl0YlpUaEZKZlExbDdyM0xyOHNjWnZfMlBUR3ZaNnpQRG8wUW5CWXZDR2R0Y0YxNEp3SGJiVWZuTHlHamtHV0ZTRDJTN3JLc3VMZFhFR1BaeDQza3hKbDRicjdTamRDWThKeklHX1pzVzFtZ3RuMGp5X04xUHM?oc=5": {
 "t": "2026-12-16T13:54:33.903587+09:00",
@@ -117,7 +149,15 @@
 "summary_en": "Now, though, one of Europe’s microcar manufacturers reckons it can one-up Slate on affordability, cuteness, and small size. Enter the Microverdi, an electric modular micro-SUV made by the same company …",
 "title_ko": "Microverdi는 슬레이트 트럭에 대한 유럽의 작고 저렴한 답변입니다.",
 "summary_ko": "하지만 이제 유럽의 한 소형 자동차 제조업체는 경제성, 귀여움, 작은 크기 측면에서 Slate를 능가할 수 있다고 생각합니다. 같은 회사에서 만든 전기 모듈형 마이크로 SUV인 마이크로베르디(Microverdi)에 들어가세요...",
-"url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/"
+"url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+"ai": {
+"title": "유럽 소형차, 마이크로베르디 경제적 경쟁력 강화",
+"points": [
+"마이크로베르디는 경제성과 작은 크기로 슬레이트 트럭과 경쟁할 수 있다고 보고 있습니다.",
+"마이크로베르디는 전기 모듈형 마이크로 SUV로 개발되었습니다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkE4T0U1QVlZdk9aLVc5SDI3cEZfUE01dnBGdjNJSnRaM3VzTVFYSURnSTY5M2wzaWNTbnh1OWpzTlhJbUM5a0hGUGJ1c0VYaVNKeUdhcmpVQW0yMDlJMko1bHdLU3dnX1RKZ2FaS3pzdkJmXy1fZHJWWm1iR1pQUG1IT2FONzNlaF9IY0o0bG5nQ01xSHk2T3p1NmhxNzlPTnFkTlFHWVkxWjQwdExDcUhB?oc=5": {
 "t": "2026-12-16T13:54:30.013355+09:00",
@@ -125,7 +165,15 @@
 "summary_en": "Maruti Suzuki India will increase prices of select vehicle models by up to 30,000 rupees ($326.12) from January 2027, the carmaker said on Tuesday. o The price hike, which will vary …",
 "title_ko": "마루티 스즈키 인도, 2027년 1월부터 가격 최대 3만 루피 인상",
 "summary_ko": "마루티 스즈키 인도(Maruti Suzuki India)는 2027년 1월부터 일부 차량 모델의 ​​가격을 최대 3만 루피(326.12달러) 인상할 것이라고 화요일 밝혔다. o 가격 인상은 다양할 것…",
-"url": "https://www.reuters.com/world/india/maruti-suzuki-india-raise-prices-by-up-30000-rupees-january-2027-2026-12-15/"
+"url": "https://www.reuters.com/world/india/maruti-suzuki-india-raise-prices-by-up-30000-rupees-january-2027-2026-12-15/",
+"ai": {
+"title": "마루티 스즈키 인도, 2027년 1월 일부 차량 가격 인상",
+"points": [
+"마루티 스즈키 인도는 2027년 1월 일부 차량 가격을 최대 3만 루피 인상할 예정이다.",
+"가격 인상은 다양한 차량 모델에 적용될 예정이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbjFNeTZjV3k5bzhaQTRtOGF5eGh0WF9PRW9zYzNFM1EtY1QzRFZNWEV0UmVtcm5UMHl1cnBYd1poTGRuRTM0U0JqRnJydnFCRnp5eXU1bmVPSGxrekY5VEtWXzJPSUVCRkk2c3R6MnF2MDZCWnQ1emV3M182SDdsU1U3QmpVOTRTaWVVcDlfWXNIX1RHOTRvWWNLdzdEWXB3NXV1R1RBUzE0RzZxS3hnRTlxRHNxVXJOVjhuancyeHFmTEFDSUtVR2xOQ1hrbVhRdGdCaW9LXzZ4emxDUUNuVjRNbw?oc=5": {
 "t": "2026-12-16T13:54:27.381940+09:00",
@@ -133,7 +181,16 @@
 "summary_en": "GM's higher ROIC, earnings outlook and buybacks give it an edge over Ford heading into 2027, despite cost pressures at both automakers.",
 "title_ko": "제너럴 모터스(General Motors) 또는 포드(Ford): 2027년에 어느 자동차 회사가 더 나은 구매인가?",
 "summary_ko": "GM의 더 높은 ROIC, 수익 전망 및 자사주 매입은 두 자동차 제조업체의 비용 압박에도 불구하고 2027년으로 향하는 Ford보다 우위를 점하고 있습니다.",
-"url": "https://www.theglobeandmail.com/investing/markets/stocks/F-N/pressreleases/9293531/general-motors-or-ford-which-automaker-is-the-better-buy-for-2027/"
+"url": "https://www.theglobeandmail.com/investing/markets/stocks/F-N/pressreleases/9293531/general-motors-or-ford-which-automaker-is-the-better-buy-for-2027/",
+"ai": {
+"title": "2027년 자동차 투자 대상, GM과 포드 비교",
+"points": [
+"GM과 포드는 2026년 9개월 동안 미국 판매량 각각 6.4%와 8.6% 감소했다.",
+"GM은 디지털 수익 성장과 에너지 사업 확장으로 장기적 수익성 기대.",
+"포드는 트럭·SUV 강점과 소프트웨어 사업을 통해 수익원 다각화 중이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUN4RTE4R0YtVXVzVzN3ei14ZVlZZ1NFYVpLdnhiTW9XNEczSDEtMDVBNThaWjQyeEtZMHFuNG0wbWpzMHNhRzU3azBwMGhVeUtGTk81VGpXQjVtNnhOT21Udm5zR3NDYjE5ZC1PZjFIOVdLZFY4cWRxQTg2SnREX2Z4dDNsUQ?oc=5": {
 "t": "2026-12-16T13:54:24.588320+09:00",
@@ -149,7 +206,15 @@
 "summary_en": "The company is selling its electric car-making business after delivering fewer than 20 FF 91 EVs in almost a decade.",
 "title_ko": "패러데이 미래가 완성되었습니다. EV 구축",
 "summary_ko": "회사는 거의 10년 동안 20대 미만의 FF 91 EV를 납품한 후 전기 자동차 제조 사업을 매각합니다.",
-"url": "https://insideevs.com/news/818885/faraday-future-dead/"
+"url": "https://insideevs.com/news/818885/faraday-future-dead/",
+"ai": {
+"title": "패러데이 미래, EV 제조 사업 매각",
+"points": [
+"패러데이 미래는 10년간 20대 미만 FF 91 EV를 납품한 후 사업을 매각했다.",
+"전기 자동차 제조 사업을 완전히 종료하고 새로운 전략으로 전환한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LSkJWSVZjRlJZWXQ4X25yc0dIQzZoblVlUWpSNDBIYXd6aTRZOVFXOXZGdTNkUE1pQXpraFZ4YUhXcUxlN0lfRDdYZE9lMTBURjJmSUMwZXBUSkktSWtsTXZJVXV0bVk?oc=5": {
 "t": "2026-12-16T13:54:19.018426+09:00",
