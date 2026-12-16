@@ -157,13 +157,17 @@
     "published": "2026-12-16T21:55:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "4,500대의 EV 이후, 거대 빵집 Bimbo는 트럭이 쉬운 부분이라는 것을 알게 되었습니다.",
+    "title_ko": "Bimbo, 전기 트럭 배치 경험 통해 운영 변화 필요성 깨달음",
     "translated": true,
     "summary_ko": "지난 몇 년 동안 세계 최대의 제과점은 세계 최대의 EV 배송 차량 중 하나를 구축하여 3개 대륙에 걸쳐 4,500대 이상의 전기 트럭을 배치했습니다. 그 과정에서 Bimbo는…",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Bimbo는 4,500대 이상의 전기 트럭을 3개 대륙에 배치하며 운영 방식 변화 필요성을 인지했다.",
+     "전기화 실용성은 차량 주행 거리보다 인프라 구축 여부에 달려 있으며, 충전 인프라 조정이 중요하다."
+    ]
    },
    {
     "title": "General Motors or Ford: Which Automaker is the Better Buy for 2027?",
@@ -243,7 +247,7 @@
     "published": "2026-12-16T00:13:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "기아는 EV3를 사용하여 미래 전기 자동차에 대한 몇 가지 영리한 아이디어를 테스트하고 있습니다.",
+    "title_ko": "기아, EV3를 통해 미래 전기차 지속 가능성 테스트",
     "translated": true,
     "summary_ko": "기아는 인기 있는 EV3를 미래 전기 자동차를 위한 롤링 랩으로 사용하고 있습니다. EV3 Study Car 2.0은 다음과 같은 내용을 탐구합니다.",
     "companies": [
@@ -251,7 +255,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "기아는 EV3를 미래 전기차의 지속 가능성을 테스트하는 롤링 랩으로 활용하고 있다.",
+     "재활용 소재와 태양열 지붕 패널 등을 통해 차량 수명 전반의 환경 영향을 줄이는 방안을 검토하고 있다."
+    ]
    },
    {
     "title": "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027",
@@ -283,7 +291,7 @@
     "published": "2026-12-15T22:30:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM, 바라 승계 의혹 속 앤더슨 제품 총괄, 로이스 사장 승진",
+    "title_ko": "GM, 앤더슨 제품 총괄 임명",
     "translated": true,
     "summary_ko": "GM은 화요일 마크 로이스(Mark Reuss)의 뒤를 이어 사장으로 스털링 앤더슨(Sterling Anderson)을 임명했습니다. Reuss가 부회장이 될 것입니다. 두 조치 모두 1월 11일부터 적용됩니다.",
     "companies": [
@@ -291,7 +299,11 @@
     ],
     "topic": "인사·경영",
     "domain": "cnbc.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "GM은 스털링 앤더슨을 차기 사장으로 임명해 제품 개발 감독권을 부여했다.",
+     "앤더슨은 바라 회장의 보고를 받으며 소프트웨어 및 자율주행 기술 개발을 이끈다."
+    ]
    },
    {
     "title": "Tesla wins EU-wide approval for advanced self-driving system, ahead of BMW and Mercedes",
@@ -325,7 +337,7 @@
     "published": "2026-12-15T03:11:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis, 재고 관리를 위해 9개의 북미 공장을 유휴 상태로 유지",
+    "title_ko": "Stellantis, 재고 관리 위해 북미 9개 공장 가동 중단",
     "translated": true,
     "summary_ko": "Stellantis NV는 중요한 북미 시장에서 사업 전환을 모색하기 위해 2027년 초에 미국, 캐나다, 멕시코 전역의 9개 제조 시설에서 가동 중단 시간을 계획하고 있습니다.",
     "companies": [
@@ -333,7 +345,11 @@
     ],
     "topic": "생산·공장",
     "domain": "bloomberg.com",
-    "coverage": 10
+    "coverage": 10,
+    "points": [
+     "Stellantis, 2027년 초 북미 9개 공장 가동 중단 계획 발표",
+     "가동 중단 목적은 재고 관리 및 시장 전략 조정"
+    ]
    },
    {
     "title": "Hyundai and Kia offer bigger EV incentives as Tesla and BYD shake up their home turf",
