@@ -1,4 +1,110 @@
 {
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHhfTEFWa0N3a0xpMVdfblF1TDh2eF9HTFZRQVI5NndrUk13bFdCVERYOE5YYzBXeE5zdFU1ZFlWeGFjQTljWUYzWnFIZmJwR1V5aTN2TEp2cHEtNE1yRXRGTHkzLVNuNlV2dGFOM1RxOWtCcDZwMnkyT2lmQTByTGJfYXNzVGNyX2Q2UllCOFh1dmFObDB3Y2ZMN2k?oc=5": {
+"t": "2026-12-17T18:09:37.435042+09:00",
+"v": 2,
+"summary_en": "Automotive company BYD and Eötvös Loránd University (ELTE) have signed a cooperation agreement, the Chinese EV giant announced in a statement on Wednesday. Signed on December 9, the agreement establishes a framework for long-term cooperation, with a particular focus on supporting students’ professional development and nurturing young talent. Key priorities include internship opportunities and strengthening […]",
+"title_ko": "중국 자동차 제조사 BYD, ELTE와 협력해 미래 인재 양성",
+"summary_ko": "자동차 회사 BYD와 Eötvös Loránd University(ELTE)가 협력 계약을 체결했다고 중국 EV 대기업이 수요일 성명을 통해 발표했습니다. 12월 9일에 체결된 이번 협약은 특히 학생들의 전문성 개발 지원과 젊은 인재 육성에 중점을 두고 장기적인 협력을 위한 틀을 마련했습니다. 주요 우선 순위에는 인턴십 기회와 강화가 포함됩니다 [...]",
+"url": "https://hungarytoday.hu/chinese-automaker-byd-partners-with-elte-to-foster-future-professionals/"
+},
+"https://news.google.com/rss/articles/CBMiggFBVV95cUxNc1RPX2NwZ3Q4S0J3ZHRNOVN5cVpyRk4zOXRqUzJvTnNZYWRvcnE1aGtMU1hJY1d5YnN4RnQ3czRMSmRiMTZ0RWdrY0MtVUNmYVZPOHV2bmdPWE4zMVBhWkQtTlN6a05rWHJYZEFYY0Zyd3VueFBtNTVrTjY1QjBHclR3?oc=5": {
+"t": "2026-12-17T18:09:34.322846+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "Stellantis는 매우 나쁜 달을 보내고 있습니다",
+"summary_ko": null,
+"url": "https://www.motor1.com/features/819107/stellantis-having-bad-month-december/"
+},
+"https://news.google.com/rss/articles/CBMifEFVX3lxTE0xZGZtQW5wY2xqdnJRalZycVJqZjdjTmctSHFTb202ejRubGFXeXZobWVKRFhZekRCSXJzX0RMMzZfbC1jVEVCTDA2cnVfVndIU3FJVWZpWUQxU1NSU1cyeElweDBaNTRuaURQU0VoZlF2ZkN5UkJFRUgtWEo?oc=5": {
+"t": "2026-12-17T18:09:30.652225+09:00",
+"v": 2,
+"summary_en": null,
+"title_ko": "노키아, 중국 자동차 제조사와 특허 계약 공개",
+"summary_ko": null,
+"url": "https://scandasia.com/nokia-discloses-patent-deal-with-chinese-carmaker/"
+},
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxORTdXdmFoendpR3owdnJBQmtWZTRrUFIxSTB0V2JWZDhzdnRpbWF1dWliUWp0bkZ2VUEtenVYV3k1bGd5d3dXRXoydkdiM2pUTkZwUnpnQ3RhVVJvaDcwdmJ1aEhwMi1XVEc5OHVobHdPaEpBdVNka19TTVVoemd5ODVrWTgwY1RxX21GZXBSUDViSzJnQXRIZmNUaUUtRmJRdnBnd2ZZRXFzMTVhT21zQU5xWnFUb0U?oc=5": {
+"t": "2026-12-17T18:09:27.905125+09:00",
+"v": 2,
+"summary_en": "For fire departments, the decision to ditch diesel isn't just about cleaner air and lower operating costs – when disaster strikes, every second can mean the difference between life and death. That's where EVs shine!",
+"title_ko": "초 단위로 계산되는 환경에서 데이터에 따르면 전기 소방차는 디젤 엔진보다 1분 이상 빠른 것으로 나타났습니다.",
+"summary_ko": "소방서에서 디젤 엔진을 버리는 결정은 단순히 공기를 깨끗하게 하고 운영비를 낮추는 것만을 의미하는 것이 아닙니다. 재난이 닥쳤을 때 매 순간이 삶과 죽음의 차이를 의미할 수 있습니다. 전기차가 빛나는 곳!",
+"url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/"
+},
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWM4em1ZQnFtUlhYUTZYVTgxbXhnQjlrOURIVmhWMFZxTWdYaTRPem16U0FnWDBJWm1CZW5zRWtNUnhZSHlKUWhiMGpVakZETzhpajlWRUVOY3VDLWhMZlRrY2RadmVMb1pBWmpxV1BaZDd0R01KeW9xb01UWjQtVUU0NE5HaE84UFJGcjlKR2pseldzby1FZ21KT0E5bnFUNmtTNDBnbnlYR3hZeU9XbWVOZm1MY0ROQzMzQdIBvAFBVV95cUxPeTE4MXBscWJNckpHaXJpZElOUDhzMmVYNXpJbTQwcVE0LXY4V1RTdFRfOXlVZnR1dUhvUGhseXhGWHY1RVl0NzBmUlZMTFNLd3N5ZUN3c1dna21oa3FDR3luOURrX2VycW1TWU1zT1FyOVdZSHNnWU53T0MzaTJmZ3hCR2xrcWlUVXVoNE9HTVltS05Va0pQenFVa0lTZWNNak1tdkhrWURhVnFGQUdaLW5lSDZOR29TenY3Tg?oc=5": {
+"t": "2026-12-17T18:09:24.831446+09:00",
+"v": 2,
+"summary_en": "Globalisation of Chinese carmakers is one of the industry’s most significant transformations. All brands must now evolve to remain sustainable.",
+"title_ko": "의견 | 중국 자동차 제조사들이 차기 자동차 챔피언을 위한 글로벌 경쟁에 박차를 가하고 있다",
+"summary_ko": "중국 자동차 제조업체의 세계화는 업계에서 가장 중요한 변화 중 하나입니다. 이제 모든 브랜드는 지속가능성을 유지하기 위해 진화해야 합니다.",
+"url": "https://www.scmp.com/opinion/china-opinion/article/3378214/chinas-carmakers-are-fuelling-global-race-next-auto-champions"
+},
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjBaakM5UGljTjFzVjZCOW9XUklBM3Q5UHpfUDY5WEdvek1TUlNuQ0hUX0Jla3BhWWdSV3FqT0VvVm52N216RnlydTd0aWtCOS01ZFNTNU5QWVd1MXJieFc4em5XRjY3MUMyTVpsenRuaVYweGxmcjZsNzlKTzBfalZrMGdvSWNNRUxfbS1VTHl2dw?oc=5": {
+"t": "2026-12-17T18:09:21.487681+09:00",
+"v": 2,
+"summary_en": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+"title_ko": "미국 상원, 중국 자동차 제조사가 만든 자동차 판매 금지 승인",
+"summary_ko": "상원은 하원이 해당 버전을 통과시키기로 투표한 지 일주일도 채 안 되어 2026년 커넥티드 차량 보안법(Connected Vehicle Security Act)을 승인했습니다.",
+"url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/"
+},
+"https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5": {
+"t": "2026-12-17T18:09:18.398944+09:00",
+"v": 2,
+"summary_en": "The US Senate unanimously passed legislation that would ban Chinese cars in the ‌United States until at least 2042 on national security concerns and …",
+"title_ko": "미국 상원, 최소 2042년까지 중국산 자동차 금지 법안 통과",
+"summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
+"url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/"
+},
+"https://news.google.com/rss/articles/CBMickFVX3lxTE5hVU1mYkJKNk1yNlZHc094MlJzbE5yRHExSW1JS0lBaHk1ZHU2VWpNZnhvcHgwQjZSQmlaakZmM0FfaXhjbUJGWHVZbC1qc3h3Q1pybkMtUjdiMmVFSXZlQzdVUUxEUlhvU2hFU2NVSFVMdw?oc=5": {
+"t": "2026-12-17T18:09:14.383204+09:00",
+"v": 2,
+"url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206286"
+},
+"https://news.google.com/rss/articles/CBMif0FVX3lxTE42VmdseHdwZG1BVU1yQ2ZXZzFLYUhJeFAyXzZIMzN3T3ZvMnExb1ZLV19KUmZWX2dPdjNGcUw5UGYxb0FRZ0FXT2VPeFp4WmJGMGVkU2E5NDJiS2ZmaWVpYVhHRkFCUC1MbkREcHc3YUl4WHMzc29ya3RkN0VKek0?oc=5": {
+"t": "2026-12-17T18:09:13.143752+09:00",
+"v": 2,
+"url": "https://biz.chosun.com/industry/car/2026/12/17/M2C3ZOW4BJF5ZGRLHK43WARMU4/"
+},
+"https://news.google.com/rss/articles/CBMie0FVX3lxTFByWkZYdlR2VFFpMlpIZk9Ib1k5V1NOMWRNVjdKRHBLNHpSN3dIaXo2UGc4UEpqekEydFo5SHNaNjlwcG5ncVViRmVKeFhaYUd2bl9oUVZPbkNCT0Q2c1FYamV4aTJvcUNQUzctR3ZjdmQ3TG1MR19YeGNXb9IBgAFBVV95cUxPSlY1Vm91TTdqYUp0VTVsVmdLaXkwSGEwMFlya1dvTURRbkNzUkg0VHo4b3BEZmY0SjBjeTRZdTFCY1BVZUpSQVFjXzh0bjNMcV9wdUZzYnByT0V2Zl9ZMmIzdUxkS0Y3UDNLUmNOdnNnYjdDSDJMcWFQN0hpUmhySg?oc=5": {
+"t": "2026-12-17T18:09:11.961094+09:00",
+"v": 2,
+"url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750134.html"
+},
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RDZFR20zWXRxNFN3Nk1kYlpwMUoyYThWenM3S0JhUHpocEJjYlZoNXpzNEVORG5HNjYweUxPRHVPQnNxS1pxSFFrSjVJbmJIbFlrYWE3NXZmeHPSAWBBVV95cUxOMC1NN1EyaHRPaVdhZ1piVndMb004OEFObHlZaGpiYzVpZG56NF9pQUg3WWlPS0drWWpCQjlEaVNPZkZVUWZjaXBxeVgySGxPaVd1Z2J4UTI5VDhxVU1qRWo?oc=5": {
+"t": "2026-12-17T18:09:11.536397+09:00",
+"v": 2,
+"url": null
+},
+"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JRWNiQV9kX0dpRDZFckVxRFhNY0FYbFdJWkM5UGFRdUlHaUtUN21TSF90SUFwMFlWcEd2cTMyWTZha3QwZHFkaEk3eXJxbDVya0F4RGVtbi1tVTRCSHlSTmdB?oc=5": {
+"t": "2026-12-17T18:09:10.320103+09:00",
+"v": 2,
+"url": "https://www.imaeil.com/page/view/2026121709062630901"
+},
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUjVrckdSWExYb0RDZFlfSVd5bzc5Rld2OUdveVdyR2Q2QTlEV1RPQ2FhbkQzSWxUd3dBYVlEVGJNaXVXTkJNT1NUdk5Sc0UySlllYTNxX0VBd9IBX0FVX3lxTE42S1ZXLV9lYW5sRllDWUdqTGQtQmF1eUlkcEQ2MUU0Yml0YzN5QUY4SER0ZTd4eXk3QjZ0ZkktclFQdy1UZTVyN3VhM0xseGRoN2Y0M0RsaEtyUVFHUlRJ?oc=5": {
+"t": "2026-12-17T18:09:09.041719+09:00",
+"v": 2,
+"url": "https://www.khan.co.kr/article/202612171644001"
+},
+"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mcmh4eXhOaGkwejJzZDgzZlF6NGlWVFhldkVpNFlLaGJxTFFfM3BsQ3hzSzhWZWdwVW1ldmY5RE5ScmpONmFtMEF2WHJXZ19QTG5mZklWbURpLTd0N2JDOTlaUQ?oc=5": {
+"t": "2026-12-17T18:09:07.801131+09:00",
+"v": 2,
+"url": "https://www.theguru.co.kr/news/article.html?no=111206"
+},
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcnZfaVk3QVpLVWJFMC11WU5rVEpmeS1KTmFvRklXWmNfN01LUUZ4U0Y2WXBaRi1xaS1vUFcwRnlYRGM3SmIxTHd2NWFDRWhzTTQ3UlhaS3BtdWdtaHNsTld4bm9hMmJvMjNfY2k0Vk0wZklOMlcyWGxwRkdGQUtoS3dDMlNXeFpTWFE?oc=5": {
+"t": "2026-12-17T18:09:06.586330+09:00",
+"v": 2,
+"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229&pWise=sub&pWiseSub=C4"
+},
+"https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1BET3M1U0NFeU5jYURXY3AydzNJUHdyOVRvOHlpejRNWEl2Y2lYeHJxZzNMTVdSR0V2OVlHaVQzSE1UT2ZndmxlY2IwZ2F0b1JUYU9zTmI2RjU3QVFJd0Y0cFVTdWxSRk9oZXNveUE2NE5pRDdQeEVES0lKM2w4UnppU24wMk9OaWVpMQ?oc=5": {
+"t": "2026-12-17T18:09:05.397098+09:00",
+"v": 2,
+"url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171602087239"
+},
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRZS0dmaXlSaWw3WmZkcHVITHVfRm9iQnZhUFZMSXlVcFJlMlNiVFoxQUpQM1R2eUZwek5HaW4wYUpUZ1d0cExqVEhIZ2NPem5oRVNzamU0MG12M25CYXZ0UjZQcWtSdzJ1enRPT1Joc0xfZkJVWUtVYkFGZDFaalMyZlpkQjlmT2lTUjZTdDloOGQ3MXBhdjFvalI5cGdpQnNqNzBHSHlUWV9aVVhNcVB5Yw?oc=5": {
+"t": "2026-12-17T18:09:00.615022+09:00",
+"v": 2,
+"url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-gwangju-autonomous-driving-demonstration-city"
+},
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUF0TjlxX015dkpzLWVEVGlpdk5keTBVQ09ETlloTjZ0R0FzRW1iV3RjV3k3V0dmdnhmWF9NcXQwUThQUklJUml6YmtjOGwyQWktTFl2UTZPV0xBSV9oeXF1aFlXQmNxN3NNdzMwS2x3Z21mcVMwalpvSi1qSTNJQ0lLckJZSzVEaWl5Nm1EOG5QTUt2enhhbVEyS2t4Sm8?oc=5": {
 "t": "2026-12-17T11:52:08.259149+09:00",
 "v": 2,
@@ -3063,171 +3169,5 @@
 "title_ko": "볼보 CEO 하칸 사무엘손(Hakan Samuelsson)은 직원들에게 손실과 판매 감소로 인해 '위기' 상황을 경고했다고 밝혔습니다.",
 "summary_ko": null,
 "url": "https://www.autonews.com/volvo/ane-volvo-cars-ceo-critical-situation-staff-meeting-1211/"
-},
-"https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHh0dDRjTE5GbkdDYmVOb0dJd2hPcGwwOG1BRnRxT3VBRUtOVUNpNEhndWRwSVVyRHhPSm8xbXRuZzBPZ1k3cXdxdFN0Ykw2QjBZZGdnU05FYXFsa0JaaVRzc1pDZjNrZXV6VmhwV1lSZWRBRW5TOE42OExGOFJhVlZjYmdodDRvZ0Jn?oc=5": {
-"t": "2026-12-12T03:59:03.353330+09:00",
-"v": 2,
-"summary_en": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
-"title_ko": "캐나다, 자동차 제조업체에 나방 공장에 돈을 지불하고 트럼프가 떠날 때까지 근로자 유지",
-"summary_ko": "캐나다와 온타리오 정부는 Stellantis에 수억 달러를 제공하여 향후 3년 동안 공장과 직원을 유휴 상태로 유지할 것입니다.",
-"url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-"ai": {
-"title": "캐나다, 스텔란티스에 공장 유휴 유지 지원",
-"points": [
-"캐나다와 온타리오 정부가 스텔란티스에 수억 달러를 지원해 공장과 직원을 3년간 유휴 상태로 유지한다.",
-"정부는 트럼프 대통령이 미국에서 떠날 때까지 직원들을 계속 고용할 것을 요구했다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5": {
-"t": "2026-12-12T03:59:00.232546+09:00",
-"v": 2,
-"url": "https://www.theguru.co.kr/news/article.html?no=110913"
-},
-"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WaVc1RlhjRXFDQ1NSTTdlSVdBZ3gtX1NNZ085WU9YaEFvYUMwLW1VNktxWnh1dmc4VkEyeElTczFaS0xTdjBmM0dDaWxmb1F0azg4cjRHNmpzTDhiX0hwbXZwRjc?oc=5": {
-"t": "2026-12-12T03:58:59.110067+09:00",
-"v": 2,
-"url": "https://www.radiokorea.com/news/article.php?uid=512314"
-},
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5": {
-"t": "2026-12-12T03:58:54.459722+09:00",
-"v": 2,
-"url": "https://www.yna.co.kr/view/AKR20261211180700085"
-},
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxNNktEV0pwNmFsYk9LMTkzT3JKTGdlZ3ZDcW1PZ3lITTBmb2JOMjEtSFBqRGRITXhoU0k1WlJ4cjNHZUFrU0poNHVJVGp6QVRGdWhlazhtcDJEdS05TDhQbDQzTC1UamJCNmFqWENTQVdhMnAzZ3d1dHlpdy1RUjBTUDJjaw?oc=5": {
-"t": "2026-12-12T02:10:58.916464+09:00",
-"v": 2,
-"summary_en": "Stellantis will retain ownership while the automaker, Canada, Ontario and the union seek partners and explore new uses for the site.",
-"title_ko": "Stellantis는 유휴 온타리오 조립 공장의 매각을 취소하기로 합의했습니다.",
-"summary_ko": "Stellantis는 자동차 제조업체, 캐나다, 온타리오 및 조합이 파트너를 찾고 사이트의 새로운 용도를 모색하는 동안 소유권을 유지합니다.",
-"url": "https://www.autonews.com/canada/anc-stellantis-brampton-sale-reversed-cp1211/",
-"ai": {
-"title": "스텔란티스, 온타리오 조립공장 매각 철회 합의",
-"points": [
-"스텔란티스가 유휴 온타리오 조립공장 매각을 취소하기로 합의했다.",
-"자동차 제조사와 캐나다 조합이 새로운 용도 탐색에 나선다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMicEFVX3lxTE1vYlRmZWlZdjZkTU9pTXN1ajJuM2NEeDBYVzlWV2tMbFljNjJlZ2w3MU0ySkNBSU9BN0FZY1NTQU9pbkZITUpDVl8zT2p6VEtlZnFzZFhZOFZYR1BXN01jUlVyMXVmMUZlU1NlM2JGVWHSAXRBVV95cUxNaWMzYmExTTNNSVEwT1p2ZWhjZmNOdktBN2NObFhISXJPTno5M3F3OVR1RjVVNm1OUUlGQjJoZW53ZzE3TGFsdlVESzlKMUNfS0RrVlNibkdQZXplU1JGMTNvalZOMlVtMUh5b1duYWpXTWtoMA?oc=5": {
-"t": "2026-12-12T02:10:55.311024+09:00",
-"v": 2,
-"url": "https://it.chosun.com/news/articleView.html?idxno=3000000003227"
-},
-"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMmZpaTlBSUhYUk03ZktoVFZPcVUxcVJtR0I5Ui1lUTJOMmRxQUxiWHdVWWxtaGprWHNGb1RSdWFVRlVSTDFvOFoyMGdYRzBCbTlZSWdHZUxPVDJuTDJWVWtRbDQ?oc=5": {
-"t": "2026-12-12T02:10:50.562621+09:00",
-"v": 2,
-"url": "https://www.m-i.kr/news/articleView.html?idxno=2030202"
-},
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3ZrNDlHUUdhbFpQM2tYVHV4dUtrTkFqZmQzd1gxWlZGU2xHM0pWa3BtUGdERkVCR1RtbURvVkVOM1duZTdPLU5nN0JPNmZMbVVZOGFOc2VlT3FkRVplVGhPSGVRUGdTeG9FR08zZFg0cWZ0R1F5bno2cFBaYWRKQjZIUV9hN1h3c3VCYzNB?oc=5": {
-"t": "2026-12-12T00:22:56.377286+09:00",
-"v": 2,
-"summary_en": "A landmark settlement to secure Mercedes-Benz plants in Germany has been approved by all stakeholders, the premium carmaker said on Thursday, with top …",
-"title_ko": "메르세데스 노동 협정, 관리자들이 보너스 삭감을 수락한 후 최종 장애물 제거",
-"summary_ko": "독일 메르세데스-벤츠 공장 확보를 위한 획기적인 합의가 모든 이해관계자들의 승인을 받았다고 프리미엄 자동차 제조사가 목요일 밝혔습니다.",
-"url": "https://www.autonews.com/mercedes-benz/ane-mercedes-labor-deal-manager-pay-cuts-1211/"
-},
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl9jNFRGY2F0ZkdseDZ0VkZHMGFzcXgxbFBBWlkzUDVmY0xoR05FaE9xM2RXMmpwdnVyaFZ5YVdpTE1aeUtFbU53YnVoRFV6c1YyeEtsaUdIdFlxRHNSRVY2cG1xVmdCWVY4NmFsQ3N4cVZaR1pqbFp3RnZtblFLSWstbnJqLWFGbHlCMDFuMDVXM0g5T0V0MkFjR2drWEcwamtRZlpzSEZELUxhNjBzdjEyeV8?oc=5": {
-"t": "2026-12-12T00:22:52.744320+09:00",
-"v": 2,
-"summary_en": "Volvo Car AB is a Sweden-based company primarily engaged in the automobile manufacturing industry. The Company focuses on the design, development, manufacturing, marketing, and sa …",
-"title_ko": "볼보 자동차, CEO가 위기 회의에 직원 소집 보고에 빠졌다",
-"summary_ko": "Volvo Car AB는 주로 자동차 제조 산업에 종사하는 스웨덴 기반 회사입니다. 회사는 디자인, 개발, 제조, 마케팅 및 SA에 중점을 두고 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
-"ai": {
-"title": "볼보 자동차, 비용 절감 노력 확대",
-"points": [
-"볼보 자동차가 추가적인 비용 절감 방안을 추진한다.",
-"CEO가 위기 회의에 참석하지 않아 직원 소집 보고서 제출했다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE5HRUtIMEM2SldxQi1qZlpHOXJ5NkV3VHBYdzYwTHZNcXdDU0tGaWVWNUw3ZklFT1JYY1loMkc3czQ3LWdoMFR1N3JxSzdfQl9JWDkta3c5WmZwTXZxYWRNRnFERlowV0piQnFEVUdJZ2VXS0xFYnZnS0d3?oc=5": {
-"t": "2026-12-12T00:22:49.414729+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "Stellantis 연말 재고 압박으로 미국 딜러 압박",
-"summary_ko": null,
-"url": "https://www.autonews.com/stellantis/an-stellantis-inventory-push-1211/"
-},
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkhZckNKMlVUXzVJcVZXTHBKVnZ6LS0xUzlzWWt5U0d6LTVXS0d4allJVHBvb3A3NFN6XzZWMG0tRkxLMWt1U1ZHZUdGdFVjRjRvNERHVV9EeExQZW45Y3JwN19qSG41X183cVhNRjdvUmhRckI4X2NzRFMzakhLMmhqUDFuLXhkd1NOYVBn?oc=5": {
-"t": "2026-12-12T00:22:45.221667+09:00",
-"v": 2,
-"summary_en": "Nissan is investing $1.4 billion in US plants for gas and hybrid SUVs, trucks, and a V6 Xterra, with no EVs, while most of the world goes electric.",
-"title_ko": "닛산은 미국 공장에 14억 달러를 투자하고 EV는 단 한 대도 투자하지 않습니다.",
-"summary_ko": "닛산은 EV가 없는 가스 및 하이브리드 SUV, 트럭, V6 Xterra를 위한 미국 공장에 14억 달러를 투자하고 있으며, 전 세계 대부분은 전기 자동차로 전환하고 있습니다.",
-"url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
-"ai": {
-"title": "닛산, 미국 공장에 14억 달러 투자…EV는 단 한 대도 없음",
-"points": [
-"닛산은 미국 공장에 14억 달러를 투자해 가스 엔진·하이브리드 차량 생산에 집중한다.",
-"2030년까지 약 1,500개의 일자리가 추가되고, 각 주에 약 7억 달러가 투입될 예정이다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5": {
-"t": "2026-12-12T00:22:41.744573+09:00",
-"v": 2,
-"summary_en": "Volkswagen plans to set up a semiconductor research and development hub in Dresden, joining the 'Silicon Saxony' cluster as the carmaker's German sites face …",
-"title_ko": "폭스바겐, '실리콘 색소니' 허브에서 자체 자동차 칩 개발",
-"summary_ko": "폭스바겐은 드레스덴에 반도체 연구개발 허브를 설립해 '실리콘 작센' 클러스터에 합류할 계획이다.",
-"url": "https://www.reuters.com/technology/volkswagen-develop-own-automotive-chips-silicon-saxony-hub-germany-2026-12-11/",
-"ai": {
-"title": "폭스바겐, 실리콘 색소니에 자동차 칩 개발 기반 마련",
-"points": [
-"폭스바겐이 드레스덴에 반도체 연구개발 허브를 설립한다.",
-"실리콘 색소니 클러스터에 가입해 자동차 칩 개발에 나선다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1JPVHRYRVBfR3J1OUVtZHJMWHEtWFlwQVpKc3lTTk4tNTAtc3NwS0JoajRDSWw2UEtsb3BiZl9TT2ZLdklxVGh0YkFGZWlRUjEzNnpSekxFTjMwaGJhbWNSTEJUODdvNFBTd2ZzRGpKbmRZdmt4NlJEVE9KYVhOQkdPRm1CYy1ySmp1Zi01anFicExmT0hCMGhqMUFxR01KWTVXMGRHNm04OUphWHh4T0pRbw?oc=5": {
-"t": "2026-12-12T00:22:37.114826+09:00",
-"v": 2,
-"summary_en": "Automakers cite rising development costs, but questions remain over how widely drivers will use the technology.",
-"title_ko": "중국의 스마트 운전 논쟁이 새로운 국면을 맞이하고 있습니다: 가입비",
-"summary_ko": "자동차 제조사들은 개발 비용 상승을 언급하고 있지만, 운전자들이 이 기술을 얼마나 광범위하게 사용할 것인지에 대해서는 여전히 의문이 남아 있습니다.",
-"url": "https://www.sixthtone.com/news/1019382/china%E2%80%99s-smart-driving-debate-takes-a-new-turn%3A-subscription-fees"
-},
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE54aS1nZ2o5eXJjSHdXQkNRZlZycHk5bElGZ2pCdkViSXpyUnRvVHRad0Uwek5jQzNzUFRabVFTdEQtZ1dFdXo5U1JvYjhvSExRcHNUWUFhUXNlNTBfazhkS2I1cGFVUkFKTFBOT1NoVjZUcDBWVWFKMF85UQ?oc=5": {
-"t": "2026-12-12T00:22:33.180448+09:00",
-"v": 2,
-"summary_en": null,
-"title_ko": "닛산은 Rogue Hybrid, Xterra 및 트럭 기반 라인업을 위해 미국 공장에 14억 달러를 투자합니다.",
-"summary_ko": null,
-"url": "https://www.autonews.com/nissan/an-nissan-invests-in-us-factories-1211/"
-},
-"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHbWt6WDZOalJFaXh1cW9zQndGNzVQZzVwanExUlBqaFhVVV9mYXRQcmt1eW91NWpHV1RiOEVlS29zNFdRdHV6MjhMVmhaTDNtS3N1aVpZQWdwX0NV?oc=5": {
-"t": "2026-12-12T00:22:25.249384+09:00",
-"v": 2,
-"url": "https://www.newspim.com/news/view/20261211001099"
-},
-"https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmhMczRMbWp2dWxxV010SEJycGFoRVI5dXpUX25kM0w3VFRIZXdxMDlROGMteDRFbzI2bmNDbVZPNjBKVWU2N0JjcS02SEVYRFBUZG5GNmhELWRqdUE4LUJmSDluSmtHNEdfaGtFX2drNnZCNjJGdG0zVjlLMEtMZjZn?oc=5": {
-"t": "2026-12-11T22:10:45.060007+09:00",
-"v": 2,
-"summary_en": "The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling. Is the new BMW i3 Touring coming to the US?",
-"title_ko": "BMW의 신형 i3에 왜건 형제가 등장합니다 — 초기 모습은 다음과 같습니다.",
-"summary_ko": "새로운 BMW i3 세단은 이미 거의 모든 EV보다 더 넓은 범위, 초고속 충전 및 BMW의 Neue Klasse 기술을 제공합니다. 곧 마차 형제가 생길 것입니다. 새로운 BMW i3 투어링이 미국에 출시되나요?",
-"url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
-"ai": {
-"title": "BMW 신형 i3 왜건 형제 공개 예정",
-"points": [
-"BMW 신형 i3는 1회 충전으로 최대 468마일의 EPA 주행 거리를 제공한다.",
-"i3 왜건 형제는 뉘르부르크링 주변에서 포착된 데뷔 전 모습을 공개했다."
-],
-"v": 2
-}
-},
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDFqanBuS2VBS1VIWC1wSGNDNm9iSlJlT3F0cU9STi1ReXd4cmRwbnR2dnlRT1h6UGpGQnFZNXEyeEdIdUlTVWRGZjVUalc4VWdoNXY3Nk9GMjFQa3NQLWFXQWt0ZHltRXYzWEY2dl9HYmhMRS1xaUEzVWc4S1ZXc0piRWRUdw?oc=5": {
-"t": "2026-12-11T22:10:42.447731+09:00",
-"v": 2,
-"summary_en": "Turkey could take reciprocal measures against European imports if the European Union excludes it from proposed \"Made in Europe\" rules, the CEO of commercial vehicle maker …",
-"title_ko": "Ford Otosan은 EU의 Made in Europe 규정에 대한 터키의 보복을 경고했습니다.",
-"summary_ko": "유럽연합(EU)이 제안한 '메이드 인 유럽(Made in Europe)' 규정에서 터키를 제외할 경우 터키는 유럽산 수입품에 대해 상호 조치를 취할 수 있다고 상업용 차량 제조업체 CEO가 밝혔습니다.",
-"url": "https://www.autonews.com/manufacturing/ane-turkey-iaa-retaliation-ford-eu-1210/"
 }
 }
