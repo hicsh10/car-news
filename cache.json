@@ -53,7 +53,15 @@
 "summary_en": "The new Ford Super Duty plant in Canada - the Oakville Assembly plant - can build any variation of that model, giving the automaker great flexibility.",
 "title_ko": "새로운 포드 슈퍼듀티 공장으로 자동차 제조사에 생산 유연성 제공",
 "summary_ko": "캐나다의 새로운 Ford Super Duty 공장인 Oakville 조립 공장은 해당 모델의 모든 변형을 생산할 수 있어 자동차 제조업체에 뛰어난 유연성을 제공합니다.",
-"url": "https://fordauthority.com/2026/12/new-ford-super-duty-plant-gives-automaker-production-flexibility/"
+"url": "https://fordauthority.com/2026/12/new-ford-super-duty-plant-gives-automaker-production-flexibility/",
+"ai": {
+"title": "포드 슈퍼듀티 신공장 생산 유연성 강화",
+"points": [
+"캐나다 오크빌 공장이 슈퍼듀티 모든 변형을 생산 가능하다.",
+"신공장이 포드의 생산 유연성 향상에 기여한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnB3eFdpbjVxR0ZJTEpHb0huOTFCWGpSSzhPRFZuUTQ1R0FiYWZpdkpOaWJLblNTN1lCcl96MWdsU0ZHM0xVZ3R1NXROX0RkMkwwSWV0bFJKQmVvNGk0dWtNbUdSbU05LXRpT0xzQW5XaHdjbHg3TTNGcmtvTXF0Y3NNQnN2cUk?oc=5": {
 "t": "2026-12-18T01:11:01.321146+09:00",
@@ -77,7 +85,15 @@
 "summary_en": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
 "title_ko": "Stellantis는 중국 경쟁이 치열해지면서 최저치를 기록했고, 투자자들은 턴어라운드 계획에 의문을 제기했습니다.",
 "summary_ko": "Jeep 제조업체인 Stellantis는 월스트리트의 등급 하향 조정에 따라 비용과 재고를 줄이기 위해 북미 공장을 일시적으로 가동하지 않을 계획입니다.",
-"url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html"
+"url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+"ai": {
+"title": "스텔란티스 주가 급락, 투자자 턴어라운드 의문 제기",
+"points": [
+"스텔란티스 주가 72% 하락하며 르노에 뒤처지며 시장 가치 75억 유로에 달해",
+"스텔란티스, 북미 9개 공장 가동 중단 및 360억 유로 투자 계획 발표"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkFXaUJSNmFrcmx1VURqZ191SFVaUHZxc1BBcHRGdHVqUkotS19VMHdLYjFYTkVsOTJ2SUdNVndEcDJnd3ZSWk1yZXJkY1dKRTdoQ1R1d3dscGlIX3VCMHRBZDhDYWpHdXYwVmE3R1lzbkk4VVVneS1pYlhOSXcyRVpJRUNOd3l1TDBHa1M2ek5iUEtqSzJQN0NDaDdaQ2VheTJieVRhVjkwN1ZsbjE1dEE0eEJJb2dsRk5nQjU4bUNIeU1CbWw5RlF4dG9oMVFGMjNuTXhTWXZ5MmxMNjVzcV9QUXljX2hSVkc2cExqNjE?oc=5": {
 "t": "2026-12-18T01:10:52.316645+09:00",
@@ -85,7 +101,15 @@
 "summary_en": "Stellantis NV will not be handing its Brampton, Ont., facility to a defense contractor.",
 "title_ko": "자동차 제조사 스텔란티스(Stellantis), 캐나다 공장 매각하지 않기로 합의",
 "summary_ko": "Stellantis NV는 온타리오주 브램톤에 있는 시설을 방산업체에 넘겨주지 않을 것입니다.",
-"url": "https://www.advancedmanufacturing.org/news-desk/canada/automaker-stellantis-agrees-not-to-sell-canadian-plant/article_b9d467cc-9758-464d-b3c0-edde9d9fece3.html"
+"url": "https://www.advancedmanufacturing.org/news-desk/canada/automaker-stellantis-agrees-not-to-sell-canadian-plant/article_b9d467cc-9758-464d-b3c0-edde9d9fece3.html",
+"ai": {
+"title": "스텔란티스, 캐나다 공장 매각 거부",
+"points": [
+"스텔란티스, 캐나다 방산업체에 Brampton 공장 매각하지 않기로 합의했다.",
+"정부와 협력해 공장 재개발 추진, 3년간 연간 최대 1억 5천 9백만 캐나다 달러 지원 예정."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GT1BLQ1ZpZjliNUR0Q2ZBYUg2QmhYcFhZSmsyWFQxX0lRUUE5anltZmc4X1FXT0FSS2Q1c0tfdk8zMHpuUFJid0lEeW92VnBUWXluMEY1S2NYdnl3TDJxZXBNVXk?oc=5": {
 "t": "2026-12-18T01:10:49.114054+09:00",

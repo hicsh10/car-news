@@ -153,7 +153,7 @@
     "published": "2026-12-17T23:39:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "새로운 포드 슈퍼듀티 공장으로 자동차 제조사에 생산 유연성 제공",
+    "title_ko": "포드 슈퍼듀티 신공장 생산 유연성 강화",
     "translated": true,
     "summary_ko": "캐나다의 새로운 Ford Super Duty 공장인 Oakville 조립 공장은 해당 모델의 모든 변형을 생산할 수 있어 자동차 제조업체에 뛰어난 유연성을 제공합니다.",
     "companies": [
@@ -161,7 +161,11 @@
     ],
     "topic": "생산·공장",
     "domain": "fordauthority.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "캐나다 오크빌 공장이 슈퍼듀티 모든 변형을 생산 가능하다.",
+     "신공장이 포드의 생산 유연성 향상에 기여한다."
+    ]
    },
    {
     "title": "Automaker Stellantis Agrees Not to Sell Canadian Plant",
@@ -171,7 +175,7 @@
     "published": "2026-12-17T22:50:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조사 스텔란티스(Stellantis), 캐나다 공장 매각하지 않기로 합의",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 거부",
     "translated": true,
     "summary_ko": "Stellantis NV는 온타리오주 브램톤에 있는 시설을 방산업체에 넘겨주지 않을 것입니다.",
     "companies": [
@@ -179,7 +183,11 @@
     ],
     "topic": "생산·공장",
     "domain": "advancedmanufacturing.org",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스텔란티스, 캐나다 방산업체에 Brampton 공장 매각하지 않기로 합의했다.",
+     "정부와 협력해 공장 재개발 추진, 3년간 연간 최대 1억 5천 9백만 캐나다 달러 지원 예정."
+    ]
    },
    {
     "title": "US set to ban Chinese cars despite fears it will backfire",
@@ -209,7 +217,7 @@
     "published": "2026-12-17T18:47:40+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 중국 경쟁이 치열해지면서 최저치를 기록했고, 투자자들은 턴어라운드 계획에 의문을 제기했습니다.",
+    "title_ko": "스텔란티스 주가 급락, 투자자 턴어라운드 의문 제기",
     "translated": true,
     "summary_ko": "Jeep 제조업체인 Stellantis는 월스트리트의 등급 하향 조정에 따라 비용과 재고를 줄이기 위해 북미 공장을 일시적으로 가동하지 않을 계획입니다.",
     "companies": [
@@ -217,7 +225,11 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "스텔란티스 주가 72% 하락하며 르노에 뒤처지며 시장 가치 75억 유로에 달해",
+     "스텔란티스, 북미 9개 공장 가동 중단 및 360억 유로 투자 계획 발표"
+    ]
    },
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
