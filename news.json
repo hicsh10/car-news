@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:51:40.258260+09:00",
+ "updated": "2026-12-17T11:56:16.548539+09:00",
  "categories": {
   "domestic": [
    {
@@ -97,7 +97,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "hyundaimotorgroup.com",
-    "coverage": 22
+    "coverage": 23
    },
    {
     "title": "EU 역내산 우대 수정안서 韓 자동차 부품 제외…국내 차 업계 타격 우려",
@@ -140,6 +140,38 @@
    }
   ],
   "global": [
+   {
+    "title": "Top Run Total Solution to Supply Automotive Displays to Chinese Carmaker",
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16500",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNLUtKcEMwelgxWVVlVGRiN0RFUURDVmNXeEtXRUR6UldObnZRcHZySmxmczllMXlib1lqY0RJM0FyZS11cXFqZEtORElaYmF5WmVhZmZoeXljenpobmxiMk5Tbmd1LU0?oc=5",
+    "source": "www.thelec.net",
+    "published": "2026-12-17T08:57:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 완성차 업체에 자동차용 디스플레이 공급하는 Top Run Total Solution",
+    "translated": true,
+    "summary_ko": "탑런토털솔루션(Top Run Total Solution)은 중국 자동차 제조사에 자동차용 디스플레이를 공급하게 된다.",
+    "companies": [],
+    "topic": null,
+    "domain": "thelec.net",
+    "coverage": 1
+   },
+   {
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-17T08:54:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "상원, 최소 2042년까지 중국 자동차 제조사의 미국 진출 금지 법안 통과",
+    "translated": true,
+    "summary_ko": "상원은 중국 및 기타 외국 적과 관련된 연결된 차량과 기술을 제한하는 법안을 통과시켰습니다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 6
+   },
    {
     "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
     "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
@@ -272,28 +304,6 @@
     "coverage": 4
    },
    {
-    "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
-    "link": "https://www.reuters.com/legal/transactional/gm-names-mark-reuss-vice-chair-sterling-anderson-president-2026-12-15/",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-16T03:18:38+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "GM, 로이스 부회장과 앤더슨 사장 임명",
-    "translated": true,
-    "summary_ko": "제너럴 모터스(GM)는 화요일 마크 로이스(Mark Reuss) 부회장 겸 스털링 앤더슨(Sterling Anderson) 사장을 임명하고 두 명의 고위 임원을 임명했습니다.",
-    "points": [
-     "GM이 마크 로이스를 부회장 겸 스털링 앤더슨을 사장으로 임명했다.",
-     "두 명의 고위 임원을 새로 임명하며 조직 구조를 개편했다."
-    ],
-    "companies": [
-     "GM"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 5
-   },
-   {
     "title": "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027",
     "link": "https://www.reuters.com/world/india/maruti-suzuki-india-raise-prices-by-up-30000-rupees-january-2027-2026-12-15/",
     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkE4T0U1QVlZdk9aLVc5SDI3cEZfUE01dnBGdjNJSnRaM3VzTVFYSURnSTY5M2wzaWNTbnh1OWpzTlhJbUM5a0hGUGJ1c0VYaVNKeUdhcmpVQW0yMDlJMko1bHdLU3dnX1RKZ2FaS3pzdkJmXy1fZHJWWm1iR1pQUG1IT2FONzNlaF9IY0o0bG5nQ01xSHk2T3p1NmhxNzlPTnFkTlFHWVkxWjQwdExDcUhB?oc=5",
@@ -334,41 +344,10 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 2
-   },
-   {
-    "title": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
-    "source": "Bloomberg",
-    "published": "2026-12-15T20:24:59+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "테슬라, EU 전역 운전 보조 기술 출시 승인 받음",
-    "translated": true,
-    "summary_ko": "유럽연합(EU) 회원국들은 Tesla Inc가 27개국 블록에 걸쳐 운전 보조 기술을 출시할 수 있는 길을 열어주는 제안을 지지했습니다.",
-    "points": [
-     "EU 회원국들이 테슬라의 운전 보조 기술 전역 출시를 지지했다.",
-     "테슬라가 27개국 블록에 걸쳐 운전 보조 기술을 상용화할 수 있는 길 열어받음."
-    ],
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 5
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
