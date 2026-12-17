@@ -150,7 +150,7 @@
     "published": "2026-12-18T03:19:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독점: 폭스바겐 투자자들이 계승을 놓고 포르쉐-피에히 왕조에 도전하다",
+    "title_ko": "폭스바겐 투자자, 포르쉐-피에히 왕조 계승에 도전",
     "translated": true,
     "summary_ko": "폭스바겐 투자자들은 유럽 최대 규모의 포르쉐와 피에히 가문에 대한 압력을 강화하고 있습니다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "폭스바겐 투자자들이 포르쉐-피에히 가문 계승 문제에 개입했다.",
+     "투자자들이 유럽 최대 자동차 기업의 경영권 분쟁에 관심을 보이고 있다."
+    ]
    },
    {
     "title": "US set to ban Chinese cars despite fears it will backfire",
@@ -189,7 +193,7 @@
     "published": "2026-12-18T02:18:05+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이탈리아, 실직 우려 속에 문제 있는 스텔란티스와 회담 예정",
+    "title_ko": "이탈리아, 스텔란티스와 실직 우려 속 회담 예정",
     "translated": true,
     "summary_ko": "이탈리아 산업장관 아돌포 우르소(Adolfo Urso)는 1월 22일 스텔란티스 대표자들을 소집하여 회의에 참석할 예정입니다.",
     "companies": [
@@ -197,7 +201,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "이탈리아 산업장관이 스텔란티스 대표자와 회의를 진행할 예정이다.",
+     "실직 우려가 커지면서 경영난을 논의할 계획이다."
+    ]
    },
    {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
@@ -207,7 +215,7 @@
     "published": "2026-12-18T01:47:41+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스 주가 반등, 자동차 제조사가 유상증자 계획을 '단호히 부인'",
+    "title_ko": "스텔란티스 주가 반등, 증자설 부인 및 공급업체 지불 연기 언급",
     "translated": true,
     "summary_ko": "스텔란티스는 \"증자 루머를 단호히 부인한다\"며 \"증자를 고려하고 있지 않다\"고 밝혔다. …",
     "companies": [
@@ -215,7 +223,11 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 5
+    "coverage": 5,
+    "points": [
+     "스텔란티스는 증자설을 단호히 부인하며 주가 반등을 이끌어냈다.",
+     "공급업체 지불 연기를 일상적인 비즈니스로 설명하며 투자자 신뢰 회복에 나섰다."
+    ]
    },
    {
     "title": "Eight Facts You Might Not Know About Geely, the Automaker Bringing the E5 to Canada",
@@ -225,7 +237,7 @@
     "published": "2026-12-18T01:37:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "캐나다에 E5를 도입하는 자동차 제조업체 Geely에 대해 당신이 모를 8가지 사실",
+    "title_ko": "Geely, 캐나다 E5 출시 앞두고 브랜드 및 기술 소개",
     "translated": true,
     "summary_ko": "Geely는 2027년 초에 E5 전기 SUV를 캐나다에 출시합니다. Geely가 누구인지, 소유한 브랜드는 무엇인지, 배터리 및 안전 요구사항의 의미는 다음과 같습니다.",
     "companies": [
@@ -233,7 +245,11 @@
     ],
     "topic": null,
     "domain": "greencars.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Geely는 2027년 초 캐나다에 E5 전기 SUV를 출시할 계획이다.",
+     "Geely는 Lynk & Co, Volvo, Zeekr 등 다양한 브랜드를 보유하고 있다."
+    ]
    },
    {
     "title": "Automaker Stellantis Agrees Not to Sell Canadian Plant",
