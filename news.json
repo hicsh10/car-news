@@ -150,13 +150,17 @@
     "published": "2026-12-17T17:28:40+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 상원, 최소 2042년까지 중국산 자동차 금지 법안 통과",
+    "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
     "translated": true,
     "summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 7,
+    "points": [
+     "미국 상원은 국가 안보 문제를 이유로 중국산 자동차 수입을 2042년까지 금지하는 법안을 통과시켰다.",
+     "법안은 미국 내에서 중국산 자동차의 판매와 수입을 전면 금지하는 내용을 담고 있다."
+    ]
    },
    {
     "title": "US Senate Approves Ban On Cars Made By Chinese Automakers",
@@ -166,13 +170,17 @@
     "published": "2026-12-17T12:41:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 상원, 중국 자동차 제조사가 만든 자동차 판매 금지 승인",
+    "title_ko": "미국 상원, 중국산 차량 수입 판매 금지 법안 통과",
     "translated": true,
     "summary_ko": "상원은 하원이 해당 버전을 통과시키기로 투표한 지 일주일도 채 안 되어 2026년 커넥티드 차량 보안법(Connected Vehicle Security Act)을 승인했습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "engadget.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "미국 상원이 2026년 커넥티드 차량 보안법을 수정해 중국산 차량 수입·판매 금지로 변경했다.",
+     "외국인 소유 한도를 2029년까지 25%로 상향 조정하고 2030년부터 20%로 낮춘다."
+    ]
    },
    {
     "title": "Top Run Total Solution to Supply Automotive Displays to Chinese Carmaker",
