@@ -1,75 +1,100 @@
 {
- "updated": "2026-12-18T01:10:37.978285+09:00",
+ "updated": "2026-12-18T05:52:12.286531+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "EU 산업가속화법 수정안서 한국산 車부품 제외…업계 긴장",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2032615",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02Uk5HNXhkRVlmcjBlSE5ENk9jcmxGdFQ5V1QyT0xNYlhUT21ZdzBYZi1PQkdub09waXVib0NFSmx0RUhlLWxGektEQ1Y1YnNzRGZUN1JjSU9kcEIyUTVubWctSFA?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-17T23:36:43+09:00",
+    "title": "美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목",
+    "link": "https://www.yna.co.kr/view/AKR20261218009500075",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43anU1Sk1qTlF3cEpyTWxGZS1hNEx2MVJtdlB2UXZ1dGdhemxvZUxaZy0xZ1lLZGhVeHZMd1VONzZvVGtzQnVaaXJzclZONU1ESVB4NWFrWS1ZcGvSAWBBVV95cUxNS2lub05XaTd4dEZJRXktTjBsQWpoQVA2MzdxRUd4enNRYlUxZ3JRaWNJLTYzV0xfSEdwLVRqeEhmZmZMaDBwRktzSGJ3b3VPY0xZbk1BU3dsbnB0TmpzWEY?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-18T05:43:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "m-i.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자율주행차 3000대 투입…2028년부터 로보택시로 순차 전환",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZkY5SFN5enJ2OEF1dTI1YjZGTnRDQWR6WFNMV09weG1KY01JLUNOc0ZFdEtBd1RXZkE4R0xYZU1USWZDV0Jxak1oZm0tajdzQ3RxZ3JwdlZVWnZweW9oVllDelVXcVFOOERScg?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-17T22:59:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "korea.kr",
-    "coverage": 11
-   },
-   {
-    "title": "기아 셀토스, ‘2027 인도 올해의 차’ 수상…현지 시장 입지 강화",
-    "link": "https://www.m-i.kr/news/articleView.html?idxno=2032603",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GT1BLQ1ZpZjliNUR0Q2ZBYUg2QmhYcFhZSmsyWFQxX0lRUUE5anltZmc4X1FXT0FSS2Q1c0tfdk8zMHpuUFJid0lEeW92VnBUWXluMEY1S2NYdnl3TDJxZXBNVXk?oc=5",
-    "source": "매일일보",
-    "published": "2026-12-17T22:34:28+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
     "topic": null,
-    "domain": "m-i.kr",
+    "domain": "yna.co.kr",
     "coverage": 3
    },
    {
-    "title": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-gwangju-autonomous-driving-demonstration-city",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRZS0dmaXlSaWw3WmZkcHVITHVfRm9iQnZhUFZMSXlVcFJlMlNiVFoxQUpQM1R2eUZwek5HaW4wYUpUZ1d0cExqVEhIZ2NPem5oRVNzamU0MG12M25CYXZ0UjZQcWtSdzJ1enRPT1Joc0xfZkJVWUtVYkFGZDFaalMyZlpkQjlmT2lTUjZTdDloOGQ3MXBhdjFvalI5cGdpQnNqNzBHSHlUWV9aVVhNcVB5Yw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-17T16:30:00+09:00",
+    "title": "현대차 기술 힘싣고 AI인재 수혈 '투트랙'",
+    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121719502748516",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZV96TVM1OVdSRFN1dzNfT2pwQkVJOEVLaV96a25UaEgtYXdTUDVmem5McHdxclBxQ0p2R0Y1WnMzMk5DSnU4VVNQd2NhbE9aSDM2YjJERTRnaEhLTkRCazY2TlhnUnBQTHBqVtIBckFVX3lxTFBsQnhfSjlya1RJT25qVEhEd3RWVm8zZjVyYjhjVkVrS2NGX2VKdllzUnJMblVnTG1KdE44NEhiTDVEUEFOTXRqbTJqMVR0cF9OdkswYzJzSWp4b3pQaFlzUnZ5d0hHbGpBMVdXWkp1aEZaQQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-18T03:52:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "현대차"
     ],
     "topic": "자율주행·SW",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 12
+    "domain": "mt.co.kr",
+    "coverage": 1
    },
    {
     "title": "EU, 한국산 자동차 부품 보조금 제외로 급선회...업계 비상",
-    "link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171602087239",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1BET3M1U0NFeU5jYURXY3AydzNJUHdyOVRvOHlpejRNWEl2Y2lYeHJxZzNMTVdSR0V2OVlHaVQzSE1UT2ZndmxlY2IwZ2F0b1JUYU9zTmI2RjU3QVFJd0Y0cFVTdWxSRk9oZXNveUE2NE5pRDdQeEVES0lKM2w4UnppU24wMk9OaWVpMQ?oc=5",
-    "source": "YTN 사이언스",
-    "published": "2026-12-17T16:02:08+09:00",
+    "link": "https://m.ytn.co.kr/news_view.amp.php?param=0104_202612180241383701",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ekk0UElVc2lUUjJ1dEcwREFDSVRwSVpRM3J4WHlSOExhM3ZPaVRXdHdOZEN6RUQ3Z0UtZ0t1b3h4TVExcnlVY01ZTlJfZXp3akpIRDlQN1M4N3pLSUdZSGlEdUxGTWVHTWxTTTZXTDZabVVXc2c?oc=5",
+    "source": "YTN",
+    "published": "2026-12-18T02:41:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "m.science.ytn.co.kr",
+    "domain": "m.ytn.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "FSD 자율주행, 직접 타보니 어떨까? - 영상",
+    "link": "https://m.korea.kr/multi/mediaNewsView.do?newsId=148977171&repCode_M=A00032&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&pWiseMinistry=ministryNews",
+    "gnews": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3RvQXFQODJsWkQ3eFdrcUx1LXBKenJRaGNMaVJld3MwNzBOR3hHVVpCWl82V180WkpMemp3Yk5aRGFjdmszMWwyc2RwM0RvVWFZVDI3NlprTzA2SHJjNGJDdkcxRDRlSHg3MHFfekpMeFJXNTR4Z1lFMnE5eUo0bHRKelY0b1pnNzd6dHpjelhZY0xLbmZyaVBZSDBQaUxyb0xRcmhmZkVrOGZrWC1RbmdCYmFVWGJtZl9UVGI3V0tkcUZZUi1LSm1DZXNwc1gzZXRLeXh5ZXYza0pRd0I2Z1BuOHRvUQ?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-18T01:53:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "m.korea.kr",
+    "coverage": 1
+   },
+   {
+    "title": "광주에 자율주행차 1000대 달린다…2027년 ‘운전석 없는 도시’ 도전 - 전남일보|진일보",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094745",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMlpjSGoxWVZQaFlkX1VJUktmcDRZYjQzR2tDSzJTTjVYcHdKMHVrOF8wYVdGTTY3VFdUS2U1b0gxT0t4bnhfT3I2T1R4QzMwSUw2SWJ4Y0o1Y0JHM2ZmaEZNdnhQbzYwbG4tb1dQTQ?oc=5",
+    "source": "전남일보|진일보",
+    "published": "2026-12-18T01:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "jnilbo.com",
+    "coverage": 6
+   },
+   {
+    "title": "현대차그룹, R&D 리더 전진배치…‘자율주행 지각’ 만회 나선다",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=376248",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aanA4WGtzRVhKUDByOFlPRTEwekVZS3NOWHRKN0RjNV9pMGkxLW9EV0NiMjM2NVhYQmlDMkVNbWRRTGUwNkxjcGhaemlVX2l0Sk5jN2hORjVOTXpKZ0cyTXdoenFYVjNDNjUxTNIBcEFVX3lxTE96eGNaeGIyU3RCVzJDY2xwbk5FVEM2eThuY2JoTDB2MzM2ZU5jNFdEOFJWYmh2WmpKdDJMdUVYZnhpZkZPMTEwQm1jU3NjNDdLRWJEcGJ2MmR1bTFVeV9nYS1Yb1dXRXo5YWhtTHllMmQ?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-18T00:24:18+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "내수 수입차 점유율 23.8%…국산차는 7.0% 뒷걸음",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10205",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHaTJuLWxfRnptMW13WFhhTFFVS2ZCc1NOQTh6NWt4bGVrSkVhaHl6TzR6TVZFa2FlRnMzdkVNOExOa25KUndLa0lLaWMtN3l3VFRWWGt2bGFtc2hIS184T3VOMGd2WW1j?oc=5",
+    "source": "자본시장뉴스",
+    "published": "2026-12-17T16:10:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "jabon.co.kr",
     "coverage": 1
    },
    {
@@ -101,100 +126,47 @@
     "coverage": 1
    },
    {
-    "title": "신차 판매 한계 직면한 車업계 … '중고차'로 고객 붙잡는다",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750134.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByWkZYdlR2VFFpMlpIZk9Ib1k5V1NOMWRNVjdKRHBLNHpSN3dIaXo2UGc4UEpqekEydFo5SHNaNjlwcG5ncVViRmVKeFhaYUd2bl9oUVZPbkNCT0Q2c1FYamV4aTJvcUNQUzctR3ZjdmQ3TG1MR19YeGNXb9IBgAFBVV95cUxPSlY1Vm91TTdqYUp0VTVsVmdLaXkwSGEwMFlya1dvTURRbkNzUkg0VHo4b3BEZmY0SjBjeTRZdTFCY1BVZUpSQVFjXzh0bjNMcV9wdUZzYnByT0V2Zl9ZMmIzdUxkS0Y3UDNLUmNOdnNnYjdDSDJMcWFQN0hpUmhySg?oc=5",
-    "source": "뉴데일리 경제",
-    "published": "2026-12-17T12:41:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "biz.newdaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 삼성 출신 AI·보안 전문가 영입…232명 임원인사",
-    "link": "https://zdnet.co.kr/view/?no=20261217101501",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kQ1VGWHVUTnQ3dFhSQXBiUm50NmFvWk9XTGNfbFA4bnJWQzFEeTR3ZmMtZ1pqRF8wU2xnV09PSThFdXRqbmc4UXctS0t4cDI5N3dRQ3pn?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-17T10:24:28+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "인사·경영",
-    "domain": "zdnet.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "제네시스, ‘G80 하이브리드’ 출시",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-g80-hybrid-launch",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkOUNmS2ZjbHNVZFMtVWFiZjVIN05hMkljSTNVMmtJcno5WGNDNmJEVHV1SFhKcExwZnRJSE9XNmU4Tnk4ZWlqNGp2NUN6ejZpa3k5UzhQTF8ycEVCR0tZbDR1dFh0TlV0RVBhZzBRZXcxNW1sZXc?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-17T08:30:00+09:00",
+    "title": "제네시스, G80 하이브리드 출시…한 번 주유로 1000㎞ 달린다",
+    "link": "https://www.chosun.com/economy/auto/2026/12/17/5PVI5AFU2VAE5MF2HXOB5XSSPA/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKWGxmaFdHVC1FaF81OTZrTUhHY1ZhOTdsQkVBcnFCMTFHSVBldzlEQTA0OTRMTk1fMk81dVIyanh3NFRNTDBlNVRDYlRqWVVXaG9rWXBlOFBWSHFXU24xUlJhRU5xb1JBSnBma3lCZEJMbG8xYnlzeWNRY2hZcFE?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-17T13:22:13+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "제네시스"
     ],
     "topic": "전기차·배터리",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 11
+    "domain": "chosun.com",
+    "coverage": 7
    }
   ],
   "global": [
    {
-    "title": "New Ford Super Duty Plant Gives Automaker Production Flexibility",
-    "link": "https://fordauthority.com/2026/12/new-ford-super-duty-plant-gives-automaker-production-flexibility/",
-    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUstdS1iS0t4a0ZNcXJwbWJKbklRLWpTU0M0eXZUV1pLTTRvcFR1ZHZmVmprdEt4Z0F6ME01NXNpSldhUEh6Q2pHekNZb25YTkd6aW9CTDhRM3ZqMU4tdVBCUW5QSTI4YkdtUUZtamFkaGxFU3UxQXRlWF9RUndNcjdrSnJ2TG1jSGphTV90ak5nRk4wUlBTeFB0UFBXUElC?oc=5",
-    "source": "Ford Authority",
-    "published": "2026-12-17T23:39:21+09:00",
+    "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
+    "link": "https://www.reuters.com/business/finance/volkswagen-investors-challenge-porsche-piech-dynasty-over-succession-2026-12-17/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVcybGVNSENhdnZab0Z1OWpFbVRKdDRWdkZSUFhpdUhBcWo4RERzNFplTnZMc2RMQ0RQZzVaYTZhcWVXU0xqYkx2S2E5Mm5ST19tRWxwN05RY0ZpVkwwVmFTVjI2YzlqbjJEbEFOMmZsTW9uenNReWJxWXFMTHU1ODE3VVprdk93WlJpQmlPSmtFU0NXbHRmTzE2TXJMUDhwMC1xMWY1Qzhta3ZoamFkUmFKQXA5c3RtYUtvR1dn?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T03:19:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드 슈퍼듀티 신공장 생산 유연성 강화",
+    "title_ko": "독점: 폭스바겐 투자자들이 계승을 놓고 포르쉐-피에히 왕조에 도전하다",
     "translated": true,
-    "summary_ko": "캐나다의 새로운 Ford Super Duty 공장인 Oakville 조립 공장은 해당 모델의 모든 변형을 생산할 수 있어 자동차 제조업체에 뛰어난 유연성을 제공합니다.",
+    "summary_ko": "폭스바겐 투자자들은 유럽 최대 규모의 포르쉐와 피에히 가문에 대한 압력을 강화하고 있습니다.",
     "companies": [
-     "포드"
+     "폭스바겐",
+     "포르쉐"
     ],
-    "topic": "생산·공장",
-    "domain": "fordauthority.com",
-    "coverage": 1,
-    "points": [
-     "캐나다 오크빌 공장이 슈퍼듀티 모든 변형을 생산 가능하다.",
-     "신공장이 포드의 생산 유연성 향상에 기여한다."
-    ]
-   },
-   {
-    "title": "Automaker Stellantis Agrees Not to Sell Canadian Plant",
-    "link": "https://www.advancedmanufacturing.org/news-desk/canada/automaker-stellantis-agrees-not-to-sell-canadian-plant/article_b9d467cc-9758-464d-b3c0-edde9d9fece3.html",
-    "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkFXaUJSNmFrcmx1VURqZ191SFVaUHZxc1BBcHRGdHVqUkotS19VMHdLYjFYTkVsOTJ2SUdNVndEcDJnd3ZSWk1yZXJkY1dKRTdoQ1R1d3dscGlIX3VCMHRBZDhDYWpHdXYwVmE3R1lzbkk4VVVneS1pYlhOSXcyRVpJRUNOd3l1TDBHa1M2ek5iUEtqSzJQN0NDaDdaQ2VheTJieVRhVjkwN1ZsbjE1dEE0eEJJb2dsRk5nQjU4bUNIeU1CbWw5RlF4dG9oMVFGMjNuTXhTWXZ5MmxMNjVzcV9QUXljX2hSVkc2cExqNjE?oc=5",
-    "source": "Advanced Manufacturing",
-    "published": "2026-12-17T22:50:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 캐나다 공장 매각 거부",
-    "translated": true,
-    "summary_ko": "Stellantis NV는 온타리오주 브램톤에 있는 시설을 방산업체에 넘겨주지 않을 것입니다.",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "생산·공장",
-    "domain": "advancedmanufacturing.org",
-    "coverage": 1,
-    "points": [
-     "스텔란티스, 캐나다 방산업체에 Brampton 공장 매각하지 않기로 합의했다.",
-     "정부와 협력해 공장 재개발 추진, 3년간 연간 최대 1억 5천 9백만 캐나다 달러 지원 예정."
-    ]
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "US set to ban Chinese cars despite fears it will backfire",
     "link": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
     "source": "Reuters",
-    "published": "2026-12-17T19:43:13+09:00",
+    "published": "2026-12-18T03:02:45+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
@@ -210,26 +182,80 @@
     "coverage": 1
    },
    {
-    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEpSbVpSZTBzRXFtZEVWSE5MMVgxTXlOX2FnMU81cFYyc2dmQ1pVMnV5MXJtamhqQ21MQnFLeHlSVVlhdDJUZWROUTlvU2dOZy1wbFBqeVVaRXRhY0kzQjd0bjVmUTRoSllQMDFBNENJNzdsZzE5RF9qRTBfdV9RYUhzRXR0Z9IBiwFBVV95cUxNYjRkeHM4eWFiemRPTl9iSFFCX1ZUQXBXSEdqMkpUWjU2b3Q1UXhTbDFfSEk1NktKYm4wWnhXWkF0UHpkY3oxeDVUQzVsR25LMnR0Ukp1VXlNSC1qTjBtODVJX2Itd0xpRlh6NVNwSlNWcjNMdHItd0pZcnFkVkdpcGtmaFRJc2xqNGJz?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-17T18:47:40+09:00",
+    "title": "Italy to hold talks with troubled Stellantis amid fears of job losses",
+    "link": "https://www.reuters.com/world/italy-government-summon-stellantis-january-review-company-plans-country-2026-12-17/",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVU00dVNPOVVuenhtSEcxb0t4SHRaVmM3aWJsMGh6Z3VpRW9ZMHo4ek5XZlZOZ01jUUtNZnB6Ml8wU2R4dXpFa3BFWVJFcnBnT2M1Q05VUGUwalV5cEVXbk15SmwwVDlCdDB5ZVpEdk1jRk5ieE12QlBTaFplYy0yRWx6YXUxVUVoSE1ERWVWU1ZJMWQ5NHZIUjlTQjZlZGFSYzkyT0ZVU0UtZEk5Y2NmLUdtTQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T02:18:05+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스 주가 급락, 투자자 턴어라운드 의문 제기",
+    "title_ko": "이탈리아, 실직 우려 속에 문제 있는 스텔란티스와 회담 예정",
     "translated": true,
-    "summary_ko": "Jeep 제조업체인 Stellantis는 월스트리트의 등급 하향 조정에 따라 비용과 재고를 줄이기 위해 북미 공장을 일시적으로 가동하지 않을 계획입니다.",
+    "summary_ko": "이탈리아 산업장관 아돌포 우르소(Adolfo Urso)는 1월 22일 스텔란티스 대표자들을 소집하여 회의에 참석할 예정입니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05c2ZIMTJjMHlYcm0xTjBGZmpvRzVMaVlyV0Vzb1lkUXA4LXo1Zl9ONElSemxLSml6Zm42d2w5X3JNU0pyUmNxeEhZN1h4akF2dEs1QVMwdFl3bGZKWkxzTDI1bW9mSExPWm8zaXFoYXVKVnllOGxJT1JMWFXSAYIBQVVfeXFMTXZ6X3hVbnpRaUdyOG9fN0JYYXdsTUt2TlM3RFZMV2R2LUlWdmlWVTRfeldyWTVBbHJuSkpGcUdubkZhLTlxZG04NWMtdmI1UFhiN21pVEt6WE5kZ1Rub1ZlaUlBcUxQd1NFVnQ1YUNBMGU4QVVVOW5rVnFBVVNvMGdhUQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T01:47:41+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스 주가 반등, 자동차 제조사가 유상증자 계획을 '단호히 부인'",
+    "translated": true,
+    "summary_ko": "스텔란티스는 \"증자 루머를 단호히 부인한다\"며 \"증자를 고려하고 있지 않다\"고 밝혔다. …",
     "companies": [
      "스텔란티스"
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 3,
+    "coverage": 5
+   },
+   {
+    "title": "Eight Facts You Might Not Know About Geely, the Automaker Bringing the E5 to Canada",
+    "link": "https://www.greencars.com/expert-insights/eight-facts-you-might-not-know-about-geely-the-automaker-bringing-the-e5-to-canada",
+    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdG5hZEF3OXl3M3dCNHRwUWhLdllKVnFtX19wVENsNXpTQ1VlaXRpQ3dPM2wtMUFZeWN0RFFvSzRScXpxMVV5aFpVUnN0dng0WnktNFlXbGxCSXRNQzNvQVJpWFZDV3ZXYzZabkhtaDVoVlcyMVQzTHhRbDlLVUVNazNYZFJySjFsTDdFcGNoUjVxb1hPVVhDVEo5ZlV4UUxnZHpTdWI1aXNuSmp0TGt5TFIxaVlxbzBJcnh1Q200ZjFOdw?oc=5",
+    "source": "GreenCars",
+    "published": "2026-12-18T01:37:16+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐나다에 E5를 도입하는 자동차 제조업체 Geely에 대해 당신이 모를 8가지 사실",
+    "translated": true,
+    "summary_ko": "Geely는 2027년 초에 E5 전기 SUV를 캐나다에 출시합니다. Geely가 누구인지, 소유한 브랜드는 무엇인지, 배터리 및 안전 요구사항의 의미는 다음과 같습니다.",
+    "companies": [
+     "지리"
+    ],
+    "topic": null,
+    "domain": "greencars.com",
+    "coverage": 1
+   },
+   {
+    "title": "Automaker Stellantis Agrees Not to Sell Canadian Plant",
+    "link": "https://www.advancedmanufacturing.org/news-desk/canada/automaker-stellantis-agrees-not-to-sell-canadian-plant/article_b9d467cc-9758-464d-b3c0-edde9d9fece3.html",
+    "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkFXaUJSNmFrcmx1VURqZ191SFVaUHZxc1BBcHRGdHVqUkotS19VMHdLYjFYTkVsOTJ2SUdNVndEcDJnd3ZSWk1yZXJkY1dKRTdoQ1R1d3dscGlIX3VCMHRBZDhDYWpHdXYwVmE3R1lzbkk4VVVneS1pYlhOSXcyRVpJRUNOd3l1TDBHa1M2ek5iUEtqSzJQN0NDaDdaQ2VheTJieVRhVjkwN1ZsbjE1dEE0eEJJb2dsRk5nQjU4bUNIeU1CbWw5RlF4dG9oMVFGMjNuTXhTWXZ5MmxMNjVzcV9QUXljX2hSVkc2cExqNjE?oc=5",
+    "source": "Advanced Manufacturing",
+    "published": "2026-12-17T22:50:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스, 캐나다 공장 매각 거부",
+    "translated": true,
+    "summary_ko": "Stellantis NV는 온타리오주 브램톤에 있는 시설을 방산업체에 넘겨주지 않을 것입니다.",
     "points": [
-     "스텔란티스 주가 72% 하락하며 르노에 뒤처지며 시장 가치 75억 유로에 달해",
-     "스텔란티스, 북미 9개 공장 가동 중단 및 360억 유로 투자 계획 발표"
-    ]
+     "스텔란티스, 캐나다 방산업체에 Brampton 공장 매각하지 않기로 합의했다.",
+     "정부와 협력해 공장 재개발 추진, 3년간 연간 최대 1억 5천 9백만 캐나다 달러 지원 예정."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "advancedmanufacturing.org",
+    "coverage": 1
    },
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
@@ -249,7 +275,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 9
+    "coverage": 10
    },
    {
     "title": "Stellantis said to delay supplier payments into 2027 to preserve cash",
@@ -272,30 +298,6 @@
     "topic": null,
     "domain": "autonews.com",
     "coverage": 5
-   },
-   {
-    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-    "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEZFMkFNdk02Mmc0S1J0dmdacHNnV3JQWVUydWhZWTFtVzlXc093ZnBLdlZISXcwTl9nS1NROGJpQWwtTDg2SmhUNUlHRlN4MllOU2UwZFJNa0hWcFp6c2VWRlAwMi0zNkxfOWZLazBGTXRQZV9IM3lwbXh0Z19HSERCZnlUU0pNM2RxaUx5bGQxSkFTdlNldXExMWJjRVNqNk5F0gGoAUFVX3lxTE82Umw3OTBydjBnbUJNTnZqanoybFlSeDJQalRFNF9pR01nRW1tQkpKdi0tMUh3OEpndlZQNWI2aU1oLWhYbjB6MG9pbFZYdW43WmRjRC16NmNUOVdKYmhhVks4WHlJdzFybnNMRkx0QXVNblBwOXEweGdKUkRNSnRtaUFEU040RFVDYWhvdUsta1U2dTIyLS0xdTQwc0tDV2Jja1hWWF90cQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-17T01:00:36+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "GM, Ford 미국 점유율 감소 예상",
-    "translated": true,
-    "summary_ko": "Cox Automotive는 2027년 미국의 신차 판매량이 1,620만 대로 2026년의 1,608만 대보다 약간 증가할 것으로 예상합니다.",
-    "points": [
-     "콕스 오토모티브는 2027년 미국 신차 판매량이 1,620만 대로 0.8% 증가할 것으로 전망했다.",
-     "현대차, 기아차, 혼다차 등 아시아 제조사는 각각 0.6%포인트 상승한 미국 시장 점유율을 기록할 것으로 예상된다."
-    ],
-    "companies": [
-     "GM",
-     "포드",
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "cnbc.com",
-    "coverage": 2
    },
    {
     "title": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
@@ -338,33 +340,12 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "BYD challenges design rights to JLR's Defender in UK court",
-    "link": "https://www.reuters.com/legal/litigation/byd-challenges-design-rights-jlrs-defender-uk-court-2026-12-15/",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHNZd0FSUDY3cThjWG9sYndjNnJKSEFGa2UzeWJKamVVLXVhdVItZ0haM1UwNC1iNm44M19pc2RpeXp1QjhJYTlqMEVfdTFnX3B3LVpYZzh4MUUtVnVVcF9LLUszcHBlcFM0MnI1dC10RTR6em55NzJ0bkZwbk5wVmExdnVWRk9DUnc1U3FTd0ZKQnhmSDY5QVUwak54ZHhRSVdSNGQyUQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-16T05:43:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, JLR 디펜더 디자인권 소송 제기",
-    "translated": true,
-    "summary_ko": "중국 자동차 제조사 BYD가 재규어랜드로버의 디펜더 SUV에 대한 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
-    "points": [
-     "BYD가 JLR 디펜더의 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
-     "BYD는 디펜더의 디자인에 저작권 침해가 있다고 주장했다."
-    ],
-    "companies": [
-     "BYD",
-     "재규어랜드로버"
-    ],
-    "topic": "신차·제품",
-    "domain": "reuters.com",
-    "coverage": 3
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): RuntimeError 한국어 결과 없음"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
