@@ -148,13 +148,17 @@
     "published": "2026-12-17T08:57:19+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 완성차 업체에 자동차용 디스플레이 공급하는 Top Run Total Solution",
+    "title_ko": "현대차, 중국 자동차 제조사 디스플레이 공급업체 선정",
     "translated": true,
     "summary_ko": "탑런토털솔루션(Top Run Total Solution)은 중국 자동차 제조사에 자동차용 디스플레이를 공급하게 된다.",
     "companies": [],
     "topic": null,
     "domain": "thelec.net",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대차 중국 법인이 G사 자동차 디스플레이 공급업체로 선정되었다.",
+     "2027년 2분기부터 12.3인치 계기판 디스플레이 2개 모델 양산 시작 예정."
+    ]
    },
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
@@ -164,13 +168,17 @@
     "published": "2026-12-17T08:54:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "상원, 최소 2042년까지 중국 자동차 제조사의 미국 진출 금지 법안 통과",
+    "title_ko": "상원, 중국 자동차 미국 진출 금지 법안 통과",
     "translated": true,
     "summary_ko": "상원은 중국 및 기타 외국 적과 관련된 연결된 차량과 기술을 제한하는 법안을 통과시켰습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "상원은 2042년까지 중국 자동차 수입·판매·제조를 금지하는 법안을 승인했다.",
+     "법안은 중국 등 외국 기관 소유권을 25% 이상으로 제한하며 2029년까지 적용된다."
+    ]
    },
    {
     "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
