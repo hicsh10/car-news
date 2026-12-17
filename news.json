@@ -1,61 +1,129 @@
 {
- "updated": "2026-12-17T07:50:32.492488+09:00",
+ "updated": "2026-12-17T11:51:40.258260+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "경쟁사 신차도 반갑다…'가성비' PHEV에 기대 거는 중견 브랜드",
-    "link": "https://www.news1.kr/industry/auto-industry/6389251",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hdkFZdUJSa19IalFnVU14UWhfT2JHZ3RVX3BBQmpzQU94WDBYWll3amFCNGZlaTg2NUxITFcwWUNuUGIzUEZMRlhHLVNyeXBfUXJZanBUbjI5U1dNaXVFaQ?oc=5",
-    "source": "뉴스1",
-    "published": "2026-12-17T07:10:00+09:00",
+    "title": "현대차그룹, 부사장·전무 승진 13명 늘렸다…R&D·품질 전진 배치",
+    "link": "https://thetracker.co.kr/View.aspx?No=4362523",
+    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZZVNsck1UMk85WEpGWFFCVXY1bjQ4Z1l5UmFKWGNyUGl1V3QtVGdBZ05JbUg0c1drRUJYa2l6YUFJTjN0UlllUDYySVQ2TmVWNDVObVVpRXU?oc=5",
+    "source": "더트래커",
+    "published": "2026-12-17T10:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "인사·경영",
+    "domain": "thetracker.co.kr",
+    "coverage": 4
+   },
+   {
+    "title": "현대차그룹 2026년 주요 임원인사 명단",
+    "link": "https://zdnet.co.kr/view/?no=20261217103633",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZllzRzVia3lZZmNwUUZrNHo1MHRyVzVEeDI4OEJXS2hqVk9hTXAxQXdNSjJLMVFLeEpuWTBTYzJlNEpCcXRpQUNsT3ZVSVlfeVJxY1ln?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-17T10:36:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "인사·경영",
+    "domain": "zdnet.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "디월트, 네일러·저진동 멀티커터·탭리스 배터리 신제품 3종 출시",
+    "link": "https://www.autoview.co.kr/ko-kr/articles/102959",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zMlp1R0JMWmdWdXpFdjlhOWZHZ2hkbXJrbjJpOUFMdGcySVVqUzlBU1dYZ0MwakktUFlmTGdyS3ZYaWk3dXh5ZHdPVS1sdFJ2dld0amg2ZUtrOGdD?oc=5",
+    "source": "오토뷰",
+    "published": "2026-12-17T10:25:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "news1.kr",
+    "domain": "autoview.co.kr",
     "coverage": 1
    },
    {
-    "title": "세액공제 획득한 현대차·기아, 전기차 가격 부담 낮춘다",
-    "link": "https://weekly.donga.com/economy/article/all/11/6504064/1",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45S2VIVFFuTzBLMlItczBpaHlYcFo0R0F5RWY5QW0xWWhSVlUxU3AtS3VOOWs4bTBFSjVjZUJ5UzRKcDlESHNYN1I0eEMyTUFIYzBJUmlvVGV0SEdrVXZNYm1hWnZacXhx?oc=5",
-    "source": "주간동아",
-    "published": "2026-12-17T07:00:01+09:00",
+    "title": "롯데렌터카, 신차장기렌트 최장 72개월 확대…월 부담 낮춘다",
+    "link": "https://www.etnews.com/20261217000099",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlQjJMOXpnSWxKcDE1NmVZNVhNUXJJV2htTDR3SFVGVEVjVHdRVFhoUG5tbGJ1QUZuRk0teE5uZFRTZ0MxR01FSU9lUjZWQQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-17T09:58:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "etnews.com",
+    "coverage": 6
+   },
+   {
+    "title": "EU ‘메이드 인 유럽’ 수정안에 한국산 부품 제외…자동차 업계 비상",
+    "link": "https://www.mk.co.kr/news/world/12236363",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwZ3d5azAzanFSYnF4SXFhWUNGZWRsdGRvUkpEM01nWXhvUDdieG9pYWl4cjlEX3VzNXJBVGlhdHVjYy13M1htRmdWU2VDMEVQMFE?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-17T09:05:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "mk.co.kr",
+    "coverage": 5
+   },
+   {
+    "title": "[조간브리핑]세계는 지금 자율주행 속도전···韓 기술 격차 커지나",
+    "link": "https://www.hellodd.com/news/articleView.html?idxno=114275",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIRjltb25QMW5jamxJSzJFME1zQzdfSDdYYnN3cUw1R1NMWEpKUjNtTUlsc2d4M0UxRVl6Q0dRTV95SUFsbWpWczNQdGtFN3hjYktIdFF2YkpBTXRwbHBBNzRRNk9BWlFHZXc?oc=5",
+    "source": "헬로디디",
+    "published": "2026-12-17T09:02:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "hellodd.com",
+    "coverage": 1
+   },
+   {
+    "title": "제네시스, ‘G80 하이브리드’ 출시",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/genesis-g80-hybrid-launch",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkOUNmS2ZjbHNVZFMtVWFiZjVIN05hMkljSTNVMmtJcno5WGNDNmJEVHV1SFhKcExwZnRJSE9XNmU4Tnk4ZWlqNGp2NUN6ejZpa3k5UzhQTF8ycEVCR0tZbDR1dFh0TlV0RVBhZzBRZXcxNW1sZXc?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-17T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "제네시스"
     ],
-    "topic": "정책·규제",
-    "domain": "weekly.donga.com",
-    "coverage": 1
+    "topic": "전기차·배터리",
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 22
    },
    {
-    "title": "EU ‘유럽산’ 인정 대상서 한국ㆍ일본 車부품 제외 추진⋯업계 비상",
-    "link": "https://www.etoday.co.kr/news/view/2661914",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tMll1b1VGTzRaYzVSQzFlbXFKbzYxLUxTY0NOTU1Za1M3OTA4VDJJc3o1Rm1YMHM0ZUVxRmQ5MEpwalMzSXpQVXlSTm8ydl9Cdk5Sbw?oc=5",
-    "source": "이투데이",
-    "published": "2026-12-17T06:49:00+09:00",
+    "title": "EU 역내산 우대 수정안서 韓 자동차 부품 제외…국내 차 업계 타격 우려",
+    "link": "https://www.finance-scope.com/article/view/scp202612170001",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TeFgzeGdOZEIzbFlQOURBVFJ5b3JxZm55aWtyYW9BX0lvMUNpQjRoN2U5ZEZ4Z3dGcWFUTnZBT3ZVSS15bGRKX2Y5LVlqRUQzWFFnNWRQSjFFcmZ0NnhuRWZmdXV1N3NMOUE?oc=5",
+    "source": "파이낸스스코프",
+    "published": "2026-12-17T08:26:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "etoday.co.kr",
-    "coverage": 2
+    "domain": "finance-scope.com",
+    "coverage": 1
    },
    {
-    "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)",
-    "link": "https://www.yna.co.kr/view/AKR20261217008251098",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91N0Y5R3oxUk9FRTdBaENiMnZwVXFOSGZwdk9kV3U1WWxoTUVIQS1SZGtxSzF4aG1Fc01UMVV6UUpPbk9lWEZ6ZVlMRHhEN19yUGg1UzlfejZMYjTSAWBBVV95cUxPeGkxLXIyX2dzemNzTmxRSnp1VkRtOTVOSG10YjFUZ1A1NmR2cVV1VzZsa1JfMFpGVjZPU3dvSXhTdDR0STVWY0dKSURtZUtSYXVENWY1MXpKZ3VGcURxb3I?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-17T06:35:40+09:00",
+    "title": "한국산 자동차 부품, EU산 인정 ‘빨간불’…한국차 업계 타격 우려",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8741033",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Qzd2U21PQ3NDSjZIajM2RlZ2RGhOaGZwZXhQZW9VZVZFNTh1NzhELXZQRVJ6MGIwTUNwVkptTV9BeDZnLUZnY2RrcTI5MkkxejBMX2ZuYXJPakk?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-17T06:45:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "yna.co.kr",
-    "coverage": 1
+    "domain": "news.kbs.co.kr",
+    "coverage": 3
    },
    {
     "title": "중국 전기차 신차 20% 출시 연기…‘겨울 2번·여름 1번’ 시험 의무화",
@@ -69,82 +137,29 @@
     "topic": "전기차·배터리",
     "domain": "g-enews.com",
     "coverage": 1
-   },
-   {
-    "title": "[직썰 2026 결산] 관세·중국차 파고 넘은 K자동차…수출 호조 속 내수 경고등",
-    "link": "https://www.ziksir.com/news/articleView.html?idxno=157209",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85Q3kxczMtNHlLa0F3QTBHVVlHOWpxTFdGVlYtbEFTMVZ1eVh6MTdOek4tdGtQeUhEVHBGTlhyZHp1Y1dCbWJLZkZvT1pTVWh5ejNwc0dsREk5OXBhY2VGVTdoeHhCZlly0gFsQVVfeXFMT1NWS21XVWd4ZGJRdjlXdk1Ga0JWNlRFSDJqN1RUVElGSFUxNWFkc0hCXzlsRlgxdWVvc25LM3dRNGdTZmtRdjN6dzF3RGpPeXdvdUhCOUJJb3BSOXlvOFZlS0lnZ2g5dG15cklL?oc=5",
-    "source": "직썰",
-    "published": "2026-12-17T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "ziksir.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아 텔루라이드 HEV, 데뷔 첫해 美 '베스트10' 등극 '쾌거'",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111147",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BZWdQbTRnTEc1ODNRLVI1dFJ0ZnE5WGxiQXVNTC1ucVVCYVJnVlJBdkJudFZtRVAtSXZ0bkZjZUg4cGhUQ1lUTWVVMXN2ZGV0U1NHbEF1NURkM3RpdEl1My1QSQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-17T05:55:35+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 더 뉴 싼타페에 차세대 하이브리드·플레오스 커넥트 적용",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7262",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05endUcWNLRnBJS20tblFRMkt3ajZBcl9kTEVabEFQSjRhN0U3Z0NUN200M3A2U1gwVjFjaEhFcmViQ3UwdGRuSEhHWURTQW0tUEFQVmRwX3dzMFhEMFdNa1puTXMwV0FVdTJtMl9JWjFHYW84?oc=5",
-    "source": "https://www.autoelectronics.co.kr/",
-    "published": "2026-12-17T04:34:04+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "autoelectronics.co.kr",
-    "coverage": 3
-   },
-   {
-    "title": "美-中 이어 유럽, 테슬라 자율주행 빗장 푼다",
-    "link": "https://www.donga.com/news/Economy/article/all/20261217/135214767/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wT0F0T095MkYtSnFfOUx3cFBtNm5tbEl0M0JoZXNxQ3JranlZNFJhcDltejhLVHc4dlgweThYbHZFSlFaUWtyU1hnVE9vM2VjNGlmc3JkUVE0Q3VRTWJYXzM2Sy1ERkpmRFI2a2Y2Z1A2SXk1cEHSAWZBVV95cUxOQ2ZrUHJSTGhLY19UeVdqWHFyLUFkWnJKd2gzTk8tUy1UdnA4WHJsNWlpX1RmVU5TUVgzeEFSX2NnZXlJSnN0cXNEc0xEY0I5cjBFQnhGbWcxMjI2Wm1LcmY0SmFsSWc?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-17T04:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "donga.com",
-    "coverage": 1
-   },
-   {
-    "title": "테슬라 선두로 자율주행시대 성큼…우리 기술 어디쯤?",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740745",
-    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LWmNJaTdRZm5ENG9SVVFQRF9ONXBTX3JYOWRlZ0JyODdsUVkyMW9iTVVZUnlyWmNCanE2NDlGdUJjTnZTdnV6bXF6aTk3MDRCNFAwQ19tREplaGNrV2U3djdOaUZ0QQ?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-16T21:19:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
+    "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnVjNWZUODFSdTl0YlpUaEZKZlExbDdyM0xyOHNjWnZfMlBUR3ZaNnpQRG8wUW5CWXZDR2R0Y0YxNEp3SGJiVWZuTHlHamtHV0ZTRDJTN3JLc3VMZFhFR1BaeDQza3hKbDRicjdTamRDWThKeklHX1pzVzFtZ3RuMGp5X04xUHM?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-17T08:23:32+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "유럽 소형차, 마이크로베르디 경제적 경쟁력 강화",
+    "translated": true,
+    "summary_ko": "하지만 이제 유럽의 한 소형 자동차 제조업체는 경제성, 귀여움, 작은 크기 측면에서 Slate를 능가할 수 있다고 생각합니다. 같은 회사에서 만든 전기 모듈형 마이크로 SUV인 마이크로베르디(Microverdi)에 들어가세요...",
+    "points": [
+     "마이크로베르디는 경제성과 작은 크기로 슬레이트 트럭과 경쟁할 수 있다고 보고 있습니다.",
+     "마이크로베르디는 전기 모듈형 마이크로 SUV로 개발되었습니다."
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "insideevs.com",
+    "coverage": 2
+   },
    {
     "title": "Man Explores Abandoned Property, Finds Classic Cars Made by Iconic British Automaker",
     "link": "https://www.autoevolution.com/news/man-explores-abandoned-property-finds-classic-cars-made-by-iconic-british-automaker-280008.html",
@@ -156,14 +171,14 @@
     "title_ko": "버려진 자산에서 Triumph 클래식 자동차 발견",
     "translated": true,
     "summary_ko": "1980년대에 단계적으로 폐지된 Triumph는 영국의 가장 상징적인 스포츠카를 생산했습니다. 목록에는 TR6과 Stag가 포함되어 있습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "autoevolution.com",
-    "coverage": 1,
     "points": [
      "버려진 자산에서 10대 이상의 Triumph 클래식 자동차가 발견되었다.",
      "TR7 4대와 돌로미티 세단 3대가 모두 쿠페 모델로 상태가 좋지 않다."
-    ]
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "autoevolution.com",
+    "coverage": 1
    },
    {
     "title": "Stellantis said to delay supplier payments into 2027 to preserve cash",
@@ -176,16 +191,16 @@
     "title_ko": "Stellantis, 공급업체 지불 연기로 현금 보존 강화",
     "translated": true,
     "summary_ko": "이 문제에 정통한 소식통에 따르면 Stellantis NV에 서비스를 제공하는 최소 4개의 공급업체가 2027년까지 연말 지급이 지연되고 있다고 합니다. 이는 자동차 제조업체가 현금을 보존하라는 압력을 받고 있다는 신호입니다.",
+    "points": [
+     "Stellantis, 최소 4개 공급업체에 2027년까지 연말 지불 연기 결정",
+     "자동차 제조업체가 현금 보존을 위해 공급업체 지불 지연 압력 증가"
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": null,
     "domain": "autonews.com",
-    "coverage": 4,
-    "points": [
-     "Stellantis, 최소 4개 공급업체에 2027년까지 연말 지불 연기 결정",
-     "자동차 제조업체가 현금 보존을 위해 공급업체 지불 지연 압력 증가"
-    ]
+    "coverage": 4
    },
    {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
@@ -198,39 +213,18 @@
     "title_ko": "GM, Ford 미국 점유율 감소 예상",
     "translated": true,
     "summary_ko": "Cox Automotive는 2027년 미국의 신차 판매량이 1,620만 대로 2026년의 1,608만 대보다 약간 증가할 것으로 예상합니다.",
-    "companies": [
-     "GM",
-     "포드"
-    ],
-    "topic": "실적·판매",
-    "domain": "cnbc.com",
-    "coverage": 2,
     "points": [
      "콕스 오토모티브는 2027년 미국 신차 판매량이 1,620만 대로 0.8% 증가할 것으로 전망했다.",
      "현대차, 기아차, 혼다차 등 아시아 제조사는 각각 0.6%포인트 상승한 미국 시장 점유율을 기록할 것으로 예상된다."
-    ]
-   },
-   {
-    "title": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
-    "link": "https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/",
-    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjFzNm9ZZUVtNmFsQWg4X3BDeDFHSVRPa1V6a21zQlotNjM1RDV3ZGl0YjZ5c0NRcmotc05TQVkweWpmcjl2Z1M1UzFpR3BfcWZwNnFwR3kwZkRjLTVtRjZ0b2xWWTEzWjhuTVpZMXdmZGxHc3RXZ2FXNnFZZjVzMHI1UmxNa3VfUXFuMjhOc1VVbGdRU0lKRXh3ZTg?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-17T00:45:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차, 신형 싼타페 공개, 2027년 확장 주행 EV 출시",
-    "translated": true,
-    "summary_ko": "지난 주 신형 싼타페의 외장 디자인을 공개한 현대차는 이제 내부와 외부의 변화를 포함해 업데이트된 SUV에 대한 자세한 내용을 공유했습니다. 익숙한 박스형...",
+    ],
     "companies": [
+     "GM",
+     "포드",
      "현대차"
     ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "현대차는 신형 싼타페의 외관과 인테리어를 업그레이드해 공개했다.",
-     "2027년에는 확장 주행 가능 EV 파워트레인을 제공할 계획이다."
-    ]
+    "topic": "실적·판매",
+    "domain": "cnbc.com",
+    "coverage": 3
    },
    {
     "title": "The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideEVs Editors' Choice",
@@ -243,56 +237,39 @@
     "title_ko": "메르세데스 GLC EV, 럭셔리 EV 신화 완성",
     "translated": true,
     "summary_ko": "Mercedes GLC Electric은 경이로운 EV이자 훨씬 더 나은 럭셔리 자동차입니다. 유연한 에어 서스펜션과 편안한 운전 경험이 저를 매료시켰습니다.",
+    "points": [
+     "메르세데스 GLC EV는 유연한 에어 서스펜션과 편안한 운전 경험을 갖췄다.",
+     "경이로운 전기차로서 럭셔리 자동차의 기준을 높였다."
+    ],
     "companies": [
      "벤츠"
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "메르세데스 GLC EV는 유연한 에어 서스펜션과 편안한 운전 경험을 갖췄다.",
-     "경이로운 전기차로서 럭셔리 자동차의 기준을 높였다."
-    ]
-   },
-   {
-    "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
-    "link": "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTVFWWNiczM3QXJodHYweWVFSk9xaFAzZXVzdXRwdWFiQ2Izc3N6anRWYjF2Z1VjUTBJMnZqNUJlM2tlc3VsZ0RwVklHNEhYeThCUzBMa1BBUHJpOWZDZDZKRUlTNTJvLXQ1OTR5UEFaeVUzelM2dDdBU1lQTDhDZHh6TnVNZDhwbkktdTFtVk1LeGNHeE9uWUx1NzRzSmxWX19qem1KYm8?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-16T21:55:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Bimbo, 전기 트럭 배치 경험 통해 운영 변화 필요성 깨달음",
-    "translated": true,
-    "summary_ko": "지난 몇 년 동안 세계 최대의 제과점은 세계 최대의 EV 배송 차량 중 하나를 구축하여 3개 대륙에 걸쳐 4,500대 이상의 전기 트럭을 배치했습니다. 그 과정에서 Bimbo는…",
-    "points": [
-     "Bimbo는 4,500대 이상의 전기 트럭을 3개 대륙에 배치하며 운영 방식 변화 필요성을 인지했다.",
-     "전기화 실용성은 차량 주행 거리보다 인프라 구축 여부에 달려 있으며, 충전 인프라 조정이 중요하다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
-    "title": "It's Been an Ugly Week for the Auto Industry",
-    "link": "https://www.businessinsider.com/auto-industry-ugly-week-gm-volvo-stellantis-2026-12",
-    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY084bnoxYWtmUU56SW01dTJQUjlUYTJ0cGwyZmE0M2RQYTQ0TTFrUm1vbS11R3h6ZHkwblRpbE5yVXN4THo4aHJhdmhtMm9nZU1vaENhQk9LdXhFZExrTk1EZkliZWV5WEJDUWdrMDBZbUNaZWc4RGIwNlM2Y0RnS3NHN3pjbnFzRTMw?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-16T19:53:00+09:00",
+    "title": "BYD challenges design rights to JLR's Defender in UK court",
+    "link": "https://www.reuters.com/legal/litigation/byd-challenges-design-rights-jlrs-defender-uk-court-2026-12-15/",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHNZd0FSUDY3cThjWG9sYndjNnJKSEFGa2UzeWJKamVVLXVhdVItZ0haM1UwNC1iNm44M19pc2RpeXp1QjhJYTlqMEVfdTFnX3B3LVpYZzh4MUUtVnVVcF9LLUszcHBlcFM0MnI1dC10RTR6em55NzJ0bkZwbk5wVmExdnVWRk9DUnc1U3FTd0ZKQnhmSDY5QVUwak54ZHhRSVdSNGQyUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-16T05:43:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 산업, 다양한 위기 직면",
+    "title_ko": "BYD, JLR 디펜더 디자인권 소송 제기",
     "translated": true,
-    "summary_ko": "지난 주말은 서구의 레거시 자동차 제조업체들에게 특히 힘든 시기였습니다. 다음은 짜증나는 헤드라인 중 일부입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "businessinsider.com",
-    "coverage": 1,
+    "summary_ko": "중국 자동차 제조사 BYD가 재규어랜드로버의 디펜더 SUV에 대한 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
     "points": [
-     "GM, 중국 시장 진출 제한 법안에 강력히 지지했으나 국방부 경고에 직면했다.",
-     "볼보, 17% 판매 감소에 직원들에 비용 절감 요청하며 재정 악화 우려 표명."
-    ]
+     "BYD가 JLR 디펜더의 디자인권을 무효화하기 위해 영국 고등법원에 소송을 제기했다.",
+     "BYD는 디펜더의 디자인에 저작권 침해가 있다고 주장했다."
+    ],
+    "companies": [
+     "BYD",
+     "재규어랜드로버"
+    ],
+    "topic": "신차·제품",
+    "domain": "reuters.com",
+    "coverage": 4
    },
    {
     "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
@@ -339,6 +316,26 @@
     "coverage": 2
    },
    {
+    "title": "Faraday Future Is Done Building EVs",
+    "link": "https://insideevs.com/news/818885/faraday-future-dead/",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kTkJtbW9IQkF1VFM0VDN3VTJqWlVMUVVteEdPc1U5al9JZzhPRTZQdGR5UmQyOEVSb3ZKa2FMSlFGWGhEdDNvUVZhTkpuV3FUNGZxcWlyRFdLQ2pmczdNZXRqd3E?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-15T20:41:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "패러데이 미래, EV 제조 사업 매각",
+    "translated": true,
+    "summary_ko": "회사는 거의 10년 동안 20대 미만의 FF 91 EV를 납품한 후 전기 자동차 제조 사업을 매각합니다.",
+    "points": [
+     "패러데이 미래는 10년간 20대 미만 FF 91 EV를 납품한 후 사업을 매각했다.",
+     "전기 자동차 제조 사업을 완전히 종료하고 새로운 전략으로 전환한다."
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 2
+   },
+   {
     "title": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
@@ -349,20 +346,29 @@
     "title_ko": "테슬라, EU 전역 운전 보조 기술 출시 승인 받음",
     "translated": true,
     "summary_ko": "유럽연합(EU) 회원국들은 Tesla Inc가 27개국 블록에 걸쳐 운전 보조 기술을 출시할 수 있는 길을 열어주는 제안을 지지했습니다.",
+    "points": [
+     "EU 회원국들이 테슬라의 운전 보조 기술 전역 출시를 지지했다.",
+     "테슬라가 27개국 블록에 걸쳐 운전 보조 기술을 상용화할 수 있는 길 열어받음."
+    ],
     "companies": [
      "테슬라"
     ],
     "topic": "정책·규제",
     "domain": "bloomberg.com",
-    "coverage": 5,
-    "points": [
-     "EU 회원국들이 테슬라의 운전 보조 기술 전역 출시를 지지했다.",
-     "테슬라가 27개국 블록에 걸쳐 운전 보조 기술을 상용화할 수 있는 길 열어받음."
-    ]
+    "coverage": 5
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
