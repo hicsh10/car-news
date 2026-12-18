@@ -153,7 +153,7 @@
     "published": "2026-12-19T05:19:34+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "무디스, 독일 자동차 제조사 폭스바겐의 전망을 부정적으로 하향",
+    "title_ko": "무디스 폭스바겐 신용 전망 부정적 하향",
     "translated": true,
     "summary_ko": "평가 기관은 Baa1 등급을 확인하고 수익성 저하, 잉여현금흐름 압박 및 중국 판매 부진을 언급합니다.",
     "companies": [
@@ -161,7 +161,11 @@
     ],
     "topic": null,
     "domain": "usmuslims.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "무디스 폭스바겐 신용 전망을 안정적에서 부정적으로 낮췄다.",
+     "폭스바겐 2026년 영업 실적 악화로 등급 하향 가능성 경고했다."
+    ]
    },
    {
     "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
@@ -171,7 +175,7 @@
     "published": "2026-12-19T02:10:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차 신형 싼타페 하이브리드, 더욱 강력한 전기차 시대를 열다",
+    "title_ko": "현대차 신형 싼타페 하이브리드, 효율성 향상 및 전기차 확장 계획 발표",
     "translated": true,
     "summary_ko": "신형 싼타페는 현대자동차의 차세대 하이브리드 시스템을 적용한 최초의 중형 SUV로서 이전 모델보다 효율성도 향상되었습니다. 새로운 하이브리드 시스템에는 엔진에 통합 구동 모터가 포함되어 있습니다.",
     "companies": [
@@ -179,7 +183,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대차는 신형 싼타페 하이브리드를 출시하며 차세대 하이브리드 시스템을 적용해 효율성 향상했다.",
+     "2027년 상반기 싼타페 확장형 EV를 통해 전기차 시장 진출을 확대할 계획이다."
+    ]
    },
    {
     "title": "Ford CFO Says AI Being Used Extensively Within Automaker",
@@ -189,7 +197,7 @@
     "published": "2026-12-19T00:06:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Ford CFO는 AI가 자동차 제조업체 내에서 광범위하게 사용되고 있다고 말합니다.",
+    "title_ko": "포드 CFO, AI 자동차 제조 전 분야 활용 중",
     "translated": true,
     "summary_ko": "포드 CFO인 셰리 하우스(Sherry House)는 인공지능이 차량 개발부터 생산, 기타 용도에 이르기까지 자동차 제조업체 전반에 걸쳐 광범위하게 사용되고 있다고 말합니다.",
     "companies": [
@@ -197,7 +205,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "fordauthority.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드 CFO 셰리 하우스는 AI가 자동차 제조 전 분야에서 광범위하게 사용되고 있다고 밝혔다.",
+     "AI는 차량 개발부터 생산까지 다양한 용도로 활용되고 있다."
+    ]
    },
    {
     "title": "Ban on Chinese cars makes US auto market envy of the world",
