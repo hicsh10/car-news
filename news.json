@@ -156,13 +156,17 @@
     "published": "2026-12-18T19:11:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "2026년 10월 중국 자동차 제조사 수출의 새로운 동향 : 유럽, CIS, 중남미가 주요 시장이 됨",
+    "title_ko": "2026년 10월 중국 자동차 수출, 유럽·중남미·동남아 중심 확대",
     "translated": true,
     "summary_ko": "Gasgoo 뮌헨 - 2026년 10월 중국 승용차 수출은 BYD, Geely Holding, Chery Holding 등 여러 글로벌 지역으로 계속 확대되었습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 EU+영국+EFTA, 중남미, 동남아시아 등에서 103,398대를 수출하며 주요 시장 확대했다.",
+     "PHEV가 BYD 10월 수출의 53.1%를 차지하며 전기차 시장에서 주도적 역할을 했다."
+    ]
    },
    {
     "title": "BYD takes Jaguar Land Rover to court in effort to defend right to sell Ti7 SUV",
@@ -172,7 +176,7 @@
     "published": "2026-12-18T19:00:22+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, Ti7 SUV 판매권 방어 위해 재규어랜드로버 법정에 서다",
+    "title_ko": "BYD, JLR 법적 분쟁으로 Ti7 SUV 판매권 방어",
     "translated": true,
     "summary_ko": "BYD의 Ti7 SUV를 두고 여러 국제 법적 공방이 벌어지고 있는 가운데 중국 자동차 제조사가 재규어 랜드로버(JLR)를 영국 법원에 제소했습니다.",
     "companies": [
@@ -181,7 +185,11 @@
     ],
     "topic": "실적·판매",
     "domain": "scmp.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "BYD, JLR의 Defender 디자인 침해를 이유로 영국 법원에 소송 제기했다.",
+     "네덜란드 법원은 BYD가 유럽 전역에서 Ti7 판매를 금지할 것을 명령했다."
+    ]
    },
    {
     "title": "VW’s US Strategy Links Scout and Audi",
@@ -191,7 +199,7 @@
     "published": "2026-12-18T18:31:32+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐의 미국 전략은 스카우트와 아우디를 연결한다",
+    "title_ko": "폭스바겐, 아우디와 스카우트 전략 연계",
     "translated": true,
     "summary_ko": "새로운 Scout Motors 공장은 Scout 플랫폼을 기반으로 구축된 새로운 전기 SUV 프로그램을 추가하기 위해 확장되고 Audi로 브랜드화되어 판매될 것입니다.",
     "companies": [
@@ -200,7 +208,11 @@
     ],
     "topic": null,
     "domain": "americanmachinist.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐 그룹, 아우디 미국 공장 건설 계획을 만장일치 승인했다.",
+     "스카우트 전기 SUV는 아우디 차량으로 브랜드화될 예정이다."
+    ]
    },
    {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
@@ -232,13 +244,17 @@
     "published": "2026-12-17T20:06:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이 컴팩트한 올인원 파워트레인은 EV를 저렴하고 빠르게 하이브리드로 전환할 수 있습니다.",
+    "title_ko": "EV 하이브리드 전환용 컴팩트 파워트레인 소개",
     "translated": true,
     "summary_ko": "P1+P3 구성은 EV를 기존 하이브리드 또는 EREV로 변환하는 데 가장 적합한 반면, P2 구성은 기존 가스 자동차를 플러그인 하이브리드로 전환할 수 있습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "P1+P3 구성은 EV를 하이브리드로 저렴하게 전환 가능하다.",
+     "P2 구성은 기존 가스차를 플러그인 하이브리드로 전환 가능하다."
+    ]
    },
    {
     "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
@@ -291,7 +307,7 @@
     "published": "2026-12-17T02:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW는 기록적인 출발 이후 충분히 빠르게 새로운 iX3를 만들 수 없습니다",
+    "title_ko": "BMW, iX3 생산 속도 빠르게 확대",
     "translated": true,
     "summary_ko": "iX3는 BMW의 Neue Klasse 아키텍처를 기반으로 제작된 최초의 모델로 완전히 새로운 세대의 기술을 선보입니다. 112.3kWh 배터리를 탑재한 BMW의 6세대(Gen6) eDrive를 사용하며,…",
     "companies": [
@@ -299,7 +315,11 @@
     ],
     "topic": "신차·제품",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BMW, 1년 만에 10만 대 iX3 생산하며 기록적인 생산 증가 기록",
+     "iX3는 800V 기술과 400kW 고속 충전으로 최대 805km 주행 가능"
+    ]
    },
    {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
