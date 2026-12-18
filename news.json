@@ -1,19 +1,121 @@
 {
- "updated": "2026-12-18T09:03:33.432444+09:00",
+ "updated": "2026-12-18T15:03:11.046018+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "중국의 한국산 완성차·부품 수입···\"10년새 후진기어\"",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646163",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WZUFucGU4U2ZQb2NwWTk5U2o2TEhuYVA2Yk9CLWRMVU5qVEpiT2g0NkFaU0d4Y3d4SUJ1VUhHWnpOSy1lWExjVXNySVBLOVFtZFh5eDFkQnhmdkljMXdBR19IMUNxR09yb1E?oc=5",
-    "source": "서울파이낸스",
-    "published": "2026-12-18T08:52:33+09:00",
+    "title": "‘중국차 15년 빗장’ 미 의회 통과…현대차·기아에 ‘반사이익’일까, ‘중국 부품’ 숙제일까",
+    "link": "https://www.khan.co.kr/article/202612181446001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZmpENlpmY0JhVVhmN1I0dWxxeXhuTWN5bHdReUZPOU9BMVRUNzkzZzdZdTBXQXBscE1pUUpCaEI3ZE1YTVFqbGJlbGw2VmRReGN2RVdsNEtFZ9IBX0FVX3lxTE04TzRJbVhGc1lwam9kT0w1U056ZWxmNV9ndlIzQUEzQWVjN0J0emtVV2lWWmEyaHNaQmhZU29waGx2bXpnTHlXX29mcmMyQWJ6RDhGZE9aQkV6ZmtIQkhJ?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-18T14:46:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 새만금 AI 데이터센터에 10조 원 투자‥내년 3월 착공",
+    "link": "https://imnews.imbc.com/news/2026/econo/article/10001580_36932.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpQUk2VmhGVkZzYkduR2xQNVVvYThRTVE5dDlVZU5TZnQxZloxOUh3OExBWmtiX0tweWRtSzNzWUV4UWNZN3dzalNEb1ZVcHZocTczYmJTa09pVUtfSE44bXdLVE4xR2ttZWlvcEk1Z05xRFdhUkHSAXZBVV95cUxQQ1B2M1o2cUYya2xOdzBfUEN5SWJkVVNMZDl0NWtkUnlsZVRWVFV6elBXR25vN3FIYWsxd1gzS0NQTXY1dXNvWHVCcUpwMlVSSzZubFZfZHFSRW4wZHAxRndySVVaMXdZcTJSRHBNemRxRGFhOG93?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-18T14:01:03+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "imnews.imbc.com",
+    "coverage": 29
+   },
+   {
+    "title": "광주 자율주행차, 앱 하나로 부른다…현대차·기아, 택시업계와 손잡아",
+    "link": "https://www.ekn.kr/web/view.php?key=20261218028025238",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00UTBnc1VNZVljRngyVktyMXFETENYMkc3OU9fY3FQV3I2cDFqSzZ5Zk1NUDNaakpYZkxVMGpxZldFZWZ0YUpveTh4VmJZLU5XaWFNck9XeHBhdTdfN2lGOGVpdw?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-18T11:27:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "ekn.kr",
+    "coverage": 1
+   },
+   {
+    "title": "엠오티, 배터리 부품 생산장비 37억원 수주",
+    "link": "https://www.thelec.kr/news/articleView.html?idxno=67030",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nQU5iN1NrbVVjUUM1OS1TMlR4UXlfWFBIbW1BcHBKQ2JXZnNsYkxEN2t6amQ1ZVVSS01Ud21JZzBTb3Vjc3Z1MW5vUXppdGlzbE1KZDZKeDB5T3J3SkQ2dHZHUDE2dw?oc=5",
+    "source": "디일렉",
+    "published": "2026-12-18T11:11:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "thelec.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[자동차업계 동향] 기아ㆍ현대모비스ㆍSK렌터카 (12.18)",
+    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806079",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zX3YxRDJGMTdQS0FYLVJPLWhtWmdqZ3IyOWNZS0d0UkV2Zm9tQWhodV93ZTFDWjE5UjFKWDhkNG01dUZYQjVnd0VzVnF3cGwteFpSS3M2NkNEbTlBdHB3MEdLTUZBbm9sUEUxcHRn?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-18T11:00:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대모비스"
+    ],
+    "topic": null,
+    "domain": "weeklytoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "‘부동산·증시 부진’ 베트남, 11월 신차 판매량 5만 대 하회…연말 앞두고 2개월 연속 감소세",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44784",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1BMWkdiVXB2TVkxTnJiNTVzTURTalpyVzNxRnRQOWFobVlVYlVRRkk1MWV4d3dIVDhUUGxBZ1RGNmZSYnNuY0x6anlMTnNwZ1NfQVAwWGszcWlTR2lPdUlwNDlWc2NaREsxVQ?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-18T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "insidevina.com",
+    "coverage": 2
+   },
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/all/6069572?tab=n1&work=detail&searchKey=subj&searchWord=&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1N3akVVdDlERlNCbDRnV3pJYm9nbC04VEpEclA2czBobGd5U2JVQWNBdmVIYlQtSDFJaXNLZlk4cGE5dmZ6TzFNdV9ZSmlneUJkTUlyOGNmVWNoVVlrcC1OMlRNT3Y2QVBxNWh6Rkw4N3p6cy1LWjQ2TFRrTVhsYUpheTc3RlBONzhTZ1BLTndlUm1RdGNzVUR3?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-18T10:30:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "하나은행, 자동차 해외 동반진출 협력업체에 4000억원 지원",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2032726",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zTGpITXJ0eHdNVEdUWDVCY25yNGd0SHBiZkVoakdnUTZuUlozWWZrMzFjZG9ubUwxUHQ1Ty1mQ1FzMVBra09fUTRrcDRpX1ZKMGlhNEhsNzRFMFlMdU5SZzYwZ0M?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-18T10:16:59+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "seoulfn.com",
-    "coverage": 1
+    "domain": "m-i.kr",
+    "coverage": 12
    },
    {
     "title": "현대차, 커스터머 GT 레이싱 진출",
@@ -28,78 +130,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 2
-   },
-   {
-    "title": "완성차는 미래차로 달리는데…부품업계 연구개발 양극화 심화",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322336",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UVprNy1RUFBadkxpU193Zk5CeEhpcFNZSE40VnpWZko1aDN0YU9Tak0xNzVFSDI4cTV2cThJdFlObWxjUDZyN0t5czJSc0VfanpTdDlnRVY1Zk5LcGItMnItMi1DNXRXSHc?oc=5",
-    "source": "월요신문",
-    "published": "2026-12-18T07:41:45+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "wolyo.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹 임원인사…R&D·품질 인재 전진배치, 미래사업 외부 수혈",
-    "link": "https://www.mt.co.kr/industry/2026/12/17/2026121710214457256",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCNDhWd2lVNGtTVWl1NGR3eVA1UUFpVVROMGlpV3BQZHVjWWdxV0tmZW1pbEUwME84eExyRFl0Nk1GN1duQnNzTEdPY1hZN0kwUWN5eUZjWjRQSW5fWks0Nm11RUlHRF9vQWZlZNIBckFVX3lxTE5IQXBwUUdsWHh4MEE5bkJEeEdic1BnTl9YaGNkMmdrOWVWLUU5ZDJlQ2FPa0FGNWZpbjAzSV9aNS11ajBYOU5KdVZPRVVCeF9Eel9QQ3FZOE90NXg0TzJTY05GUlBWRVVMckZ2T0NHUU9Ldw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-18T07:33:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "인사·경영",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "폭스바겐은 SW, 오펠은 부품…유럽 완성차의 중국 기술 역수입 4가지 방식",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121806201099202bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUE3cHpOMmc5YVdud1JRdU1GZjZKZEJUWkY0YTNaMkRTYXhoNEU0LTRNczBRYkZncVBpakJwMWQ3RmpPaUFicGNMYV9ZeWhBdzhTS0hzYkVUeUNuejRnOW5wUnRMLWVTX0VSbk9oR2E3UEl2dEx3ZXVJTHUyNGJrWm93?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-18T06:27:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차도 베팅한 인도 시장 … 150조원 기부한 ‘인도 이병철’의 꿈",
-    "link": "https://www.mk.co.kr/news/business/12236946",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMFJtaWNYdFVJQzY0RXlidVdLSy1lMnpYVTlEWFNFZ1FCSkQyWWs1bUlaU3o3T3ZWeTV6ZlFPUWhjUVdIWVRyc2lqZVlxd1ZHZVpLcmpB?oc=5",
-    "source": "매일경제",
-    "published": "2026-12-18T05:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "mk.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美하원, 중국산 자동차 사실상 금지…2042년까지 시장 차단",
-    "link": "https://www.newsis.com/view/NISX20261218_0003914140",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56TlNXSFRGRmdvTXNOaUNlUkE4aGp0a0xPNEhWbnZTb3J2YU52azdJOTVXdHNXQjJsUWRZdnNqSjlJU09uUWpFNWo4bVlaZUt3WklUUmF6SmZYTm0yQWtnc9IBeEFVX3lxTE0ydU5GTnVOZmJWeGVFZUQyeWVFQWpia01OWVZXcU0tTUFSMjVBc1V6M1p4SE9QWVJZOXg4aEE1YWV4RllnWUhQQndtMEM4elA5Q0tQM3l4dkRKY2Z0S1dYMWhhWGt1ajEycXZ4dWU2Q0JqbFlyNVR4aw?oc=5",
-    "source": "뉴시스",
-    "published": "2026-12-18T04:17:37+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "newsis.com",
-    "coverage": 1
+    "coverage": 6
    },
    {
     "title": "EU, 한국산 자동차 부품 보조금 제외로 급선회...업계 비상",
@@ -113,35 +144,6 @@
     "topic": "정책·규제",
     "domain": "m.ytn.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "FSD 자율주행, 직접 타보니 어떨까? - 영상",
-    "link": "https://m.korea.kr/multi/mediaNewsView.do?newsId=148977171&repCode_M=A00032&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&pWiseMinistry=ministryNews",
-    "gnews": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3RvQXFQODJsWkQ3eFdrcUx1LXBKenJRaGNMaVJld3MwNzBOR3hHVVpCWl82V180WkpMemp3Yk5aRGFjdmszMWwyc2RwM0RvVWFZVDI3NlprTzA2SHJjNGJDdkcxRDRlSHg3MHFfekpMeFJXNTR4Z1lFMnE5eUo0bHRKelY0b1pnNzd6dHpjelhZY0xLbmZyaVBZSDBQaUxyb0xRcmhmZkVrOGZrWC1RbmdCYmFVWGJtZl9UVGI3V0tkcUZZUi1LSm1DZXNwc1gzZXRLeXh5ZXYza0pRd0I2Z1BuOHRvUQ?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-18T01:53:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "m.korea.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-gwangju-autonomous-driving-demonstration-city",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRZS0dmaXlSaWw3WmZkcHVITHVfRm9iQnZhUFZMSXlVcFJlMlNiVFoxQUpQM1R2eUZwek5HaW4wYUpUZ1d0cExqVEhIZ2NPem5oRVNzamU0MG12M25CYXZ0UjZQcWtSdzJ1enRPT1Joc0xfZkJVWUtVYkFGZDFaalMyZlpkQjlmT2lTUjZTdDloOGQ3MXBhdjFvalI5cGdpQnNqNzBHSHlUWV9aVVhNcVB5Yw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-17T16:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 9
    }
   ],
   "global": [
@@ -156,14 +158,14 @@
     "title_ko": "중국산 자동차 금지로 미국 자동차 시장 세계 부러움",
     "translated": true,
     "summary_ko": "중국 자동차를 금지하는 미국 법안은 세계에서 가장 강력한 자동차 산업 경쟁에서 미국 자동차 공장과 근로자를 봉쇄할 것을 약속합니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 2,
     "points": [
      "미국이 중국산 자동차 수입을 금지하는 법안을 발표했다.",
      "이 법안은 미국 자동차 산업과 노동자에게 혜택을 주리라 약속했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Volkswagen’s Reinvention As A Digital Automaker Will Be Long, Costly And Uncertain (VWAGY)",
@@ -176,35 +178,15 @@
     "title_ko": "폭스바겐 디지털 전환 과정은 장기적이고 비용이 많이 드는 과정",
     "translated": true,
     "summary_ko": "Volkswagen AG의 불리한 상황: 58억 달러 규모의 Rivian 소프트웨어 계약으로 CARIAD 문제를 해결할 수 있으며, 자체 칩은 2030년대 초에 출시될 것으로 예상됩니다.",
+    "points": [
+     "폭스바겐은 디지털 자동차 제조업체로의 전환을 추진 중이다.",
+     "이 과정은 장기적이고 비용이 많이 들며 불확실성이 따른다."
+    ],
     "companies": [
      "폭스바겐"
     ],
     "topic": null,
     "domain": "seekingalpha.com",
-    "coverage": 1,
-    "points": [
-     "폭스바겐은 디지털 자동차 제조업체로의 전환을 추진 중이다.",
-     "이 과정은 장기적이고 비용이 많이 들며 불확실성이 따른다."
-    ]
-   },
-   {
-    "title": "US set to ban Chinese cars despite fears it will backfire",
-    "link": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
-    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T03:02:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
-    "translated": true,
-    "summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
-    "points": [
-     "미국 상원은 국가 안보 문제를 이유로 중국산 자동차 수입을 2042년까지 금지하는 법안을 통과시켰다.",
-     "법안은 미국 내에서 중국산 자동차의 판매와 수입을 전면 금지하는 내용을 담고 있다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
     "coverage": 1
    },
    {
@@ -249,7 +231,7 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 5
+    "coverage": 6
    },
    {
     "title": "Automaker Stellantis Agrees Not to Sell Canadian Plant",
@@ -274,6 +256,26 @@
     "coverage": 1
    },
    {
+    "title": "US set to ban Chinese cars despite fears it will backfire",
+    "link": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T08:59:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
+    "translated": true,
+    "summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
+    "points": [
+     "미국 상원은 국가 안보 문제를 이유로 중국산 자동차 수입을 2042년까지 금지하는 법안을 통과시켰다.",
+     "법안은 미국 내에서 중국산 자동차의 판매와 수입을 전면 금지하는 내용을 담고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5",
@@ -291,7 +293,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 11
+    "coverage": 12
    },
    {
     "title": "Stellantis said to delay supplier payments into 2027 to preserve cash",
