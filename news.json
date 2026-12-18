@@ -153,13 +153,17 @@
     "published": "2026-12-18T06:46:04+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국산 자동차 금지로 미국 자동차 시장이 세계의 부러움을 산다",
+    "title_ko": "중국산 자동차 금지로 미국 자동차 시장 세계 부러움",
     "translated": true,
     "summary_ko": "중국 자동차를 금지하는 미국 법안은 세계에서 가장 강력한 자동차 산업 경쟁에서 미국 자동차 공장과 근로자를 봉쇄할 것을 약속합니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "미국이 중국산 자동차 수입을 금지하는 법안을 발표했다.",
+     "이 법안은 미국 자동차 산업과 노동자에게 혜택을 주리라 약속했다."
+    ]
    },
    {
     "title": "Volkswagen’s Reinvention As A Digital Automaker Will Be Long, Costly And Uncertain (VWAGY)",
@@ -169,7 +173,7 @@
     "published": "2026-12-18T06:38:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "디지털 자동차 제조업체로서 폭스바겐의 재창조는 길고 비용이 많이 들고 불확실할 것입니다(VWAGY)",
+    "title_ko": "폭스바겐 디지털 전환 과정은 장기적이고 비용이 많이 드는 과정",
     "translated": true,
     "summary_ko": "Volkswagen AG의 불리한 상황: 58억 달러 규모의 Rivian 소프트웨어 계약으로 CARIAD 문제를 해결할 수 있으며, 자체 칩은 2030년대 초에 출시될 것으로 예상됩니다.",
     "companies": [
@@ -177,7 +181,11 @@
     ],
     "topic": null,
     "domain": "seekingalpha.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐은 디지털 자동차 제조업체로의 전환을 추진 중이다.",
+     "이 과정은 장기적이고 비용이 많이 들며 불확실성이 따른다."
+    ]
    },
    {
     "title": "US set to ban Chinese cars despite fears it will backfire",
