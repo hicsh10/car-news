@@ -1,72 +1,95 @@
 {
- "updated": "2026-12-20T05:57:43.420382+09:00",
+ "updated": "2026-12-20T08:43:25.644265+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이 교착",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121917084889360c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjFNMGMxRDFCSUpieWZtWmc4dWU0V1E3ekNRX2lNSTkxcjRnQ1d0WmxoMlVSVEEtajVFOUZrVE5JeTZLbHdvckxRRXlpNUd6N1RuaTVSS1htYlZOU2s3QVI4VFh0NW5peS1ZQU1CM09TdTNuZ0NnRlhrUDlpVUlKUkVn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-20T05:35:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "전기차 사용후 배터리, 농가·가정 에너지 저장고로",
-    "link": "https://www.ytn.co.kr/_ln/0115_202612200453416391",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WS2JMNTZ1aUxDRUJkWlZmM3UxdG13Vml0UkVXc2s4bTlkeVF2SThBNjVwM2NNVTJtaThhR3gtTWdhRjZ6WUxIQzg0bWFKNU1iNVhGMXY1SDlrUE5EU2c?oc=5",
-    "source": "YTN",
-    "published": "2026-12-20T04:53:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "ytn.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "미 의회, 중국산 커넥티드 차량 2042년까지 전면 차단… 한국 자동차 업계엔 기회이자 리스크",
-    "link": "https://www.youthassembly.kr/news/1078023",
-    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZFF5UUNGajAxMy1ZcTZnN18wSnkySjRjc1lLbW9MdXdCRmd1VlFxRmFlM3NSbnIteWU1NjBFNURlMC1EaDhhaXFJOTNvcGY5dTM0?oc=5",
-    "source": "유스연합",
-    "published": "2026-12-20T02:57:52+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "youthassembly.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/6026818",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ObVNlWXRDejVldlJkZFY1WTVib1dhUWFpWXgwWUhaLXZBY2U5aUVGWVh6U2FOU2xxbDZ2RnV1YWRWNDZhVG9nUTdGWFU?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-20T00:27:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아 PV5, 글로벌 담배 공룡 '필립모리스' 뚫었다…필리핀 첫 수주",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111289",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3TjdZdTVuOHBzQ1NUVmx0bU5sZTlKcC00ZllOTkViLUxkQzBiLWxyaW8zWUxGdXV6eWRpWllnN0ctSlJiMzdVVG9RbjdZenBGcHhDYnBTRVBuVTZNdi02Um9mQQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-20T00:00:50+09:00",
+    "title": "기아 스포티지, 미국서 기아 단일차종 첫 연간 20만대 눈앞",
+    "link": "https://stock.mk.co.kr/news/view/1220609",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xQzBjMl9nMHVwSWFOWktHTzBKM21yVHg2V2NqNDFvcmlrM2Uyb0VqOHZwZDk2ZmNKSGFtTi0yZkY0MHFLcWNnTFRpcDRxREd3T2c?oc=5",
+    "source": "매일경제 마켓",
+    "published": "2026-12-20T07:01:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "기아"
     ],
     "topic": null,
-    "domain": "theguru.co.kr",
+    "domain": "stock.mk.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 완성차 계열 '중용 인사' 엇갈린 배경은",
+    "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315631",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMGFBWTRjMThtQUxXbHJ6RlQzektMMnY1N205bnZIdDFaRVVkazhFempzdXVRVklvR1EyZnVhMVBBVVQxUzlFSzRlNlN3NVJ4VlhHU0xMb0VfZDd1QVVBUEJlVEtQNTJ3?oc=5",
+    "source": "FETV",
+    "published": "2026-12-20T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "인사·경영",
+    "domain": "fetv.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261218164900003",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82atIBYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82ag?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-20T06:45:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
+    "link": "https://www.ytn.co.kr/_ln/0102_202612200642153683",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HTkhFTTFHSC1SVktsTU5yencxZHVSRm1HMEZ5NFdnRlVPdGZ4ejVPQXl4TTZ4X2xrazVnRVJHa0lRMnN0bkxjaTBPVXRFVDY1VXI4dU8tQ3MtR1BOa3c?oc=5",
+    "source": "YTN",
+    "published": "2026-12-20T06:42:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "ytn.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+    "link": "https://www.yna.co.kr/view/AKR20261219050500003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-20T06:31:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
+    "link": "https://www.ekn.kr/web/view.php?key=20261218025255275",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QYWMyUThKZnJWbFZIcjdYU29odDBvUUNjNElocUpHVXlQNllDT0VoUkVDQmlRdWhDdC1rQ1JxU0gxV2xwdXNmXzlkVFgzMXlnUmRpOWtTODh6eVJ0TnBaTkpLTQ?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-20T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "ekn.kr",
     "coverage": 1
    },
    {
@@ -96,22 +119,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 실적 회복할 수 있을까…북미·유럽 `영업 베테랑` 중용에 쏠린 관심",
-    "link": "https://www.ddaily.co.kr/page/view/2026121811025309968",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQmpVYVVoOUd3LVljVlVlbkJLVXZKZjFQdDhXMDEzWUtjelhsRUhsY3cxNkpwZXc2M1N3bjNJV0pZQ0hnN2RwbEhtNHJrOUtYTFlIRmotMEMwZFpqU0NRdHk1NDY?oc=5",
-    "source": "디지털데일리",
-    "published": "2026-12-19T17:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "ddaily.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "빅테크 출신 사장으로 모신다…자동차 회사 혁신 몸부림",
     "link": "https://www.joongang.co.kr/article/25488998",
     "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiV0g3Y29XS3lxSjh5TThWVVVYNThFbUxwOXlieXQwM05VM2tTZjlHRG1DbUllQVBqaXlwOVloN0QtbmJVV244Sl8zRWhjcHZjVEpvbjhB?oc=5",
@@ -125,22 +132,36 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 커스터머 GT 레이싱 진출",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-customer-gt-racing-entry",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs4X0hGRXJ3NmhNazg4VlRsbTZrdXg0NHR5UElJSlE5QzB2NVRSNFZUY2FUZHViTWhQRTVXNVFfNXZfNWFEZWU3a3BHRV8wTEFGYkFMTEx0bWZmVVlmcGp6NWMxS3hrNkxVQXJFNFlEUEJkRjFCTm55MUphRWZRdVNVS0tzUkZVdXF2RWszNlJ3UQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-18T08:30:00+09:00",
+    "title": "전기차의 부상과 국내 자동차산업의 현주소",
+    "link": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000208528&pg=&pp=&issus=O",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVl5Y1VnYXI0ZGt5bFgtQmE1VlZzdG92WTNTZmZnYnQxY0JkNURCeFZ5WWFyVHh0WmNvR1ZKODhCLXJwaG9HSUZxNmxoY2k5aUYxQ2I0UnRBUkVrRkhsOE9pLUNVSzJZd1NxYVVaaUVqd3hSeW1PVDVEcHRLQUo4cA?oc=5",
+    "source": "KDI 경제교육정보센터",
+    "published": "2026-12-19T04:17:24+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 6
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "eiec.kdi.re.kr",
+    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "From classics to concierge services, carmakers shift marketing gears to build long-term fan bases",
+    "link": "https://www.koreajoongangdaily.com/business/from-classics-to-concierge-services-carmakers-shift-marketing-gears-to-build-longterm-fan-bases/13030828",
+    "gnews": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnNEZDc1OEhmOGlKX0dUWkVYR29PcFdyTHdPME1CNHVuZHRRZzg2Z184dWNOQWVWUnF1RFZSVEdXNC1sSUtaclZoTjQ4X3hTcXZuWENjVDYtVXlwcW1MMWNkd25ZWm9JOUphTWxRM21xRHRjcTBxSzgzZHMwRVNhV1NBQktMMWh2ZlhMd1ZJSWh0Uk54OURQTzZyVmtKVDZYREd2ckt1WHp6RDNEaGkyeElmSVV1UE01ZXpRRTdvSWVUV3o5YVhZbkRJb096ZzhYWmthTVcybTZHbmQwVE9DQXVn?oc=5",
+    "source": "Korea JoongAng Daily",
+    "published": "2026-12-20T07:01:21+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "클래식부터 컨시어지 서비스까지, 자동차 제조업체는 마케팅 장비를 전환하여 장기적인 팬 기반을 구축합니다.",
+    "translated": true,
+    "summary_ko": "구매 사이의 격차로 인해 브랜드와 구매자 간의 상호 작용이 제한됨에 따라 기업은 마음 속에 머물기 위해 방향을 바꾸고 있습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "koreajoongangdaily.com",
+    "coverage": 1
+   },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
@@ -152,14 +173,14 @@
     "title_ko": "트럼프, 캐나다 자동차에 25% 관세 적용",
     "translated": true,
     "summary_ko": "트럼프 대통령이 첫 임기 중 무관세 대우를 허용하는 무역 협정에 서명했음에도 불구하고 미국은 2025년 4월부터 캐나다 자동차에 25%의 관세를 적용했습니다. 미국 콘텐츠에는 세금이 적용되지 않습니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 1,
     "points": [
      "미국은 2025년 4월부터 캐나다 자동차에 25% 관세를 부과한다.",
      "미국 콘텐츠를 포함한 차량은 관세가 적용되지 않는다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
     "title": "Oil Dipstick, Knobs, And The Gear Shifter: 5 Parts Automakers Replaced With Screens",
@@ -172,14 +193,17 @@
     "title_ko": "메르세데스-벤츠, 오일 계량봉 등 5개 부품 스크린으로 교체",
     "translated": true,
     "summary_ko": "계량봉부터 기어 선택기에 이르기까지 자동차 제조업체는 물리적 제어 장치를 화면으로 대체하고 있습니다. 다음은 현대 자동차에서 디지털화되는 5가지 부품입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "carbuzz.com",
-    "coverage": 1,
     "points": [
      "메르세데스-벤츠는 오일 계량봉을 제거하고 디지털 계기판으로 대체했다.",
      "2027년 쉐보레 실리버라도는 물리적 계량봉 없이 작동하는 V8 엔진을 장착한다."
-    ]
+    ],
+    "companies": [
+     "벤츠",
+     "GM"
+    ],
+    "topic": null,
+    "domain": "carbuzz.com",
+    "coverage": 1
    },
    {
     "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
@@ -270,6 +294,29 @@
     "coverage": 2
    },
    {
+    "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
+    "link": "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T02:08:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타 중국 JV, 5만대 전기 SUV 주차 지원 소프트웨어 수정",
+    "translated": true,
+    "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
+    "points": [
+     "토요타와 GAC의 합작사는 주차 브레이크 결함 수정을 위해 5만대 이상의 bZ3X 전기 SUV 소프트웨어를 수정할 예정이다.",
+     "주차 지원 시스템 결함으로 주차 브레이크 작동이 방해될 수 있는 문제가 발생했다."
+    ],
+    "companies": [
+     "도요타",
+     "GAC"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
     "link": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5",
@@ -289,29 +336,7 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3
-   },
-   {
-    "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
-    "link": "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T20:30:25+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타 중국 JV, 5만대 전기 SUV 주차 지원 소프트웨어 수정",
-    "translated": true,
-    "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "토요타와 GAC의 합작사는 주차 브레이크 결함 수정을 위해 5만대 이상의 bZ3X 전기 SUV 소프트웨어를 수정할 예정이다.",
-     "주차 지원 시스템 결함으로 주차 브레이크 작동이 방해될 수 있는 문제가 발생했다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
@@ -335,26 +360,6 @@
     "topic": null,
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
-    "link": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6",
-    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDFKd1paZXJKVW1SUUVoQWJFcDlEN0EwRG9YcjJYVE1ZQk92VU9QTk1yelVqWC11MUxQWFRnS20wUF9tRWxsclptYThSc041VTdvQzZCNmtyN1Zfdktyb1BNS2VwWE50SEctTGV0cUl2MkxwMGVYUmUzQjhUel9SN25ualJRN1JLNXdEc2M3REhQVnJ4enlVSVBrc3d2TkJGWVQ1a0ZieGh5eFJtYVN0dXdmSFRaZWVwSTBUM2k2UQ?oc=5",
-    "source": "AP News",
-    "published": "2026-12-18T07:04:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 대사, 캐나다 자동차 관세 연기 가능성 언급",
-    "translated": true,
-    "summary_ko": "피트 훅스트라 캐나다 주재 미국 대사는 트럼프 행정부가 양국이 충분한 진전을 이룰 경우 캐나다 자동차에 대한 관세 인상 기한인 1월 1일을 연기할 수 있다고 말했습니다.",
-    "points": [
-     "미국 대사가 트럼프 행정부가 캐나다 자동차 관세 인상 기한을 1월 1일로 연기할 수 있다고 밝혔다.",
-     "양국 간 협상이 충분히 진전된다면 관세 연기 조치가 가능하다고 전했다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "apnews.com",
-    "coverage": 1
    }
   ]
  },
