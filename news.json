@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-19T16:14:49.783644+09:00",
+ "updated": "2026-12-19T22:43:48.319471+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "광주에 자율주행차 1천대 투입… 2027년 무인화 기술 완성",
+    "link": "https://www.k-today.com/news/articleView.html?idxno=11203",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wc29wWUZVRkNwWWVvNDVsYUtHaFV6RFlVVXIycGJmQ3hHa2tuUVZiRmFfY2FXYkI4aF9JbW5BSV9PcG41eU1kLV9vcERCUk5uTGxnMlFXa09kRGstTlBZdUUybm5ReEYz?oc=5",
+    "source": "오늘의한국",
+    "published": "2026-12-19T21:58:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "k-today.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 실적 회복할 수 있을까…북미·유럽 `영업 베테랑` 중용에 쏠린 관심",
+    "link": "https://www.ddaily.co.kr/page/view/2026121811025309968",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQmpVYVVoOUd3LVljVlVlbkJLVXZKZjFQdDhXMDEzWUtjelhsRUhsY3cxNkpwZXc2M1N3bjNJV0pZQ0hnN2RwbEhtNHJrOUtYTFlIRmotMEMwZFpqU0NRdHk1NDY?oc=5",
+    "source": "디지털데일리",
+    "published": "2026-12-19T17:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "ddaily.co.kr",
+    "coverage": 1
+   },
    {
     "title": "미국 자율주행 서비스, ‘드론배송·로보택시’ 상용화 본격 확산",
     "link": "https://www.boannews.com/news/articleView.html?idxno=148043",
@@ -29,19 +58,6 @@
     "coverage": 1
    },
    {
-    "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026121912265984632bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2lrWDhyblhXWUhKN212SEdQZWljWXNSVjJPbTF4U2szQkRDSS02N1pQN1RGNlV2dEVUenB5dUVhZDdjQWhTdFpYZ3NOb1o3TjZiVm5YT2pKby1yZGgwdENtNTh2WTNWaHY0VVJVUGpNSEpvelV1TFN2aHFnRjVkc2RB?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-19T12:32:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
     "title": "볼보, 벨기에·중국 공장 지리차에 매각…7800억원 신차 개발 투입",
     "link": "https://newstomato.com/ReadNews.aspx?no=1324797",
     "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jWHNYUm1WYkhGOHdPSzZVT2xOX1NJRmVoMnBLRkswcmJ3Q2ZWOHZ2VVJBbml0Ykh3dXVLb2t3Tm84cWtKaTFvb3VlNWRuOERlbWlDWkl1a1o5UjA?oc=5",
@@ -54,7 +70,7 @@
     ],
     "topic": "생산·공장",
     "domain": "newstomato.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
@@ -70,23 +86,6 @@
     "topic": "자율주행·SW",
     "domain": "hankyung.com",
     "coverage": 2
-   },
-   {
-    "title": "현대차는 왜 뉴욕에서 불고기를 팔까? 벤츠 잡으러 간 제네시스 [뉴욕누나]",
-    "link": "https://news.mtn.co.kr/article/2026121906581882472",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83VGtWb3c3MEItNlRYWlJEUHBMaC1OR3VTRWJKak9Gb240Tm05MVNCNkVZOEJpTmdPaXRINWJxMjJmdW5tY0NmNEJKS0g0UlBfTW1EaWNPYUJQQ2JsQUkw?oc=5",
-    "source": "MTN 머니투데이방송",
-    "published": "2026-12-19T06:58:20+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "벤츠",
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "news.mtn.co.kr",
-    "coverage": 1
    },
    {
     "title": "빅테크 출신 사장으로 모신다…자동차 회사 혁신 몸부림",
@@ -116,10 +115,10 @@
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/all/5980591?searchKey=press&searchWord=%EC%98%A4%ED%86%A0%ED%97%A4%EB%9F%B4%EB%93%9C&pcUse=y",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRThHYWxQNXRzak1HV1U3eGFJdGZsVkJFWjFvS1lsS0F6TFI5Y3g4b3lrZXNIN1Zpc3RFajFQOFBlNTZOYlZiMkJBeFR1RVc4WkVFTGY4RkxOREVxZ2dwWXdkVVpqZThSbHVtYW1LdlBSSHlmQ05xOHBPcndBYnJ3elIxT1o2aXNzVk1BWnF6NWtaTFNPMkFpSS1YQW1ScldqOG9LSlhBWHVXZm9KQ0Y1dld6dVQtRnR1RlpYeGl3?oc=5",
+    "link": "https://auto.danawa.com/news/all/5991363?Stab=all&Brand=&Model=&HeadText=&NewsGroup=&searchKey=subj&searchWord=&Punit=10&useOldData=&page=0&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeG1GM2huaXVab0xwNXo1Ty1scl9qQlNlX3NtU1ZmbDdhQ2RVeWc1RjFqNXNLYjZTWVRxelg2eS1mRTd5NEJ5Y2xKOGNkd2lUeDR4RF9HSENPVS1uWVJSYm1jWFRpeVVBX1ZtUDNCeWFLRVN3ZVBvbWtVMDJreFR0aVZBdTN0anR6ck5UakQ5QUFycUVMbFlJRmUxRlZ4NEF2RmpfM2R1WVhfZ29oT04yWTlsTzRmZk95VXhQQnA2cHFUczRqaDB4bnVyNUtzZ0R6RTBDZ1hDWUpULTRzUWJJUw?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-19T00:59:47+09:00",
+    "published": "2026-12-19T00:12:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -140,10 +139,28 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 3
+    "coverage": 7
    }
   ],
   "global": [
+   {
+    "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
+    "link": "https://gmauthority.com/blog/2026/12/gm-not-the-only-automaker-dealing-with-engine-failure-recalls/",
+    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0JjZ1E5ZlpiSi04YjdxYnRvZEh0aG05QjdwZ3IwRWRfZERMV3VUNnIwM0pYaENIQjc2VmZQS1YyMzhQVm9IN0NhaTJERXpmM2plYkdJa0l3U1FXNU0xTHZXNW1kOEZIMDVlZ1ZobnY5cU1QR3l1TlRjV29xelZvRWprdklTU2xzUEFyVlNiY0kwUG9ucXFfU1UwTlFxY1Bl?oc=5",
+    "source": "GM Authority",
+    "published": "2026-12-19T16:09:05+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "엔진 결함 리콜을 다루는 유일한 자동차 제조업체는 GM이 아니다",
+    "translated": true,
+    "summary_ko": "GM L87 엔진 리콜은 비용이 많이 들고 미완성인 반면, Toyota, Ford 및 Stellantis는 자체 엔진 고장 리콜에 직면해 있습니다. 이것은 이제 점점 더 큰 문제가 되고 있습니다.",
+    "companies": [
+     "GM"
+    ],
+    "topic": null,
+    "domain": "gmauthority.com",
+    "coverage": 1
+   },
    {
     "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
     "link": "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/",
@@ -161,25 +178,21 @@
     "coverage": 2
    },
    {
-    "title": "Moody's lowers German automaker Volkswagen's outlook to negative",
-    "link": "https://www.usmuslims.com/moodys-lowers-german-automaker-volkswagens-outlook-to-negative-388225h.htm",
-    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlNBSHlyT2JWWTQ4VDFMVS01WFhTUW53WlNjMU94cl9QQmVsY01yT1JtOThaVTZZWDFSdE9wZWFWNklpYm1PS3dteGV1RXFGVUtSdDZGeE55ZVpGTGlMU3B3a0pTNTFyS0lOakF1Z3pXS3Jsdk5FQy1CWGJvZU1kd054VjlvODZUSE5LSkg4eHJ1UnFfMVVIRElXNkp1NDF3eHfSAbIBQVVfeXFMUDA5UjE1MlpmSXVvaTlnU29Qckk5UVduN2JZYmZVRUZERnZjcG9iNVZONzRUWjI3aHdLUFlWTUx3ZEhXa0h3YW80TDZyRVJVdTNUd1hMNjJNdEF0SnFPcUVYYldZcmZaRVpOVENWRjBWb2gyald2TFJzWnRJZTh4bnNVOWJ2UGZpdVpia1hER010WUtSZzB1Y1Z4eEZ6VlIySUxiT2ZLemU0T0E4UG9XRnc2Zw?oc=5",
-    "source": "US Muslims",
-    "published": "2026-12-19T05:19:34+09:00",
+    "title": "Subaru’s next electric SUV looks ready to get dirty",
+    "link": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
+    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckljNTdQUWY3QmxsamFPd250MWxMdnRlUE5VYzJnV2VuaDM2RWlGWmlZNldPdDFibXNTbXRSQmhMYVdKR0REc2RGT29WLURVUXRNaFc0UXY0dS1WeGp6NlhtdkVQUTJkLXdqY0RzLVJtZ1lNc3E2LUFnUnk2VFB0VEY1TWxaWG8yY1E?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-19T03:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "무디스 폭스바겐 신용 전망 부정적 하향",
+    "title_ko": "스바루의 차세대 전기 SUV는 더러워질 준비가 되어 있다",
     "translated": true,
-    "summary_ko": "평가 기관은 Baa1 등급을 확인하고 수익성 저하, 잉여현금흐름 압박 및 중국 판매 부진을 언급합니다.",
-    "points": [
-     "무디스 폭스바겐 신용 전망을 안정적에서 부정적으로 낮췄다.",
-     "폭스바겐 2026년 영업 실적 악화로 등급 하향 가능성 경고했다."
-    ],
+    "summary_ko": "Subaru의 E-아웃백(Trailseeker)은 최대 375마력, 상시 4륜 구동, 지상고 211mm(미국의 경우 8.5인치), 최대 526km(327마일)를 제공하는 듀얼 모터 파워트레인을 갖추고 있습니다.",
     "companies": [
-     "폭스바겐"
+     "스바루"
     ],
-    "topic": "실적·판매",
-    "domain": "usmuslims.com",
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 2
    },
    {
@@ -202,7 +215,30 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
+   },
+   {
+    "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
+    "link": "https://www.reuters.com/business/finance/volkswagen-investors-challenge-porsche-piech-dynasty-over-succession-2026-12-17/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVcybGVNSENhdnZab0Z1OWpFbVRKdDRWdkZSUFhpdUhBcWo4RERzNFplTnZMc2RMQ0RQZzVaYTZhcWVXU0xqYkx2S2E5Mm5ST19tRWxwN05RY0ZpVkwwVmFTVjI2YzlqbjJEbEFOMmZsTW9uenNReWJxWXFMTHU1ODE3VVprdk93WlJpQmlPSmtFU0NXbHRmTzE2TXJMUDhwMC1xMWY1Qzhta3ZoamFkUmFKQXA5c3RtYUtvR1dn?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T16:55:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 투자자, 포르쉐-피에히 왕조 계승에 도전",
+    "translated": true,
+    "summary_ko": "폭스바겐 투자자들은 유럽 최대 규모의 포르쉐와 피에히 가문에 대한 압력을 강화하고 있습니다.",
+    "points": [
+     "폭스바겐 투자자들이 포르쉐-피에히 가문 계승 문제에 개입했다.",
+     "투자자들이 유럽 최대 자동차 기업의 경영권 분쟁에 관심을 보이고 있다."
+    ],
+    "companies": [
+     "폭스바겐",
+     "포르쉐"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Which $30,000 EV offers the most value?",
@@ -245,7 +281,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Italy to hold talks with troubled Stellantis amid fears of job losses",
@@ -310,48 +346,6 @@
     "topic": "정책·규제",
     "domain": "cnbc.com",
     "coverage": 8
-   },
-   {
-    "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
-    "link": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
-    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNU1kcm8tYTFfZlBmRjVTaWg0Y0hXMWlfcEx3Q3IxaDBDb3RpRjV6SjlMN1R5bTYwTTBwUW5ieWp4VWhyVWxWVUk3cUl5SEhPWDhodWx6SXk3blJrUjJDY2RvYVZ6NlVuQW52Yko3emxYdjB5Qlh1bmZKdXN3U0twNmQ1XzBrN2VwNlNCbw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-17T23:09:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD는 6분 50초 만에 포르쉐로부터 뉘르부르크링 생산 EV 기록을 되찾았습니다.",
-    "translated": true,
-    "summary_ko": "BYD의 Denza Z는 Porsche Taycan Turbo GT를 4.6초 앞지르며 6분 50초964의 뉘르부르크링 생산 EV 기록을 세웠습니다. 비용도 적게 듭니다.",
-    "companies": [
-     "BYD",
-     "포르쉐"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
-    "link": "https://www.reuters.com/business/finance/volkswagen-investors-challenge-porsche-piech-dynasty-over-succession-2026-12-17/",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVcybGVNSENhdnZab0Z1OWpFbVRKdDRWdkZSUFhpdUhBcWo4RERzNFplTnZMc2RMQ0RQZzVaYTZhcWVXU0xqYkx2S2E5Mm5ST19tRWxwN05RY0ZpVkwwVmFTVjI2YzlqbjJEbEFOMmZsTW9uenNReWJxWXFMTHU1ODE3VVprdk93WlJpQmlPSmtFU0NXbHRmTzE2TXJMUDhwMC1xMWY1Qzhta3ZoamFkUmFKQXA5c3RtYUtvR1dn?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T21:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐 투자자, 포르쉐-피에히 왕조 계승에 도전",
-    "translated": true,
-    "summary_ko": "폭스바겐 투자자들은 유럽 최대 규모의 포르쉐와 피에히 가문에 대한 압력을 강화하고 있습니다.",
-    "points": [
-     "폭스바겐 투자자들이 포르쉐-피에히 가문 계승 문제에 개입했다.",
-     "투자자들이 유럽 최대 자동차 기업의 경영권 분쟁에 관심을 보이고 있다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "포르쉐"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2
    }
   ]
  },
