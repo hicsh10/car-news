@@ -323,13 +323,17 @@
     "published": "2026-12-18T01:08:22+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미 의회, 미국 내 중국산 차량 금지 법안 통과, 트럼프 대통령에게 전달",
+    "title_ko": "미 의회, 중국산 차량 미국 내 판매 금지 법안 통과",
     "translated": true,
     "summary_ko": "2026년 커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)으로 알려진 초당적 법안은 국내 자동차 산업에 있어 중요한 보호주의 조치를 의미합니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 9
+    "coverage": 9,
+    "points": [
+     "미 의회는 중국산 차량 미국 내 판매 금지 법안을 통과시켰다.",
+     "법안은 2042년까지 중국·러시아·이란·북한 차량을 금지하며 5% 포인트 외국인 소유 기준을 높였다."
+    ]
    },
    {
     "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
