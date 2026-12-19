@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:43:24.796939+09:00",
+ "updated": "2026-12-19T10:48:26.121407+09:00",
  "categories": {
   "domestic": [
    {
@@ -110,14 +110,14 @@
     ],
     "topic": "자율주행·SW",
     "domain": "mt.co.kr",
-    "coverage": 23
+    "coverage": 22
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/all/5991363?Stab=all&Brand=&Model=&HeadText=&NewsGroup=&searchKey=subj&searchWord=&Punit=10&useOldData=&page=0&pcUse=y",
-    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeG1GM2huaXVab0xwNXo1Ty1scl9qQlNlX3NtU1ZmbDdhQ2RVeWc1RjFqNXNLYjZTWVRxelg2eS1mRTd5NEJ5Y2xKOGNkd2lUeDR4RF9HSENPVS1uWVJSYm1jWFRpeVVBX1ZtUDNCeWFLRVN3ZVBvbWtVMDJreFR0aVZBdTN0anR6ck5UakQ5QUFycUVMbFlJRmUxRlZ4NEF2RmpfM2R1WVhfZ29oT04yWTlsTzRmZk95VXhQQnA2cHFUczRqaDB4bnVyNUtzZ0R6RTBDZ1hDWUpULTRzUWJJUw?oc=5",
+    "link": "https://auto.danawa.com/news/all/5980591?searchKey=press&searchWord=%EC%98%A4%ED%86%A0%ED%97%A4%EB%9F%B4%EB%93%9C&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRThHYWxQNXRzak1HV1U3eGFJdGZsVkJFWjFvS1lsS0F6TFI5Y3g4b3lrZXNIN1Zpc3RFajFQOFBlNTZOYlZiMkJBeFR1RVc4WkVFTGY4RkxOREVxZ2dwWXdkVVpqZThSbHVtYW1LdlBSSHlmQ05xOHBPcndBYnJ3elIxT1o2aXNzVk1BWnF6NWtaTFNPMkFpSS1YQW1ScldqOG9LSlhBWHVXZm9KQ0Y1dld6dVQtRnR1RlpYeGl3?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-19T00:12:21+09:00",
+    "published": "2026-12-19T00:59:47+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -326,14 +326,14 @@
     "title_ko": "미 의회, 중국산 차량 미국 내 판매 금지 법안 통과",
     "translated": true,
     "summary_ko": "2026년 커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)으로 알려진 초당적 법안은 국내 자동차 산업에 있어 중요한 보호주의 조치를 의미합니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "cnbc.com",
-    "coverage": 9,
     "points": [
      "미 의회는 중국산 차량 미국 내 판매 금지 법안을 통과시켰다.",
      "법안은 2042년까지 중국·러시아·이란·북한 차량을 금지하며 5% 포인트 외국인 소유 기준을 높였다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 9
    },
    {
     "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
