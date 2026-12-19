@@ -149,13 +149,17 @@
     "published": "2026-12-20T02:00:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "마감일이 다가옴에 따라 캐나다 자동차 부문에 대한 트럼프의 50% 관세 위협이 중단됨",
+    "title_ko": "트럼프, 캐나다 자동차에 25% 관세 적용",
     "translated": true,
     "summary_ko": "트럼프 대통령이 첫 임기 중 무관세 대우를 허용하는 무역 협정에 서명했음에도 불구하고 미국은 2025년 4월부터 캐나다 자동차에 25%의 관세를 적용했습니다. 미국 콘텐츠에는 세금이 적용되지 않습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국은 2025년 4월부터 캐나다 자동차에 25% 관세를 부과한다.",
+     "미국 콘텐츠를 포함한 차량은 관세가 적용되지 않는다."
+    ]
    },
    {
     "title": "Oil Dipstick, Knobs, And The Gear Shifter: 5 Parts Automakers Replaced With Screens",
@@ -165,13 +169,17 @@
     "published": "2026-12-20T01:05:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "오일 계량봉, 손잡이 및 기어 시프터: 자동차 제조업체 5개 부품이 스크린으로 교체됨",
+    "title_ko": "메르세데스-벤츠, 오일 계량봉 등 5개 부품 스크린으로 교체",
     "translated": true,
     "summary_ko": "계량봉부터 기어 선택기에 이르기까지 자동차 제조업체는 물리적 제어 장치를 화면으로 대체하고 있습니다. 다음은 현대 자동차에서 디지털화되는 5가지 부품입니다.",
     "companies": [],
     "topic": null,
     "domain": "carbuzz.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메르세데스-벤츠는 오일 계량봉을 제거하고 디지털 계기판으로 대체했다.",
+     "2027년 쉐보레 실리버라도는 물리적 계량봉 없이 작동하는 V8 엔진을 장착한다."
+    ]
    },
    {
     "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
@@ -291,7 +299,7 @@
     "published": "2026-12-18T20:30:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Toyota의 중국 JV, 50,000대의 전기 SUV에 주차 지원 소프트웨어 수정 예정",
+    "title_ko": "토요타 중국 JV, 5만대 전기 SUV 주차 지원 소프트웨어 수정",
     "translated": true,
     "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
     "companies": [
@@ -299,7 +307,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "토요타와 GAC의 합작사는 주차 브레이크 결함 수정을 위해 5만대 이상의 bZ3X 전기 SUV 소프트웨어를 수정할 예정이다.",
+     "주차 지원 시스템 결함으로 주차 브레이크 작동이 방해될 수 있는 문제가 발생했다."
+    ]
    },
    {
     "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
