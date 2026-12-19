@@ -1,18 +1,59 @@
 {
- "updated": "2026-12-19T10:48:26.121407+09:00",
+ "updated": "2026-12-19T16:14:49.783644+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[산업의 미래를 비추다, 디스플레이⑤] 자동차의 새로운 격전지, 대시보드",
-    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322182",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRW5KNkN1QzM2TUZ2c3NXZEZhR09GbU85TC0zZURkMm54V3UzV3VhTndwb1UtbkphT2JpTkJnMWFob1VJMlktVGpJa3ZxOEQ1R3BsUWxrRHZyalZ1amhpOEcwV042TkdnTmc?oc=5",
-    "source": "월요신문",
-    "published": "2026-12-19T08:05:00+09:00",
+    "title": "미국 자율주행 서비스, ‘드론배송·로보택시’ 상용화 본격 확산",
+    "link": "https://www.boannews.com/news/articleView.html?idxno=148043",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DX1R0eUh6MmFTckx1U2traXBKbDRFMC11c3JIZDN3RHJnNWcyRmNucUNoaHQ5RHBnRW90S0ZYVFdRREZJMWZEQVBJbFYyUmhyQmlrVU1zbi14TmtIZWNONHliQm50YmJIOEJz?oc=5",
+    "source": "보안뉴스",
+    "published": "2026-12-19T14:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "wolyo.co.kr",
+    "topic": "자율주행·SW",
+    "domain": "boannews.com",
+    "coverage": 1
+   },
+   {
+    "title": "자이언트모터스, 멕시코 전기차 연구개발 거점 구축…中 자동차 현지화 가속",
+    "link": "https://www.intrad.co.kr/news/articleView.html?idxno=3230",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kNlBlVHZQanZKVWVyZWY2U1dPTHkxOFJ4clRlZnVsUmoyQk9uYjh5OWhSWElRbTVPT2NKV0VWNU9LMF9KNGFBaUdWbV80czNhMmFXX0R5SkFJZFkzb3VpZHI1STJLNFU1?oc=5",
+    "source": "국제통상신문",
+    "published": "2026-12-19T13:00:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "intrad.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121912265984632bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2lrWDhyblhXWUhKN212SEdQZWljWXNSVjJPbTF4U2szQkRDSS02N1pQN1RGNlV2dEVUenB5dUVhZDdjQWhTdFpYZ3NOb1o3TjZiVm5YT2pKby1yZGgwdENtNTh2WTNWaHY0VVJVUGpNSEpvelV1TFN2aHFnRjVkc2RB?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-19T12:32:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "볼보, 벨기에·중국 공장 지리차에 매각…7800억원 신차 개발 투입",
+    "link": "https://newstomato.com/ReadNews.aspx?no=1324797",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jWHNYUm1WYkhGOHdPSzZVT2xOX1NJRmVoMnBLRkswcmJ3Q2ZWOHZ2VVJBbml0Ykh3dXVLb2t3Tm84cWtKaTFvb3VlNWRuOERlbWlDWkl1a1o5UjA?oc=5",
+    "source": "뉴스토마토",
+    "published": "2026-12-19T11:07:32+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "볼보"
+    ],
+    "topic": "생산·공장",
+    "domain": "newstomato.com",
     "coverage": 1
    },
    {
@@ -31,44 +72,20 @@
     "coverage": 2
    },
    {
-    "title": "기아, 전기밴 PV5 칠레 이어 콜롬비아 출격 채비…남미 PBV 시장 공략 가속",
-    "link": "https://theguru.co.kr/news/article.html?no=111224",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUHRQbHoyeFpYMG9sR0FGNW1RQ2tlOHVCcUFEZlh2eXRxR3RGMlUyNS1ZNWR4M2thSzZPSXVCb1UxVVNhMmozWUtvc0pKU193Y1NsSG8tLXEtQll0b2c?oc=5",
-    "source": "더구루",
-    "published": "2026-12-19T07:55:36+09:00",
+    "title": "현대차는 왜 뉴욕에서 불고기를 팔까? 벤츠 잡으러 간 제네시스 [뉴욕누나]",
+    "link": "https://news.mtn.co.kr/article/2026121906581882472",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83VGtWb3c3MEItNlRYWlJEUHBMaC1OR3VTRWJKak9Gb240Tm05MVNCNkVZOEJpTmdPaXRINWJxMjJmdW5tY0NmNEJKS0g0UlBfTW1EaWNPYUJQQ2JsQUkw?oc=5",
+    "source": "MTN 머니투데이방송",
+    "published": "2026-12-19T06:58:20+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "현대차",
+     "벤츠",
+     "제네시스"
     ],
     "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "그룹14, 美 배터리 소재 공장 완공 초읽기…내년 중반 상업 생산 돌입",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111279",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbGpBaGF4NHAwZ1ZxYU1tWlppcVR6UENNQUUxOGtNX0c3VkxWOFY0ekJmRHJrWF93X010dkFXemNkTERreTVJb0hleEFRT2owejNNNFhmNzctN3FOZTZmeUFqSQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-19T07:40:26+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
-    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003732",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOTNsSF84ZHdtUy1wT21TalFOTkU5RW9IcVg1eU9IRXpaMGU3T1R4WlR2TVdoN1BDTnpsaEI2cklQUnZyTWRGOExQMzdKVFZjZ2tsZUYxS2VGWjZZZ3p4LU96cW1Tb2YycDh4bVFjOFXSAXRBVV95cUxPODE5ZGpWSWoxTlNjLV8yQ1JTVTFsaHczRXpVdzdIQmpGSFExMTZReUpsX2FTWXpxdzVHUERVR3VfN2hCZHphOHBXR0xONkU5N294RWdqcEhqbVRJWENtdEVKbS1YZkhad0dMV2JLRUVtcnZ3VQ?oc=5",
-    "source": "IT조선",
-    "published": "2026-12-19T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "it.chosun.com",
+    "domain": "news.mtn.co.kr",
     "coverage": 1
    },
    {
@@ -98,21 +115,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조로 늘린다",
-    "link": "https://www.mt.co.kr/industry/2026/12/18/2026121808571759478",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUUprZEg1LTFxb2RUcUNUdmw5aXF0ZU5ZeHhWbnBqMnRFejVaeFI1X1RDTU9jTkZHNmRUZEtGVGhmc3huYUxtSG9URlFjM1p6b1BXYTVsQS1GM0NRMkdJN2Z0bGNkNHZiVDF0Q9IBckFVX3lxTE0xMmxQeW5Rcmd4eVUydDNMeUo1N0NxVTR1QTRCTG5aZzhGci1zVE56NmJUQk9WRXNTWWNBd1c0YjlDUGVNXzNXSzFjNlZjWmdDNWFGel9ETHlMVDcxcEtLcG1fa1hkc3BkRjZCNzJsTFdTUQ?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-19T04:15:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "mt.co.kr",
-    "coverage": 22
-   },
-   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "link": "https://auto.danawa.com/news/all/5980591?searchKey=press&searchWord=%EC%98%A4%ED%86%A0%ED%97%A4%EB%9F%B4%EB%93%9C&pcUse=y",
     "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRThHYWxQNXRzak1HV1U3eGFJdGZsVkJFWjFvS1lsS0F6TFI5Y3g4b3lrZXNIN1Zpc3RFajFQOFBlNTZOYlZiMkJBeFR1RVc4WkVFTGY4RkxOREVxZ2dwWXdkVVpqZThSbHVtYW1LdlBSSHlmQ05xOHBPcndBYnJ3elIxT1o2aXNzVk1BWnF6NWtaTFNPMkFpSS1YQW1ScldqOG9LSlhBWHVXZm9KQ0Y1dld6dVQtRnR1RlpYeGl3?oc=5",
@@ -126,20 +128,38 @@
     "coverage": 1
    },
    {
-    "title": "AI 열풍의 불똥이 자동차로… 신차 가격 또 오르나?",
-    "link": "https://www.autoview.co.kr/ko-kr/articles/102986",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSbHhTUjNWUjlMMXo4aU8zR3pBOEt1OEp5d3FFMzJLWjA2OWNvWm1wWm1ZT2N1TzhWUHB4LUdhY1MyZGMxM1hHdk82b3dDQVpWMTBQUDFXS3VBWmp4?oc=5",
-    "source": "오토뷰",
-    "published": "2026-12-18T17:13:00+09:00",
+    "title": "현대차, 커스터머 GT 레이싱 진출",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-customer-gt-racing-entry",
+    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs4X0hGRXJ3NmhNazg4VlRsbTZrdXg0NHR5UElJSlE5QzB2NVRSNFZUY2FUZHViTWhQRTVXNVFfNXZfNWFEZWU3a3BHRV8wTEFGYkFMTEx0bWZmVVlmcGp6NWMxS3hrNkxVQXJFNFlEUEJkRjFCTm55MUphRWZRdVNVS0tzUkZVdXF2RWszNlJ3UQ?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-18T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "autoview.co.kr",
-    "coverage": 1
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 3
    }
   ],
   "global": [
+   {
+    "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
+    "link": "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T12:33:43+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 JAC, 브레이크 페달 결함으로 Maextro EV 25,000대 이상 리콜",
+    "translated": true,
+    "summary_ko": "중국 자동차 제조사 JAC는 규제 당국이 자동차의 브레이크 페달 브래킷에서 구조적 설계 결함을 발견한 후 Maextro 럭셔리 브랜드 전기 자동차 25,321대를 리콜했습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "reuters.com",
+    "coverage": 2
+   },
    {
     "title": "Moody's lowers German automaker Volkswagen's outlook to negative",
     "link": "https://www.usmuslims.com/moodys-lowers-german-automaker-volkswagens-outlook-to-negative-388225h.htm",
@@ -182,48 +202,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Ford CFO Says AI Being Used Extensively Within Automaker",
-    "link": "https://fordauthority.com/2026/12/ford-cfo-says-ai-being-used-extensively-within-automaker/",
-    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2QyZTM1VnVaMllMbmZDdFZGQjAxdm8wMU1vdVI3RndDYmpXS0JSZkFDMUdNdldkUjZhaVZUVEJrUzZISzY5VW9kemdmdWtUUnpnT1FmM1ljZE11MS14U2tjTUhmMUx4Nm9WeVBHOGtraHRfYW15aC1CSnpITWJoYUN3NWo1TEEzY1RZdEZILVd2WjJQLVE?oc=5",
-    "source": "Ford Authority",
-    "published": "2026-12-19T00:06:57+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드 CFO, AI 자동차 제조 전 분야 활용 중",
-    "translated": true,
-    "summary_ko": "포드 CFO인 셰리 하우스(Sherry House)는 인공지능이 차량 개발부터 생산, 기타 용도에 이르기까지 자동차 제조업체 전반에 걸쳐 광범위하게 사용되고 있다고 말합니다.",
-    "points": [
-     "포드 CFO 셰리 하우스는 AI가 자동차 제조 전 분야에서 광범위하게 사용되고 있다고 밝혔다.",
-     "AI는 차량 개발부터 생산까지 다양한 용도로 활용되고 있다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "fordauthority.com",
-    "coverage": 1
-   },
-   {
-    "title": "Ban on Chinese cars makes US auto market envy of the world",
-    "link": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T16:54:34+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국산 자동차 금지로 미국 자동차 시장 세계 부러움",
-    "translated": true,
-    "summary_ko": "중국 자동차를 금지하는 미국 법안은 세계에서 가장 강력한 자동차 산업 경쟁에서 미국 자동차 공장과 근로자를 봉쇄할 것을 약속합니다.",
-    "points": [
-     "미국이 중국산 자동차 수입을 금지하는 법안을 발표했다.",
-     "이 법안은 미국 자동차 산업과 노동자에게 혜택을 주리라 약속했다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
     "coverage": 2
    },
    {
@@ -250,26 +228,24 @@
     "coverage": 1
    },
    {
-    "title": "Volvo wants to make charging your EV at home cheaper, with cash back",
-    "link": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
-    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTVRTU16TUVIWTh5cnh2UGE5cy1DSFNLVWhnaGlJQ09oRHVOMW5laWE2ZjB6OEY5X0ItVk1Db09GNmlJMnZVb0R6OFlCQzUteGY5VndySmVsTVgzOUpPMW56QkNSQXZZb2lTWUVrejI4YmZXOXJRdy1FV3JXdTFwT3IybHcxMlE?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-18T05:04:00+09:00",
+    "title": "Ban on Chinese cars makes US auto market envy of the world",
+    "link": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T04:46:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보, 집에서 EV 충전 시 캐시백 제공",
+    "title_ko": "중국산 자동차 금지로 미국 자동차 시장 세계 부러움",
     "translated": true,
-    "summary_ko": "볼보는 운전자에게 플러그 연결에 대한 캐시백을 제공함으로써 집에서 EV 또는 PHEV를 보다 저렴하게 충전할 수 있기를 원합니다.",
+    "summary_ko": "중국 자동차를 금지하는 미국 법안은 세계에서 가장 강력한 자동차 산업 경쟁에서 미국 자동차 공장과 근로자를 봉쇄할 것을 약속합니다.",
     "points": [
-     "볼보는 영국에서 집에서 EV 충전 시 kWh당 10p 캐시백을 제공한다.",
-     "최대 12개월 또는 12,000마일 중 먼저 도래하는 기간 동안 캐시백을 지급한다."
+     "미국이 중국산 자동차 수입을 금지하는 법안을 발표했다.",
+     "이 법안은 미국 자동차 산업과 노동자에게 혜택을 주리라 약속했다."
     ],
-    "companies": [
-     "볼보"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Italy to hold talks with troubled Stellantis amid fears of job losses",
@@ -333,7 +309,26 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 9
+    "coverage": 8
+   },
+   {
+    "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+    "link": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNU1kcm8tYTFfZlBmRjVTaWg0Y0hXMWlfcEx3Q3IxaDBDb3RpRjV6SjlMN1R5bTYwTTBwUW5ieWp4VWhyVWxWVUk3cUl5SEhPWDhodWx6SXk3blJrUjJDY2RvYVZ6NlVuQW52Yko3emxYdjB5Qlh1bmZKdXN3U0twNmQ1XzBrN2VwNlNCbw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-17T23:09:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD는 6분 50초 만에 포르쉐로부터 뉘르부르크링 생산 EV 기록을 되찾았습니다.",
+    "translated": true,
+    "summary_ko": "BYD의 Denza Z는 Porsche Taycan Turbo GT를 4.6초 앞지르며 6분 50초964의 뉘르부르크링 생산 EV 기록을 세웠습니다. 비용도 적게 듭니다.",
+    "companies": [
+     "BYD",
+     "포르쉐"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
