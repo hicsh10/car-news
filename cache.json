@@ -53,7 +53,15 @@
 "summary_en": "Stellantis, formed through the merger of Fiat Chrysler and Peugeot maker PSA, is now worth just $8 billion, less than smaller rival Renault.",
 "title_ko": "지프 제조사 Stellantis의 현금 소진으로 투자자들의 자본 조달에 대한 두려움이 커졌습니다.",
 "summary_ko": "피아트 크라이슬러(Fiat Chrysler)와 푸조 제조사 PSA의 합병을 통해 형성된 스텔란티스(Stellantis)의 가치는 현재 80억 달러에 불과하며, 이는 소규모 경쟁사인 르노보다 적습니다.",
-"url": "https://www.reuters.com/business/finance/jeep-maker-stellantis-cash-burn-fuels-investor-fears-capital-raise-2026-12-17/"
+"url": "https://www.reuters.com/business/finance/jeep-maker-stellantis-cash-burn-fuels-investor-fears-capital-raise-2026-12-17/",
+"ai": {
+"title": "스텔란티스 현금 소진, 투자자 불안 심화",
+"points": [
+"스텔란티스 현금 부족으로 투자자들이 자본 조달 필요성을 우려하고 있다.",
+"스텔란티스 가치 80억 달러로 르노보다 낮아 경쟁력 부족으로 비춰진다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTjJDN2tOaHhId2dxTFZLTjFiaU5MRmRMeWhfRFJIRjVpMmNlNVp4VWZINDU0cHNOUGZrZ2hoZXU0NUtfTW1ac1R3QnE1M2l6Z3RYMWphanhNYlJQUGZ4X3IyLU54SE56MnBicENn?oc=5": {
 "t": "2026-12-20T02:59:15.170248+09:00",
@@ -97,7 +105,15 @@
 "summary_en": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
 "title_ko": "코네티컷주 가로등 기둥을 EV 충전기로 바꾸다",
 "summary_ko": "Voltpost는 코네티컷 지역 9개 지역사회의 가로등 기둥을 레벨 2 EV 충전기로 전환했습니다. 오늘 EV 운전자가 연결할 수 있는 곳은 다음과 같습니다.",
-"url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/"
+"url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+"ai": {
+"title": "코네티컷 가로등 기둥에 EV 충전기 설치",
+"points": [
+"코네티컷 9개 지역의 가로등 기둥에 Voltpost의 EV 충전기가 설치되어 전기 공급을 활용해 굴착 작업 감소",
+"Bridgeport, Stamford, East Hampton 등 도로변 및 공원에 충전기 설치해 주차와 충전 기능 병행"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWxYWnVhdEtkSkFpRjZ2XzRwRWd6TkUxckduT3laTVY1U3Q4c0J5S1Bja3RUYlVhNGdLbGxqZ25KQk1acmhtNDhDNk5ycXBoV2lNR25NSTYwUTFSc0x0SDNGY25YU05OcV9FZHVWWlJNVlJLb25GbkE5Q3VPUGU0QlN3ankyd05HNlo5eWdxMm1ZRFdYRDFQLXVBVjFKa0diRE9DOFZ4T01jV01kVlE?oc=5": {
 "t": "2026-12-19T22:44:00.449052+09:00",
@@ -147,7 +163,15 @@
 "summary_en": "We’d imagine most car dealerships would jump at the opportunity to expand their territory, especially if it meant getting their hands on a larger share of the local market. Apparently, one Nissan …",
 "title_ko": "뉴욕 닛산 딜러, 영역 확장을 시도한 자동차 회사를 고소",
 "summary_ko": "우리는 대부분의 자동차 대리점이 자신의 영역을 확장할 기회에 뛰어들 것이라고 생각합니다. 특히 그것이 현지 시장에서 더 큰 점유율을 차지한다는 것을 의미한다면 더욱 그렇습니다. 분명히, 하나의 닛산 ...",
-"url": "https://www.newsbreak.com/guessing-headlights-373736147/5079042864880-new-york-nissan-dealer-sues-automaker-for-trying-to-expand-its-territory"
+"url": "https://www.newsbreak.com/guessing-headlights-373736147/5079042864880-new-york-nissan-dealer-sues-automaker-for-trying-to-expand-its-territory",
+"ai": {
+"title": "닛산 딜러, 영역 확장 계획에 소송 제기",
+"points": [
+"스타 닛산, 닛산 북미를 상대로 영역 확장 계획에 대한 소송 제기",
+"400만 달러 투자한 시설 개조에 추가 비용 및 성능 저하 우려"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5": {
 "t": "2026-12-19T16:15:01.351115+09:00",
@@ -298,7 +322,15 @@
 "summary_en": "General Motors is easing its effort to have suppliers relocate production away from China, according to three sources familiar with the matter, …",
 "title_ko": "독점: GM은 중국에서 공급망을 철수하려는 노력을 늦추고 있다고 소식통은 말합니다.",
 "summary_ko": "이 문제에 정통한 세 명의 소식통에 따르면 제너럴모터스(GM)는 공급업체들이 생산 시설을 중국에서 다른 곳으로 이전하도록 하는 노력을 완화하고 있다고 합니다.",
-"url": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/"
+"url": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/",
+"ai": {
+"title": "GM, 중국 공급망 이전 노력 완화",
+"points": [
+"GM이 중국 공급업체 이전 노력을 줄인다고 소식통이 밝혔다.",
+"공급망 철수 계획이 지연되며 전략 방향이 조정되고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTUUwRjk0S2E4MVBpdDE4Nk53akpuMVV1WE5QbmlHNXNkUXFNMlVTTUE3WVNUdlpWVnFtN3JRZzBBUUZKTWNuaW5Tdm8zX2phSkJaZ3gzWGhQdlAtaGg2NXpCNkRtTUVhN0RONGdQeEUtV3RPaDl1a05CZ0xnbk0?oc=5": {
 "t": "2026-12-19T07:33:54.509310+09:00",
@@ -371,7 +403,15 @@
 "summary_en": "U.S. Ambassador to Canada Pete Hoekstra says the Trump administration could delay its Jan. 1 deadline for raising tariffs on Canadian vehicles to 50% if the two countries make sufficient progress in …",
 "title_ko": "트럼프 대통령이 캐나다 자동차에 대한 관세 50%를 연기할 수도 있다고 미국 대사가 밝혔습니다.",
 "summary_ko": "피트 훅스트라 캐나다 주재 미국 대사는 트럼프 행정부가 양국이 충분한 진전을 이룰 경우 캐나다 자동차에 대한 관세 인상 기한인 1월 1일을 연기할 수 있다고 말했습니다.",
-"url": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6"
+"url": "https://apnews.com/article/canada-us-trade-carney-trump-tariffs-autos-ambassador-hoekstra-57c004fc44ca5a58f0564d2affa5fac6",
+"ai": {
+"title": "미국 대사, 캐나다 자동차 관세 연기 가능성 언급",
+"points": [
+"미국 대사가 트럼프 행정부가 캐나다 자동차 관세 인상 기한을 1월 1일로 연기할 수 있다고 밝혔다.",
+"양국 간 협상이 충분히 진전된다면 관세 연기 조치가 가능하다고 전했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblZQU1lETGRUTGlHcEs3QXp3M1ZKU1ZkVFNCZmk2UDh5NXJ4cUFJcjBpWmF6RURpTkFINGhnYnd1MUhOaG1Tc1BUQzdLOXZFZkVudGd0MWd2dGlHdU9OT0hGVmg0cG9FNWEwTDdVc2J3RFFybV9SaXl4Y1djM2U4ZktsNERTQVBrcjB4akhaZ0g4am94RXhMLW1FVHBtamgxcE1vNGhFMA?oc=5": {
 "t": "2026-12-19T03:32:11.847319+09:00",
@@ -511,7 +551,15 @@
 "summary_en": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
 "title_ko": "폭스바겐, 전기차 스타트업 스카우트 모터스 미국 공장에서 신형 아우디 차량 생산",
 "summary_ko": "두 브랜드 모두 폭스바겐 그룹이 소유하고 있으며, 폭스바겐 그룹은 독일 자동차 제조업체의 턴어라운드 계획의 일환으로 앞으로 몇 년 동안 미국에서의 입지를 확대할 계획입니다.",
-"url": "https://www.msn.com/en-us/autos/buying/volkswagen-to-build-new-audi-vehicle-at-ev-startup-scout-motors-us-plant/ar-AA2jNgBy"
+"url": "https://www.msn.com/en-us/autos/buying/volkswagen-to-build-new-audi-vehicle-at-ev-startup-scout-motors-us-plant/ar-AA2jNgBy",
+"ai": {
+"title": "폭스바겐, 스카우트 모터스 미국 공장에서 신형 아우디 생산",
+"points": [
+"폭스바겐 그룹이 신형 아우디 차량을 스카우트 모터스 미국 공장에서 생산한다.",
+"두 브랜드는 폭스바겐 그룹 소유로 미국 시장 확대를 위한 전략이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxObk1XeXFvTEF2a1E5RG5EUVNGOEQ5LTVkeVBtTFBUWF9jREktTk1fMGp2QjFKLW5ZX2tOY0xuZlZUTHpveDl6R1hSSnBPQ01XckQydkZvT1EtWjBWZmZjU3htWWV2LXFoakxRMUNUaWlIX0hkQWpEc3B5bGhaSzQ0MGVWRXYzTjBJZzZ0ajlMbkRRc3c4UEdBdlNLSG56VmREZmhiT2w5bDJIVUpWcHZHaS1R?oc=5": {
 "t": "2026-12-18T22:32:00.627142+09:00",

@@ -169,7 +169,7 @@
     "published": "2026-12-19T10:01:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "뉴욕 닛산 딜러, 영역 확장을 시도한 자동차 회사를 고소",
+    "title_ko": "닛산 딜러, 영역 확장 계획에 소송 제기",
     "translated": true,
     "summary_ko": "우리는 대부분의 자동차 대리점이 자신의 영역을 확장할 기회에 뛰어들 것이라고 생각합니다. 특히 그것이 현지 시장에서 더 큰 점유율을 차지한다는 것을 의미한다면 더욱 그렇습니다. 분명히, 하나의 닛산 ...",
     "companies": [
@@ -177,7 +177,11 @@
     ],
     "topic": "신차·제품",
     "domain": "newsbreak.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스타 닛산, 닛산 북미를 상대로 영역 확장 계획에 대한 소송 제기",
+     "400만 달러 투자한 시설 개조에 추가 비용 및 성능 저하 우려"
+    ]
    },
    {
     "title": "Connecticut just turned its lampposts into EV chargers",
@@ -187,13 +191,17 @@
     "published": "2026-12-19T06:34:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "코네티컷주 가로등 기둥을 EV 충전기로 바꾸다",
+    "title_ko": "코네티컷 가로등 기둥에 EV 충전기 설치",
     "translated": true,
     "summary_ko": "Voltpost는 코네티컷 지역 9개 지역사회의 가로등 기둥을 레벨 2 EV 충전기로 전환했습니다. 오늘 EV 운전자가 연결할 수 있는 곳은 다음과 같습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "코네티컷 9개 지역의 가로등 기둥에 Voltpost의 EV 충전기가 설치되어 전기 공급을 활용해 굴착 작업 감소",
+     "Bridgeport, Stamford, East Hampton 등 도로변 및 공원에 충전기 설치해 주차와 충전 기능 병행"
+    ]
    },
    {
     "title": "Subaru’s next electric SUV looks ready to get dirty",
@@ -247,7 +255,7 @@
     "published": "2026-12-19T01:35:51+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "독점: GM은 중국에서 공급망을 철수하려는 노력을 늦추고 있다고 소식통은 말합니다.",
+    "title_ko": "GM, 중국 공급망 이전 노력 완화",
     "translated": true,
     "summary_ko": "이 문제에 정통한 세 명의 소식통에 따르면 제너럴모터스(GM)는 공급업체들이 생산 시설을 중국에서 다른 곳으로 이전하도록 하는 노력을 완화하고 있다고 합니다.",
     "companies": [
@@ -255,7 +263,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "GM이 중국 공급업체 이전 노력을 줄인다고 소식통이 밝혔다.",
+     "공급망 철수 계획이 지연되며 전략 방향이 조정되고 있다."
+    ]
    },
    {
     "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
@@ -265,7 +277,7 @@
     "published": "2026-12-18T08:43:42+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "지프 제조사 Stellantis의 현금 소진으로 투자자들의 자본 조달에 대한 두려움이 커졌습니다.",
+    "title_ko": "스텔란티스 현금 소진, 투자자 불안 심화",
     "translated": true,
     "summary_ko": "피아트 크라이슬러(Fiat Chrysler)와 푸조 제조사 PSA의 합병을 통해 형성된 스텔란티스(Stellantis)의 가치는 현재 80억 달러에 불과하며, 이는 소규모 경쟁사인 르노보다 적습니다.",
     "companies": [
@@ -273,7 +285,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "스텔란티스 현금 부족으로 투자자들이 자본 조달 필요성을 우려하고 있다.",
+     "스텔란티스 가치 80억 달러로 르노보다 낮아 경쟁력 부족으로 비춰진다."
+    ]
    },
    {
     "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
@@ -283,13 +299,17 @@
     "published": "2026-12-18T07:04:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프 대통령이 캐나다 자동차에 대한 관세 50%를 연기할 수도 있다고 미국 대사가 밝혔습니다.",
+    "title_ko": "미국 대사, 캐나다 자동차 관세 연기 가능성 언급",
     "translated": true,
     "summary_ko": "피트 훅스트라 캐나다 주재 미국 대사는 트럼프 행정부가 양국이 충분한 진전을 이룰 경우 캐나다 자동차에 대한 관세 인상 기한인 1월 1일을 연기할 수 있다고 말했습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "apnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 대사가 트럼프 행정부가 캐나다 자동차 관세 인상 기한을 1월 1일로 연기할 수 있다고 밝혔다.",
+     "양국 간 협상이 충분히 진전된다면 관세 연기 조치가 가능하다고 전했다."
+    ]
    },
    {
     "title": "Ban on Chinese cars makes US auto market envy of the world",
@@ -319,7 +339,7 @@
     "published": "2026-12-18T03:10:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 전기차 스타트업 스카우트 모터스 미국 공장에서 신형 아우디 차량 생산",
+    "title_ko": "폭스바겐, 스카우트 모터스 미국 공장에서 신형 아우디 생산",
     "translated": true,
     "summary_ko": "두 브랜드 모두 폭스바겐 그룹이 소유하고 있으며, 폭스바겐 그룹은 독일 자동차 제조업체의 턴어라운드 계획의 일환으로 앞으로 몇 년 동안 미국에서의 입지를 확대할 계획입니다.",
     "companies": [
@@ -328,7 +348,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "msn.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "폭스바겐 그룹이 신형 아우디 차량을 스카우트 모터스 미국 공장에서 생산한다.",
+     "두 브랜드는 폭스바겐 그룹 소유로 미국 시장 확대를 위한 전략이다."
+    ]
    }
   ]
  },
