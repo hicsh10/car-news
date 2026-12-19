@@ -1,21 +1,74 @@
 {
- "updated": "2026-12-19T07:33:39.564424+09:00",
+ "updated": "2026-12-19T10:43:24.796939+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[속도내는 자율주행 시대 ②] 테슬라·벤츠 한국 공략…자율주행 안방 경쟁 막 올랐다",
-    "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103396",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSHM5NXF5ODlPY2xud3lXS191b19mN0NpeFU4MzY2VHh4dEVVZlNJTEdFWlJheDE5bTI0V3hjYU14QXkxRlFGdlJ3aURsNzJXNEthNmFnMWp2SzlxT1M4MkFJWEZaWjhiSkZRTg?oc=5",
-    "source": "뉴시안",
-    "published": "2026-12-19T06:50:14+09:00",
+    "title": "[산업의 미래를 비추다, 디스플레이⑤] 자동차의 새로운 격전지, 대시보드",
+    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322182",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRW5KNkN1QzM2TUZ2c3NXZEZhR09GbU85TC0zZURkMm54V3UzV3VhTndwb1UtbkphT2JpTkJnMWFob1VJMlktVGpJa3ZxOEQ1R3BsUWxrRHZyalZ1amhpOEcwV042TkdnTmc?oc=5",
+    "source": "월요신문",
+    "published": "2026-12-19T08:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "wolyo.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
+    "link": "https://www.hankyung.com/article/202612189145i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZ3FNMm8yYS1lWXRhaFJ6aFhnejlRZi1kOWpXaTU4WXpwWUJGMzJaZmQ4ZFRMSnN2SHFvNnI2WEpmN2VvOGtLZzQ4eVZ0YW1RWmtOZkcxdXhKUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-19T08:00:04+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "테슬라",
-     "벤츠"
+     "현대차그룹"
     ],
     "topic": "자율주행·SW",
-    "domain": "newsian.co.kr",
+    "domain": "hankyung.com",
+    "coverage": 2
+   },
+   {
+    "title": "기아, 전기밴 PV5 칠레 이어 콜롬비아 출격 채비…남미 PBV 시장 공략 가속",
+    "link": "https://theguru.co.kr/news/article.html?no=111224",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUHRQbHoyeFpYMG9sR0FGNW1RQ2tlOHVCcUFEZlh2eXRxR3RGMlUyNS1ZNWR4M2thSzZPSXVCb1UxVVNhMmozWUtvc0pKU193Y1NsSG8tLXEtQll0b2c?oc=5",
+    "source": "더구루",
+    "published": "2026-12-19T07:55:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "그룹14, 美 배터리 소재 공장 완공 초읽기…내년 중반 상업 생산 돌입",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111279",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbGpBaGF4NHAwZ1ZxYU1tWlppcVR6UENNQUUxOGtNX0c3VkxWOFY0ekJmRHJrWF93X010dkFXemNkTERreTVJb0hleEFRT2owejNNNFhmNzctN3FOZTZmeUFqSQ?oc=5",
+    "source": "더구루",
+    "published": "2026-12-19T07:40:26+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "\"사람처럼 척척\"… 베테랑 기사처럼 움직이는 자율주행 택시",
+    "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003732",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOTNsSF84ZHdtUy1wT21TalFOTkU5RW9IcVg1eU9IRXpaMGU3T1R4WlR2TVdoN1BDTnpsaEI2cklQUnZyTWRGOExQMzdKVFZjZ2tsZUYxS2VGWjZZZ3p4LU96cW1Tb2YycDh4bVFjOFXSAXRBVV95cUxPODE5ZGpWSWoxTlNjLV8yQ1JTVTFsaHczRXpVdzdIQmpGSFExMTZReUpsX2FTWXpxdzVHUERVR3VfN2hCZHphOHBXR0xONkU5N294RWdqcEhqbVRJWENtdEVKbS1YZkhad0dMV2JLRUVtcnZ3VQ?oc=5",
+    "source": "IT조선",
+    "published": "2026-12-19T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "it.chosun.com",
     "coverage": 1
    },
    {
@@ -73,36 +126,6 @@
     "coverage": 1
    },
    {
-    "title": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아 - 전남일보|진일보",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095102",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZDRjSENCbmdUVmxZc2p5QmQ2Q3VmZmhmOW5TMDFMRE1uZGdqUmd6ZzdHcVcyNHRidVlZV2NBcTA4NUFUM2wteENMM2NnSnFRSTFmNnhGb1dhUTFNMjhjTkZBRkp2MFZ2QWJ3Y0taaw?oc=5",
-    "source": "전남일보|진일보",
-    "published": "2026-12-18T18:53:04+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "jnilbo.com",
-    "coverage": 1
-   },
-   {
-    "title": "디플러스 기아, 여전히 선수단에 수개월 치 급여 미지급",
-    "link": "https://www.kmib.co.kr/article/20261218500412",
-    "gnews": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1paFpNWXJvY2w3bndGbERtWXdZem1kVWlON1VISlVSaFJwOWQwSjZMdDlvSTlZdlplWWMxVk5ZazFXcTZSc2ZqMm1XSDFEZVp1dEFVdmFWalI?oc=5",
-    "source": "국민일보",
-    "published": "2026-12-18T18:38:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "kmib.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "AI 열풍의 불똥이 자동차로… 신차 가격 또 오르나?",
     "link": "https://www.autoview.co.kr/ko-kr/articles/102986",
     "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSbHhTUjNWUjlMMXo4aU8zR3pBOEt1OEp5d3FFMzJLWjA2OWNvWm1wWm1ZT2N1TzhWUHB4LUdhY1MyZGMxM1hHdk82b3dDQVpWMTBQUDFXS3VBWmp4?oc=5",
@@ -114,34 +137,6 @@
     "topic": "실적·판매",
     "domain": "autoview.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "[국제 이슈] 중국 전기차 공세에 흔들리는 일본 자동차 부품업계…‘계열의 벽’ 넘어 생존 모색",
-    "link": "https://www.freezine.co.kr/news/articleView.html?idxno=19043",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GTDVSdU9WaWRpNUVBWkpIbV9ncGUwQ05leERkMUV0RmZ4ZVV1ZHFQZDZDc0RDckNCRzdfNjRYMzFBdkotMWVrVjlad1dpTzJfQkhoUl95S1dKSEItZV91Nlk1RkQ4d182anNfNQ?oc=5",
-    "source": "프리진경제",
-    "published": "2026-12-18T17:02:50+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "freezine.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 커스터머 GT 레이싱 진출",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-customer-gt-racing-entry",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs4X0hGRXJ3NmhNazg4VlRsbTZrdXg0NHR5UElJSlE5QzB2NVRSNFZUY2FUZHViTWhQRTVXNVFfNXZfNWFEZWU3a3BHRV8wTEFGYkFMTEx0bWZmVVlmcGp6NWMxS3hrNkxVQXJFNFlEUEJkRjFCTm55MUphRWZRdVNVS0tzUkZVdXF2RWszNlJ3UQ?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-18T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 6
    }
   ],
   "global": [
@@ -156,16 +151,16 @@
     "title_ko": "무디스 폭스바겐 신용 전망 부정적 하향",
     "translated": true,
     "summary_ko": "평가 기관은 Baa1 등급을 확인하고 수익성 저하, 잉여현금흐름 압박 및 중국 판매 부진을 언급합니다.",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "usmuslims.com",
-    "coverage": 2,
     "points": [
      "무디스 폭스바겐 신용 전망을 안정적에서 부정적으로 낮췄다.",
      "폭스바겐 2026년 영업 실적 악화로 등급 하향 가능성 경고했다."
-    ]
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "실적·판매",
+    "domain": "usmuslims.com",
+    "coverage": 2
    },
    {
     "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
@@ -178,16 +173,16 @@
     "title_ko": "현대차 신형 싼타페 하이브리드, 효율성 향상 및 전기차 확장 계획 발표",
     "translated": true,
     "summary_ko": "신형 싼타페는 현대자동차의 차세대 하이브리드 시스템을 적용한 최초의 중형 SUV로서 이전 모델보다 효율성도 향상되었습니다. 새로운 하이브리드 시스템에는 엔진에 통합 구동 모터가 포함되어 있습니다.",
+    "points": [
+     "현대차는 신형 싼타페 하이브리드를 출시하며 차세대 하이브리드 시스템을 적용해 효율성 향상했다.",
+     "2027년 상반기 싼타페 확장형 EV를 통해 전기차 시장 진출을 확대할 계획이다."
+    ],
     "companies": [
      "현대차"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "현대차는 신형 싼타페 하이브리드를 출시하며 차세대 하이브리드 시스템을 적용해 효율성 향상했다.",
-     "2027년 상반기 싼타페 확장형 EV를 통해 전기차 시장 진출을 확대할 계획이다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Ford CFO Says AI Being Used Extensively Within Automaker",
@@ -200,16 +195,16 @@
     "title_ko": "포드 CFO, AI 자동차 제조 전 분야 활용 중",
     "translated": true,
     "summary_ko": "포드 CFO인 셰리 하우스(Sherry House)는 인공지능이 차량 개발부터 생산, 기타 용도에 이르기까지 자동차 제조업체 전반에 걸쳐 광범위하게 사용되고 있다고 말합니다.",
+    "points": [
+     "포드 CFO 셰리 하우스는 AI가 자동차 제조 전 분야에서 광범위하게 사용되고 있다고 밝혔다.",
+     "AI는 차량 개발부터 생산까지 다양한 용도로 활용되고 있다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": "자율주행·SW",
     "domain": "fordauthority.com",
-    "coverage": 1,
-    "points": [
-     "포드 CFO 셰리 하우스는 AI가 자동차 제조 전 분야에서 광범위하게 사용되고 있다고 밝혔다.",
-     "AI는 차량 개발부터 생산까지 다양한 용도로 활용되고 있다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Ban on Chinese cars makes US auto market envy of the world",
@@ -321,44 +316,43 @@
     "coverage": 6
    },
    {
-    "title": "US set to ban Chinese cars despite fears it will backfire",
-    "link": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
-    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T08:59:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
-    "translated": true,
-    "summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
-    "points": [
-     "미국 상원은 국가 안보 문제를 이유로 중국산 자동차 수입을 2042년까지 금지하는 법안을 통과시켰다.",
-     "법안은 미국 내에서 중국산 자동차의 판매와 수입을 전면 금지하는 내용을 담고 있다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5",
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHFnaU9CQ0pGeVhzS1kwVXczMWFuX0E4UHVYOWtsX0RrUnE0SFZtN2NXRkJ6NE5PVFZlQzluVnhUS2R5RDRtYUNCMFMySkVHNnpRNFhsc0tucjNtU2toMjhudlNnMXdKcEVFQklvZHJFbFpkN1pza2d4Qjl5U2o5YmVIYnNNYmRUZlpJUHJobGRSNWIzM2tRedIBngFBVV95cUxNdUpOVUlwZTB3LVF2LUY3Rk5iTDZvZWpZTkZIeWpocGJQQzZVbURUZDcxMHdnYW54NUlxb2lDU2JWOFVDWm0yemxlSkRBT21mWTdnMkpGR1g2WU9CVms5czVGYzlrc0U4Z21nX05Kd2VKeXJlX0lSVFE5NHJ2V2pXOUU5VTk4UjV4cjliSmx5My0tMmsxZmZhX25DYW1Gdw?oc=5",
     "source": "CNBC",
-    "published": "2026-12-17T08:54:43+09:00",
+    "published": "2026-12-18T01:08:22+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "상원, 중국 자동차 미국 진출 금지 법안 통과",
+    "title_ko": "미 의회, 미국 내 중국산 차량 금지 법안 통과, 트럼프 대통령에게 전달",
     "translated": true,
-    "summary_ko": "상원은 중국 및 기타 외국 적과 관련된 연결된 차량과 기술을 제한하는 법안을 통과시켰습니다.",
-    "points": [
-     "상원은 2042년까지 중국 자동차 수입·판매·제조를 금지하는 법안을 승인했다.",
-     "법안은 중국 등 외국 기관 소유권을 25% 이상으로 제한하며 2029년까지 적용된다."
-    ],
+    "summary_ko": "2026년 커넥티드 차량 보안법(Connected Vehicle Security Act of 2026)으로 알려진 초당적 법안은 국내 자동차 산업에 있어 중요한 보호주의 조치를 의미합니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 11
+    "coverage": 9
+   },
+   {
+    "title": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
+    "link": "https://www.reuters.com/business/finance/volkswagen-investors-challenge-porsche-piech-dynasty-over-succession-2026-12-17/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVcybGVNSENhdnZab0Z1OWpFbVRKdDRWdkZSUFhpdUhBcWo4RERzNFplTnZMc2RMQ0RQZzVaYTZhcWVXU0xqYkx2S2E5Mm5ST19tRWxwN05RY0ZpVkwwVmFTVjI2YzlqbjJEbEFOMmZsTW9uenNReWJxWXFMTHU1ODE3VVprdk93WlJpQmlPSmtFU0NXbHRmTzE2TXJMUDhwMC1xMWY1Qzhta3ZoamFkUmFKQXA5c3RtYUtvR1dn?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T21:06:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "폭스바겐 투자자, 포르쉐-피에히 왕조 계승에 도전",
+    "translated": true,
+    "summary_ko": "폭스바겐 투자자들은 유럽 최대 규모의 포르쉐와 피에히 가문에 대한 압력을 강화하고 있습니다.",
+    "points": [
+     "폭스바겐 투자자들이 포르쉐-피에히 가문 계승 문제에 개입했다.",
+     "투자자들이 유럽 최대 자동차 기업의 경영권 분쟁에 관심을 보이고 있다."
+    ],
+    "companies": [
+     "폭스바겐",
+     "포르쉐"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
    }
   ]
  },
