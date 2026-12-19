@@ -151,7 +151,7 @@
     "published": "2026-12-19T16:09:05+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "엔진 결함 리콜을 다루는 유일한 자동차 제조업체는 GM이 아니다",
+    "title_ko": "다수 자동차 업체, 엔진 결함 리콜 대응 중",
     "translated": true,
     "summary_ko": "GM L87 엔진 리콜은 비용이 많이 들고 미완성인 반면, Toyota, Ford 및 Stellantis는 자체 엔진 고장 리콜에 직면해 있습니다. 이것은 이제 점점 더 큰 문제가 되고 있습니다.",
     "companies": [
@@ -159,7 +159,11 @@
     ],
     "topic": null,
     "domain": "gmauthority.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "토요타, 포드, 스텔란티스도 자체 엔진 고장 리콜에 직면해 있다",
+     "GM의 L87 엔진 리콜은 비용이 많이 들고 미완성 상태이다"
+    ]
    },
    {
     "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
@@ -169,13 +173,17 @@
     "published": "2026-12-19T12:33:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 JAC, 브레이크 페달 결함으로 Maextro EV 25,000대 이상 리콜",
+    "title_ko": "중국 JAC, 브레이크 페달 결함으로 Maextro EV 2만5천대 리콜",
     "translated": true,
     "summary_ko": "중국 자동차 제조사 JAC는 규제 당국이 자동차의 브레이크 페달 브래킷에서 구조적 설계 결함을 발견한 후 Maextro 럭셔리 브랜드 전기 자동차 25,321대를 리콜했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "JAC가 브레이크 페달 브래킷 결함으로 Maextro EV 25,321대를 리콜했다.",
+     "규제 당국이 구조적 설계 결함을 발견해 리콜 조치가 이루어졌다."
+    ]
    },
    {
     "title": "Subaru’s next electric SUV looks ready to get dirty",
@@ -185,7 +193,7 @@
     "published": "2026-12-19T03:42:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스바루의 차세대 전기 SUV는 더러워질 준비가 되어 있다",
+    "title_ko": "스바루, 새로운 전기 SUV 출시 준비 중",
     "translated": true,
     "summary_ko": "Subaru의 E-아웃백(Trailseeker)은 최대 375마력, 상시 4륜 구동, 지상고 211mm(미국의 경우 8.5인치), 최대 526km(327마일)를 제공하는 듀얼 모터 파워트레인을 갖추고 있습니다.",
     "companies": [
@@ -193,7 +201,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "스바루는 E-Outback(Trailseeker)를 통해 전기 SUV 시장 진출을 확대하고 있다.",
+     "새로운 전기 SUV는 오프로드 성능과 견고한 4륜 구동 시스템을 갖춘 것으로 보인다."
+    ]
    },
    {
     "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
