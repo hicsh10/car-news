@@ -1,18 +1,57 @@
 {
- "updated": "2026-12-20T02:59:05.846318+09:00",
+ "updated": "2026-12-20T05:57:43.420382+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中전기차 질주하는 한국…미국은 2042년까지 차단, 왜?",
-    "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312703",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTjJDN2tOaHhId2dxTFZLTjFiaU5MRmRMeWhfRFJIRjVpMmNlNVp4VWZINDU0cHNOUGZrZ2hoZXU0NUtfTW1ac1R3QnE1M2l6Z3RYMWphanhNYlJQUGZ4X3IyLU54SE56MnBicENn?oc=5",
-    "source": "더스쿠프",
-    "published": "2026-12-20T00:17:27+09:00",
+    "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이 교착",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026121917084889360c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjFNMGMxRDFCSUpieWZtWmc4dWU0V1E3ekNRX2lNSTkxcjRnQ1d0WmxoMlVSVEEtajVFOUZrVE5JeTZLbHdvckxRRXlpNUd6N1RuaTVSS1htYlZOU2s3QVI4VFh0NW5peS1ZQU1CM09TdTNuZ0NnRlhrUDlpVUlKUkVn?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-20T05:35:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 사용후 배터리, 농가·가정 에너지 저장고로",
+    "link": "https://www.ytn.co.kr/_ln/0115_202612200453416391",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WS2JMNTZ1aUxDRUJkWlZmM3UxdG13Vml0UkVXc2s4bTlkeVF2SThBNjVwM2NNVTJtaThhR3gtTWdhRjZ6WUxIQzg0bWFKNU1iNVhGMXY1SDlrUE5EU2c?oc=5",
+    "source": "YTN",
+    "published": "2026-12-20T04:53:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "thescoop.co.kr",
+    "domain": "ytn.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미 의회, 중국산 커넥티드 차량 2042년까지 전면 차단… 한국 자동차 업계엔 기회이자 리스크",
+    "link": "https://www.youthassembly.kr/news/1078023",
+    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZFF5UUNGajAxMy1ZcTZnN18wSnkySjRjc1lLbW9MdXdCRmd1VlFxRmFlM3NSbnIteWU1NjBFNURlMC1EaDhhaXFJOTNvcGY5dTM0?oc=5",
+    "source": "유스연합",
+    "published": "2026-12-20T02:57:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "youthassembly.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/6026818",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ObVNlWXRDejVldlJkZFY1WTVib1dhUWFpWXgwWUhaLXZBY2U5aUVGWVh6U2FOU2xxbDZ2RnV1YWRWNDZhVG9nUTdGWFU?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-20T00:27:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
@@ -57,19 +96,6 @@
     "coverage": 1
    },
    {
-    "title": "광주에 자율주행차 1천대 투입… 2027년 무인화 기술 완성",
-    "link": "https://www.k-today.com/news/articleView.html?idxno=11203",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wc29wWUZVRkNwWWVvNDVsYUtHaFV6RFlVVXIycGJmQ3hHa2tuUVZiRmFfY2FXYkI4aF9JbW5BSV9PcG41eU1kLV9vcERCUk5uTGxnMlFXa09kRGstTlBZdUUybm5ReEYz?oc=5",
-    "source": "오늘의한국",
-    "published": "2026-12-19T21:58:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "k-today.com",
-    "coverage": 1
-   },
-   {
     "title": "현대차·기아, 실적 회복할 수 있을까…북미·유럽 `영업 베테랑` 중용에 쏠린 관심",
     "link": "https://www.ddaily.co.kr/page/view/2026121811025309968",
     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQmpVYVVoOUd3LVljVlVlbkJLVXZKZjFQdDhXMDEzWUtjelhsRUhsY3cxNkpwZXc2M1N3bjNJV0pZQ0hnN2RwbEhtNHJrOUtYTFlIRmotMEMwZFpqU0NRdHk1NDY?oc=5",
@@ -99,32 +125,6 @@
     "coverage": 1
    },
    {
-    "title": "전기차의 부상과 국내 자동차산업의 현주소",
-    "link": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000208528&pg=&pp=&issus=O",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVl5Y1VnYXI0ZGt5bFgtQmE1VlZzdG92WTNTZmZnYnQxY0JkNURCeFZ5WWFyVHh0WmNvR1ZKODhCLXJwaG9HSUZxNmxoY2k5aUYxQ2I0UnRBUkVrRkhsOE9pLUNVSzJZd1NxYVVaaUVqd3hSeW1PVDVEcHRLQUo4cA?oc=5",
-    "source": "KDI 경제교육정보센터",
-    "published": "2026-12-19T04:17:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "eiec.kdi.re.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/all/5991363?Stab=all&Brand=&Model=&HeadText=&NewsGroup=&searchKey=subj&searchWord=&Punit=10&useOldData=&page=0&pcUse=y",
-    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeG1GM2huaXVab0xwNXo1Ty1scl9qQlNlX3NtU1ZmbDdhQ2RVeWc1RjFqNXNLYjZTWVRxelg2eS1mRTd5NEJ5Y2xKOGNkd2lUeDR4RF9HSENPVS1uWVJSYm1jWFRpeVVBX1ZtUDNCeWFLRVN3ZVBvbWtVMDJreFR0aVZBdTN0anR6ck5UakQ5QUFycUVMbFlJRmUxRlZ4NEF2RmpfM2R1WVhfZ29oT04yWTlsTzRmZk95VXhQQnA2cHFUczRqaDB4bnVyNUtzZ0R6RTBDZ1hDWUpULTRzUWJJUw?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-19T00:12:21+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
     "title": "현대차, 커스터머 GT 레이싱 진출",
     "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-customer-gt-racing-entry",
     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs4X0hGRXJ3NmhNazg4VlRsbTZrdXg0NHR5UElJSlE5QzB2NVRSNFZUY2FUZHViTWhQRTVXNVFfNXZfNWFEZWU3a3BHRV8wTEFGYkFMTEx0bWZmVVlmcGp6NWMxS3hrNkxVQXJFNFlEUEJkRjFCTm55MUphRWZRdVNVS0tzUkZVdXF2RWszNlJ3UQ?oc=5",
@@ -142,46 +142,60 @@
   ],
   "global": [
    {
-    "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
-    "link": "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-19T12:33:43+09:00",
+    "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
+    "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-20T02:00:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 JAC, 브레이크 페달 결함으로 Maextro EV 2만5천대 리콜",
+    "title_ko": "마감일이 다가옴에 따라 캐나다 자동차 부문에 대한 트럼프의 50% 관세 위협이 중단됨",
     "translated": true,
-    "summary_ko": "중국 자동차 제조사 JAC는 규제 당국이 자동차의 브레이크 페달 브래킷에서 구조적 설계 결함을 발견한 후 Maextro 럭셔리 브랜드 전기 자동차 25,321대를 리콜했습니다.",
-    "points": [
-     "JAC가 브레이크 페달 브래킷 결함으로 Maextro EV 25,321대를 리콜했다.",
-     "규제 당국이 구조적 설계 결함을 발견해 리콜 조치가 이루어졌다."
-    ],
+    "summary_ko": "트럼프 대통령이 첫 임기 중 무관세 대우를 허용하는 무역 협정에 서명했음에도 불구하고 미국은 2025년 4월부터 캐나다 자동차에 25%의 관세를 적용했습니다. 미국 콘텐츠에는 세금이 적용되지 않습니다.",
     "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "reuters.com",
-    "coverage": 2
+    "topic": "정책·규제",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
-    "title": "New York Nissan Dealer Sues Automaker for Trying To Expand Its Territory",
-    "link": "https://www.newsbreak.com/guessing-headlights-373736147/5079042864880-new-york-nissan-dealer-sues-automaker-for-trying-to-expand-its-territory",
-    "gnews": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbVZuNFB0MUQxZmVEd0lKMDNCZERERUhBYnRkV3VsLWc4eEZESmFMd2Y4cWlvSzYzNWhkZ0szNjNPRkdYN1BLRUZUVGZqYldYYUFOdFZkRFQyN1pSenJTVExKQkkwZ2U2Zk9mM04wRVpXaXdqV2FEVVBtVnd4bzY2bWRCaldickhMaXRUb2hvWW5wZzgxX2w0MVFCamM2NFhNX3EwUFZHSDZEc05oYVZwNktPYWFSckFaaXlOYlpOdDg4VUV6NUlRamY1YU9kM29vdGgzX1IwcFBsZw?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-19T10:01:57+09:00",
+    "title": "Oil Dipstick, Knobs, And The Gear Shifter: 5 Parts Automakers Replaced With Screens",
+    "link": "https://carbuzz.com/parts-automakers-replaced-with-screens/",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQ3JLcGJ5cU8wOWJqTUZnTzVodEdjY0tpM0RfTTM2VHBYNHBFYi13VXpGQXB1VHRhZUhWY3dkZGJqT0xWR0U4bV85LU1nd3I2bmdGRWw4bmxGUVktX2hSOGdUNTF2RkFmZU9N?oc=5",
+    "source": "CarBuzz",
+    "published": "2026-12-20T01:05:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산 딜러, 영역 확장 계획에 소송 제기",
+    "title_ko": "오일 계량봉, 손잡이 및 기어 시프터: 자동차 제조업체 5개 부품이 스크린으로 교체됨",
     "translated": true,
-    "summary_ko": "우리는 대부분의 자동차 대리점이 자신의 영역을 확장할 기회에 뛰어들 것이라고 생각합니다. 특히 그것이 현지 시장에서 더 큰 점유율을 차지한다는 것을 의미한다면 더욱 그렇습니다. 분명히, 하나의 닛산 ...",
-    "companies": [
-     "닛산"
-    ],
-    "topic": "신차·제품",
-    "domain": "newsbreak.com",
-    "coverage": 1,
+    "summary_ko": "계량봉부터 기어 선택기에 이르기까지 자동차 제조업체는 물리적 제어 장치를 화면으로 대체하고 있습니다. 다음은 현대 자동차에서 디지털화되는 5가지 부품입니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "carbuzz.com",
+    "coverage": 1
+   },
+   {
+    "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
+    "link": "https://gmauthority.com/blog/2026/12/gm-not-the-only-automaker-dealing-with-engine-failure-recalls/",
+    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0JjZ1E5ZlpiSi04YjdxYnRvZEh0aG05QjdwZ3IwRWRfZERMV3VUNnIwM0pYaENIQjc2VmZQS1YyMzhQVm9IN0NhaTJERXpmM2plYkdJa0l3U1FXNU0xTHZXNW1kOEZIMDVlZ1ZobnY5cU1QR3l1TlRjV29xelZvRWprdklTU2xzUEFyVlNiY0kwUG9ucXFfU1UwTlFxY1Bl?oc=5",
+    "source": "GM Authority",
+    "published": "2026-12-19T16:09:05+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "다수 자동차 업체, 엔진 결함 리콜 대응 중",
+    "translated": true,
+    "summary_ko": "GM L87 엔진 리콜은 비용이 많이 들고 미완성인 반면, Toyota, Ford 및 Stellantis는 자체 엔진 고장 리콜에 직면해 있습니다. 이것은 이제 점점 더 큰 문제가 되고 있습니다.",
     "points": [
-     "스타 닛산, 닛산 북미를 상대로 영역 확장 계획에 대한 소송 제기",
-     "400만 달러 투자한 시설 개조에 추가 비용 및 성능 저하 우려"
-    ]
+     "토요타, 포드, 스텔란티스도 자체 엔진 고장 리콜에 직면해 있다",
+     "GM의 L87 엔진 리콜은 비용이 많이 들고 미완성 상태이다"
+    ],
+    "companies": [
+     "GM",
+     "도요타",
+     "포드"
+    ],
+    "topic": null,
+    "domain": "gmauthority.com",
+    "coverage": 2
    },
    {
     "title": "Connecticut just turned its lampposts into EV chargers",
@@ -194,14 +208,14 @@
     "title_ko": "코네티컷 가로등 기둥에 EV 충전기 설치",
     "translated": true,
     "summary_ko": "Voltpost는 코네티컷 지역 9개 지역사회의 가로등 기둥을 레벨 2 EV 충전기로 전환했습니다. 오늘 EV 운전자가 연결할 수 있는 곳은 다음과 같습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
     "points": [
      "코네티컷 9개 지역의 가로등 기둥에 Voltpost의 EV 충전기가 설치되어 전기 공급을 활용해 굴착 작업 감소",
      "Bridgeport, Stamford, East Hampton 등 도로변 및 공원에 충전기 설치해 주차와 충전 기능 병행"
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "Subaru’s next electric SUV looks ready to get dirty",
@@ -245,7 +259,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
@@ -258,16 +272,34 @@
     "title_ko": "GM, 중국 공급망 이전 노력 완화",
     "translated": true,
     "summary_ko": "이 문제에 정통한 세 명의 소식통에 따르면 제너럴모터스(GM)는 공급업체들이 생산 시설을 중국에서 다른 곳으로 이전하도록 하는 노력을 완화하고 있다고 합니다.",
+    "points": [
+     "GM이 중국 공급업체 이전 노력을 줄인다고 소식통이 밝혔다.",
+     "공급망 철수 계획이 지연되며 전략 방향이 조정되고 있다."
+    ],
     "companies": [
      "GM"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "GM이 중국 공급업체 이전 노력을 줄인다고 소식통이 밝혔다.",
-     "공급망 철수 계획이 지연되며 전략 방향이 조정되고 있다."
-    ]
+    "coverage": 3
+   },
+   {
+    "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
+    "link": "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T20:30:25+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Toyota의 중국 JV, 50,000대의 전기 SUV에 주차 지원 소프트웨어 수정 예정",
+    "translated": true,
+    "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
@@ -280,16 +312,17 @@
     "title_ko": "스텔란티스 현금 소진, 투자자 불안 심화",
     "translated": true,
     "summary_ko": "피아트 크라이슬러(Fiat Chrysler)와 푸조 제조사 PSA의 합병을 통해 형성된 스텔란티스(Stellantis)의 가치는 현재 80억 달러에 불과하며, 이는 소규모 경쟁사인 르노보다 적습니다.",
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 3,
     "points": [
      "스텔란티스 현금 부족으로 투자자들이 자본 조달 필요성을 우려하고 있다.",
      "스텔란티스 가치 80억 달러로 르노보다 낮아 경쟁력 부족으로 비춰진다."
-    ]
+    ],
+    "companies": [
+     "스텔란티스",
+     "르노"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
    },
    {
     "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
@@ -302,57 +335,14 @@
     "title_ko": "미국 대사, 캐나다 자동차 관세 연기 가능성 언급",
     "translated": true,
     "summary_ko": "피트 훅스트라 캐나다 주재 미국 대사는 트럼프 행정부가 양국이 충분한 진전을 이룰 경우 캐나다 자동차에 대한 관세 인상 기한인 1월 1일을 연기할 수 있다고 말했습니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "apnews.com",
-    "coverage": 1,
     "points": [
      "미국 대사가 트럼프 행정부가 캐나다 자동차 관세 인상 기한을 1월 1일로 연기할 수 있다고 밝혔다.",
      "양국 간 협상이 충분히 진전된다면 관세 연기 조치가 가능하다고 전했다."
-    ]
-   },
-   {
-    "title": "Ban on Chinese cars makes US auto market envy of the world",
-    "link": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
-    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T04:46:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국산 자동차 금지로 미국 자동차 시장 세계 부러움",
-    "translated": true,
-    "summary_ko": "중국 자동차를 금지하는 미국 법안은 세계에서 가장 강력한 자동차 산업 경쟁에서 미국 자동차 공장과 근로자를 봉쇄할 것을 약속합니다.",
-    "points": [
-     "미국이 중국산 자동차 수입을 금지하는 법안을 발표했다.",
-     "이 법안은 미국 자동차 산업과 노동자에게 혜택을 주리라 약속했다."
     ],
     "companies": [],
     "topic": "정책·규제",
-    "domain": "reuters.com",
+    "domain": "apnews.com",
     "coverage": 1
-   },
-   {
-    "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-    "link": "https://www.msn.com/en-us/autos/buying/volkswagen-to-build-new-audi-vehicle-at-ev-startup-scout-motors-us-plant/ar-AA2jNgBy",
-    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNzdFejAwbzZJZUxQeEY1RWF1aGlXZkYxY2VJRmlZMmxja1ktLTBsRHdyRjZOaWdJTXcxaEpsT2d6RzNlUXhVYjV6clUtblI5eWdRTjY1SnFqekJXVVNxS0xXYnpNc2dvR0h6OFJqQmlTZmVBZHlMbUtkYXBPUdIBgwFBVV95cUxQMFNlNlVTeEhzdHh3dUdJMXN5bXVFa2t0M0RFQ3dtTTBmT0Q2SDR4Z3JwX0hRY0paMFBvelNvVmN6SGxvMEV6eUxtZzhYd0xOcG9oTjBOYm9NcXp1MUxtd3hGV2hyYXJVdFJLWXZiTmZ0MFZJeWlTX0VpakxfOGl0Y244aw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T03:10:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 스카우트 모터스 미국 공장에서 신형 아우디 생산",
-    "translated": true,
-    "summary_ko": "두 브랜드 모두 폭스바겐 그룹이 소유하고 있으며, 폭스바겐 그룹은 독일 자동차 제조업체의 턴어라운드 계획의 일환으로 앞으로 몇 년 동안 미국에서의 입지를 확대할 계획입니다.",
-    "companies": [
-     "폭스바겐",
-     "아우디"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "msn.com",
-    "coverage": 6,
-    "points": [
-     "폭스바겐 그룹이 신형 아우디 차량을 스카우트 모터스 미국 공장에서 생산한다.",
-     "두 브랜드는 폭스바겐 그룹 소유로 미국 시장 확대를 위한 전략이다."
-    ]
    }
   ]
  },
