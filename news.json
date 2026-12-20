@@ -1,52 +1,84 @@
 {
- "updated": "2026-12-20T11:55:15.907149+09:00",
+ "updated": "2026-12-20T17:54:04.370099+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[남기두의 눈] 8조5000억 상생안, 미래차 전환의 첫걸음 되길",
-    "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35592",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUExENEJOai0tZnplTkZWajlscW1NRXZXeUptYjNhZkgtaE00STVLaVNFamxlbzQzSXlqdDZKQkJySC1ZaWRZb1Jmblpsek92TmdqSThwd2QtQ2RxaHVMTXF3NENvWDR2eFFKYg?oc=5",
-    "source": "알티케이뉴스",
-    "published": "2026-12-20T11:21:25+09:00",
+    "title": "美 빗장에 中 자동차 공세 신흥시장으로…현대차·기아, 중남미 방어 총력",
+    "link": "https://www.etoday.co.kr/news/view/2662664",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZR0k0SXgxc29QLVpxRl9HQURrSm83T0c2MkFKT3dRa0gzYVJYZjhzdXdKMkZiay1YNEE3M3hCQ09WTEx1a2JncDdVQlpsWHg2R0F5cA?oc=5",
+    "source": "이투데이",
+    "published": "2026-12-20T17:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "현대차",
+     "기아"
+    ],
     "topic": null,
-    "domain": "rightknow.co.kr",
+    "domain": "etoday.co.kr",
     "coverage": 1
    },
    {
-    "title": "美 배터리 관세 변수 부상…K-배터리 업계 긴장 [위클리배터리]",
-    "link": "https://www.ddaily.co.kr/page/view/2026122000425352931",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDRXItOFpiTDRidzBWZDV1YlFjZlJfUHpQNm04SE9pQ0c2RUkxM2FyaEswQ0JfLWVNNXdTR2Nub1VSY1U1bDZWdXhZVmhfbGdscGU4eGRhaXZPZUE0cF9KMXBSbjA?oc=5",
-    "source": "디지털데일리",
-    "published": "2026-12-20T11:00:00+09:00",
+    "title": "현대차·기아, 해외 생산거점서도 중국차에 고전",
+    "link": "https://www.yonhapnewstv.co.kr/news/MYH202612201322484tj",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11a0UwNnlBRVN0NXFCU25tcnBXQVZNdGhISTZ6NXJsTS1JRFZqcmxyX1RjdXJmZXRiR3NJeDN4cU5jUGpjd1dmOF9zZmtmOWVhTy1qNFFIYklOV081d1pxQm1MeURwUTg?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-20T13:22:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "생산·공장",
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "팬톤 일체형 고속 무선 충전 맥세이프 보조배터리, PTPB-11, 10000mAh, 블루, 1개",
+    "link": "https://toss.im/_m/DCCwpBNe",
+    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0yVHd3YjNXM0lSSE1VNEhCMU1VajdxU21nQW9LWGxJcloxOTBLcG9INkNoOVJSZ3NpSG1UZGhRb2E?oc=5",
+    "source": "toss.im",
+    "published": "2026-12-20T13:02:55+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "ddaily.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "toss.im",
     "coverage": 1
    },
    {
-    "title": "현대차, 내년 모든 승용차 원격진단 도입…정비 대기시간 단축",
-    "link": "https://news.ikbc.co.kr/article/view/kbc202612200011",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jQ3RWUmt5QXgtWkJEWWJhNGVKY2ZfdXFkb1N1MU5iRmU1YVVqWmNqWU1fNVhUUXg3a0RZRVlNTnYxNFRuSVBCSUtvUkM5a3dXeDR3VUpWUG9iNHhueW1SRnh3?oc=5",
-    "source": "KBC광주방송",
-    "published": "2026-12-20T10:05:02+09:00",
+    "title": "광주 완성차-서부 소형모빌리티-동부 소재산업 특화 전남광주통합특별시, 미래 자동차산업 ‘삼각축’ 구축",
+    "link": "https://www.thekorea.kr/news/578882",
+    "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zOWhDSDlEcndlaTRtMDhjaVFaczBGcVZSQ2NPUmhwaU5aYWlScU5mZGFkRGJReEVEQ1V5ZUZDc0oyZWZzWDM0S1lsTQ?oc=5",
+    "source": "더코리아",
+    "published": "2026-12-20T11:54:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "로봇·모빌리티",
+    "domain": "thekorea.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 내년 全 차종 원격진단… 정비 대기 줄인다",
+    "link": "https://biz.chosun.com/industry/company/2026/12/20/CJGFUB535FCDLMNYDR6B5AS3II/",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNG1yWUE1M0lnU1JpX1pXMjgzYVVpQ0NJNXlIWTNuT2xta3FwcnRycnhVREh6STdLZjhwSVVjbmtzN3N4TDZ0bV9tc1BUOVd0a293UTk3Mm9taUZUVW05cGlPbXJEMERCX2ZKNE1tcU5GUFdfbXpJcnNHZVlmWUNzb1MteFjSAZgBQVVfeXFMT2dIUU5kRTZEd09HMGpvdVBFMzZqRlQyeWd3WlJHbWE4a3N2dzQzaUFoSllNWGswMzR1bEZGNVFBdlpXbi1obXZ1M3A3YjVDbWRsbXpHR19PeGJLMnBqMWFvUXBLUFFxOG03N25MS25Ya3ljSElJYWtTNUs4NkhiSFZoMENscDBHd3Bvemc5TUZXbXBUbTd6OVg?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-20T10:25:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "news.ikbc.co.kr",
-    "coverage": 5
+    "domain": "biz.chosun.com",
+    "coverage": 11
    },
    {
-    "title": "[2026 자동차시장 결산]결국 쏘렌토까지 밀어낸 모델Y…현대차 안방에 무슨 일이?",
+    "title": "[2026 자동차시장 결산]결국 쏘렌토까지 추월한 모델Y…현대차 안방에 무슨 일이?",
     "link": "https://www.khan.co.kr/article/202612200900001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZ9IBX0FVX3lxTE15bGlVb1o4bExwY0oyLVJaT2dCNVNiWlJCYy1XY0VqcVRkOV9xQmFoU0lSSDFDWUVzMEs2Q3pKemRndzY0RVI1VzNvSGhFZDhienNrVEtBX3pHbE1PRXFF?oc=5",
     "source": "경향신문",
     "published": "2026-12-20T09:00:00+09:00",
     "category": "domestic",
@@ -82,22 +114,7 @@
     "companies": [],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 완성차 계열 '중용 인사' 엇갈린 배경은",
-    "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315631",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMGFBWTRjMThtQUxXbHJ6RlQzektMMnY1N205bnZIdDFaRVVkazhFempzdXVRVklvR1EyZnVhMVBBVVQxUzlFSzRlNlN3NVJ4VlhHU0xMb0VfZDd1QVVBUEJlVEtQNTJ3?oc=5",
-    "source": "FETV",
-    "published": "2026-12-20T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "인사·경영",
-    "domain": "fetv.co.kr",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
@@ -112,23 +129,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "yna.co.kr",
-    "coverage": 6
-   },
-   {
-    "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
-    "link": "https://www.yna.co.kr/view/AKR20261219050500003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-20T06:31:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 2
+    "coverage": 7
    },
    {
     "title": "[로봇온사이트] 로봇 업계 '자동차 엔지니어 대거 고용' 이유는?",
@@ -146,50 +147,22 @@
   ],
   "global": [
    {
-    "title": "China’s biggest automaker BYD sues Jaguar Land Rover in UK to defend right to sell Ti7 SUV",
-    "link": "https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html",
-    "gnews": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOEtZd1B6Vk8zVEFNY21OTlRHOTdjZHpQZkY4ME9QMFRKV3FjZTc3ZGpkWWdwcjl6M1BVa3VrN05fanQ0bU9XMVFMRGtWZ3p1d2pFa0QzN0NFTW1hQ2IyZG81ZzZKRlNqR2VIQ0xiRHBjOWx4amdJZW5XYXd1eGpXN0JBaUdkc0RyMEY4YTdlcG1faHBDV3VuMlFhbmJjc25kaTN5cUo1U255c3V1UHBYS3I0V0FNa0JIX3VmT0Ytdmdja3VXd2FQWVM5ZTBfcUpCSmxlRzdyV2RQWkNodkhXMXJMWkpBZw?oc=5",
-    "source": "VnExpress International",
-    "published": "2026-12-20T10:12:00+09:00",
+    "title": "Ford Extends Access to $3 Billion Credit Facility as Automaker Adjusts Its Financial Strategy",
+    "link": "https://www.newsbreak.com/daxstreet-308709646/5080583947078-ford-extends-access-to-3-billion-credit-facility-as-automaker-adjusts-its-financial-strategy",
+    "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVm9FY3Y4MnRqUDJiUl9pS044Z3g3N2w2TGRHcFR2bUItZUdBTzlucDdvRGM1ak1mN0Vvck5lNlBKNEM5WXVsNnpMZnB3Q2dDVHM4eXZHbHlGcGpnNWlnemVZXzBoQm16bXcxeGdaY1lQVk8zX29OaHZXV2NoMGhkejlFNVBzbERMd1dFRU1qd2oxREdISkNKQ21XVnQ2N1p3SXVreWx4MjhZZFVJTVg0VVNqbUo0S3N4THVqUTI2V2RCN2JnSlR4b0NnUWFmQ3NBOFdBVU9jeGFwT2huZkNvd01WUlQ5Mzg?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-20T08:19:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 재규어랜드로버에 Ti7 SUV 디자인 침해 소송 제기",
+    "title_ko": "Ford는 자동차 제조업체가 재무 전략을 조정함에 따라 30억 달러 규모의 신용 시설에 대한 액세스를 확대합니다.",
     "translated": true,
-    "summary_ko": "중국 최대 자동차 제조사 BYD가 프리미엄 신에너지 SUV의 유럽 판매 금지를 촉발한 지적재산권 분쟁으로 영국에서 재규어랜드로버(JLR)를 고소했다.",
-    "points": [
-     "BYD, 재규어랜드로버의 디펜더 디자인 침해 주장으로 영국 특허 법원에 소송 제기했다.",
-     "네덜란드 법원이 Ti7 판매 금지 판결을 내리자 BYD가 법적 대응에 나섰다."
-    ],
+    "summary_ko": "Ford Motor Company는 기존 신용 시설을 통해 최대 30억 달러에 접근할 수 있는 기간을 연장하여 자동차 제조업체가…",
     "companies": [
-     "BYD",
-     "재규어랜드로버"
-    ],
-    "topic": "신차·제품",
-    "domain": "e.vnexpress.net",
-    "coverage": 4
-   },
-   {
-    "title": "From classics to concierge services, carmakers shift marketing gears to build long-term fan bases",
-    "link": "https://www.koreajoongangdaily.com/business/from-classics-to-concierge-services-carmakers-shift-marketing-gears-to-build-longterm-fan-bases/13030828",
-    "gnews": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnNEZDc1OEhmOGlKX0dUWkVYR29PcFdyTHdPME1CNHVuZHRRZzg2Z184dWNOQWVWUnF1RFZSVEdXNC1sSUtaclZoTjQ4X3hTcXZuWENjVDYtVXlwcW1MMWNkd25ZWm9JOUphTWxRM21xRHRjcTBxSzgzZHMwRVNhV1NBQktMMWh2ZlhMd1ZJSWh0Uk54OURQTzZyVmtKVDZYREd2ckt1WHp6RDNEaGkyeElmSVV1UE01ZXpRRTdvSWVUV3o5YVhZbkRJb096ZzhYWmthTVcybTZHbmQwVE9DQXVn?oc=5",
-    "source": "Korea JoongAng Daily",
-    "published": "2026-12-20T07:01:21+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "자동차 기업, 마케팅 전략 재편해 팬 기반 확대",
-    "translated": true,
-    "summary_ko": "구매 사이의 격차로 인해 브랜드와 구매자 간의 상호 작용이 제한됨에 따라 기업은 마음 속에 머물기 위해 방향을 바꾸고 있습니다.",
-    "points": [
-     "메르세데스-벤츠, 인천공항 면세점에 브랜드 공간 오픈했다.",
-     "현대차, N 브랜드 체험 팝업스토어 운영하며 과거 트로피 전시했다."
-    ],
-    "companies": [
-     "벤츠",
-     "현대차"
+     "포드"
     ],
     "topic": null,
-    "domain": "koreajoongangdaily.com",
-    "coverage": 1
+    "domain": "newsbreak.com",
+    "coverage": 2
    },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
@@ -202,20 +175,20 @@
     "title_ko": "스피커, 암호화폐로 첫 차 판매 완료",
     "translated": true,
     "summary_ko": "암호화폐를 사용한 최초의 구매는 W 그룹의 일원이 된 이후 Spyker의 새로운 장을 열었습니다. 네덜란드 브랜드가 디지털 결제 인프라를 고객 경험에 통합했기 때문입니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "motor1.com",
-    "coverage": 1,
     "points": [
      "스피커가 암호화폐로 첫 차량 판매를 성사시켰다.",
      "이번 판매는 W 그룹과의 협력으로 가능했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-20T02:00:14+09:00",
     "category": "global",
     "lang": "en",
@@ -316,6 +289,29 @@
     "coverage": 2
    },
    {
+    "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
+    "link": "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T02:08:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타 중국 JV, 5만대 전기 SUV 주차 지원 소프트웨어 수정",
+    "translated": true,
+    "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
+    "points": [
+     "토요타와 GAC의 합작사는 주차 브레이크 결함 수정을 위해 5만대 이상의 bZ3X 전기 SUV 소프트웨어를 수정할 예정이다.",
+     "주차 지원 시스템 결함으로 주차 브레이크 작동이 방해될 수 있는 문제가 발생했다."
+    ],
+    "companies": [
+     "도요타",
+     "GAC"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
     "link": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5",
@@ -338,23 +334,19 @@
     "coverage": 2
    },
    {
-    "title": "US set to ban Chinese cars despite fears it will backfire",
-    "link": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
-    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T12:24:31+09:00",
+    "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEhoT3dzbFRCc01PbWNQVnJvV1o5ZW5TUkJUZ0duX3RFbTdQMDlWRUt3eGl5eldWVlVReEdPZlF5akdaNTF1d2FYZ1RjSFZBQ1Rhekc5b3d5SHhKdVRiTkF1ekl5MndzSUN5OW9iNFdkcTdQcW13YzU2dHRwdEZVX3J6SnB1QmUxbFA3Qk5JNVI2MG5XNzdoR0hyU1dYdlBoQUhHcDVlcGJRb3pPM0xYY193?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-18T22:59:33+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 상원, 중국산 자동차 금지 법안 통과",
+    "title_ko": "자동차 판매 하락, 휘발유 가격 완화로 캐나다 소매 판매 냉각",
     "translated": true,
-    "summary_ko": "미국 상원은 국가 안보 문제를 이유로 최소 2042년까지 미국에서 중국산 자동차를 금지하는 법안을 만장일치로 통과시켰습니다.",
-    "points": [
-     "미국 상원은 국가 안보 문제를 이유로 중국산 자동차 수입을 2042년까지 금지하는 법안을 통과시켰다.",
-     "법안은 미국 내에서 중국산 자동차의 판매와 수입을 전면 금지하는 내용을 담고 있다."
-    ],
+    "summary_ko": "캐나다 소매 판매는 자동차 판매 감소와 휘발유 가격 하락으로 인해 4분기부터 연속적인 월별 감소세를 보일 것으로 예상됩니다.",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
+    "topic": "실적·판매",
+    "domain": "bloomberg.com",
     "coverage": 1
    }
   ]
