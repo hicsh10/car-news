@@ -176,13 +176,17 @@
     "published": "2026-12-20T22:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "영국 스포츠카 제조사 케이터햄(Caterham), 판매 부진의 원인은 엔화 탓",
+    "title_ko": "케이터햄, 엔화 약세로 인해 판매 부진",
     "translated": true,
     "summary_ko": "영국 스포츠카 제조사 케이터햄(Caterham)이 일본 엔화 약세로 인해 차량 가격이 너무 비싸졌다는 이유로 심각한 판매 부진을 겪었다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "telegraph.co.uk",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "케이터햄, 일본 엔화 약세로 인해 차량 가격 과도하게 비싸져 판매 감소",
+     "2022년 이후 엔화 가치 파운드 대비 25% 하락해 수출 비용 증가"
+    ]
    },
    {
     "title": "Transportation News: Airlines, Autos, Roads and Rails",
@@ -192,13 +196,17 @@
     "published": "2026-12-20T21:43:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "교통 뉴스: 항공, 자동차, 도로 및 철도",
+    "title_ko": "운송 산업 주요 뉴스 정리",
     "translated": true,
     "summary_ko": "CNBC.com은 항공, 자동차, 도로, 철도 등 운송 산업 뉴스와 화물, 트럭 운송, 물류 관련 업데이트를 다룹니다.",
     "companies": [],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "CNBC.com이 항공·자동차·도로·철도 등 운송 관련 뉴스를 다룬다.",
+     "화물·트럭 운송 및 물류 업데이트도 포함된다."
+    ]
    },
    {
     "title": "Some Automakers Want Chinese Cars Banned From America For Good",
@@ -228,7 +236,7 @@
     "published": "2026-12-20T12:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보자동차, 생존을 위해 청두와 겐트 공장을 하역",
+    "title_ko": "볼보자동차, 청두·겐트 공장 매각 통해 구조 조정",
     "translated": true,
     "summary_ko": "\"심각한\" 실존적 위기에 직면한 볼보 자동차는 두 개의 주요 제조 시설에 대한 통제권을 이전하여 시간을 벌고 있습니다.",
     "companies": [
@@ -236,7 +244,11 @@
     ],
     "topic": "생산·공장",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "볼보자동차가 청두·겐트 공장을 중국 파트너 지리에 매각하며 5억 8천만 달러 규모 구조 조정을 진행한다.",
+     "이번 매각은 중국 시장에서 경쟁력 있는 전기차 생산을 위한 효율적인 제조 기반 구축을 목표로 한다."
+    ]
    },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
@@ -286,13 +298,17 @@
     "published": "2026-12-19T07:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EV는 세금 공제 없이 휘발유 자동차보다 2,900달러 더 저렴할 수 있습니다.",
+    "title_ko": "EV 구입 비용, 휘발유 차량보다 2,900달러 저렴할 수 있어",
     "translated": true,
     "summary_ko": "새로운 연구에 따르면 세금 공제나 리베이트 없이도 EV를 2036~38년까지 동급 휘발유 자동차보다 구입 비용이 최대 2,900달러 더 저렴할 수 있는 것으로 나타났습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "EV 구입 비용이 2036~38년까지 휘발유 차량보다 최대 2,900달러 저렴할 수 있어",
+     "소형 전기 SUV의 가격은 13,000달러 이상 하락할 것으로 예상됨"
+    ]
    },
    {
     "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
@@ -302,7 +318,7 @@
     "published": "2026-12-19T06:41:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW는 Neue Klasse EV 출시로 또 다른 가솔린 자동차를 출시합니다.",
+    "title_ko": "BMW, 230i 가솔린 차량 중단 및 Neue Klasse EV 출시",
     "translated": true,
     "summary_ko": "BMW의 새로운 iX3는 Neue Klasse 기술과 디자인을 최초로 선보이는 제품입니다. 새로운 원통형 배터리 셀, 800V 전기 아키텍처를 포함한 BMW의 6세대 eDrive 시스템을 소개합니다.",
     "companies": [
@@ -310,7 +326,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BMW는 2027년 230i를 중단하고 2시리즈 쿠페 라인업에서 보급형 모델을 삭제했다.",
+     "신형 iX5 60 xDrive는 최대 464kW 충전 속도와 10분 만에 170마일 주행 거리 추가 기능을 갖췄다."
+    ]
    },
    {
     "title": "Connecticut just turned its lampposts into EV chargers",
