@@ -154,13 +154,17 @@
     "published": "2026-12-20T14:38:06+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일부 자동차 제조업체는 중국 자동차가 미국에서 영원히 금지되기를 원합니다.",
+    "title_ko": "중국 자동차 미국 내 영구 규제 요구",
     "translated": true,
     "summary_ko": "자동차 업계는 의회에 중국산 자동차에 대한 영구적인 규제를 촉구하고 있다. 중국 자동차 판매가 유럽에서 호황을 누리고 있다. 그런데 여기 미국에서는 중국산이 팔리더군요...",
     "companies": [],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "자동차 업계가 중국산 자동차에 대한 미국 내 영구 규제를 요청했다.",
+     "중국산 자동차가 유럽에서 호황을 맞고 있지만 미국에서는 판매가 부진하다."
+    ]
    },
    {
     "title": "Ford Extends Access to $3 Billion Credit Facility as Automaker Adjusts Its Financial Strategy",
@@ -339,7 +343,7 @@
     "published": "2026-12-19T01:50:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드가 에어백 배치 문제로 미국에서 34만3100대 이상의 머스탱을 리콜했다고 NHTSA가 밝혔다.",
+    "title_ko": "포드, 에어백 결함으로 미국 머스탱 34만3100대 리콜",
     "translated": true,
     "summary_ko": "포드자동차가 에어백 전개 결함으로 인해 미국에서 머스탱 차량 343,122대를 리콜한다고 미국 도로교통안전청(NHTSA)이 금요일 밝혔습니다. • 리콜 대상은…",
     "companies": [
@@ -347,7 +351,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "포드가 에어백 전개 결함으로 미국에서 343,122대 머스탱을 리콜한다.",
+     "NHTSA가 포드의 리콜 결정을 공식 발표한다."
+    ]
    }
   ]
  },
