@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-20T17:54:04.370099+09:00",
+ "updated": "2026-12-20T23:58:44.436391+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "광주發 로보택시 실험, 자율주행차 3000대로 전국 확대",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=376313",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aNTE0d1NtUGRFTVdFa3drZzlWbUNrYzRDOGhtN2p2aWhRVnhpUG9PUFBjTG4xdGtESlkzcFZKRC1VM3hCSV95ZHA1UjJib19fTzVXcF9FTzU0ZHVSNldidGtNLVhqcG1RN01LVNIBcEFVX3lxTE1wTUJqSS1JS05MOF9wUzgwSkdVbl9uQl9LOWdrdjI4RG5DN0l1Nnk3WWpucEZQU1JQT2s5d192Zmd4TUMwTWJmQnpHNTlkUDZaa1NkeV82V3RtZmhBaC1KQVh0dnZBbm9ScngzcWdJXzA?oc=5",
+    "source": "전기신문",
+    "published": "2026-12-20T18:33:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "electimes.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 내년 승용 전 차종에 원격 진단 확대…정비 대기 줄인다",
+    "link": "https://www.hani.co.kr/arti/economy/car/1292839.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbHZoakV6Mm9GUHhiRXlJZ0JINlJyWDBQQnpBMDMyWk83ZnJaRnlrNjJlLWJMNDY2MU1aLXFpWTBMZ3FTUndmUFk4UkhDSk9ucE9iM3NRb1daR0NmNldxLXpB?oc=5",
+    "source": "한겨레",
+    "published": "2026-12-20T18:32:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hani.co.kr",
+    "coverage": 14
+   },
+   {
+    "title": "[단독] \"3대 리스크 넘자\"…현대차그룹 조직 개편",
+    "link": "https://www.hankyung.com/article/2026122012491",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3N2NlT2duSXdIUXdlNlJ3TS1ScS1TN2NZTTl2WXRzQ0xjbURWenZGSm5Udnpyb1dHWkNaWndDNGNnSTQyTjR4RzVENmJxNnRWbDRYUEI5SUJrdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-20T18:19:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "신차 결함 맞지만 개발자 화웨이는 건들지마?···중국 당국 “페달 문제” 불구 화웨이는 언급 안해",
+    "link": "https://www.khan.co.kr/article/202612201709001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTnpELUdjbS1sZzNVb3Z0NEFLME9hckZSVF9hRmNtd1pETnczNVRlRTBfaThRTlpHMU1DRFA1dThnOGZ4NTFSc1FfMDdjcFhlcVRFY1FTSGplUdIBX0FVX3lxTE9ySkFDUm9HajNSNGlkUEEyblRCeHJPY0ZJYzF0LWNUX0NSTjRXMEI2UjloSDkxaFZwaGpPN1l1bVNjM3BSMGFqYmVYLVFXZWRjQWNmM1EwQlN1YU5yMnRJ?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-20T17:09:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
    {
     "title": "美 빗장에 中 자동차 공세 신흥시장으로…현대차·기아, 중남미 방어 총력",
     "link": "https://www.etoday.co.kr/news/view/2662664",
@@ -19,6 +75,19 @@
     "coverage": 1
    },
    {
+    "title": "바우아토 올인원 보조배터리, 10000mAh , 블랙, 1개",
+    "link": "https://toss.im/_m/92qEYJGe",
+    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1MSklnbjNtZ1BhMllVRzM0OUdoMWVJNHY2bEhGRXY1NmRjRU5yUUJDRmZvcFNLZDdHUnJKd1RIdDk?oc=5",
+    "source": "toss.im",
+    "published": "2026-12-20T15:57:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "toss.im",
+    "coverage": 1
+   },
+   {
     "title": "현대차·기아, 해외 생산거점서도 중국차에 고전",
     "link": "https://www.yonhapnewstv.co.kr/news/MYH202612201322484tj",
     "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11a0UwNnlBRVN0NXFCU25tcnBXQVZNdGhISTZ6NXJsTS1JRFZqcmxyX1RjdXJmZXRiR3NJeDN4cU5jUGpjd1dmOF9zZmtmOWVhTy1qNFFIYklOV081d1pxQm1MeURwUTg?oc=5",
@@ -32,48 +101,7 @@
     ],
     "topic": "생산·공장",
     "domain": "yonhapnewstv.co.kr",
-    "coverage": 3
-   },
-   {
-    "title": "팬톤 일체형 고속 무선 충전 맥세이프 보조배터리, PTPB-11, 10000mAh, 블루, 1개",
-    "link": "https://toss.im/_m/DCCwpBNe",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE0yVHd3YjNXM0lSSE1VNEhCMU1VajdxU21nQW9LWGxJcloxOTBLcG9INkNoOVJSZ3NpSG1UZGhRb2E?oc=5",
-    "source": "toss.im",
-    "published": "2026-12-20T13:02:55+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "toss.im",
-    "coverage": 1
-   },
-   {
-    "title": "광주 완성차-서부 소형모빌리티-동부 소재산업 특화 전남광주통합특별시, 미래 자동차산업 ‘삼각축’ 구축",
-    "link": "https://www.thekorea.kr/news/578882",
-    "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zOWhDSDlEcndlaTRtMDhjaVFaczBGcVZSQ2NPUmhwaU5aYWlScU5mZGFkRGJReEVEQ1V5ZUZDc0oyZWZzWDM0S1lsTQ?oc=5",
-    "source": "더코리아",
-    "published": "2026-12-20T11:54:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "로봇·모빌리티",
-    "domain": "thekorea.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 내년 全 차종 원격진단… 정비 대기 줄인다",
-    "link": "https://biz.chosun.com/industry/company/2026/12/20/CJGFUB535FCDLMNYDR6B5AS3II/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNG1yWUE1M0lnU1JpX1pXMjgzYVVpQ0NJNXlIWTNuT2xta3FwcnRycnhVREh6STdLZjhwSVVjbmtzN3N4TDZ0bV9tc1BUOVd0a293UTk3Mm9taUZUVW05cGlPbXJEMERCX2ZKNE1tcU5GUFdfbXpJcnNHZVlmWUNzb1MteFjSAZgBQVVfeXFMT2dIUU5kRTZEd09HMGpvdVBFMzZqRlQyeWd3WlJHbWE4a3N2dzQzaUFoSllNWGswMzR1bEZGNVFBdlpXbi1obXZ1M3A3YjVDbWRsbXpHR19PeGJLMnBqMWFvUXBLUFFxOG03N25MS25Ya3ljSElJYWtTNUs4NkhiSFZoMENscDBHd3Bvemc5TUZXbXBUbTd6OVg?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-20T10:25:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "biz.chosun.com",
-    "coverage": 11
+    "coverage": 4
    },
    {
     "title": "[2026 자동차시장 결산]결국 쏘렌토까지 추월한 모델Y…현대차 안방에 무슨 일이?",
@@ -115,37 +143,25 @@
     "topic": null,
     "domain": "yna.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
-    "link": "https://www.yna.co.kr/amp/view/AKR20261218164900003",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82atIBYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82ag?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-20T06:45:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 7
-   },
-   {
-    "title": "[로봇온사이트] 로봇 업계 '자동차 엔지니어 대거 고용' 이유는?",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111288",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BQ2tQbl9aN0E1b2xnZV8zLUY5ZVhxc3VnNENkVGFXTW1EUndEbzBqQXZBVG5xRmJaVF9ITVdOZzd1cEo3V25tNWdxb1c1VkpDSUtsMk56YVBNQ2NsenMtY0tPTQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-20T00:00:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "로봇·모빌리티",
-    "domain": "theguru.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Some Automakers Want Chinese Cars Banned From America For Good",
+    "link": "https://www.motor1.com/news/814446/automakers-chinese-cars-permanent-ban/",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pc0hPTGdGdzdUb1JkazAwY1J5cEgybUVkSUFDanVyYlE3TFBCVGJuOFRkeEpwOWlVbmZ0NVVzd1dzZ3NvY1Bfa3FPakdpSl9zMTF3a0RkSFNZZjlTZm5KM2M4OGoxNjdwM1dPVVVEcWNtTGtlYTVCdWwyaDJwQQ?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-20T14:38:06+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "일부 자동차 제조업체는 중국 자동차가 미국에서 영원히 금지되기를 원합니다.",
+    "translated": true,
+    "summary_ko": "자동차 업계는 의회에 중국산 자동차에 대한 영구적인 규제를 촉구하고 있다. 중국 자동차 판매가 유럽에서 호황을 누리고 있다. 그런데 여기 미국에서는 중국산이 팔리더군요...",
+    "companies": [],
+    "topic": null,
+    "domain": "motor1.com",
+    "coverage": 1
+   },
    {
     "title": "Ford Extends Access to $3 Billion Credit Facility as Automaker Adjusts Its Financial Strategy",
     "link": "https://www.newsbreak.com/daxstreet-308709646/5080583947078-ford-extends-access-to-3-billion-credit-facility-as-automaker-adjusts-its-financial-strategy",
@@ -157,16 +173,16 @@
     "title_ko": "포드, 30억 달러 신용 시설 이용 기간 연장",
     "translated": true,
     "summary_ko": "Ford Motor Company는 기존 신용 시설을 통해 최대 30억 달러에 접근할 수 있는 기간을 연장하여 자동차 제조업체가…",
+    "points": [
+     "포드는 30억 달러 신용 시설의 이용 기간을 2027년 4월 30일로 연장했다.",
+     "모든 대출의 만기일을 2029년 12월 31일로 연기하며 자금 조달 옵션을 유지한다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": null,
     "domain": "newsbreak.com",
-    "coverage": 2,
-    "points": [
-     "포드는 30억 달러 신용 시설의 이용 기간을 2027년 4월 30일로 연장했다.",
-     "모든 대출의 만기일을 2029년 12월 31일로 연기하며 자금 조달 옵션을 유지한다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
@@ -192,7 +208,7 @@
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-20T02:00:14+09:00",
     "category": "global",
     "lang": "en",
@@ -268,7 +284,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
@@ -290,7 +306,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
@@ -316,46 +332,22 @@
     "coverage": 1
    },
    {
-    "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
-    "link": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5",
+    "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
+    "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-343100-mustangs-us-over-airbag-deployment-issue-nhtsa-2026-12-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
     "source": "Reuters",
-    "published": "2026-12-19T01:35:51+09:00",
+    "published": "2026-12-19T01:50:09+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "GM, 중국 공급망 이전 노력 완화",
+    "title_ko": "포드가 에어백 배치 문제로 미국에서 34만3100대 이상의 머스탱을 리콜했다고 NHTSA가 밝혔다.",
     "translated": true,
-    "summary_ko": "이 문제에 정통한 세 명의 소식통에 따르면 제너럴모터스(GM)는 공급업체들이 생산 시설을 중국에서 다른 곳으로 이전하도록 하는 노력을 완화하고 있다고 합니다.",
-    "points": [
-     "GM이 중국 공급업체 이전 노력을 줄인다고 소식통이 밝혔다.",
-     "공급망 철수 계획이 지연되며 전략 방향이 조정되고 있다."
-    ],
+    "summary_ko": "포드자동차가 에어백 전개 결함으로 인해 미국에서 머스탱 차량 343,122대를 리콜한다고 미국 도로교통안전청(NHTSA)이 금요일 밝혔습니다. • 리콜 대상은…",
     "companies": [
-     "GM"
+     "포드"
     ],
     "topic": null,
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEhoT3dzbFRCc01PbWNQVnJvV1o5ZW5TUkJUZ0duX3RFbTdQMDlWRUt3eGl5eldWVlVReEdPZlF5akdaNTF1d2FYZ1RjSFZBQ1Rhekc5b3d5SHhKdVRiTkF1ekl5MndzSUN5OW9iNFdkcTdQcW13YzU2dHRwdEZVX3J6SnB1QmUxbFA3Qk5JNVI2MG5XNzdoR0hyU1dYdlBoQUhHcDVlcGJRb3pPM0xYY193?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-18T22:59:33+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "캐나다 소매 판매 연속 감소 예상",
-    "translated": true,
-    "summary_ko": "캐나다 소매 판매는 자동차 판매 감소와 휘발유 가격 하락으로 인해 4분기부터 연속적인 월별 감소세를 보일 것으로 예상됩니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "bloomberg.com",
-    "coverage": 1,
-    "points": [
-     "자동차 판매 감소와 휘발유 가격 하락으로 소매 판매 냉각 전망",
-     "4분기부터 월별로 연속적인 감소세가 예상된다"
-    ]
    }
   ]
  },
