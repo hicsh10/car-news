@@ -1,34 +1,106 @@
 {
- "updated": "2026-12-20T23:58:44.436391+09:00",
+ "updated": "2026-12-21T04:06:19.776098+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "광주發 로보택시 실험, 자율주행차 3000대로 전국 확대",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=376313",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aNTE0d1NtUGRFTVdFa3drZzlWbUNrYzRDOGhtN2p2aWhRVnhpUG9PUFBjTG4xdGtESlkzcFZKRC1VM3hCSV95ZHA1UjJib19fTzVXcF9FTzU0ZHVSNldidGtNLVhqcG1RN01LVNIBcEFVX3lxTE1wTUJqSS1JS05MOF9wUzgwSkdVbl9uQl9LOWdrdjI4RG5DN0l1Nnk3WWpucEZQU1JQT2s5d192Zmd4TUMwTWJmQnpHNTlkUDZaa1NkeV82V3RtZmhBaC1KQVh0dnZBbm9ScngzcWdJXzA?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-20T18:33:28+09:00",
+    "title": "[車산업 HOT 뉴스] 11월 자동차 수출액 2.8% 줄었지만…친환경차 누적 286억달러 ‘역대급’",
+    "link": "http://www.bizwnews.com/news/articleView.html?idxno=155804",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40R2tZRTduWEExV19SOWllVUthS0xmYTFJMVNDNVBMVi1xYVpDVzVtNFNhMHRaYTRoZmJUbEtURXhNZ01yWXJoV3MxZlRqakVTWlhDcFM4NlVZX1FsYVVjczE2WUNKN1hIaFE?oc=5",
+    "source": "비즈월드",
+    "published": "2026-12-21T02:39:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "bizwnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "美 신차 신뢰도 혼다 첫 1위…제네시스·현대차 순위 역전",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122020182568969a1f309431_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON3hDSXhMY2I0X2J0dEl6dUJzdUp6c2NhdktIYmhtYWJkMEw0bVR2WnUwaFVoMkFtN3lmZnZ4bXoxeVhDVVpEYTlMVW04bHg5M1VOY0l6R19kT2t2d21rVHhPdno5Um5yLWxtMFFVSVY2ZXdjS2NyOXRXVVBPNWgyMFNB?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-21T02:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "혼다",
+     "제네시스",
+     "현대차"
+    ],
+    "topic": "신차·제품",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 올해 美 신차 판매 190만대 돌파 전망…포드와 격차 13만대로",
+    "link": "https://mydaily.co.kr/page/view/2026121815060757489",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94WUNrdlQ1VHgyN2JsX2ptQzhQRUxYUklMdEFaV1lGS2lVYTJ5aUFvSHBuR0lfYVo4SERmcHRzRi16WV81TkdzLW84SDNRVURHbXkybzhSM0doX3ZJdWE0UQ?oc=5",
+    "source": "마이데일리",
+    "published": "2026-12-21T01:35:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹",
+     "포드"
+    ],
+    "topic": "실적·판매",
+    "domain": "mydaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자율주행 택시 호출부터 관리까지 한 번에",
+    "link": "https://www.chosun.com/special/special_section/2026/12/21/VAF26S3W6JGMXJERD3S5A667BM/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWdsYk1tMEJ3dWQ4Q3BxcW9uWWgtSG4xWk1UeGc4TmFldlVEOHlqS28wazE2MFN3TkFTQlRJclZtbDd0bXozbE9OcnZ6TFNYanluamRmRi1PRkVXZGRLcUZiQng0YWo2NEFEbkRwSEF6aDBoZDlQbFJFZVY3REtGZS1zV3pNaFdONDVZS1F3?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-21T00:35:41+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "자율주행·SW",
-    "domain": "electimes.com",
+    "domain": "chosun.com",
     "coverage": 1
    },
    {
-    "title": "현대차, 내년 승용 전 차종에 원격 진단 확대…정비 대기 줄인다",
-    "link": "https://www.hani.co.kr/arti/economy/car/1292839.html",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbHZoakV6Mm9GUHhiRXlJZ0JINlJyWDBQQnpBMDMyWk83ZnJaRnlrNjJlLWJMNDY2MU1aLXFpWTBMZ3FTUndmUFk4UkhDSk9ucE9iM3NRb1daR0NmNldxLXpB?oc=5",
-    "source": "한겨레",
-    "published": "2026-12-20T18:32:00+09:00",
+    "title": "“원격으로 車고장 파악”… 현대차, 全차종 확대",
+    "link": "https://www.donga.com/news/Economy/article/all/20261220/135233583/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mVkR6OU82ZjdYQ0hxNmVGWXlJd2Q0Q1M5M3RnWnk1eE5GRzRoNjBlY1hjNnBOOS0zM3l5MU5GS0hlcnpaSVNhWG53M0k2ZjMzRjhfVzVFbTNOYmxLeEVDZjVpb0V6ajNub0xzWi11S01HWG1mSVHSAWZBVV95cUxOQjQ1OUx5MUI3Qjl1UEdIb2FxNDZrZHF3WUR2TklYWGtiMkk5bDZzaTZhbmY3NXpWRnlVM0dJcDVpQzFudDc5VHVoQllfZ2hGM0xadlVwTEJhSVJ2blJyU0RXZl9pbnc?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-21T00:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": null,
-    "domain": "hani.co.kr",
-    "coverage": 14
+    "domain": "donga.com",
+    "coverage": 1
+   },
+   {
+    "title": "“전기차 배터리 데이터 제3자도 활용” 자보 보상업무에 적용?",
+    "link": "https://www.insweek.co.kr/news/articleView.html?idxno=73472",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92MkVNeGx3UFktMVRsa1BDV1hsNU56bWthdWFEU0Y1T21JSlB5Ykcyak9vVDJRRThuS3lFRzFHdmFDXzNSTmdBcElhR1hmTjQ4ZnFhSURhM1c5N3ZQcEp1R0dsR0R5SjJONU9r?oc=5",
+    "source": "보험신보",
+    "published": "2026-12-21T00:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insweek.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/3137502?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01QmlaTHp4bE9WVXktTVU3RWhPaWp4YnV4Z1lCRnBBSG9ib3p4T1h2RHlqdExVUmY0QlVRQXlHbmtvcGRYaTdGc1RJYkJFdDMtd2pNaExJVTRPb2Vndnc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-20T19:11:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
    },
    {
     "title": "[단독] \"3대 리스크 넘자\"…현대차그룹 조직 개편",
@@ -73,127 +145,15 @@
     "topic": null,
     "domain": "etoday.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "바우아토 올인원 보조배터리, 10000mAh , 블랙, 1개",
-    "link": "https://toss.im/_m/92qEYJGe",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1MSklnbjNtZ1BhMllVRzM0OUdoMWVJNHY2bEhGRXY1NmRjRU5yUUJDRmZvcFNLZDdHUnJKd1RIdDk?oc=5",
-    "source": "toss.im",
-    "published": "2026-12-20T15:57:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "toss.im",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 해외 생산거점서도 중국차에 고전",
-    "link": "https://www.yonhapnewstv.co.kr/news/MYH202612201322484tj",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11a0UwNnlBRVN0NXFCU25tcnBXQVZNdGhISTZ6NXJsTS1JRFZqcmxyX1RjdXJmZXRiR3NJeDN4cU5jUGpjd1dmOF9zZmtmOWVhTy1qNFFIYklOV081d1pxQm1MeURwUTg?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-20T13:22:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "생산·공장",
-    "domain": "yonhapnewstv.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "[2026 자동차시장 결산]결국 쏘렌토까지 추월한 모델Y…현대차 안방에 무슨 일이?",
-    "link": "https://www.khan.co.kr/article/202612200900001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZ9IBX0FVX3lxTE15bGlVb1o4bExwY0oyLVJaT2dCNVNiWlJCYy1XY0VqcVRkOV9xQmFoU0lSSDFDWUVzMEs2Q3pKemRndzY0RVI1VzNvSGhFZDhienNrVEtBX3pHbE1PRXFF?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-20T09:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "단종 소식에 몸값 뛴 사이버트럭…신차 가격도 넘어섰다 - 전남일보|진일보",
-    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095255",
-    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OZndsbXVGdnc3d2x3Ym5MRnFsdmFVbndPbTdWSVNRV1paQW96WEJpVWFGRVplRmRad2RCeFFIYlpUYTNGZWRXMjlmbG1UaGk3WDBTbm9XM0dHOVpKRjFkY0UzZGV2YzB6a2RoWXp3SQ?oc=5",
-    "source": "전남일보|진일보",
-    "published": "2026-12-20T08:34:33+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "jnilbo.com",
-    "coverage": 1
-   },
-   {
-    "title": "내년 실손보험료 8∼9% 오를 듯…업계, 자동차보험도 인상 추진",
-    "link": "https://www.yna.co.kr/view/AKR20261219036100002",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BczRaQWhuajJpZ1l1eXpuNVhuakhEVjd5Q190MmxXdnAtMjlRRjlQT1BnbXJuOHMtanEwLWM4MFgwRFpLd211cTVkdUMyRGphaUxWS0F2NFpUMlE?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-20T07:13:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 2
    }
   ],
   "global": [
-   {
-    "title": "Some Automakers Want Chinese Cars Banned From America For Good",
-    "link": "https://www.motor1.com/news/814446/automakers-chinese-cars-permanent-ban/",
-    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pc0hPTGdGdzdUb1JkazAwY1J5cEgybUVkSUFDanVyYlE3TFBCVGJuOFRkeEpwOWlVbmZ0NVVzd1dzZ3NvY1Bfa3FPakdpSl9zMTF3a0RkSFNZZjlTZm5KM2M4OGoxNjdwM1dPVVVEcWNtTGtlYTVCdWwyaDJwQQ?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-20T14:38:06+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 미국 내 영구 규제 요구",
-    "translated": true,
-    "summary_ko": "자동차 업계는 의회에 중국산 자동차에 대한 영구적인 규제를 촉구하고 있다. 중국 자동차 판매가 유럽에서 호황을 누리고 있다. 그런데 여기 미국에서는 중국산이 팔리더군요...",
-    "companies": [],
-    "topic": null,
-    "domain": "motor1.com",
-    "coverage": 1,
-    "points": [
-     "자동차 업계가 중국산 자동차에 대한 미국 내 영구 규제를 요청했다.",
-     "중국산 자동차가 유럽에서 호황을 맞고 있지만 미국에서는 판매가 부진하다."
-    ]
-   },
-   {
-    "title": "Ford Extends Access to $3 Billion Credit Facility as Automaker Adjusts Its Financial Strategy",
-    "link": "https://www.newsbreak.com/daxstreet-308709646/5080583947078-ford-extends-access-to-3-billion-credit-facility-as-automaker-adjusts-its-financial-strategy",
-    "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVm9FY3Y4MnRqUDJiUl9pS044Z3g3N2w2TGRHcFR2bUItZUdBTzlucDdvRGM1ak1mN0Vvck5lNlBKNEM5WXVsNnpMZnB3Q2dDVHM4eXZHbHlGcGpnNWlnemVZXzBoQm16bXcxeGdaY1lQVk8zX29OaHZXV2NoMGhkejlFNVBzbERMd1dFRU1qd2oxREdISkNKQ21XVnQ2N1p3SXVreWx4MjhZZFVJTVg0VVNqbUo0S3N4THVqUTI2V2RCN2JnSlR4b0NnUWFmQ3NBOFdBVU9jeGFwT2huZkNvd01WUlQ5Mzg?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-20T08:19:50+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 30억 달러 신용 시설 이용 기간 연장",
-    "translated": true,
-    "summary_ko": "Ford Motor Company는 기존 신용 시설을 통해 최대 30억 달러에 접근할 수 있는 기간을 연장하여 자동차 제조업체가…",
-    "points": [
-     "포드는 30억 달러 신용 시설의 이용 기간을 2027년 4월 30일로 연장했다.",
-     "모든 대출의 만기일을 2029년 12월 31일로 연기하며 자금 조달 옵션을 유지한다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "newsbreak.com",
-    "coverage": 2
-   },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
     "link": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
     "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RMS15Z0ZfWFBLV3FHMkUyanZkdm5COHdPYVlYZy1HNFFHRWNXdkl0RHdhYllBTXBjeWh3djBBQk81VDBNdDhZMnlXN29tNWpsLVZxbV85dlJUUTR0b01lTDIzaFUxN3QycVRDbXNfa1BSLXdGbV9UYkxR?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-20T02:01:24+09:00",
+    "published": "2026-12-20T23:05:12+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "스피커, 암호화폐로 첫 차 판매 완료",
@@ -206,6 +166,76 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "British sports carmaker Caterham blames Japanese yen for sales slump",
+    "link": "https://www.telegraph.co.uk/business/2026/12/20/british-sports-carmaker-caterham-blames-japanese-yen-sales/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWN6UklFWE9qMGl0SXRaZVE3SlZFVzd2VTJUejlMSm1XY3BPUFVjazROaV9JTzh1ZUZoeHN3c1pzUEdUQW9vcFB5dERUaDBfMDFlUVpxMmxoYmhiQ1JwdGZmWFI0QU5GY1lPUUsxdURtTGZmZlRGek5MdDdOYzBORkZmZ2JKM200QUoxU2ZNT0ZkNmFXeTY5ZnBmM0F2VHZubE5hQWNINnRWWmc?oc=5",
+    "source": "The Telegraph",
+    "published": "2026-12-20T22:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "영국 스포츠카 제조사 케이터햄(Caterham), 판매 부진의 원인은 엔화 탓",
+    "translated": true,
+    "summary_ko": "영국 스포츠카 제조사 케이터햄(Caterham)이 일본 엔화 약세로 인해 차량 가격이 너무 비싸졌다는 이유로 심각한 판매 부진을 겪었다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "telegraph.co.uk",
+    "coverage": 1
+   },
+   {
+    "title": "Transportation News: Airlines, Autos, Roads and Rails",
+    "link": "https://www.cnbc.com/transportation/",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jbHRpbzZkd3E2R09JM19aTmFlM0JuQmlycUw4c2R2QzJFUTlOeFlMclJFZndYd2h1bWRod25YMnVCMVFiN241UThGNVM?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-20T21:43:09+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "교통 뉴스: 항공, 자동차, 도로 및 철도",
+    "translated": true,
+    "summary_ko": "CNBC.com은 항공, 자동차, 도로, 철도 등 운송 산업 뉴스와 화물, 트럭 운송, 물류 관련 업데이트를 다룹니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "Some Automakers Want Chinese Cars Banned From America For Good",
+    "link": "https://www.motor1.com/news/814446/automakers-chinese-cars-permanent-ban/",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pc0hPTGdGdzdUb1JkazAwY1J5cEgybUVkSUFDanVyYlE3TFBCVGJuOFRkeEpwOWlVbmZ0NVVzd1dzZ3NvY1Bfa3FPakdpSl9zMTF3a0RkSFNZZjlTZm5KM2M4OGoxNjdwM1dPVVVEcWNtTGtlYTVCdWwyaDJwQQ?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-20T18:24:31+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 미국 내 영구 규제 요구",
+    "translated": true,
+    "summary_ko": "자동차 업계는 의회에 중국산 자동차에 대한 영구적인 규제를 촉구하고 있다. 중국 자동차 판매가 유럽에서 호황을 누리고 있다. 그런데 여기 미국에서는 중국산이 팔리더군요...",
+    "points": [
+     "자동차 업계가 중국산 자동차에 대한 미국 내 영구 규제를 요청했다.",
+     "중국산 자동차가 유럽에서 호황을 맞고 있지만 미국에서는 판매가 부진하다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+    "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOFVQZEF3X3YycG9TYnRyRU9vZW9zODdiUGhFbVJzS1dYNFBjNS1rYTdXZnZqSi15b0NrRlBHdUU0YTBfc0REeGdHWGxrLVRmU29POWRIX2xVbWFMNU1Ed2lkZHU3c1JHTkxab3d2dDFGcjVkZXdqbEU5WERMeVJjdWM2ck1LcmlhdzlycWtCMENsc3BNOS0yaWxMSXNNb0hZenlEb01oYzU0NWM?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-20T12:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보자동차, 생존을 위해 청두와 겐트 공장을 하역",
+    "translated": true,
+    "summary_ko": "\"심각한\" 실존적 위기에 직면한 볼보 자동차는 두 개의 주요 제조 시설에 대한 통제권을 이전하여 시간을 벌고 있습니다.",
+    "companies": [
+     "볼보"
+    ],
+    "topic": "생산·공장",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -249,6 +279,40 @@
     "coverage": 2
    },
    {
+    "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+    "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXgxVUszUnpJMlVEWU9XZnkwYVpsdWY4MWlYeFNRSGowSHhiZDFqTG00bFVFZ1hkS1hRLW9ybnotS2hwUERES01WemZLNFFKNVp5RExDNVJNaWR1ODMtMWx4dHQ4cGJPUDNVTzhhTVJ5TlV5eThEMDlCZzR3UE0yYjR5Mm1VVDVUMFBmMWtCbTFyRUNR?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-19T07:56:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EV는 세금 공제 없이 휘발유 자동차보다 2,900달러 더 저렴할 수 있습니다.",
+    "translated": true,
+    "summary_ko": "새로운 연구에 따르면 세금 공제나 리베이트 없이도 EV를 2036~38년까지 동급 휘발유 자동차보다 구입 비용이 최대 2,900달러 더 저렴할 수 있는 것으로 나타났습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
+    "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
+    "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
+    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVpMeDVCdFRTRmRwdnZ0VkRHV1AyZmFQQ05ta2tEY3F5cUhzMUFPRGtBeGVUUS1tVzZ4WUQ3anNJdmM2VDY3bkYwWk00M01ON1A0dzNhVWZxTHBxeGl2WS1yX0p6U2N2cUxMZDA0cFhKZlNqaGtuNldBSUdZbFVhZHpTMjNUanQ2SUE?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-19T06:41:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW는 Neue Klasse EV 출시로 또 다른 가솔린 자동차를 출시합니다.",
+    "translated": true,
+    "summary_ko": "BMW의 새로운 iX3는 Neue Klasse 기술과 디자인을 최초로 선보이는 제품입니다. 새로운 원통형 배터리 셀, 800V 전기 아키텍처를 포함한 BMW의 6세대 eDrive 시스템을 소개합니다.",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
     "title": "Connecticut just turned its lampposts into EV chargers",
     "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTJqa0lZTDMtWXVRV0F3V2prbHl6emVmaUIxRDgwNDd2SXpoRmQ1alR0SE1Dd2ZGWHhwWll3bEJYcWFwcy1uV2tCT0Z5OU1TZ3M3N1pQUG1BTmtIY2ZGMGhvWHFMcGF3QWVzTmNrdW40YTFwaUNvNkE3SDhhT0puU0gxYnI0SXU1WEVYbnBEOA?oc=5",
@@ -267,95 +331,6 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Subaru’s next electric SUV looks ready to get dirty",
-    "link": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
-    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckljNTdQUWY3QmxsamFPd250MWxMdnRlUE5VYzJnV2VuaDM2RWlGWmlZNldPdDFibXNTbXRSQmhMYVdKR0REc2RGT29WLURVUXRNaFc0UXY0dS1WeGp6NlhtdkVQUTJkLXdqY0RzLVJtZ1lNc3E2LUFnUnk2VFB0VEY1TWxaWG8yY1E?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-19T03:42:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스바루, 새로운 전기 SUV 출시 준비 중",
-    "translated": true,
-    "summary_ko": "Subaru의 E-아웃백(Trailseeker)은 최대 375마력, 상시 4륜 구동, 지상고 211mm(미국의 경우 8.5인치), 최대 526km(327마일)를 제공하는 듀얼 모터 파워트레인을 갖추고 있습니다.",
-    "points": [
-     "스바루는 E-Outback(Trailseeker)를 통해 전기 SUV 시장 진출을 확대하고 있다.",
-     "새로운 전기 SUV는 오프로드 성능과 견고한 4륜 구동 시스템을 갖춘 것으로 보인다."
-    ],
-    "companies": [
-     "스바루"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
-    "link": "https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTUUwRjk0S2E4MVBpdDE4Nk53akpuMVV1WE5QbmlHNXNkUXFNMlVTTUE3WVNUdlpWVnFtN3JRZzBBUUZKTWNuaW5Tdm8zX2phSkJaZ3gzWGhQdlAtaGg2NXpCNkRtTUVhN0RONGdQeEUtV3RPaDl1a05CZ0xnbk0?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-19T02:10:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "현대차 신형 싼타페 하이브리드, 효율성 향상 및 전기차 확장 계획 발표",
-    "translated": true,
-    "summary_ko": "신형 싼타페는 현대자동차의 차세대 하이브리드 시스템을 적용한 최초의 중형 SUV로서 이전 모델보다 효율성도 향상되었습니다. 새로운 하이브리드 시스템에는 엔진에 통합 구동 모터가 포함되어 있습니다.",
-    "points": [
-     "현대차는 신형 싼타페 하이브리드를 출시하며 차세대 하이브리드 시스템을 적용해 효율성 향상했다.",
-     "2027년 상반기 싼타페 확장형 EV를 통해 전기차 시장 진출을 확대할 계획이다."
-    ],
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
-    "link": "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-19T02:08:50+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타 중국 JV, 5만대 전기 SUV 주차 지원 소프트웨어 수정",
-    "translated": true,
-    "summary_ko": "토요타와 중국 국영 자동차 제조사 GAC의 합작 투자로 주차 브레이크 작동을 방해할 수 있는 결함을 제거하기 위해 50,000대가 넘는 bZ3X 전기 SUV의 소프트웨어를 수정할 예정입니다.",
-    "points": [
-     "토요타와 GAC의 합작사는 주차 브레이크 결함 수정을 위해 5만대 이상의 bZ3X 전기 SUV 소프트웨어를 수정할 예정이다.",
-     "주차 지원 시스템 결함으로 주차 브레이크 작동이 방해될 수 있는 문제가 발생했다."
-    ],
-    "companies": [
-     "도요타",
-     "GAC"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
-    "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-343100-mustangs-us-over-airbag-deployment-issue-nhtsa-2026-12-18/",
-    "gnews": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-19T01:50:09+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 에어백 결함으로 미국 머스탱 34만3100대 리콜",
-    "translated": true,
-    "summary_ko": "포드자동차가 에어백 전개 결함으로 인해 미국에서 머스탱 차량 343,122대를 리콜한다고 미국 도로교통안전청(NHTSA)이 금요일 밝혔습니다. • 리콜 대상은…",
-    "companies": [
-     "포드"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "포드가 에어백 전개 결함으로 미국에서 343,122대 머스탱을 리콜한다.",
-     "NHTSA가 포드의 리콜 결정을 공식 발표한다."
-    ]
    }
   ]
  },
