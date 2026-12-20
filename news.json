@@ -199,13 +199,17 @@
     "published": "2026-12-20T02:01:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Spyker는 Cryptocurrency를 위해 첫 번째 자동차를 판매했습니다.",
+    "title_ko": "스피커, 암호화폐로 첫 차 판매 완료",
     "translated": true,
     "summary_ko": "암호화폐를 사용한 최초의 구매는 W 그룹의 일원이 된 이후 Spyker의 새로운 장을 열었습니다. 네덜란드 브랜드가 디지털 결제 인프라를 고객 경험에 통합했기 때문입니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스피커가 암호화폐로 첫 차량 판매를 성사시켰다.",
+     "이번 판매는 W 그룹과의 협력으로 가능했다."
+    ]
    },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
