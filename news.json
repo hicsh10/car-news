@@ -158,7 +158,7 @@
     "published": "2026-12-21T05:34:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis의 상황은 점점 더 나빠지고 있습니다. 자동차 제조업체는 현금을 절약하기 위해 공급업체를 보류하고 있습니다.",
+    "title_ko": "스텔란티스, 현금 절약 위해 공급업체 지불 보류",
     "translated": true,
     "summary_ko": "Stellantis는 최근 상당히 부정적인 평판을 얻었으며 이러한 도전은 계속되는 것으로 보입니다. 이 문제에 정통한 소식통을 인용한 블룸버그 보고서에 따르면 회사는 현금을 절약하기 위해 특정 공급업체에 대한 지불을 연기하고 있는 것으로 알려졌습니다. 이러한 연기는 최소 4개의 공급업체에 영향을 미치며, 한 번의 개별 지불은 […]",
     "companies": [
@@ -166,7 +166,11 @@
     ],
     "topic": null,
     "domain": "autojosh.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "스텔란티스가 4개 이상의 공급업체에 지불을 연기해 5천만 유로 이상의 금액이 영향을 받았다.",
+     "2027년 초까지 지불 기간 연장을 요청하며 재무 안정성 강화를 위한 조치를 취하고 있다."
+    ]
    },
    {
     "title": "Telo Says Its Tiny Electric Pickup Has Less Than Half The Wiring Of An Average Car",
@@ -176,13 +180,17 @@
     "published": "2026-12-21T01:08:30+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Telo는 작은 전기 픽업의 배선이 일반 자동차의 절반 미만이라고 말합니다.",
+    "title_ko": "Telo, 전기 픽업 배선 길이 일반 자동차 절반 미만",
     "translated": true,
     "summary_ko": "미국 스타트업인 이 스타트업은 배선 길이를 줄이기 위해 3개의 구역 컨트롤러를 사용하는 새로운 \"반 구역 아키텍처\"를 채택했다고 밝혔습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Telo는 전기 픽업의 배선 길이가 일반 자동차의 절반 미만이라고 밝혔다.",
+     "Telo는 3개의 구역 컨트롤러를 사용해 배선 길이를 줄였다."
+    ]
    },
    {
     "title": "Ford Leads US Automakers in 2026 Recalls, Far Ahead of Stellantis",
@@ -192,7 +200,7 @@
     "published": "2026-12-21T00:08:13+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드, 2026년 리콜에서 미국 자동차 제조사 스텔란티스보다 훨씬 앞서 선두",
+    "title_ko": "포드, 2026년 리콜 수 미국 자동차 업체 중 가장 많아",
     "translated": true,
     "summary_ko": "2026년에 포드보다 더 많은 리콜을 발표한 미국 자동차 제조업체는 없습니다. 12월 16일 현재 NHTSA의 리콜 데이터에는 올해 100개의 포드 캠페인이 나열되어 있으며…",
     "companies": [
@@ -201,7 +209,11 @@
     ],
     "topic": null,
     "domain": "motorbiscuit.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드는 2026년 현재 100건의 리콜을 발표하며 스텔란티스를 크게 앞서다.",
+     "포드의 리콜은 소프트웨어 결함으로 인한 440만 대 차량 리콜을 포함한다."
+    ]
    },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
@@ -231,13 +243,17 @@
     "published": "2026-12-20T23:04:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "소문: 푸조는 805마력으로 다시 태어난 랠리 레이서를 현실로 만들 계획입니다.",
+    "title_ko": "푸조, 805마력 e-T16 랠리 레이서 생산 계획 추진",
     "translated": true,
     "summary_ko": "푸조가 805마력의 4륜 구동 e-T16 하이퍼 해치를 탑재할 계획을 세우고 있다는 소문이 돌고 있습니다.",
     "companies": [],
     "topic": null,
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "푸조가 805마력 4륜 구동 e-T16 하이퍼 해치를 정규 생산에 투입할 의도가 있다고 보도됨",
+     "e-T16 컨셉은 1,630kg 무게와 50:50 무게 배분으로 경주용 강성을 갖췄다"
+    ]
    },
    {
     "title": "Transportation News: Airlines, Autos, Roads and Rails",
@@ -289,13 +305,17 @@
     "published": "2026-12-20T05:00:08+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "의회, 중국 자동차 판매 금지 승인, 트럼프 최종 승인 기다리는 중",
+    "title_ko": "미국 의회, 중국 자동차 판매 금지 승인",
     "translated": true,
     "summary_ko": "커넥티드 차량 보안법(Connected Vehicle Security Act) 규정은 2027년에는 소프트웨어에 적용되고 2030년에는 대부분의 하드웨어에 적용되어 자동차 제조업체가 연결된 구성 요소를 공급하는 방식을 재편합니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 의회가 중국 자동차 수입 금지 조치를 승인했다.",
+     "2027년부터 소프트웨어에, 2030년에는 대부분 하드웨어에 적용된다."
+    ]
    },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",

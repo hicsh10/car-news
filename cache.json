@@ -45,7 +45,15 @@
 "summary_en": "No automaker in the US has issued more recalls in 2026 than Ford. As of Dec. 16, NHTSA's recall data lists 100 Ford campaigns for the year, and the …",
 "title_ko": "포드, 2026년 리콜에서 미국 자동차 제조사 스텔란티스보다 훨씬 앞서 선두",
 "summary_ko": "2026년에 포드보다 더 많은 리콜을 발표한 미국 자동차 제조업체는 없습니다. 12월 16일 현재 NHTSA의 리콜 데이터에는 올해 100개의 포드 캠페인이 나열되어 있으며…",
-"url": "https://www.motorbiscuit.com/ford-leads-us-recalls-in-2026-with-99-campaigns-nearly-double-stellantis/"
+"url": "https://www.motorbiscuit.com/ford-leads-us-recalls-in-2026-with-99-campaigns-nearly-double-stellantis/",
+"ai": {
+"title": "포드, 2026년 리콜 수 미국 자동차 업체 중 가장 많아",
+"points": [
+"포드는 2026년 현재 100건의 리콜을 발표하며 스텔란티스를 크게 앞서다.",
+"포드의 리콜은 소프트웨어 결함으로 인한 440만 대 차량 리콜을 포함한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGtwUUNzSEFfRDFGb19HRVV5M25zak1MbGJ0RkdvbW1GQ0xLdlJ4NGR3RXMzZDVLSEJJOEdwc3FNYXZEYmhDYzFPREdDS25POGtMeGRkME1VZWhzRjB5bzhmNGY0dXl3TEtLYjVYdndOamZ1TTFZMWs0elNqVjVfRnVkSGVOWEY4UlR6LVNULXdZbHdDOXBtSERyTUhoc2NjVXRlYWdFSXNZMFVGR1V1YndBMGpOUjJtVGFBeFQtWlNRUQ?oc=5": {
 "t": "2026-12-21T07:58:18.572721+09:00",
@@ -53,7 +61,15 @@
 "summary_en": "Stellantis has recently faced significant negative publicity, and the challenges appear to be continuing. According to a Bloomberg report citing sources familiar with the matter, the company is reportedly delaying payments to certain suppliers in an effort to conserve cash. These postponements are said to affect at least four suppliers, with one individual payment exceeding […]",
 "title_ko": "Stellantis의 상황은 점점 더 나빠지고 있습니다. 자동차 제조업체는 현금을 절약하기 위해 공급업체를 보류하고 있습니다.",
 "summary_ko": "Stellantis는 최근 상당히 부정적인 평판을 얻었으며 이러한 도전은 계속되는 것으로 보입니다. 이 문제에 정통한 소식통을 인용한 블룸버그 보고서에 따르면 회사는 현금을 절약하기 위해 특정 공급업체에 대한 지불을 연기하고 있는 것으로 알려졌습니다. 이러한 연기는 최소 4개의 공급업체에 영향을 미치며, 한 번의 개별 지불은 […]",
-"url": "https://autojosh.com/things-just-going-from-bad-to-worse-for-stellantis-asthe-automaker-puts-suppliers-on-hold-to-save-cash/"
+"url": "https://autojosh.com/things-just-going-from-bad-to-worse-for-stellantis-asthe-automaker-puts-suppliers-on-hold-to-save-cash/",
+"ai": {
+"title": "스텔란티스, 현금 절약 위해 공급업체 지불 보류",
+"points": [
+"스텔란티스가 4개 이상의 공급업체에 지불을 연기해 5천만 유로 이상의 금액이 영향을 받았다.",
+"2027년 초까지 지불 기간 연장을 요청하며 재무 안정성 강화를 위한 조치를 취하고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTlhQ1UzVUcyY21sTHZRaGtQcGs5UUNyeU9EV2pMTUlXd18tVHZ3UXkyWGpoWVE5dndrZTlNY3ByZzIwUmJfdEZDZGtLWFo0Tk9icmRHTzd1ek1YUUduWnZNWTlQb1dwS3pNSWdEZWl4R3dEWDFPaEJHMzZlNFJFSFNhY0pFdHdEMEN5Vkh1NjUwbmdELVp1dXo4TnVRdFdw?oc=5": {
 "t": "2026-12-21T07:58:14.422773+09:00",
@@ -61,7 +77,15 @@
 "summary_en": "Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into …",
 "title_ko": "소문: 푸조는 805마력으로 다시 태어난 랠리 레이서를 현실로 만들 계획입니다.",
 "summary_ko": "푸조가 805마력의 4륜 구동 e-T16 하이퍼 해치를 탑재할 계획을 세우고 있다는 소문이 돌고 있습니다.",
-"url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/"
+"url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
+"ai": {
+"title": "푸조, 805마력 e-T16 랠리 레이서 생산 계획 추진",
+"points": [
+"푸조가 805마력 4륜 구동 e-T16 하이퍼 해치를 정규 생산에 투입할 의도가 있다고 보도됨",
+"e-T16 컨셉은 1,630kg 무게와 50:50 무게 배분으로 경주용 강성을 갖췄다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwdWJldXlIajFpQkJMY0xseElvbzBfZm9LYkNSWU8xdi1qUUFWbC1YTDZHMzEwak92Y2VBeWt6QW9nWWRjMElkVkhuUFFYMUxTck8wdDNueWd2QkVmQXZhUi1IbXBmUkdZWjZr0gFwQVVfeXFMTkp6UjFRUDRUVEc4VTVSYklxR2ZfUTQxZ0ZEamNpVk4xT1poWGY5eFphRzRodlBjX2p1X1YwZnhRSmdsVHVrendMdUZTeVJjbUhiX29iLXp5eGhaR3lSQUhQME1CdjhldUx4bU5NN3JPUg?oc=5": {
 "t": "2026-12-21T07:58:10.989814+09:00",
@@ -125,7 +149,15 @@
 "summary_en": "The American startup said it adopted a new “semi-zonal architecture” that uses three zone controllers to keep wiring length down.",
 "title_ko": "Telo는 작은 전기 픽업의 배선이 일반 자동차의 절반 미만이라고 말합니다.",
 "summary_ko": "미국 스타트업인 이 스타트업은 배선 길이를 줄이기 위해 3개의 구역 컨트롤러를 사용하는 새로운 \"반 구역 아키텍처\"를 채택했다고 밝혔습니다.",
-"url": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture/"
+"url": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture/",
+"ai": {
+"title": "Telo, 전기 픽업 배선 길이 일반 자동차 절반 미만",
+"points": [
+"Telo는 전기 픽업의 배선 길이가 일반 자동차의 절반 미만이라고 밝혔다.",
+"Telo는 3개의 구역 컨트롤러를 사용해 배선 길이를 줄였다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUjZUdHdaWW41UFVJaHRJNG0wdUNWaVNaaXREZUhUcVZKbVp6WGVYTEJCdTlTLUdKak5fVmtFSjIxcHVNbWptZE9wN2JRUXFIN0l2dW52WU9GQWpEdVQzMG5sNmFqNV9Oc2Jn?oc=5": {
 "t": "2026-12-21T04:06:56.758249+09:00",
@@ -280,7 +312,15 @@
 "summary_en": "Connected Vehicle Security Act rules hit software in 2027 and most hardware by 2030, reshaping how automakers source connected components.",
 "title_ko": "의회, 중국 자동차 판매 금지 승인, 트럼프 최종 승인 기다리는 중",
 "summary_ko": "커넥티드 차량 보안법(Connected Vehicle Security Act) 규정은 2027년에는 소프트웨어에 적용되고 2030년에는 대부분의 하드웨어에 적용되어 자동차 제조업체가 연결된 구성 요소를 공급하는 방식을 재편합니다.",
-"url": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/"
+"url": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/",
+"ai": {
+"title": "미국 의회, 중국 자동차 판매 금지 승인",
+"points": [
+"미국 의회가 중국 자동차 수입 금지 조치를 승인했다.",
+"2027년부터 소프트웨어에, 2030년에는 대부분 하드웨어에 적용된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHptaFJOdmFjWmFOOE1ybG1ON2tkXzNrQ3ZFQmZCaTV5UTRoSkk1VmxOVzd2NzJWT2lCMTA0ZjBWYTk1aFBpcFIzeWlBQTJpN3prbW82dEs0ZTNnTFlBcE5lT2VESk14OUp6d0xrYWdpdExucjBHQWNIMGUwWlJ2SDl6emtRbGp2ZG9jMnNQSlVqY1l6eWc?oc=5": {
 "t": "2026-12-20T23:59:14.744107+09:00",
