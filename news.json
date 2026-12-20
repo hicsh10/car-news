@@ -155,7 +155,7 @@
     "published": "2026-12-20T10:12:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 최대 자동차 제조사 BYD, 영국 재규어랜드로버에 Ti7 SUV 판매권 주장 소송 제기",
+    "title_ko": "BYD, 재규어랜드로버에 Ti7 SUV 디자인 침해 소송 제기",
     "translated": true,
     "summary_ko": "중국 최대 자동차 제조사 BYD가 프리미엄 신에너지 SUV의 유럽 판매 금지를 촉발한 지적재산권 분쟁으로 영국에서 재규어랜드로버(JLR)를 고소했다.",
     "companies": [
@@ -164,7 +164,11 @@
     ],
     "topic": "실적·판매",
     "domain": "e.vnexpress.net",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "BYD, 재규어랜드로버의 디펜더 디자인 침해 주장으로 영국 특허 법원에 소송 제기했다.",
+     "네덜란드 법원이 Ti7 판매 금지 판결을 내리자 BYD가 법적 대응에 나섰다."
+    ]
    },
    {
     "title": "From classics to concierge services, carmakers shift marketing gears to build long-term fan bases",
@@ -326,13 +330,17 @@
     "published": "2026-12-18T21:46:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "전기 세미트럭용 야누스 배터리 교체 시스템, 정부 자금 지원 받아",
+    "title_ko": "호주 정부, Janus 전기 세미트럭 배터리 교체 시스템 지원",
     "translated": true,
     "summary_ko": "대형 파워트레인 전문가인 Janus는 영리한 엔지니어링과 멋진 트럭으로 명성을 얻었습니다. 이번 주에는…",
     "companies": [],
     "topic": "정책·규제",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "호주 정부는 Janus의 전기 세미트럭 배터리 교체 네트워크에 2,600만 달러 이상 지원금을 제공했다.",
+     "Janus는 50대 전기 세미트럭과 10개의 배터리 교체 스테이션을 설치해 4분 내 배터리 교체가 가능하다."
+    ]
    },
    {
     "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
@@ -342,7 +350,7 @@
     "published": "2026-12-18T18:01:55+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스, 관세 인하로 마진 회복 위해 인도 가격 인하 제한",
+    "title_ko": "메르세데스, 인도 가격 인하 제한",
     "translated": true,
     "summary_ko": "메르세데스-벤츠는 인도에서 일부 수입차 가격을 인하하고 있지만, EU-인도 무역 협정에서 합의한 관세 인하보다는 적습니다.",
     "companies": [
@@ -350,7 +358,11 @@
     ],
     "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메르세데스-벤츠는 인도에서 일부 수입차 가격을 인하했으나 관세 인하보다 제한적으로 진행했다.",
+     "관세 인하로 마진 회복을 위해 가격 인하를 통제하고 있다."
+    ]
    }
   ]
  },
