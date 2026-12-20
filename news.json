@@ -1,21 +1,77 @@
 {
- "updated": "2026-12-20T08:43:25.644265+09:00",
+ "updated": "2026-12-20T10:28:21.742762+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아 스포티지, 미국서 기아 단일차종 첫 연간 20만대 눈앞",
-    "link": "https://stock.mk.co.kr/news/view/1220609",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xQzBjMl9nMHVwSWFOWktHTzBKM21yVHg2V2NqNDFvcmlrM2Uyb0VqOHZwZDk2ZmNKSGFtTi0yZkY0MHFLcWNnTFRpcDRxREd3T2c?oc=5",
-    "source": "매일경제 마켓",
-    "published": "2026-12-20T07:01:01+09:00",
+    "title": "현대차, 원격 진단 기술 확대…정비 대기 시간 줄인다",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220100614QW7",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQXVSRUJEQ1ZrQVdIUlhNUDE3bU0wZ2ZJc3lKaHVETFVoX0YxekJpZndoVVJ5bUgtQTZWWjZpTzZfaUluSkR6Rng4V2Y3anFuZUFIVFAzdGUtTGtvcWZQTDYyX3FsOVU?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-20T10:06:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "현대차"
     ],
     "topic": null,
-    "domain": "stock.mk.co.kr",
-    "coverage": 2
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "현대차, 내년 모든 승용차 원격진단 도입…정비 대기시간 단축",
+    "link": "https://news.ikbc.co.kr/article/view/kbc202612200011",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jQ3RWUmt5QXgtWkJEWWJhNGVKY2ZfdXFkb1N1MU5iRmU1YVVqWmNqWU1fNVhUUXg3a0RZRVlNTnYxNFRuSVBCSUtvUkM5a3dXeDR3VUpWUG9iNHhueW1SRnh3?oc=5",
+    "source": "KBC광주방송",
+    "published": "2026-12-20T10:05:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.ikbc.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "15화 OTA가 자동차 산업을 바꾸는 이유",
+    "link": "https://brunch.co.kr/@@dg1F/375",
+    "gnews": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zV2dfZ1RHSDBHb3BYcWhTS05OU1pIZlBZVGFtbHh5bklwa2RHbzFvNnQzbFlBVC1RbmxNYnN4bFJKVkFxZ3c?oc=5",
+    "source": "브런치",
+    "published": "2026-12-20T09:34:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "brunch.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[2026 자동차시장 결산]결국 쏘렌토까지 밀어낸 모델Y…현대차 안방에 무슨 일이?",
+    "link": "https://www.khan.co.kr/article/202612200900001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZw?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-20T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "단종 소식에 몸값 뛴 사이버트럭…신차 가격도 넘어섰다 - 전남일보|진일보",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095255",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OZndsbXVGdnc3d2x3Ym5MRnFsdmFVbndPbTdWSVNRV1paQW96WEJpVWFGRVplRmRad2RCeFFIYlpUYTNGZWRXMjlmbG1UaGk3WDBTbm9XM0dHOVpKRjFkY0UzZGV2YzB6a2RoWXp3SQ?oc=5",
+    "source": "전남일보|진일보",
+    "published": "2026-12-20T08:34:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "jnilbo.com",
+    "coverage": 1
    },
    {
     "title": "현대차그룹, 완성차 계열 '중용 인사' 엇갈린 배경은",
@@ -45,7 +101,7 @@
     ],
     "topic": "전기차·배터리",
     "domain": "yna.co.kr",
-    "coverage": 2
+    "coverage": 5
    },
    {
     "title": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
@@ -77,22 +133,6 @@
     "coverage": 2
    },
    {
-    "title": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
-    "link": "https://www.ekn.kr/web/view.php?key=20261218025255275",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QYWMyUThKZnJWbFZIcjdYU29odDBvUUNjNElocUpHVXlQNllDT0VoUkVDQmlRdWhDdC1rQ1JxU0gxV2xwdXNmXzlkVFgzMXlnUmRpOWtTODh6eVJ0TnBaTkpLTQ?oc=5",
-    "source": "에너지경제신문",
-    "published": "2026-12-20T06:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "ekn.kr",
-    "coverage": 1
-   },
-   {
     "title": "[로봇온사이트] 로봇 업계 '자동차 엔지니어 대거 고용' 이유는?",
     "link": "https://www.theguru.co.kr/news/article.html?no=111288",
     "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BQ2tQbl9aN0E1b2xnZV8zLUY5ZVhxc3VnNENkVGFXTW1EUndEbzBqQXZBVG5xRmJaVF9ITVdOZzd1cEo3V25tNWdxb1c1VkpDSUtsMk56YVBNQ2NsenMtY0tPTQ?oc=5",
@@ -104,48 +144,28 @@
     "topic": "로봇·모빌리티",
     "domain": "theguru.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "중국 지분 25% 넘기면 美 판매 금지…거래선 단절에 신차값 인상 도화선",
-    "link": "https://www.senmoney.co.kr/news/articleView.html?idxno=39504",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tV1ZxU2ZBb0hCVEp5Qlg2Tkc3UFNQOEpoWGxGcXItdkhPMXF3VHA0U1V6c21zM2Z6aEM1cDBCQVJqTnVlRzUxX2J5YUNpM3hRTzIzNXZXVjBrMXhDN0ZFVjFqQXBrZHloalpxNg?oc=5",
-    "source": "센머니",
-    "published": "2026-12-19T23:49:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "senmoney.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "빅테크 출신 사장으로 모신다…자동차 회사 혁신 몸부림",
-    "link": "https://www.joongang.co.kr/article/25488998",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiV0g3Y29XS3lxSjh5TThWVVVYNThFbUxwOXlieXQwM05VM2tTZjlHRG1DbUllQVBqaXlwOVloN0QtbmJVV244Sl8zRWhjcHZjVEpvbjhB?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-19T06:00:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "전기차의 부상과 국내 자동차산업의 현주소",
-    "link": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000208528&pg=&pp=&issus=O",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVl5Y1VnYXI0ZGt5bFgtQmE1VlZzdG92WTNTZmZnYnQxY0JkNURCeFZ5WWFyVHh0WmNvR1ZKODhCLXJwaG9HSUZxNmxoY2k5aUYxQ2I0UnRBUkVrRkhsOE9pLUNVSzJZd1NxYVVaaUVqd3hSeW1PVDVEcHRLQUo4cA?oc=5",
-    "source": "KDI 경제교육정보센터",
-    "published": "2026-12-19T04:17:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "eiec.kdi.re.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "China’s biggest automaker BYD sues Jaguar Land Rover in UK to defend right to sell Ti7 SUV",
+    "link": "https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html",
+    "gnews": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOEtZd1B6Vk8zVEFNY21OTlRHOTdjZHpQZkY4ME9QMFRKV3FjZTc3ZGpkWWdwcjl6M1BVa3VrN05fanQ0bU9XMVFMRGtWZ3p1d2pFa0QzN0NFTW1hQ2IyZG81ZzZKRlNqR2VIQ0xiRHBjOWx4amdJZW5XYXd1eGpXN0JBaUdkc0RyMEY4YTdlcG1faHBDV3VuMlFhbmJjc25kaTN5cUo1U255c3V1UHBYS3I0V0FNa0JIX3VmT0Ytdmdja3VXd2FQWVM5ZTBfcUpCSmxlRzdyV2RQWkNodkhXMXJMWkpBZw?oc=5",
+    "source": "VnExpress International",
+    "published": "2026-12-20T10:12:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 최대 자동차 제조사 BYD, 영국 재규어랜드로버에 Ti7 SUV 판매권 주장 소송 제기",
+    "translated": true,
+    "summary_ko": "중국 최대 자동차 제조사 BYD가 프리미엄 신에너지 SUV의 유럽 판매 금지를 촉발한 지적재산권 분쟁으로 영국에서 재규어랜드로버(JLR)를 고소했다.",
+    "companies": [
+     "BYD",
+     "재규어랜드로버"
+    ],
+    "topic": "실적·판매",
+    "domain": "e.vnexpress.net",
+    "coverage": 4
+   },
    {
     "title": "From classics to concierge services, carmakers shift marketing gears to build long-term fan bases",
     "link": "https://www.koreajoongangdaily.com/business/from-classics-to-concierge-services-carmakers-shift-marketing-gears-to-build-longterm-fan-bases/13030828",
@@ -157,20 +177,23 @@
     "title_ko": "자동차 기업, 마케팅 전략 재편해 팬 기반 확대",
     "translated": true,
     "summary_ko": "구매 사이의 격차로 인해 브랜드와 구매자 간의 상호 작용이 제한됨에 따라 기업은 마음 속에 머물기 위해 방향을 바꾸고 있습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "koreajoongangdaily.com",
-    "coverage": 1,
     "points": [
      "메르세데스-벤츠, 인천공항 면세점에 브랜드 공간 오픈했다.",
      "현대차, N 브랜드 체험 팝업스토어 운영하며 과거 트로피 전시했다."
-    ]
+    ],
+    "companies": [
+     "벤츠",
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "koreajoongangdaily.com",
+    "coverage": 1
    },
    {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-20T02:00:14+09:00",
     "category": "global",
     "lang": "en",
@@ -185,53 +208,6 @@
     "topic": "정책·규제",
     "domain": "bloomberg.com",
     "coverage": 1
-   },
-   {
-    "title": "Oil Dipstick, Knobs, And The Gear Shifter: 5 Parts Automakers Replaced With Screens",
-    "link": "https://carbuzz.com/parts-automakers-replaced-with-screens/",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQ3JLcGJ5cU8wOWJqTUZnTzVodEdjY0tpM0RfTTM2VHBYNHBFYi13VXpGQXB1VHRhZUhWY3dkZGJqT0xWR0U4bV85LU1nd3I2bmdGRWw4bmxGUVktX2hSOGdUNTF2RkFmZU9N?oc=5",
-    "source": "CarBuzz",
-    "published": "2026-12-20T01:05:11+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스-벤츠, 오일 계량봉 등 5개 부품 스크린으로 교체",
-    "translated": true,
-    "summary_ko": "계량봉부터 기어 선택기에 이르기까지 자동차 제조업체는 물리적 제어 장치를 화면으로 대체하고 있습니다. 다음은 현대 자동차에서 디지털화되는 5가지 부품입니다.",
-    "points": [
-     "메르세데스-벤츠는 오일 계량봉을 제거하고 디지털 계기판으로 대체했다.",
-     "2027년 쉐보레 실리버라도는 물리적 계량봉 없이 작동하는 V8 엔진을 장착한다."
-    ],
-    "companies": [
-     "벤츠",
-     "GM"
-    ],
-    "topic": null,
-    "domain": "carbuzz.com",
-    "coverage": 1
-   },
-   {
-    "title": "GM Not The Only Automaker Dealing With Engine Failure Recalls",
-    "link": "https://gmauthority.com/blog/2026/12/gm-not-the-only-automaker-dealing-with-engine-failure-recalls/",
-    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0JjZ1E5ZlpiSi04YjdxYnRvZEh0aG05QjdwZ3IwRWRfZERMV3VUNnIwM0pYaENIQjc2VmZQS1YyMzhQVm9IN0NhaTJERXpmM2plYkdJa0l3U1FXNU0xTHZXNW1kOEZIMDVlZ1ZobnY5cU1QR3l1TlRjV29xelZvRWprdklTU2xzUEFyVlNiY0kwUG9ucXFfU1UwTlFxY1Bl?oc=5",
-    "source": "GM Authority",
-    "published": "2026-12-19T16:09:05+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "다수 자동차 업체, 엔진 결함 리콜 대응 중",
-    "translated": true,
-    "summary_ko": "GM L87 엔진 리콜은 비용이 많이 들고 미완성인 반면, Toyota, Ford 및 Stellantis는 자체 엔진 고장 리콜에 직면해 있습니다. 이것은 이제 점점 더 큰 문제가 되고 있습니다.",
-    "points": [
-     "토요타, 포드, 스텔란티스도 자체 엔진 고장 리콜에 직면해 있다",
-     "GM의 L87 엔진 리콜은 비용이 많이 들고 미완성 상태이다"
-    ],
-    "companies": [
-     "GM",
-     "도요타",
-     "포드"
-    ],
-    "topic": null,
-    "domain": "gmauthority.com",
-    "coverage": 2
    },
    {
     "title": "Connecticut just turned its lampposts into EV chargers",
@@ -343,27 +319,38 @@
     "coverage": 2
    },
    {
-    "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
-    "link": "https://www.reuters.com/business/finance/jeep-maker-stellantis-cash-burn-fuels-investor-fears-capital-raise-2026-12-17/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01mNFNkN1FsdkdrTVFEWnVWczlIQ2hLSmh3S0k5eFhOcm84SVZmTnUwMUNWLS0xekc2bkNSZ1JXR29zenFYR3lPYnBkd2pwaGFvWjB6a3h5T3NfOGk2emp2Q2pKaGdKdmRLRmxjSnVKRzJpMXhjTFkweVQzZjVEVGt4RGRxQmtaQk11dTZtVnJNMWVYSWd6ZnlZbEo4eFFDQUNIT2o0R0tpSHRrWUZoT250NGpONHd1cm5v?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T08:43:42+09:00",
+    "title": "Janus battery-swap system for electric semi trucks gets government funding",
+    "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0xUR3hBRHpuNUhPUVZqM1VFSUx4X21ZTUw4NFFnLUFWQTQ1aFVuRW5YQkQybnBSUHJXX3cxNi1pRURaQThCQXlyMlhRbXBOYW1wc25XVERQVWlTWTNlaDdiTEFVNkNjLWVLRWFCQWtvSlhzVXpXdHBPNWg2U3FXMTlCeWZrQWVKTHQ5akRVZ3haMXRwekJDTjdyYWhUY0c5VVRhRkpvVU9WQQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-18T21:46:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스 현금 소진, 투자자 불안 심화",
+    "title_ko": "전기 세미트럭용 야누스 배터리 교체 시스템, 정부 자금 지원 받아",
     "translated": true,
-    "summary_ko": "피아트 크라이슬러(Fiat Chrysler)와 푸조 제조사 PSA의 합병을 통해 형성된 스텔란티스(Stellantis)의 가치는 현재 80억 달러에 불과하며, 이는 소규모 경쟁사인 르노보다 적습니다.",
-    "points": [
-     "스텔란티스 현금 부족으로 투자자들이 자본 조달 필요성을 우려하고 있다.",
-     "스텔란티스 가치 80억 달러로 르노보다 낮아 경쟁력 부족으로 비춰진다."
-    ],
+    "summary_ko": "대형 파워트레인 전문가인 Janus는 영리한 엔지니어링과 멋진 트럭으로 명성을 얻었습니다. 이번 주에는…",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
+    "link": "https://www.reuters.com/world/india/mercedes-limits-india-price-cuts-rebuild-margins-tariffs-fall-2026-12-18/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWxYWnVhdEtkSkFpRjZ2XzRwRWd6TkUxckduT3laTVY1U3Q4c0J5S1Bja3RUYlVhNGdLbGxqZ25KQk1acmhtNDhDNk5ycXBoV2lNR25NSTYwUTFSc0x0SDNGY25YU05OcV9FZHVWWlJNVlJLb25GbkE5Q3VPUGU0QlN3ankyd05HNlo5eWdxMm1ZRFdYRDFQLXVBVjFKa0diRE9DOFZ4T01jV01kVlE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T18:01:55+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "메르세데스, 관세 인하로 마진 회복 위해 인도 가격 인하 제한",
+    "translated": true,
+    "summary_ko": "메르세데스-벤츠는 인도에서 일부 수입차 가격을 인하하고 있지만, EU-인도 무역 협정에서 합의한 관세 인하보다는 적습니다.",
     "companies": [
-     "스텔란티스",
-     "르노"
+     "벤츠"
     ],
-    "topic": null,
+    "topic": "정책·규제",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
    }
   ]
  },
