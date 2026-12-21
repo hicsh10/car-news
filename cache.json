@@ -53,7 +53,15 @@
 "summary_en": "Anhui Jianghuai Automobile Group Corp. shares fell as much as 7.1% on Monday after the Chinese automaker recalled almost every Maextro luxury car on the road over a brake defect that regulators blamed …",
 "title_ko": "JAC, 화웨이 지원 럭셔리 자동차 25,000대 리콜 후 부진",
 "summary_ko": "안후이 장화이 자동차 그룹(Anhui Jianghuai Automobile Group Corp.) 주가는 월요일 중국 자동차 제조사가 규제 당국의 비난으로 인해 브레이크 결함으로 운행 중인 거의 모든 Maextro 고급차를 리콜한 후 7.1%나 하락했습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/jac-slumps-after-recalling-25-000-huawei-backed-luxury-cars"
+"url": "https://www.bloomberg.com/news/articles/2026-12-21/jac-slumps-after-recalling-25-000-huawei-backed-luxury-cars",
+"ai": {
+"title": "JAC, 화웨이 지원 럭셔리 자동차 25,000대 리콜 후 주가 하락",
+"points": [
+"JAC는 브레이크 결함으로 25,000대 럭셔리 차량을 리콜했다.",
+"리콜 발표 후 JAC 주가는 7.1% 하락했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3RHVlJMdWZOaXlQWGhXTDFiZjdLZXVkcmZhU1o2VUQ1SXFPQkJ0cE0tNG1ldmlIcVRfQWd6NXBOX1VVbVh1dmhXb3dMSDlDN0ZXYUp5TTdlZXlVdXIzUFNhbWFLeEFFb1VQTW5nM2U5WEZFd2FaQUJjcDhTaEk3X0VNQUk2dVNhcTRNaXVKRnFkNXZadDZaQ1MtdkNuQnhyR2dsaVlsTkJCVm1uRmJYWW5WbXM0eTFWams5bDlR?oc=5": {
 "t": "2026-12-21T17:08:32.012434+09:00",
@@ -61,7 +69,15 @@
 "summary_en": "(Yicai) Dec. 21 -- JAC Motors’ shares fell after the Chinese market regulator ordered the automaker to recall 25,321 Maextro premium new energy vehicles co-developed with Huawei Technologies over a …",
 "title_ko": "중국 자동차 제조업체가 25,000대 이상의 Maextro 차량을 리콜하라는 명령을 받은 후 JAC 주가 하락",
 "summary_ko": "(Yicai) 12월 21일 - 중국 시장 규제 당국이 자동차 제조업체에 Huawei Technologies와 공동 개발한 Maextro 프리미엄 신에너지 차량 25,321대를 리콜하라는 명령을 내린 후 JAC Motors의 주가는 하락했습니다.",
-"url": "https://www.yicaiglobal.com/news/jacs-shares-slip-after-chinese-carmaker-is-ordered-to-recall-over-25000-maextro-vehicles"
+"url": "https://www.yicaiglobal.com/news/jacs-shares-slip-after-chinese-carmaker-is-ordered-to-recall-over-25000-maextro-vehicles",
+"ai": {
+"title": "JAC, Maextro 리콜 발표 후 주가 하락",
+"points": [
+"중국 시장감독 당국이 Maextro 25,321대를 리콜하라는 명령을 내리며 JAC 주가 7.1% 하락",
+"브레이크 페달 어셈블리 설계 결함으로 인해 안전 위험 제거를 위한 무료 교체 조치 발표"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmN1eHhVR0N0cmN2Mm1rVVk4RmNiVW5NWGMzVFVPQ0g0dVppWkFyT21md0tWd1BwWjdJNEVmQ09fTnhwS2x3Uk9xMUVZQUI0aUxNZ1RUakRVNVRSMEFsYW1DbVY0WWt0ZUg4bU1rN2pKZHFfWlcxT0JLVXdzRkdad09sZEtRWWMtQTRxYzZ6aw?oc=5": {
 "t": "2026-12-21T17:08:28.544391+09:00",
@@ -69,7 +85,15 @@
 "summary_en": "The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through …",
 "title_ko": "캐나다에서 EV 판매가 급증하며 3분기까지 거의 50% 증가했습니다.",
 "summary_ko": "캐나다 통계청의 최신 수치가 나와 있으며, 다음을 통해 매년 EV 등록이 엄청나게 증가하고 있습니다.",
-"url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
+"url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+"ai": {
+"title": "캐나다 EV 등록 46.5% 증가",
+"points": [
+"캐나다 EV 등록은 작년 동기 대비 46.5% 증가했다.",
+"전체 자동차 시장은 줄어들지만 EV 점유율은 늘고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQR1otbXl4bHc4MXFTZVJ3d0lyRUc1RFMxOVJjZWk1ZkdKUGVMT1BraE1XRmFyT0hwNzIxMnI3M1pTMWkzcWN4OUpwenh0cHpWWEh1R2x3WG13alJ6RjRSV1NSZnQ0SkNp0gFsQVVfeXFMTzN0alE3MlM2c28tRzRXcW56c0xYSEJ3d2d4ZjVGM21YbmRCRFVEc040M0pCLTBUSTlHM1pSaGpEZ0ZhYjhVNUNGd1piMUtPZXktSTdtZnMtNEMyNmZLX0YzenlNVE5HaVdaeW1m?oc=5": {
 "t": "2026-12-21T17:08:25.753164+09:00",
