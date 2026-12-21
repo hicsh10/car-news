@@ -159,7 +159,7 @@
     "published": "2026-12-21T10:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드 대 GM: 단 하나의 자동차 제조업체만이 주식 수를 빠르게 감소시키고 있습니다",
+    "title_ko": "포드와 GM, 주식 감소 전략으로 차이 드러나",
     "translated": true,
     "summary_ko": "GM은 현재 더 강력한 운영자이기 때문에 주식 수를 줄일 여유가 있습니다. 3분기 조정 영업이익률은 8.2%로 포드의 5.4%보다 높았습니다. GM, 최소 11.5달러 예상…",
     "companies": [
@@ -168,7 +168,11 @@
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "GM은 200억 달러 규모 자사주 매입 승인을 받고 주식 수를 6% 감소시켰다.",
+     "GM의 주가 3년 만에 133% 급상승하며 주식 감소 전략 효과로 시가총액 42% 증가"
+    ]
    },
    {
     "title": "Which Automakers Are Planning To Use CarPlay Ultra?",
@@ -178,13 +182,17 @@
     "published": "2026-12-21T08:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "어느 자동차 제조업체가 CarPlay Ultra를 사용할 계획입니까?",
+    "title_ko": "CarPlay Ultra 지원 자동차 브랜드 확대 예상",
     "translated": true,
     "summary_ko": "Aston Martin은 자동차의 인포테인먼트 터치스크린과 계기판을 대신하는 CarPlay Ultra를 사용한 최초이자 유일한 자동차 제조업체입니다.",
     "companies": [],
     "topic": null,
     "domain": "engadget.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "12개 이상의 자동차 브랜드가 CarPlay Ultra 지원을 계획 중이다.",
+     "기아와 현대는 2026년 중 CarPlay Ultra 도입을 검토 중이다."
+    ]
    },
    {
     "title": "Telo Says Its Tiny Electric Pickup Has Less Than Half The Wiring Of An Average Car",
