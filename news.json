@@ -1,11 +1,113 @@
 {
- "updated": "2026-12-21T10:49:14.204164+09:00",
+ "updated": "2026-12-21T17:08:11.922830+09:00",
  "categories": {
   "domestic": [
    {
+    "title": "EU 자동차 탄소규제 대응 엇갈려…기아 목표 하회·현대차 초과",
+    "link": "https://www.impacton.net/news/articleView.html?idxno=31218",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRlZiYlhBN2dUSkZ1QThfYndSdHhwd1hnSWJZdWp1LUpjcjlaQW1fYl9yeFhleENWd0ttMG45QnYzU0tvYzMzNVk4ZjFSa3BOSG9vU09rR25DN215b3VTX3ZHRjFDOUU1bVE?oc=5",
+    "source": "임팩트온",
+    "published": "2026-12-21T16:01:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아",
+     "현대차"
+    ],
+    "topic": "정책·규제",
+    "domain": "impacton.net",
+    "coverage": 1
+   },
+   {
+    "title": "현대모비스, 美서 차세대 샤시 기술 첫 시연…북미 완성차 빅3 공략",
+    "link": "https://www.etnews.com/20261221000160",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZFA5VHBUUlF2RzlhZF9FX2xqZTVxMnYyZzNFamgwUi1ZNk9GQmpqdEVpZmRfX3lfaFlQQmJnR09qcGFkQjI5Y2stSk5UUQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-21T16:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대모비스"
+    ],
+    "topic": null,
+    "domain": "etnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 中서 2000만원 전기차 선봬…국내선 왜 못 만드나",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=681971",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQR1otbXl4bHc4MXFTZVJ3d0lyRUc1RFMxOVJjZWk1ZkdKUGVMT1BraE1XRmFyT0hwNzIxMnI3M1pTMWkzcWN4OUpwenh0cHpWWEh1R2x3WG13alJ6RjRSV1NSZnQ0SkNp0gFsQVVfeXFMTzN0alE3MlM2c28tRzRXcW56c0xYSEJ3d2d4ZjVGM21YbmRCRFVEc040M0pCLTBUSTlHM1pSaGpEZ0ZhYjhVNUNGd1piMUtPZXktSTdtZnMtNEMyNmZLX0YzenlNVE5HaVdaeW1m?oc=5",
+    "source": "블로터",
+    "published": "2026-12-21T15:23:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloter.net",
+    "coverage": 1
+   },
+   {
+    "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
+    "link": "https://www.yna.co.kr/view/AKR20261221084700008",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjclZMMEV5NTdjRFlwVzQxVmZibDdmWF9EZDRBQmc2U0VhMnZ1SkFZTEZVSC1zUDFVU0kxRkd4Qmo3ZHRHdmh4eWxEeUFBYlRZcGpOOHcydGlEZTTSAWBBVV95cUxPc2hsZ0IxWXAwZVFtenNJTlV2c1V2MDR5LWFmdWxIcjhNUGhsX2RGUWhVdmFlcGlDZUticjhWdDhKeU9kSjBmV25lamUzWm85RS1vd05PTWptQ2xvUE9BWGQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-21T13:28:40+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 15
+   },
+   {
+    "title": "자율주행차가 3000대나 달린다고?! - 전체",
+    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978375",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TG42V0hXQnFMYWJEVnpMMXRTQmg3bGcwWnBQekNyRm4yT2RKTnVGWi1jSGlhOG1rQlp1VlJGRkhSU0xTSnFnd2VtRWVlMHE3V08yeWtLUHhocmdHclJQeEZxSUZOZ3JFRFhDXzhn?oc=5",
+    "source": "대한민국 정책브리핑",
+    "published": "2026-12-21T12:02:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "korea.kr",
+    "coverage": 1
+   },
+   {
+    "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
+    "link": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-21T11:30:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "중국차 수출 1000만대 시대…글로벌 공세에 한국 자동차 업계도 ‘경고등’",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=157746",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yV2x1UDZSQUhzbTNSZHJYNVo4ejFVLUZWSVREZG9nYWRJSEU3UmY0d1FMZHp2Sk8xTVhZUkRUY1pvNFJ2LS1HS1F4Tk1XX2NuVjJQcW4yQnhQM3VJZ1hBN2dJUkJ6b0Qt0gFsQVVfeXFMTTJfLWJ2aUJpT0lSM1haTFdKUTNWeEhfQWFBZW9xdG9LdkNWVUlmUDM5VFlELXRkUnVLZ1NQV0p5UjcyVkVjbm9nQTgwSVhwUlg5MWI5RHNPWHNZU0prMVZxcXBEclhuN3FOX2hY?oc=5",
+    "source": "직썰",
+    "published": "2026-12-21T11:12:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "ziksir.com",
+    "coverage": 1
+   },
+   {
     "title": "고가 수입차로 16차례 고의 사고 '전손'…보험사기 360명 적발",
-    "link": "https://www.yna.co.kr/view/AKR20261221051300061",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LZzFEUmc0U1dBQW5aajFmYkFORklya2Zwd0dPQ3NNTVcwcDB4Y3F6QXVTNmVDU083RDVIX2hwSnhweGJOWU9VRV9UcWpRU3FkLXF6MmpIenNMZmM?oc=5",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261221051300061",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUT3dXV0Vadm5mYThrb2M5d1hLbWpFWXUtam9VYkItLTFXeTNQQWZFWW1BM1BXRDhkVXhqSGdTcXR6azI1aHM1dk5MRThtd21jbDRodFBHano1S1Y5eDBZR9IBYEFVX3lxTFBUT3dXV0Vadm5mYThrb2M5d1hLbWpFWXUtam9VYkItLTFXeTNQQWZFWW1BM1BXRDhkVXhqSGdTcXR6azI1aHM1dk5MRThtd21jbDRodFBHano1S1Y5eDBZRw?oc=5",
     "source": "연합뉴스",
     "published": "2026-12-21T10:35:08+09:00",
     "category": "domestic",
@@ -13,21 +115,19 @@
     "companies": [],
     "topic": null,
     "domain": "yna.co.kr",
-    "coverage": 1
+    "coverage": 5
    },
    {
-    "title": "[특징주] 아틀라스에 CES 기대감까지…현대차그룹株 장초반 강세",
-    "link": "https://biz.chosun.com/stock/stock_general/2026/12/21/YNDOXJ4JBVC33H674NY2ZQUDRQ/",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQWFfMExNUUZoNlJKYlJwVDYwdTZrekR1MzhndnBvMEFxSW5mMEhleUg3Z3Vva3VTMGtQa2FCVkZjOGZhcDcxZHhmYXhzbERzUlNXdGpjU0ZKbURyODU4ZzVKSkl2a2J1MFRZbVQ2cVBONVFYazVyWkdVRGRMYUNNV0QzRFg2by1f0gGcAUFVX3lxTE4yOXF1S29ucTZSenZqSDE0VDczc2daYUZ2azZkTDdHNWFQaldzV2lSUUlPV3BXZHFCODFGelNiejM0bnBoT2tjcnRCbVN3NkNiU25JbEgzNHRYUUFDSk9aRzhWOWhVYUNfN1liNVNCbHdCZzhoS2k5YUdmT0VBTVdjUkVqMnhjcmx4aFNDdS0yVEF6WnlHRjBpYUdnYQ?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-21T09:58:00+09:00",
+    "title": "바우아토 보조배터리, 20000mAh, 화이트, 1개",
+    "link": "https://toss.im/_m/zf8Gy1Oe",
+    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE14TkdyTjFMYTJ3d2xWZ3BCZWQ5YWs3aDRndVJhaHlUMkhEQTYzMWpNdmtUUTlUMjh4aE5PbVloUHI?oc=5",
+    "source": "toss.im",
+    "published": "2026-12-21T10:18:26+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "biz.chosun.com",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "toss.im",
     "coverage": 1
    },
    {
@@ -44,113 +144,80 @@
     ],
     "topic": null,
     "domain": "hankyung.com",
-    "coverage": 2
-   },
-   {
-    "title": "KGM, 내년 1월 렉스턴에 EREV…현대차 '정부 보조금'은 난제",
-    "link": "https://www.bloter.net/news/articleView.html?idxno=681920",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92R3RibVFWQ1FMYlhkM3AxRXhEUDJtUFRERFd4MDJoSzhHcUVpZ0NIRmJWT1RBNjNkZGtWUHZpQko5WktrYXFJUGRLZXY5bUJNd3EzOThZbkJyZnlRamRLZWpEVlgydG850gFsQVVfeXFMTzRNYTdiNW1OM2dDNVB2TV9HLUxXRnQ3S0pxX1VHVXRHOFpDM0c5NTBmTnM1V2g3UlVwQ0ZZcjFCUGplcTdNUnV6akIxbWdxb0M1bjA3SGsyYkpEY0NHWUY0NmJGWm1lbVNsQzdf?oc=5",
-    "source": "블로터",
-    "published": "2026-12-21T09:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "KGM",
-     "현대차"
-    ],
-    "topic": "정책·규제",
-    "domain": "bloter.net",
-    "coverage": 1
-   },
-   {
-    "title": "[정책 바로보기] 테슬라 자율주행 EU 전역 허용…국내는? - 정책뉴스",
-    "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978340",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80WDJRUjZXRHZCakNaX19sbmt5NUpoYkVCQms4YUp2czA3QXdrUGU5WWVYaGdtMURqa2Mya29NSTNsVlhuZy1JeWRveUlkS0hmS1U1eFhQT2M0c1pENzdTc0drRkptX1RPekMwYw?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-21T09:04:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "정책·규제",
-    "domain": "korea.kr",
-    "coverage": 1
-   },
-   {
-    "title": "울산시·현대차, 자율주행·피지컬 AI 등 4대 분야 협력 논의",
-    "link": "https://www.yna.co.kr/view/AKR20261220028300057",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12aDFqYXJQMjVfR05qbTN2bnlqV2NvWmlKaTdab1laeWhJeXBhOW1WVlZqbHVqU2praDdqcTAzSEZ4MndOQm81S2k4UFNwR2x6ZkVLd1RVcUJjR3PSAWBBVV95cUxOQ0FCT0Fwb0VQbDkza3ZNeTdQYm40LWZMbFRwMzl5bVM2MHZCeW5CckFfcEF1RVVZV0tHbm1UVm9BcWdLWVhjMm1yOVI1MF9od0FCSEJRamJhaHVsTzFqSW4?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-21T09:00:04+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "yna.co.kr",
-    "coverage": 5
-   },
-   {
-    "title": "수입차 시장의 착시…테슬라·BYD 빼면 역성장",
-    "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30416",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95LWUtbG1EM0xqSm1Dd2dWS3JqdFktZTRwcWN4VE1feElISFhOak8xVU5ESVBpcEo1WVMwbHRmb0V2VXdidjNrYUQzNGFqSmtTSDVRUWhwcHBMZ2ZlWEVqNjhBVkNGclp0Ymtv?oc=5",
-    "source": "대한데일리",
-    "published": "2026-12-21T08:40:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "BYD"
-    ],
-    "topic": null,
-    "domain": "dhdaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, ‘일렉시티 수소전기 광역버스’ 출시",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-elec-city-hydrogen-electric-intercity-bus-launch",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFNlU1E0N0p1M1Jhek1nRk03aUE4bWJyYTlPUFBpcG1Da3J4ODg1WEpqZTF1dFozWHJjV3V0RGlUbjRKMnhnUEF6REp3c1J4eV9tNUNrTDVzd0ZvMHpseEQ4ODR5UHFTcFpsVzVsMjlCc21Ob1pkMjZQeWVOZnloZm5fZEFOM3Z3cDJiR3RyQXZxQ2tRYlYxSDhzMjNHb0RFVTBfOGx0SXdGdXRoYURFVENn?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-21T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 19
-   },
-   {
-    "title": "감축 목표 완화, 보호주의 발목…내연기관차 '연명'이 유럽 자동차산업을 구할 수 있을까? - www.cn-insight.kr",
-    "link": "https://www.cn-insight.kr/news/articleView.html?idxno=3851",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00dGE0aU84a1g4WTNGMVNzMUdqLXFlUzdKeURHZjZPV3h5d0owaHdtSjR5RVhpaWF4cnROMFNtaTlIbWQ2TXlLTUNnZWRsclowaTk4ZkRLcnFMOUxtczFodTlqZEVLZlllUkE?oc=5",
-    "source": "www.cn-insight.kr",
-    "published": "2026-12-21T07:54:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "cn-insight.kr",
-    "coverage": 1
-   },
-   {
-    "title": "유럽서 밀려나는 K자동차…부품 우대 막히고 판매도 줄었다",
-    "link": "https://www.joongang.co.kr/article/25489280",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lZ1VyZjVyUGdWbXd4SWNudF9LMlhNb2FJVnZVRXppeTcxR3FnT1RieE9yMzRHOFhZYlM3eExMMkh0WEF6TzBfd1dRVTZGd2VjMlZ3OFdB?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-21T05:00:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "joongang.co.kr",
-    "coverage": 1
+    "coverage": 4
    }
   ],
   "global": [
+   {
+    "title": "JAC’s Shares Slip After Chinese Carmaker Is Ordered to Recall Over 25,000 Maextro Vehicles",
+    "link": "https://www.yicaiglobal.com/news/jacs-shares-slip-after-chinese-carmaker-is-ordered-to-recall-over-25000-maextro-vehicles",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3RHVlJMdWZOaXlQWGhXTDFiZjdLZXVkcmZhU1o2VUQ1SXFPQkJ0cE0tNG1ldmlIcVRfQWd6NXBOX1VVbVh1dmhXb3dMSDlDN0ZXYUp5TTdlZXlVdXIzUFNhbWFLeEFFb1VQTW5nM2U5WEZFd2FaQUJjcDhTaEk3X0VNQUk2dVNhcTRNaXVKRnFkNXZadDZaQ1MtdkNuQnhyR2dsaVlsTkJCVm1uRmJYWW5WbXM0eTFWams5bDlR?oc=5",
+    "source": "一财全球Yicai Global",
+    "published": "2026-12-21T14:13:42+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 제조업체가 25,000대 이상의 Maextro 차량을 리콜하라는 명령을 받은 후 JAC 주가 하락",
+    "translated": true,
+    "summary_ko": "(Yicai) 12월 21일 - 중국 시장 규제 당국이 자동차 제조업체에 Huawei Technologies와 공동 개발한 Maextro 프리미엄 신에너지 차량 25,321대를 리콜하라는 명령을 내린 후 JAC Motors의 주가는 하락했습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "yicaiglobal.com",
+    "coverage": 1
+   },
+   {
+    "title": "Volvo's European Factory Will Soon Build Cars From Other Brands",
+    "link": "https://www.motor1.com/news/819440/volvo-geely-european-factory-deal/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvb2YwZlZVYUpVMEJBbnU0eTR0UVdXbjJDcUVyZV9SQjhwVmhmdFBFU0ZLeThGcC1OaHFoNHNQUkVuQlZyUDBZM3lRQU5PYjRMUWVfVkd3R2djR2N6U3hNTGF4TGZ1NnNrRERoOGs2Qk1ObEM3RzAzNg?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-21T12:55:19+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "볼보, 다른 브랜드 자동차 생산 준비",
+    "translated": true,
+    "summary_ko": "Geely와의 새로운 파트너십을 통해 볼보는 대량 자동차를 개발하는 동시에 다른 브랜드의 벨기에 공장에 접근할 수 있게 되었습니다.",
+    "points": [
+     "볼보, 지리와의 협력으로 다른 브랜드 자동차 생산 가능해졌다.",
+     "대량 자동차 개발과 병행해 볼보 유럽 공장 생산 범위 확대한다."
+    ],
+    "companies": [
+     "볼보"
+    ],
+    "topic": "생산·공장",
+    "domain": "motor1.com",
+    "coverage": 2
+   },
+   {
+    "title": "JAC Slumps After Recalling 25,000 Huawei-Backed Luxury Cars",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/jac-slumps-after-recalling-25-000-huawei-backed-luxury-cars",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXFfX2I3bm12OThtSnlNRjc3czdRbGdpb3NMNHNvS3V0T25lVV85SlVRMnJ4S3N4c0s4ZUdnWkw5bmdmV29RU1hOampyOVM1eEQxc2U5RzYxWGFkb3FOdE9WUVMtcEJxWHktM3BhenF4Mm45OVBuUVdfMzhFRFAwT1JxUGFORlNPYjJHaTZONk1OdWxHbV9SajBUZzY2QmhWV05EZGdMRG1DUnVuMjRv?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-21T11:35:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "JAC, 화웨이 지원 럭셔리 자동차 25,000대 리콜 후 부진",
+    "translated": true,
+    "summary_ko": "안후이 장화이 자동차 그룹(Anhui Jianghuai Automobile Group Corp.) 주가는 월요일 중국 자동차 제조사가 규제 당국의 비난으로 인해 브레이크 결함으로 운행 중인 거의 모든 Maextro 고급차를 리콜한 후 7.1%나 하락했습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
+   {
+    "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+    "link": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmN1eHhVR0N0cmN2Mm1rVVk4RmNiVW5NWGMzVFVPQ0g0dVppWkFyT21md0tWd1BwWjdJNEVmQ09fTnhwS2x3Uk9xMUVZQUI0aUxNZ1RUakRVNVRSMEFsYW1DbVY0WWt0ZUg4bU1rN2pKZHFfWlcxT0JLVXdzRkdad09sZEtRWWMtQTRxYzZ6aw?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-21T10:42:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "캐나다에서 EV 판매가 급증하며 3분기까지 거의 50% 증가했습니다.",
+    "translated": true,
+    "summary_ko": "캐나다 통계청의 최신 수치가 나와 있으며, 다음을 통해 매년 EV 등록이 엄청나게 증가하고 있습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
    {
     "title": "Ford vs. GM: Only One Automaker Is Shrinking Its Share Count Fast",
     "link": "https://www.fool.com/investing/2026/12/20/ford-vs-gm-only-one-automaker-is-shrinking-its-share-count-fast/",
@@ -162,64 +229,24 @@
     "title_ko": "포드와 GM, 주식 감소 전략으로 차이 드러나",
     "translated": true,
     "summary_ko": "GM은 현재 더 강력한 운영자이기 때문에 주식 수를 줄일 여유가 있습니다. 3분기 조정 영업이익률은 8.2%로 포드의 5.4%보다 높았습니다. GM, 최소 11.5달러 예상…",
+    "points": [
+     "GM은 200억 달러 규모 자사주 매입 승인을 받고 주식 수를 6% 감소시켰다.",
+     "GM의 주가 3년 만에 133% 급상승하며 주식 감소 전략 효과로 시가총액 42% 증가"
+    ],
     "companies": [
      "포드",
      "GM"
     ],
     "topic": null,
     "domain": "fool.com",
-    "coverage": 3,
-    "points": [
-     "GM은 200억 달러 규모 자사주 매입 승인을 받고 주식 수를 6% 감소시켰다.",
-     "GM의 주가 3년 만에 133% 급상승하며 주식 감소 전략 효과로 시가총액 42% 증가"
-    ]
-   },
-   {
-    "title": "Which Automakers Are Planning To Use CarPlay Ultra?",
-    "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SU214X3YxWnl3dFZVdGt6S0FXV29ROFRaTm8tUjFQNk1XM3YzLW8tWlBUaDRVNms4eGhndlZHQVQwQXBocERHU2JZSXlvNkhrQklwLVJoSmRBTjh3OVVkZUpoQWdlWjVVN3I1T3hGSjNqcE54V1hlaEVlLUF1UjA?oc=5",
-    "source": "Engadget",
-    "published": "2026-12-21T08:30:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "CarPlay Ultra 지원 자동차 브랜드 확대 예상",
-    "translated": true,
-    "summary_ko": "Aston Martin은 자동차의 인포테인먼트 터치스크린과 계기판을 대신하는 CarPlay Ultra를 사용한 최초이자 유일한 자동차 제조업체입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "engadget.com",
-    "coverage": 1,
-    "points": [
-     "12개 이상의 자동차 브랜드가 CarPlay Ultra 지원을 계획 중이다.",
-     "기아와 현대는 2026년 중 CarPlay Ultra 도입을 검토 중이다."
-    ]
-   },
-   {
-    "title": "Telo Says Its Tiny Electric Pickup Has Less Than Half The Wiring Of An Average Car",
-    "link": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture/",
-    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTEySnl3V3pZT1dibm5STlZqM1N3U3dSWU9HVC00MTlIZGt1TjlYY0J6MGI3YllYeXBmN0VRdHlBZnN2eFl4N3drRGFYcU1NU0lRTEo1Y1RYZ1U5ZFp4NURXNXFJTXprQS1JcnBtXzNTT200ejFXZExsTlUwMFkta0FSM1RTT2s?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-21T04:09:27+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Telo, 전기 픽업 배선 길이 일반 자동차 절반 미만",
-    "translated": true,
-    "summary_ko": "미국 스타트업인 이 스타트업은 배선 길이를 줄이기 위해 3개의 구역 컨트롤러를 사용하는 새로운 \"반 구역 아키텍처\"를 채택했다고 밝혔습니다.",
-    "points": [
-     "Telo는 전기 픽업의 배선 길이가 일반 자동차의 절반 미만이라고 밝혔다.",
-     "Telo는 3개의 구역 컨트롤러를 사용해 배선 길이를 줄였다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 3
    },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
     "link": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
     "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RMS15Z0ZfWFBLV3FHMkUyanZkdm5COHdPYVlYZy1HNFFHRWNXdkl0RHdhYllBTXBjeWh3djBBQk81VDBNdDhZMnlXN29tNWpsLVZxbV85dlJUUTR0b01lTDIzaFUxN3QycVRDbXNfa1BSLXdGbV9UYkxR?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-21T02:05:12+09:00",
+    "published": "2026-12-21T08:55:18+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "스피커, 암호화폐로 첫 차 판매 완료",
@@ -232,6 +259,28 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Which Automakers Are Planning To Use CarPlay Ultra?",
+    "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SU214X3YxWnl3dFZVdGt6S0FXV29ROFRaTm8tUjFQNk1XM3YzLW8tWlBUaDRVNms4eGhndlZHQVQwQXBocERHU2JZSXlvNkhrQklwLVJoSmRBTjh3OVVkZUpoQWdlWjVVN3I1T3hGSjNqcE54V1hlaEVlLUF1UjA?oc=5",
+    "source": "Engadget",
+    "published": "2026-12-21T08:30:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "CarPlay Ultra 지원 자동차 브랜드 확대 예상",
+    "translated": true,
+    "summary_ko": "Aston Martin은 자동차의 인포테인먼트 터치스크린과 계기판을 대신하는 CarPlay Ultra를 사용한 최초이자 유일한 자동차 제조업체입니다.",
+    "points": [
+     "12개 이상의 자동차 브랜드가 CarPlay Ultra 지원을 계획 중이다.",
+     "기아와 현대는 2026년 중 CarPlay Ultra 도입을 검토 중이다."
+    ],
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "engadget.com",
     "coverage": 1
    },
    {
@@ -253,26 +302,6 @@
     "topic": "생산·공장",
     "domain": "electrek.co",
     "coverage": 2
-   },
-   {
-    "title": "Transportation News: Airlines, Autos, Roads and Rails",
-    "link": "https://www.cnbc.com/transportation/",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jbHRpbzZkd3E2R09JM19aTmFlM0JuQmlycUw4c2R2QzJFUTlOeFlMclJFZndYd2h1bWRod25YMnVCMVFiN241UThGNVM?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-20T21:43:09+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "운송 산업 주요 뉴스 정리",
-    "translated": true,
-    "summary_ko": "CNBC.com은 항공, 자동차, 도로, 철도 등 운송 산업 뉴스와 화물, 트럭 운송, 물류 관련 업데이트를 다룹니다.",
-    "points": [
-     "CNBC.com이 항공·자동차·도로·철도 등 운송 관련 뉴스를 다룬다.",
-     "화물·트럭 운송 및 물류 업데이트도 포함된다."
-    ],
-    "companies": [],
-    "topic": null,
-    "domain": "cnbc.com",
-    "coverage": 1
    },
    {
     "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
@@ -297,26 +326,6 @@
     "coverage": 1
    },
    {
-    "title": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval",
-    "link": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41ZlYwWXRXbVU0dzFpcDV6M3VjVklOcGFUMmppZi1FbVhkUV84UExNOUZlcEpmV2k5M0Z3ZjhWMlU2MjZTcWl6N3Q5bHRDUDhidDM3Zklhb0dHb19MZ1JiMElPSFltcTlQdFNFZnl6bTI4ZFdaYWYtZUhMMUI?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-20T08:16:31+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 의회, 중국 자동차 판매 금지 승인",
-    "translated": true,
-    "summary_ko": "커넥티드 차량 보안법(Connected Vehicle Security Act) 규정은 2027년에는 소프트웨어에 적용되고 2030년에는 대부분의 하드웨어에 적용되어 자동차 제조업체가 연결된 구성 요소를 공급하는 방식을 재편합니다.",
-    "points": [
-     "미국 의회가 중국 자동차 수입 금지 조치를 승인했다.",
-     "2027년부터 소프트웨어에, 2030년에는 대부분 하드웨어에 적용된다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
     "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/trump-s-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears",
     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
@@ -335,26 +344,6 @@
     "topic": "정책·규제",
     "domain": "bloomberg.com",
     "coverage": 1
-   },
-   {
-    "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
-    "link": "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-19T12:33:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 JAC, 브레이크 페달 결함으로 Maextro EV 2만5천대 리콜",
-    "translated": true,
-    "summary_ko": "중국 자동차 제조사 JAC는 규제 당국이 자동차의 브레이크 페달 브래킷에서 구조적 설계 결함을 발견한 후 Maextro 럭셔리 브랜드 전기 자동차 25,321대를 리콜했습니다.",
-    "points": [
-     "JAC가 브레이크 페달 브래킷 결함으로 Maextro EV 25,321대를 리콜했다.",
-     "규제 당국이 구조적 설계 결함을 발견해 리콜 조치가 이루어졌다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "reuters.com",
-    "coverage": 3
    }
   ]
  },
