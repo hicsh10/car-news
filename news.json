@@ -200,7 +200,7 @@
     "published": "2026-12-21T03:18:17+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "볼보의 유럽 공장은 곧 다른 브랜드의 자동차를 생산할 예정입니다",
+    "title_ko": "볼보, 다른 브랜드 자동차 생산 준비",
     "translated": true,
     "summary_ko": "Geely와의 새로운 파트너십을 통해 볼보는 대량 자동차를 개발하는 동시에 다른 브랜드의 벨기에 공장에 접근할 수 있게 되었습니다.",
     "companies": [
@@ -208,7 +208,11 @@
     ],
     "topic": "생산·공장",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "볼보, 지리와의 협력으로 다른 브랜드 자동차 생산 가능해졌다.",
+     "대량 자동차 개발과 병행해 볼보 유럽 공장 생산 범위 확대한다."
+    ]
    },
    {
     "title": "Spyker Has Sold Its First Car For Cryptocurrency",
@@ -280,7 +284,7 @@
     "published": "2026-12-20T11:12:37+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중고 쉐보레 블레이저 EV 가격이 절벽에서 떨어졌습니다",
+    "title_ko": "쉐보레 블레이저 EV 중고 가격 급락",
     "translated": true,
     "summary_ko": "Chevy의 Model Y 라이벌은 한때 미국에서 가장 많이 팔린 비 Tesla EV 중 하나였습니다. 이제는 중고품이 되었습니다.",
     "companies": [
@@ -288,7 +292,11 @@
     ],
     "topic": "실적·판매",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "쉐보레 블레이저 EV가 미국에서 가장 많이 팔린 비테슬라 전기차 중 하나였으나 중고로 전락했다.",
+     "중고 쉐보레 블레이저 EV 가격이 급격히 하락하고 있다."
+    ]
    },
    {
     "title": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval",
