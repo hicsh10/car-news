@@ -1,32 +1,121 @@
 {
- "updated": "2026-12-22T03:25:48.299486+09:00",
+ "updated": "2026-12-22T10:07:34.453512+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "튀르키예, EU 역내 생산 우대정책에 반발…자동차 공급망 갈등 고조",
-    "link": "https://www.intrad.co.kr/news/articleView.html?idxno=3239",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVkVHMjJxeTFkSEdjeFVnUW9FSEtwVEh5aUtUYmQ4by02LUVFSEdCTlF0RnJ0V3pTQVZaZ2J5OUFuUzZ5LTc4YnEyUEotZElhckZocXh4UzhFbTdNbXBDaDZQZXJ4Z2k5?oc=5",
-    "source": "국제통상신문",
-    "published": "2026-12-22T01:57:00+09:00",
+    "title": "유럽서 만들어도 보조금 못 받나…현대차·기아 '비상'",
+    "link": "https://zdnet.co.kr/view/?no=20261222090327",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yV0t4b0JISmMyY2gwOGlTWUVKdUlGb0FnY0xBVjVoZzlLV3FodzNnZ2Vac20tWFpOSXVRQ2ZCRERxcDJFb3ZhWE9IWERneWc2ZXFRazdn?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-22T09:28:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "GM 주가 7% 급등···골드만삭스의 자동차 업계 이익 20% 증가 전망·나스닥100 편입 호재",
+    "link": "https://kr.benzinga.com/news/usa/trading/gm-%EC%A3%BC%EA%B0%80-7-%EA%B8%89%EB%93%B1%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4%EC%9D%98-%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%97%85%EA%B3%84-%EC%9D%B4%EC%9D%B5-20-%EC%A6%9D/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPTHZCS2pjc21WTGxKTC1KcGt5c0FzbTJkVW5RNnE0SkVtMC0ydXhjNGFaMUdoellKYjlNN1ZMVFNXbGthOGZFY3FiZ0dRWG1NZk1GelA3TUNyekZ4VDlLeU0zcFBGZlZodHI3YzJIb0xmclF1U24tc2o2bDRiQXlsUEUzM1hINUtuOXgtY0xYeURTdVE3TFdQQVVRU2pWdnJJUkpnRTNBWl9HeVNtT05ZNjJWdk1RQkpMWFpsNjB3NzFpWDZhdGpRRXJ1eDNTMnF0QnZmbXVqQW1aRUFJV3F4dlp2UF9iczVmSDgwUzlwamNpWWxoU3UtcXVtQWFENENNZjlqX3lnV0xxVTNtWnFUYWVXc0hNS0l4allFVVVWY042SUdrTkJRN2RYamJUTU9UZlFFZ3JYSlVXMWlEVHc?oc=5",
+    "source": "Benzinga",
+    "published": "2026-12-22T09:27:29+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "GM"
+    ],
+    "topic": null,
+    "domain": "kr.benzinga.com",
+    "coverage": 1
+   },
+   {
+    "title": "차 안에서도 허리 펴고 작업… 기아 ‘PV5 하이루프’ 출시",
+    "link": "https://biz.chosun.com/industry/car/2026/12/22/NMINMOQPNZDMLDK6A7HGDEQUS4/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1M0EwR2ZzMXZKcENrMmdBYWNHUTg0LUVha0lybW5oM0FmYlJiZ3pRZm1GUHNEMzhjNnc3YVFDQTJ3T241QTZUN1Y4cVduUG9lakc0ME84Vk1lZHFzNmhmMUR1ZFlaaFpPSVBaaTBtVTdvTXN4dVdlMHJ3c0xrMmPSAZMBQVVfeXFMTnN1TjNEckZITDhfSmZ6Zm9aVUhRX3BlREJmZ1Z0WHZCUXJZRnFzU2hQYkxXRnFIUXFRUUhWUzRmWnpjeUNlVlhXaVZmQVFEcW52N3V0ZENHV21lTXlERzIxV1A4Vk9fX1FDMlhMSExnS3pRWjlxVkJMbU1ad1lyNi05SjM5c0lDa3hoZHM3bGpSSUVB?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-22T09:14:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "biz.chosun.com",
+    "coverage": 27
+   },
+   {
+    "title": "현대글로비스·SK온, 북미 배터리 공급망 구축 맞손…원자재부터 재활용까지 협력",
+    "link": "http://www.haesanews.com/news/articleView.html?idxno=154086",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLbXVGeDlnaTZuWi1rN2xjaWdFOGdiVFRWS1loMXR3S2dBaW5peDhrcDBOaFVQd182bl9EMHBkMlRJYTl3OEwtdndhTW1RMkpkZjlxNFlBOUJNUWlDeDFMb2VpZWhCQWQ3ZlNB?oc=5",
+    "source": "해사신문",
+    "published": "2026-12-22T08:50:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "SK온"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "haesanews.com",
+    "coverage": 15
+   },
+   {
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "link": "https://auto.danawa.com/news/all/6064418?searchKey=press&searchWord=%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%98%A4%ED%86%A0%EB%89%B4%EC%8A%A4&NewsGroup=M20class%3Df_link_bu20f_l&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNTNDcnJxVWNKdVhMUEx1WUZKc0wxTG1vdnNNYVB2d3hUXzRlT09NZm1qc2xISGNFam1ncnVXMGF4djM2eFE1V1p6NXQ0cWhyUG9CdVJTOVV3UEFObnhEYUthSXpuVGNDekNEZW9QX01MSjVVekZwS3dBZDcycjFTdnpKYWlRWW1fcHRCNXdzRXVqR1NTTnI1dWNRWnNQdjFtbjY1b2FIcUVkVVQybm5wcFpLNlAxN2Z6VnAyQ2JyZldXRVBaLXJWNHp4ZGxMeDV0X3AtYmNkc2x0T0Y0My04dTcyWmhpc3RnaDNmSzR5c0FTY3o5YVIyQzYwY0RfUkdLNlA3XzJ3?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-22T07:58:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "[2026 산업결산] 관세 버틴 K자동차, ESS로 돌린 K배터리…내년은 '본업 수익성'",
+    "link": "http://www.inews24.com/view/2038242",
+    "gnews": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZDFTV29jdmRydEFVMEhMQ1k1UkFoQ2FxRzlHRHJWcnpUUkpadDRDbDZhRmc2a3g1WkJoSHZjUlRKZVFUMG9xdmpNQQ?oc=5",
+    "source": "아이뉴스24",
+    "published": "2026-12-22T07:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "intrad.co.kr",
+    "domain": "inews24.com",
     "coverage": 1
    },
    {
-    "title": "한국C-ITS산업협의체, 자율주행 3,000대 실증에 V2X 반영 추진",
-    "link": "https://www.autoelectronics.co.kr/article/articleView.asp?idx=7271",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tdmtac2YwOWpZSlVhWXRoRzFLUkFNZmlwYU9uOXRsYzVrZWw5RHNZU05KaVhsOS13US1rbk9zSVVLUjFkQ3RHcTV5aURhSVVDdDZncjJxMTdib1BTY2YyRXlES0dUMTVWSmZPcmFHS0pBSXlL?oc=5",
-    "source": "https://www.autoelectronics.co.kr/",
-    "published": "2026-12-22T01:30:55+09:00",
+    "title": "튀르키예, ’메이드 인 유럽’ 제외에 반발…현대차도 영향권",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222054455xoe",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhQllrVW1GdmFSNG5OMDNOdGlhOG1TSHlPV3lJNVB1c3MzR3MzWXhVZy10ajNRU2VGNUROZmw3SjV2cnNNdHR6ZHh3R25tUHlFcGJQeHVxd2lJbGxzWXNhd2NSdHVhVDQ?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-22T05:44:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "yonhapnewstv.co.kr",
+    "coverage": 8
+   },
+   {
+    "title": "하이퀄 일체형 케이블 보조배터리, HQL21-21, 고속충전, PD 20W, 20000mAh, 블랙, 1개",
+    "link": "https://toss.im/_m/ZW1bn9Wf",
+    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZVzJwM3NURkhaMWZ3aWRNdzU0N2pvaThiMU0wX3lGd0F0X1dIV29GcWpuWU1QVDVqeUZKWWc1am0?oc=5",
+    "source": "toss.im",
+    "published": "2026-12-22T04:22:25+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "autoelectronics.co.kr",
-    "coverage": 2
+    "topic": "전기차·배터리",
+    "domain": "toss.im",
+    "coverage": 1
    },
    {
     "title": "BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라",
@@ -57,115 +146,62 @@
     "topic": "실적·판매",
     "domain": "kr.investing.com",
     "coverage": 1
-   },
-   {
-    "title": "횡성 미래모빌리티, 국내 신차 평가 무대 ‘시동’",
-    "link": "https://www.kwnews.co.kr/article/20261221500775",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HaWxZWjUzVFFmWVhHVFFBSzgtUlIzdXlLNDdlQ1Vic3NnNDZpeGhaeVFUUkdycjlfMW80VEFET3dYaXBXOHYtSHlySGFsVnlmR0VYcnBGYnhZUUk?oc=5",
-    "source": "강원일보",
-    "published": "2026-12-22T00:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "kwnews.co.kr",
-    "coverage": 3
-   },
-   {
-    "title": "언리시 링톤 보조 배터리 5000mAh, SMPB030, 그라데이션, 1개",
-    "link": "https://toss.im/_m/bGWgds11",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB1SzNLNlgzc1R1ejUxck5Jd0t0eG1fNi01NDZINHQyblNobHpyNWpjeFY2Mzgzc1kyTkt6cFZqSVk?oc=5",
-    "source": "toss.im",
-    "published": "2026-12-21T17:54:28+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "toss.im",
-    "coverage": 1
-   },
-   {
-    "title": "자동차업계, 연말 맞춤형 사회공헌…한성차 자립기금·현대차 팬덤 농촌 봉사",
-    "link": "http://www.popcornnews.net/news/articleView.html?idxno=144960",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZR1RHWklIeFBOc3V6TE42aV91RTN0RV9LaW1CZ0lZbDhTYUFmTFgyMFl1WnhZRG5RWWdoRmFEcVZ6RW11R0JkYkhzODlvQ1hUNW5YdWlrN0VMZFNEdUloZkMyOTZLY2x6Nl9BSGJB0gFyQVVfeXFMTWt0U243UldfakZIWmtOc2pmNlFRa2FhdXFESGxkdXl1LXgtcjV2ODdDN185cjRjOGFXajVhWFRrdG81OEM0VmMtOWt4TGx2ZXlabWw1OHFFM1Z2NnhvRzJKSGR2dzRJejN2dEJfMUZ1OEt3?oc=5",
-    "source": "팝콘뉴스",
-    "published": "2026-12-21T15:27:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "popcornnews.net",
-    "coverage": 1
-   },
-   {
-    "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
-    "link": "https://www.yna.co.kr/view/AKR20261221084700008",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjclZMMEV5NTdjRFlwVzQxVmZibDdmWF9EZDRBQmc2U0VhMnZ1SkFZTEZVSC1zUDFVU0kxRkd4Qmo3ZHRHdmh4eWxEeUFBYlRZcGpOOHcydGlEZTTSAWBBVV95cUxPc2hsZ0IxWXAwZVFtenNJTlV2c1V2MDR5LWFmdWxIcjhNUGhsX2RGUWhVdmFlcGlDZUticjhWdDhKeU9kSjBmV25lamUzWm85RS1vd05PTWptQ2xvUE9BWGQ?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-21T13:28:40+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 9
-   },
-   {
-    "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-    "link": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-21T11:30:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
-    "link": "https://www.hankyung.com/article/2026122120416",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUzc4cGFVbXBfMTV3NVU3bjFQRWVxWGZwd0RtaFVRNnhrSVNkNFZBeFc3d25wNHdqbDBTSUJIRktXSXJJSEYtRDFUNWRLN1JWX2g1LWQ0VkR6UQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-21T09:35:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스",
-     "현대차"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 5
    }
   ],
   "global": [
+   {
+    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-22T06:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 사장, 유럽과 일본은 '이미 패배했다'",
+    "translated": true,
+    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "It's Official: Slate's $25,000 Electric Truck Just Went Into Production",
+    "link": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NR2kxM1NyVVpqZnlSTTVFTDZsVmxoY21hMVpuOVgwMlVkenpvRFNTMFo5TXNvODNxMzBXUmF6WkQwc2lrZjFuVElPT1pYMjRTaGtuWTFMbVdMeTd6Q0VzRXFJZDV6a3BFUWNfMkgyNmdibUE0bklVbw?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-22T05:06:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "공식: Slate의 25,000달러짜리 전기 트럭이 막 생산에 들어갔습니다.",
+    "translated": true,
+    "summary_ko": "슬레이트 트럭 생산이 공식적으로 진행 중입니다. 회사는 2026년 말까지 첫 배송이 시작될 것이라고 밝혔다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 2
+   },
    {
     "title": "Sell This Carmaker, and Buy This One Instead",
     "link": "https://investorplace.com/smartmoney/2026/12/sell-this-carmaker-buy-this-one-instead/",
     "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRxSDRLRzZ5N2tLZHl2SkViaVdTY0RfdFVxNmxzc25EWE5aU0lNcnRRVTFQUXVxbzRVMDFxdTNkejQ0T2ppLUpQcE9SMGJnNWVGNXFVUlQ2RkJmWXJUUkk1bDVTeVRsVWFEMS1oTU1URGRqeVVvdTNSV2JBZG1ycjk4MzNvSWI4RWpFZExB?oc=5",
     "source": "InvestorPlace",
-    "published": "2026-12-22T03:05:31+09:00",
+    "published": "2026-12-22T02:56:33+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "포드 자동차, 수익률 낮아 매각 권장",
     "translated": true,
     "summary_ko": "Eric은 30년 동안 \"이것을 팔고, 저것을 사세요\"라는 쌍의 호출을 만들어 왔습니다. 오늘은 제가 가지고 있는 한 쌍의 제품을 공유하고 싶습니다. 이 두 자동차 제조업체의 메뉴 가격은 거의 동일하며… 더 이상 다를 수 없습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "investorplace.com",
-    "coverage": 1,
     "points": [
      "포드 자동차는 수익률이 낮고 경쟁력이 떨어져 매각을 권장받고 있다.",
      "대안으로 제시된 자동차 회사는 수익률 6배 수준으로 높아 주목받고 있다."
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "investorplace.com",
+    "coverage": 1
    },
    {
     "title": "Volkswagen faces potential union warning strikes in new year",
@@ -178,16 +214,16 @@
     "title_ko": "폭스바겐, 노조 파업 투표로 급여 분쟁 확대",
     "translated": true,
     "summary_ko": "노동조합 IG 메탈(IG Metall)은 월요일 폭스바겐에서 다음 달 잠재적인 파업 조치에 투표하면서 급여 분쟁을 확대했다.",
+    "points": [
+     "폭스바겐 노조 IG 메탈이 다음 달 파업 조치 투표에 들어갔다.",
+     "급여 분쟁이 노조 파업으로 확대되고 있다."
+    ],
     "companies": [
      "폭스바겐"
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "폭스바겐 노조 IG 메탈이 다음 달 파업 조치 투표에 들어갔다.",
-     "급여 분쟁이 노조 파업으로 확대되고 있다."
-    ]
+    "coverage": 2
    },
    {
     "title": "Stellantis Pulls Out of CES as CEO Filosa Accelerates on Cuts",
@@ -200,38 +236,16 @@
     "title_ko": "Stellantis, CEO 필로사 예산 삭감 가속화로 CES 철수",
     "translated": true,
     "summary_ko": "Stellantis NV는 비용 절감을 위한 CEO Antonio Filosa의 노력의 일환으로 세계 최대 기술 전시회인 CES 2027 참석을 취소했습니다.",
+    "points": [
+     "Stellantis, CEO 필로사의 예산 삭감 노력으로 CES 2027 참석 철수했다.",
+     "비용 절감을 위한 회사 전략의 일환으로 CES 참석을 중단했다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 1,
-    "points": [
-     "Stellantis, CEO 필로사의 예산 삭감 노력으로 CES 2027 참석 철수했다.",
-     "비용 절감을 위한 회사 전략의 일환으로 CES 참석을 중단했다."
-    ]
-   },
-   {
-    "title": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
-    "link": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2tXSjg3ZkVwcWJHMlFMaDQwSGw3QTFJNFhpa2EyVC1nck9Sd1diS2dRa2xRZDVPU0MxZ1hNcUJESWdldXY4X2k5UXBESmY3Y2JSVjdVc2JCQUFWWlhWdGRka0xPTzUwOTNSTEdHaHlaOHdaSzVQY1JRaF9xVmEzWFF1Ykd5cUhva3EweFVpc2lIR2pmRjV1VVpXRW50XzFZdUlRTFFvVQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-22T00:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타 bZ Woodland, 한 번 충전으로 400km 주행",
-    "translated": true,
-    "summary_ko": "Toyota의 bZ Woodland 전기 SUV가 예상보다 더 멀리 갈 수 있다는 것을 입증했지만, 몇몇 친숙한 경쟁사들은 여전히…",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "토요타 bZ Woodland는 한 번 충전으로 400km를 주행하며 EPA 추정치를 약 3% 초과했다.",
-     "현대 IONIQ 5 XRT와 Honda Prologue Elite AWD는 각각 290마일과 320마일을 주행하며 경쟁한다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Volkswagen's crisis in five charts",
@@ -244,16 +258,16 @@
     "title_ko": "폭스바겐 파업으로 위기 심화",
     "translated": true,
     "summary_ko": "독일 노조 IG Metall은 월요일부터 폭스바겐 파업을 위한 길을 열었고, 높은 비용으로 인한 위기를 심화시켰습니다.",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1,
     "points": [
      "독일 노조 IG Metall이 폭스바겐 파업을 시작해 비용 증가로 위기 심화",
      "파업으로 인한 추가 비용이 회사의 재정 압박을 가중시키고 있다"
-    ]
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "Which Automaker Would Build The Best Competitor For The Mercedes G-Wagen?",
@@ -266,16 +280,17 @@
     "title_ko": "아우디, Mercedes G-Wagen 경쟁 SUV 개발 확정",
     "translated": true,
     "summary_ko": "과연 이루어질 수 있을까요? 아니면 대중 문화에서 메르세데스의 위치가 이미 타의 추종을 불허하는 것일까요?",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": null,
-    "domain": "jalopnik.com",
-    "coverage": 1,
     "points": [
      "아우디가 오프로드 중심 SUV로 Mercedes G-Wagen을 겨냥해 개발에 나선다.",
      "아우디의 SUV는 스카우트 기반 오프로더로 2~3년 내 생산에 들어갈 예정이다."
-    ]
+    ],
+    "companies": [
+     "벤츠",
+     "아우디"
+    ],
+    "topic": "생산·공장",
+    "domain": "jalopnik.com",
+    "coverage": 1
    },
    {
     "title": "EU talks on 'Made in Europe' rules and car CO2 targets collapse",
@@ -288,14 +303,14 @@
     "title_ko": "유럽연합, '메이드 인 유럽' 규정과 자동차 CO2 목표 협상 결렬",
     "translated": true,
     "summary_ko": "'메이드 인 유럽(Made in Europe)' 지역 콘텐츠 규정과 자동차 CO2 배출 목표에 대한 유럽연합 회원국 간 협상이 몇 달 만에 월요일 결렬됐습니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "reuters.com",
-    "coverage": 1,
     "points": [
      "유럽연합 회원국 간 '메이드 인 유럽' 규정과 자동차 CO2 목표 협상이 결렬됐다.",
      "협상은 몇 달 만에 월요일에 마무리됐다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "JAC Slumps After Recalling 25,000 Huawei-Backed Luxury Cars",
@@ -315,26 +330,6 @@
     "companies": [],
     "topic": null,
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
-    "link": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmN1eHhVR0N0cmN2Mm1rVVk4RmNiVW5NWGMzVFVPQ0g0dVppWkFyT21md0tWd1BwWjdJNEVmQ09fTnhwS2x3Uk9xMUVZQUI0aUxNZ1RUakRVNVRSMEFsYW1DbVY0WWt0ZUg4bU1rN2pKZHFfWlcxT0JLVXdzRkdad09sZEtRWWMtQTRxYzZ6aw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-21T10:42:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "캐나다 EV 등록 46.5% 증가",
-    "translated": true,
-    "summary_ko": "캐나다 통계청의 최신 수치가 나와 있으며, 다음을 통해 매년 EV 등록이 엄청나게 증가하고 있습니다.",
-    "points": [
-     "캐나다 EV 등록은 작년 동기 대비 46.5% 증가했다.",
-     "전체 자동차 시장은 줄어들지만 EV 점유율은 늘고 있다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
     "coverage": 1
    },
    {
