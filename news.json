@@ -151,7 +151,7 @@
     "published": "2026-12-22T15:34:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "1~11월 자동차 제조업체 판매 순위: BYD, SAIC, Geely가 상위 10위를 차지",
+    "title_ko": "2026년 1~11월 자동차 판매량 BYD, SAIC, Geely 선두",
     "translated": true,
     "summary_ko": "Gasgoo 뮌헨 - 12월 21일 중국 자동차 제조업체 협회(CAAM)는 상위 10개 기업 그룹이 총 24,885대를 판매했다고 보고했습니다.",
     "companies": [
@@ -161,7 +161,11 @@
     ],
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "2026년 1~11월 중국 상위 10개 자동차 제조사가 총 2,488만5천 대를 판매해 전체 판매량의 84.7%를 차지했다.",
+     "BYD, SAIC Motor, Geely Holding이 상위 10위를 차지하며 매출 성장세를 보였다."
+    ]
    },
    {
     "title": "Sell This Carmaker, and Buy This One Instead",
