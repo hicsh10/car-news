@@ -13,7 +13,15 @@
 "summary_en": "Cost concerns cast a cloud over bipartisan legislation that seeks to keep Chinese cars off U.S. roads until 2042.",
 "title_ko": "중국 자동차 금지로 인해 미국 자동차 제조업체는 저렴한 대안을 모색해야 합니다.",
 "summary_ko": "비용 문제로 인해 2042년까지 중국 자동차가 미국 도로에 진입하지 못하도록 하는 초당적 법안이 불투명해졌습니다.",
-"url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21"
+"url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
+"ai": {
+"title": "중국 자동차 미국 진입 차단 법안 불투명해진다",
+"points": [
+"중국 자동차 미국 진입 차단 법안이 2042년까지 시행되지 않을 가능성이 있다",
+"비용 문제로 인해 법안의 실현 가능성에 의문이 제기되고 있다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LYjljbGNhcGdPRzRScmpJY3RlV0NpZ0x3LWVxRW5sbmFudElYNW5CYVhZSHJZcXNId3FmRWF3dnBYZjFiZ1VrT19uMFpBUTNmUjZaVUpzTzluejV3cnNRRXMwQXhIWmUteFVjZkt2bUl5NlBlZlE?oc=5": {
 "t": "2026-12-22T12:33:16.117834+09:00",
@@ -104,7 +112,15 @@
 "summary_en": "Denmark hit its 2030 EV goal 3 years early, even after strengthening that goal. It joins Norway with effectively no private gas car sales.",
 "title_ko": "덴마크는 더 이상 *아무도* 휘발유 자동차를 사지 않는 두 번째 국가입니다.",
 "summary_ko": "덴마크는 목표를 강화한 이후에도 2030년 EV 목표를 3년 일찍 달성했습니다. 사실상 개인 휘발유 자동차 판매 없이 노르웨이에 합류했습니다.",
-"url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
+"url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+"ai": {
+"title": "덴마크, 휘발유 차 판매 사실상 중단",
+"points": [
+"덴마크는 2020년 목표를 초과해 77만대의 EV를 보유하며 휘발유 차 판매 사실상 중단",
+"2026년 기준 23만대의 EV 추가 판매로 2030년 목표를 앞당겼다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0ktcUFEMV9CSElvbk01cFVhNW4tZ0p5MENQOXh2S1d1WHRFeWhjOW0yLTZjQmsyQUFFdWladjcxU3h2QWw2N0ZkM1BleFlKOXVIX2h5Vks3M2xqVGtCZmgxQUl3cy05cE1aNE40eXgwR1V0UzRaMXpOU3kydXJ4Y0Y0ZUNWOUYxVGd6SG1MOWxRMFdaeVZmMTJ5Y2M5Mkp3R3FON243a1BJOG9QSDVZVDlBbw?oc=5": {
 "t": "2026-12-22T10:07:58.951204+09:00",
@@ -112,7 +128,8 @@
 "summary_en": "Drivers and automakers face a potential new wave of recalls over airbag components that could explode in a crash and spray occupants with metal shards, a defect linked to dozens of deaths and hundreds …",
 "title_ko": "3천만 대의 자동차가 정밀 조사에 직면하면서 폭발적인 에어백 위험이 다시 발생합니다.",
 "summary_ko": "운전자와 자동차 제조업체는 충돌 시 폭발하여 탑승자에게 금속 파편을 뿌릴 수 있는 에어백 부품에 대한 잠재적인 새로운 리콜 물결에 직면해 있습니다. 이 결함으로 인해 수십 명이 사망하고 수백 명이 사망할 수 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/exploding-airbag-risk-returns-as-30-million-cars-face-scrutiny"
+"url": "https://www.bloomberg.com/news/articles/2026-12-21/exploding-airbag-risk-returns-as-30-million-cars-face-scrutiny",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5": {
 "t": "2026-12-22T10:07:55.540495+09:00",

@@ -157,13 +157,17 @@
     "published": "2026-12-22T10:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 금지로 인해 미국 자동차 제조업체는 저렴한 대안을 모색해야 합니다.",
+    "title_ko": "중국 자동차 미국 진입 차단 법안 불투명해진다",
     "translated": true,
     "summary_ko": "비용 문제로 인해 2042년까지 중국 자동차가 미국 도로에 진입하지 못하도록 하는 초당적 법안이 불투명해졌습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "wsj.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중국 자동차 미국 진입 차단 법안이 2042년까지 시행되지 않을 가능성이 있다",
+     "비용 문제로 인해 법안의 실현 가능성에 의문이 제기되고 있다"
+    ]
    },
    {
     "title": "Exploding Airbag Risk Returns as 30 Million Cars Face Scrutiny",
@@ -209,13 +213,17 @@
     "published": "2026-12-22T04:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "덴마크는 더 이상 *아무도* 휘발유 자동차를 사지 않는 두 번째 국가입니다.",
+    "title_ko": "덴마크, 휘발유 차 판매 사실상 중단",
     "translated": true,
     "summary_ko": "덴마크는 목표를 강화한 이후에도 2030년 EV 목표를 3년 일찍 달성했습니다. 사실상 개인 휘발유 자동차 판매 없이 노르웨이에 합류했습니다.",
     "companies": [],
     "topic": null,
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "덴마크는 2020년 목표를 초과해 77만대의 EV를 보유하며 휘발유 차 판매 사실상 중단",
+     "2026년 기준 23만대의 EV 추가 판매로 2030년 목표를 앞당겼다"
+    ]
    },
    {
     "title": "Volkswagen faces potential union warning strikes in new year",
