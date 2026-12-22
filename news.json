@@ -157,13 +157,17 @@
     "published": "2026-12-22T06:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 사장, 유럽과 일본은 '이미 패배했다'",
+    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
     "translated": true,
     "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
     "companies": [],
     "topic": "인사·경영",
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
+     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
+    ]
    },
    {
     "title": "It's Official: Slate's $25,000 Electric Truck Just Went Into Production",
@@ -173,13 +177,17 @@
     "published": "2026-12-22T05:06:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "공식: Slate의 25,000달러짜리 전기 트럭이 막 생산에 들어갔습니다.",
+    "title_ko": "슬레이트 전기 트럭 생산 시작",
     "translated": true,
     "summary_ko": "슬레이트 트럭 생산이 공식적으로 진행 중입니다. 회사는 2026년 말까지 첫 배송이 시작될 것이라고 밝혔다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "슬레이트가 전기 트럭 생산에 들어갔다.",
+     "2026년 말까지 첫 배송이 시작될 예정이다."
+    ]
    },
    {
     "title": "Sell This Carmaker, and Buy This One Instead",
