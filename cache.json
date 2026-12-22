@@ -37,7 +37,15 @@
 "summary_en": "Two newcomers joined the Nasdaq-100 on the same morning, and only one of them pleased the crowd. The winner has a fraction of its rival's valuation, five times the sales, and a tariff deadline that …",
 "title_ko": "118세의 자동차 제조업체가 Nasdaq-100 상장 첫날 가장 인기 있는 AI IPO를 이겼습니다.",
 "summary_ko": "같은 날 아침에 두 명의 신규 참가자가 Nasdaq-100에 합류했으며 그중 단 한 명만이 군중을 기쁘게 했습니다. 승자는 경쟁사보다 낮은 가치, 5배의 매출, 그리고 관세 기한을 가지고 있습니다.",
-"url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/"
+"url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/",
+"ai": {
+"title": "지멘스, AI IPO 상장 첫날 기록 경신",
+"points": [
+"지멘스는 Nasdaq-100 상장 첫날 7.44% 상승하며 추가 항목 중 가장 큰 이익 기록",
+"Anthropic은 IPO 가격 대비 약 79% 상승한 148.50달러로 거래되고 있다"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlX3RodDNkamV0dThmdUhqWUw2c3FwZE1TQmJfTGFsejhiRjFUbWt5SVFVU2J4R1c4N1A1bWpvRkFmZ3NHOFUwa0d1aDdvQmliLWczZkxvdjRlazc0QlgxWkdIMDVsdGYxd2lWQ0I0T3cwQ1p3VDFCS1A0TWpGZw?oc=5": {
 "t": "2026-12-23T06:45:08.611497+09:00",
@@ -79,7 +87,15 @@
 "summary_en": "Stellantis has sold its stake in an Argentine copper mining project to Rio Tinto for $228 million, as the struggling automaker seeks to preserve cash and focus resources on …",
 "title_ko": "Stellantis, Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각으로 현금 조달",
 "summary_ko": "Stellantis는 어려움을 겪고 있는 자동차 제조업체가 현금을 보존하고 자원에 집중하기 위해 노력함에 따라 아르헨티나 구리 광산 프로젝트의 지분을 Rio Tinto에 2억 2,800만 달러에 매각했습니다.",
-"url": "https://www.reuters.com/business/autos-transportation/stellantis-raises-cash-with-228-million-sale-argentina-copper-stake-rio-tinto-2026-12-22/"
+"url": "https://www.reuters.com/business/autos-transportation/stellantis-raises-cash-with-228-million-sale-argentina-copper-stake-rio-tinto-2026-12-22/",
+"ai": {
+"title": "스텔란티스, 아르헨티나 구리 지분 매각으로 현금 조달",
+"points": [
+"스텔란티스가 Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각했다.",
+"현금 조달을 통해 자원에 집중하고 자동차 사업에 투자할 계획이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkExRXB4dnZ4aXpaSU5tZFBOeGxEZUY4NF9OTWNHWmlIQmZ2ZGw5UEpCMXNldXZURTNjVjE3Nml6d3hDekp1SThuSkJuNmpOd3dEakJxRmhTS0tIMHBLRVdTeTNCZ0x6MlZEVmEwR1hjQzRUUjViN3J3?oc=5": {
 "t": "2026-12-23T01:21:55.720848+09:00",
@@ -103,7 +119,15 @@
 "summary_en": "India's Maruti Suzuki on Tuesday said its production volume for fiscal 2026-27 will be impacted by about 35,000 units due to a fire incident at a supplier. • India's largest automak …",
 "title_ko": "인도의 마루티 스즈키(Maruti Suzuki), 공급업체 시설에서 화재 발생 후 35,000대 생산 피해 발생",
 "summary_ko": "인도의 마루티 스즈키(Maruti Suzuki)는 화요일 공급업체에서 발생한 화재 사고로 인해 2026~27 회계연도 생산량이 약 35,000대의 영향을 받을 것이라고 밝혔습니다. • 인도 최대의 자동차 제조업체…",
-"url": "https://www.reuters.com/world/india/indias-maruti-suzuki-flags-35000-units-production-hit-after-fire-supplier-2026-12-22/"
+"url": "https://www.reuters.com/world/india/indias-maruti-suzuki-flags-35000-units-production-hit-after-fire-supplier-2026-12-22/",
+"ai": {
+"title": "마루티 스즈키, 공급업체 화재로 35,000대 생산 영향",
+"points": [
+"마루티 스즈키, 공급업체 화재로 2026~27 회계연도 생산량 35,000대 감소 예상",
+"화재로 차량 부품 공급 차질 발생해 생산 일정 방해"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tcmNtdmhJWVlGSTJ0TDRBZDBXQjJzbkV5Y0JzZFpRUFBvSW1xMWN5UWJwN3JSX3Z4NzJfcmh5eTFQSkMyVGpOTjhKRDRlMlFTcEtTT2RLM0R6eHd3dVFfejVwbEJ4RjUyczRkaDNhVE5CVmM5OUp5ZlFn?oc=5": {
 "t": "2026-12-23T01:21:46.199726+09:00",
@@ -119,7 +143,15 @@
 "summary_en": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, …",
 "title_ko": "BMW의 가장 저렴한 전기 SUV가 더 넓은 범위와 첨단 인테리어로 정밀 검사를 받고 있습니다.",
 "summary_ko": "BMW는 자사의 가장 작은 전기 SUV를 처음부터 다시 작업할 준비를 하고 있으며, 더 넓은 주행거리를 ​​위한 새로운 배터리를 출시할 예정입니다.",
-"url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/"
+"url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
+"ai": {
+"title": "BMW, iX1 전기 SUV 신규 개발에 착수",
+"points": [
+"BMW가 iX1을 2028년 출시 예정인 차세대 모델로 전환할 준비 중이다.",
+"새로운 iX1은 800V 시스템과 400kW 충전 속도를 지원하는 신규 플랫폼을 사용한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Bc19FTUdZSXVGWlUwbUJKWUg3WUVLNGtCa1gzTDh4OTdiVWhBTUpHVFJNZWlrLXpoZHN2dk0zQzNmU1BpY1pPSnRVZEpSMDJCeDNMbm9OeFNGeVBDX2kwRXVjQ3JXY2x6TXcwVGowV0VGYlE?oc=5": {
 "t": "2026-12-23T01:21:40.855082+09:00",

@@ -150,13 +150,17 @@
     "published": "2026-12-23T00:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "118세의 자동차 제조업체가 Nasdaq-100 상장 첫날 가장 인기 있는 AI IPO를 이겼습니다.",
+    "title_ko": "지멘스, AI IPO 상장 첫날 기록 경신",
     "translated": true,
     "summary_ko": "같은 날 아침에 두 명의 신규 참가자가 Nasdaq-100에 합류했으며 그중 단 한 명만이 군중을 기쁘게 했습니다. 승자는 경쟁사보다 낮은 가치, 5배의 매출, 그리고 관세 기한을 가지고 있습니다.",
     "companies": [],
     "topic": "자율주행·SW",
     "domain": "247wallst.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "지멘스는 Nasdaq-100 상장 첫날 7.44% 상승하며 추가 항목 중 가장 큰 이익 기록",
+     "Anthropic은 IPO 가격 대비 약 79% 상승한 148.50달러로 거래되고 있다"
+    ]
    },
    {
     "title": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility",
@@ -166,7 +170,7 @@
     "published": "2026-12-22T21:55:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "인도의 마루티 스즈키(Maruti Suzuki), 공급업체 시설에서 화재 발생 후 35,000대 생산 피해 발생",
+    "title_ko": "마루티 스즈키, 공급업체 화재로 35,000대 생산 영향",
     "translated": true,
     "summary_ko": "인도의 마루티 스즈키(Maruti Suzuki)는 화요일 공급업체에서 발생한 화재 사고로 인해 2026~27 회계연도 생산량이 약 35,000대의 영향을 받을 것이라고 밝혔습니다. • 인도 최대의 자동차 제조업체…",
     "companies": [
@@ -174,7 +178,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "마루티 스즈키, 공급업체 화재로 2026~27 회계연도 생산량 35,000대 감소 예상",
+     "화재로 차량 부품 공급 차질 발생해 생산 일정 방해"
+    ]
    },
    {
     "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
@@ -184,7 +192,7 @@
     "published": "2026-12-22T20:01:46+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis, Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각으로 현금 조달",
+    "title_ko": "스텔란티스, 아르헨티나 구리 지분 매각으로 현금 조달",
     "translated": true,
     "summary_ko": "Stellantis는 어려움을 겪고 있는 자동차 제조업체가 현금을 보존하고 자원에 집중하기 위해 노력함에 따라 아르헨티나 구리 광산 프로젝트의 지분을 Rio Tinto에 2억 2,800만 달러에 매각했습니다.",
     "companies": [
@@ -192,7 +200,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "스텔란티스가 Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각했다.",
+     "현금 조달을 통해 자원에 집중하고 자동차 사업에 투자할 계획이다."
+    ]
    },
    {
     "title": "January–November Automaker Sales Rankings: BYD, SAIC and Geely Lead the Top 10",
@@ -262,7 +274,7 @@
     "published": "2026-12-22T03:14:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW의 가장 저렴한 전기 SUV가 더 넓은 범위와 첨단 인테리어로 정밀 검사를 받고 있습니다.",
+    "title_ko": "BMW, iX1 전기 SUV 신규 개발에 착수",
     "translated": true,
     "summary_ko": "BMW는 자사의 가장 작은 전기 SUV를 처음부터 다시 작업할 준비를 하고 있으며, 더 넓은 주행거리를 ​​위한 새로운 배터리를 출시할 예정입니다.",
     "companies": [
@@ -270,7 +282,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "BMW가 iX1을 2028년 출시 예정인 차세대 모델로 전환할 준비 중이다.",
+     "새로운 iX1은 800V 시스템과 400kW 충전 속도를 지원하는 신규 플랫폼을 사용한다."
+    ]
    },
    {
     "title": "Volkswagen faces potential union warning strikes in new year",
