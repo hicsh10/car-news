@@ -172,13 +172,17 @@
     "published": "2026-12-22T23:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체, 호텔 그룹, 대형 가전 브랜드가 Nasdaq-100에 합류",
+    "title_ko": "자동차·호텔·가전 기업, 나스닥-100에 합류",
     "translated": true,
     "summary_ko": "나스닥-100이 새로운 라인업으로 연휴 주간을 시작했습니다. 나스닥이 발표한 연례 재구성의 일환으로 12월 21일 월요일 개장 전에 5개 기업이 지수에 진입했습니다.",
     "companies": [],
     "topic": null,
     "domain": "finance.yahoo.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "General Motors, Hilton 등 5개 기업이 나스닥-100에 새로 진입했다.",
+     "GM은 나스닥 상장 기업으로 거래를 시작하며 주가 7.44% 상승했다."
+    ]
    },
    {
     "title": "Stellantis to extend stoppages at French factories to cut excess stock",
@@ -188,7 +192,7 @@
     "published": "2026-12-22T19:08:21+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "스텔란티스, 과잉 재고 줄이기 위해 프랑스 공장 가동 중단 연장",
+    "title_ko": "스텔란티스, 프랑스 공장 가동 중단 연장",
     "translated": true,
     "summary_ko": "스텔란티스는 화요일에 2월 중 프랑스 서부 렌에 있는 자동차 공장의 생산을 중단할 것이라고 밝혔습니다.",
     "companies": [
@@ -196,7 +200,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "스텔란티스가 프랑스 렌 공장 생산을 2월 중에 중단하기로 했다.",
+     "과잉 재고를 줄이기 위해 가동 중단을 연장했다."
+    ]
    },
    {
     "title": "January–November Automaker Sales Rankings: BYD, SAIC and Geely Lead the Top 10",
