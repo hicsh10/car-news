@@ -1,26 +1,99 @@
 {
- "updated": "2026-12-23T06:44:56.088763+09:00",
+ "updated": "2026-12-23T10:52:40.799240+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "미, 중국산 자동차 2042년까지 금지…소비자 반발",
-    "link": "https://www.radiokorea.com/news/article.php?uid=513474",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zUDhIb0JDQzNfVllBVE9QVEl2VTJWT0VwQTlaeEtLMmk5eTJjTU5jMnY3ejg2ZURYN2NpTHVTdXpYRS1RY081WkdvT2pnRjQyTkRFZEJCZVotQWI0bzdEOVAtV1A?oc=5",
-    "source": "라디오코리아",
-    "published": "2026-12-23T02:45:01+09:00",
+    "title": "공소청, '전기차 배터리 제조사 속여 판매' 벤츠 불기소",
+    "link": "https://www.yna.co.kr/view/AKR20261223054000004",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeDhYTGgzM0ZoV20tblhZVzhidDZCQWRiZmV2M3dPWXF1b081RkV3ekFMNFVBbUI5dHhVaXpFM0VvUWc5enlCdTNmSUVMYWM2RXNGaWcwaFBFSGvSAWBBVV95cUxQYzN1V29JeEhCLXowZi1TT2FhOHNxSklLcXFnUzNnSDg2MnBqLVVuZG5QN0pkcXpNb0VGN2V1RmxHcWdBMG9EaVJndHZrRjhQX0NxUTJaZXdTNVpQSGdnMTU?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-23T10:21:35+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
+    "coverage": 3
+   },
+   {
+    "title": "[자동차업계 동향] 기아ㆍ롯데렌터카ㆍSK렌터카 (12.23)",
+    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806659",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DVWVnOWN4RnY2YWtkdDh4cnUwTnlfMF9XOGZjSVgtRlNiRE92cnpEWV9qdk1aTVMzOWkydUtBZ3MwRlpUVXdaQlFSYWpJMkEtZURWUmdOd3JwSzhsODM3YnJGWHVYQjZQeGtGeFBB?oc=5",
+    "source": "위클리오늘",
+    "published": "2026-12-23T10:20:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": null,
+    "domain": "weeklytoday.com",
+    "coverage": 1
+   },
+   {
+    "title": "[카드뉴스] 쿵푸에 쓰러진 거인",
+    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098412",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsQ1JhN0lpb1gyMTU1aGpKb01jN1RxMHlEZUN5dGZZLWplczBDb0xGZnN1dmNHWUxDakF5YjNfUjNlQ2RCNjlWSzFRZFBFcXp4M2c2bkFYbFRaZl9YRlBoY3ZZWFY5SWI1SjJNMmpnTHc?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-23T10:01:50+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "radiokorea.com",
+    "domain": "shinailbo.co.kr",
     "coverage": 1
    },
    {
+    "title": "태웅로직스, 스페인·포르투갈 잇는 완성차 복합운송 구축…유럽 공략 속도",
+    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324237",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YQi1WSEswU2c4X19feGhfX3ZMRnkyTE41RGh1eDgxUVBIZ1ExVklYWTBBMVh1UWRjZk54TVBLaVluVGJvME1oMEsxR0JjN3dPSDYxaVR5elhvSGlvcWFHZ0hJRlM3dE9LMkhN?oc=5",
+    "source": "물류신문",
+    "published": "2026-12-23T09:50:53+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "klnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "\"2003년부터 매년\"..현대차그룹, '희망나눔 캠페인'에 250억원 기탁",
+    "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309322992775",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11aExGQ1VKR21OSVJMdGMyVEZ2dDFNSVpDcWppM1k2S09ZOHM3NjBsMlJlMjExQmY0R3ZPZk9sNV9wRTdhbWtJWWxpWmQ0NE42TDlqZ1Q3VVZEdW96RzNjcVk5Y0FmcE9VR3dlQtIBckFVX3lxTFBobzB6ZzE1RXEtNktsdXhPZVJ2T2JPdVdiY2lNU3lYM3d3SlhwQjRNaTcxLW5naE1oTzhTUV9HVlhrc1VyWW1zSkNQTVZEZXAxT2VUc3h2NEp2ek5EY1B6ZF9BMkc3d3BGR1phdjlQZV9YZw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-23T09:34:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "아틀라스가 배웅하는 로보택시… 현대차그룹, CES 전 모셔널 알린다",
+    "link": "https://biz.chosun.com/industry/car/2026/12/23/RAHB6T5T4RBPPCYOUYANEBUZ4Q/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQmhBWUlUcmhZckNRbVNudk92V1JBYXF3VVVHajJ5V0hVX2JZRHVVNDVITTdPOWxyNGNJTWh5WWFBMl8tT2h2d0FHTXYzeDNkZUE0Ti1fU0dTNEtvOGYyODc0LXU4ckZua1BzRTRfeWh2bGo3c0FOUnpDRTRXcHPSAZMBQVVfeXFMTk5WbGRTQ1VRUUhhXzFZUnkxQm0xQmFtUjRVblpzeXBSQ1FUVGpHclRfbFBkc2Vya2t4WjV5TjFidVBhVkYzdTBDd3NHbnAwaHlkbDc5eDlDOFhJQ19oZWNNUXlBSFZmdHE1NkRacFJWczdQMVZBM0VHVnNYV2tJNHN5LV9KWUt0dG5qVkxycWVJLTVn?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-23T09:18:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "biz.chosun.com",
+    "coverage": 14
+   },
+   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/6091097",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpODFraTd0RnQ2X1ZjcWR4SGk4dVlyZl9BWDZYbnhOQ09DYkRCTG85T1RVNWp5OEw1T3YzdTA3aHJmWjk1WUtGZ3kwblo?oc=5",
+    "link": "https://auto.danawa.com/news/6091152",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcXlpWWREVmxOcXBZN25UNkd5Qk1oSFgtaVlhclZEQ2p0cWprOTVUU3lIUnFVcVRoZGh1OXdISGlhbV9uUFJUTXo3SlY?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-23T00:04:17+09:00",
+    "published": "2026-12-23T09:04:53+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
@@ -29,116 +102,45 @@
     "coverage": 1
    },
    {
-    "title": "[르포] 비켜 가고, 멈춰 서고⋯춘천 최초 자율주행버스 타보니",
-    "link": "https://www.kwnews.co.kr/article/20261222501879",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50Q0R6aTBaM0dtNGRDZVZiaDJYU0FrYllfaW5aNi1tMGp2UkdvWnVuZTVGcFhRQXBaZURLTW45YlVVWkprNG5EOXFhQXBjcTEwSzQyT1dQVkRGNVU?oc=5",
-    "source": "강원일보",
-    "published": "2026-12-23T00:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "kwnews.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "머레이 마농 고속 무선충전 보조배터리 M-DOC, 애플워치 전용, 화이트, 1개",
-    "link": "https://toss.im/_m/5aL3HKMf",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1vM1pXdExzN2xHbkh5cVI4d1QzaWJJTlJZZkNjUW92NjJRM0NjdzVNQk9qTE1YOUE0VVhnSmhENkg?oc=5",
-    "source": "toss.im",
-    "published": "2026-12-22T23:13:51+09:00",
+    "title": "EVAR(에바), 젠트로피·JR배터리시스템과 'BSS 기반 전기차 긴급출동 이동식 충전' MOU 체결",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221430404410442",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVFQwMmpPcjZtLVAtNThvbGdVOFMyX1p2a1BiQXFYejJCLU9Rbm5SdVVrOHE1R3pHRUJmUmlUWGY1VVpBNUtfdGxKTFVldWRNUlhFVjdPZVV3bkIyYWlfeGFTdHR0WDBWVlVHSTFiUGs2cXAw?oc=5",
+    "source": "대한경제",
+    "published": "2026-12-23T09:00:34+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "toss.im",
+    "domain": "dnews.co.kr",
     "coverage": 1
    },
    {
-    "title": "디플러스 기아 관련 LCK 공식 입장",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qY0pZVkRXakRON01NOExpOHpWdVY1ZFZ1SkYzLU5WdmpIRlBocHYza2FOZW1SdzdjMlJPMlc0Q1Q1ZlFLLWxPdlFSaGtKc2lHNEE4WlJTVnV3OGZmV0NSbS1RTUY4Smp6VzBaWQ?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qY0pZVkRXakRON01NOExpOHpWdVY1ZFZ1SkYzLU5WdmpIRlBocHYza2FOZW1SdzdjMlJPMlc0Q1Q1ZlFLLWxPdlFSaGtKc2lHNEE4WlJTVnV3OGZmV0NSbS1RTUY4Smp6VzBaWQ?oc=5",
-    "source": "LoL Esports",
-    "published": "2026-12-22T18:06:53+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "news.google.com",
-    "coverage": 2
-   },
-   {
-    "title": "현대차 | 신차 사이클과 생산 정상화, 로보택시 공급망으로 확장",
-    "link": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261222165703962dl",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaEVLTGt2MHhwQ3dieXBuNXUwSWJRMHgzOG91NklLSmNmUXM4MGFRRTFHYkEzbTJCenpOdFBSOE9yaGJuQzZzdkRNeElZYk5qN0ljU0NNQUwtbDVjR1ZnWDRhd0F5VjZlTGRtUGNERkpuNV84M1hTaXp2dDU4Z3pHUXE1Zy1zZUV3?oc=5",
-    "source": "네이버 프리미엄콘텐츠",
-    "published": "2026-12-22T16:57:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "contents.premium.naver.com",
-    "coverage": 1
-   },
-   {
-    "title": "EU·영국, 전기차 관세 2년 유예…자동차 업계 부담 완화",
-    "link": "https://kr.investing.com/news/economy-news/article-2216665",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbF9OaFZBRTRZQkpZVmtzS1VqRTNkM3Z1STJXdmV0UjBKRXBvNi0wdmxOOW9tVEhMbV84eDBNTDl3OFZBRS1fSDVXTlR4ejBVdU9VSWI2MWV4SmJfVGdCR1lya2xhZ1lta2c?oc=5",
-    "source": "Investing.com 한국어",
-    "published": "2026-12-22T15:48:00+09:00",
+    "title": "미, 중국산 자동차 2042년까지 금지…소비자 반발",
+    "link": "https://www.radiokorea.com/news/article.php?uid=513474",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zUDhIb0JDQzNfVllBVE9QVEl2VTJWT0VwQTlaeEtLMmk5eTJjTU5jMnY3ejg2ZURYN2NpTHVTdXpYRS1RY081WkdvT2pnRjQyTkRFZEJCZVotQWI0bzdEOVAtV1A?oc=5",
+    "source": "라디오코리아",
+    "published": "2026-12-23T08:34:49+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "kr.investing.com",
+    "topic": null,
+    "domain": "radiokorea.com",
     "coverage": 1
    },
    {
-    "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-    "link": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-22T14:50:41+09:00",
+    "title": "현대차그룹, 개발자 콘퍼런스 ‘Pleos 27’ 참가자 모집",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-pleos-27-developer-conference-registration",
+    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa3NZXzU4dklZS3ZyTXJYMFJBbDZXQXJhZHZMNEdvRTRKbVE3T28zUkN3VWg3WEhIZ2pYQXRZcHV3X0g0M0RNTlJkeUJYbXp1NnBjbURKYlRFZFEtS2oyc3ZzbDhGelE0T2NudW91cnlURDhPc2RFakNsb2M3U2ZPa0dRTU50aFNyanI4LUVRRGVBQlZfc1FCai1BcXY5ZWRNSDRfUVp1bw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-23T08:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
-    "topic": "로봇·모빌리티",
-    "domain": "mt.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "중고차값도 신차 경쟁력···인증중고차 키우는 車업계",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425932",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IX05JQ0VoWEs0Y3lfUnFRRFlxaGgwNjRhbnIzTUR6cWtOc2dJMk5yekNTOFNWdWU2eU9nMjZtNXo2V0ZHM3RpVzRJVmYzaHVab3M4aGItb3lPSWMyaE00WHcwY0NfZGdoZTdHb0EzZTBEQdIBdkFVX3lxTFBqRzFuMV9uTm9MTmppbWtYV3NDRDBsTno0Vnc3UmE3SHEzSldXc25CT28zemVYcFNFT08tZ2FKZzhmOUd3X2h1WFNNRVZpOFJiUHlIN2IyWjMtMDBEaEwzdjhrMkd5czZLRkVzRGNlN1RwclJ2elE?oc=5",
-    "source": "시사저널e",
-    "published": "2026-12-22T13:17:31+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "기아, ‘더 기아 PV5 카고 하이루프’ 계약 개시",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/kia-pv5-cargo-high-roof-contract-launch",
-    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUZCaVVzaWVGUGNXcVN6QUdBTVI0WWdEVzAwZERFZS1HcTU4V20zYi1zUk1DTXhhek56MWttNkhiMXp2Vzc3ZWFxc2ZKa1UwYTAxbnlRcS1VTjJPcVNtNE5FZ2JsTjVmY0tBMmpVSEVsSTJza2FDZ1ltZTBRYlBTb1dCeFNJMEsy?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-22T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
+    "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 8
+    "coverage": 11
    }
   ],
   "global": [
@@ -153,14 +155,14 @@
     "title_ko": "지멘스, AI IPO 상장 첫날 기록 경신",
     "translated": true,
     "summary_ko": "같은 날 아침에 두 명의 신규 참가자가 Nasdaq-100에 합류했으며 그중 단 한 명만이 군중을 기쁘게 했습니다. 승자는 경쟁사보다 낮은 가치, 5배의 매출, 그리고 관세 기한을 가지고 있습니다.",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "247wallst.com",
-    "coverage": 2,
     "points": [
      "지멘스는 Nasdaq-100 상장 첫날 7.44% 상승하며 추가 항목 중 가장 큰 이익 기록",
      "Anthropic은 IPO 가격 대비 약 79% 상승한 148.50달러로 거래되고 있다"
-    ]
+    ],
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "247wallst.com",
+    "coverage": 2
    },
    {
     "title": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility",
@@ -173,16 +175,16 @@
     "title_ko": "마루티 스즈키, 공급업체 화재로 35,000대 생산 영향",
     "translated": true,
     "summary_ko": "인도의 마루티 스즈키(Maruti Suzuki)는 화요일 공급업체에서 발생한 화재 사고로 인해 2026~27 회계연도 생산량이 약 35,000대의 영향을 받을 것이라고 밝혔습니다. • 인도 최대의 자동차 제조업체…",
+    "points": [
+     "마루티 스즈키, 공급업체 화재로 2026~27 회계연도 생산량 35,000대 감소 예상",
+     "화재로 차량 부품 공급 차질 발생해 생산 일정 방해"
+    ],
     "companies": [
      "스즈키"
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "마루티 스즈키, 공급업체 화재로 2026~27 회계연도 생산량 35,000대 감소 예상",
-     "화재로 차량 부품 공급 차질 발생해 생산 일정 방해"
-    ]
+    "coverage": 1
    },
    {
     "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
@@ -195,16 +197,16 @@
     "title_ko": "스텔란티스, 아르헨티나 구리 지분 매각으로 현금 조달",
     "translated": true,
     "summary_ko": "Stellantis는 어려움을 겪고 있는 자동차 제조업체가 현금을 보존하고 자원에 집중하기 위해 노력함에 따라 아르헨티나 구리 광산 프로젝트의 지분을 Rio Tinto에 2억 2,800만 달러에 매각했습니다.",
+    "points": [
+     "스텔란티스가 Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각했다.",
+     "현금 조달을 통해 자원에 집중하고 자동차 사업에 투자할 계획이다."
+    ],
     "companies": [
      "스텔란티스"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2,
-    "points": [
-     "스텔란티스가 Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각했다.",
-     "현금 조달을 통해 자원에 집중하고 자동차 사업에 투자할 계획이다."
-    ]
+    "coverage": 2
    },
    {
     "title": "January–November Automaker Sales Rankings: BYD, SAIC and Geely Lead the Top 10",
@@ -267,26 +269,24 @@
     "coverage": 4
    },
    {
-    "title": "BMW's cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-    "link": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdE5BVEZaVXp4ZTdnakw0YnJIX1kyYjVoOWZDTHFmZmZSYkZtMlB3S2tQRWYya2dzc0dGM1FSSHdNR25ieXNWX0x0VG41dWdpZzRFcUZVWHVyWFNScnZCd1FuWm4yR1FQTDNsRThjMl9aU0xvSFF0YVI4aXlQejRsbzJHWXdGZXYweDhVaDd6WnF2YTFKUWZkM19hVnZMZw?oc=5",
+    "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+    "link": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTZ1NUVIS2dCYzFkSWNSQ3FwYVh4a1ZkWlkwRTRzZWJYOWE1QXlncHFmemlUNThUbEtfOVRPNnJkWmF0SlVqZHJyRDVoUDI1OUQteWFfOEQtVUs0c0t6MC1pZTZIanllSlNBZ214dkZEeEN6VnF1cDN3bzlSUmRGWW8xaVBNTDBzMzl0elBpbVNYbnExX09YN1ZxdVk4eUg0M3dN?oc=5",
     "source": "Electrek",
-    "published": "2026-12-22T03:14:00+09:00",
+    "published": "2026-12-22T04:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW, iX1 전기 SUV 신규 개발에 착수",
+    "title_ko": "덴마크, 휘발유 차 판매 사실상 중단",
     "translated": true,
-    "summary_ko": "BMW는 자사의 가장 작은 전기 SUV를 처음부터 다시 작업할 준비를 하고 있으며, 더 넓은 주행거리를 ​​위한 새로운 배터리를 출시할 예정입니다.",
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
+    "summary_ko": "덴마크는 목표를 강화한 이후에도 2030년 EV 목표를 3년 일찍 달성했습니다. 사실상 개인 휘발유 자동차 판매 없이 노르웨이에 합류했습니다.",
     "points": [
-     "BMW가 iX1을 2028년 출시 예정인 차세대 모델로 전환할 준비 중이다.",
-     "새로운 iX1은 800V 시스템과 400kW 충전 속도를 지원하는 신규 플랫폼을 사용한다."
-    ]
+     "덴마크는 2020년 목표를 초과해 77만대의 EV를 보유하며 휘발유 차 판매 사실상 중단",
+     "2026년 기준 23만대의 EV 추가 판매로 2030년 목표를 앞당겼다"
+    ],
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Volkswagen faces potential union warning strikes in new year",
