@@ -158,13 +158,17 @@
     "published": "2026-12-24T04:43:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체는 미국 제조업을 강화하기 위해 2026년에 수십억 달러를 투자했습니다.",
+    "title_ko": "자동차 제조사, 미국 제조업 강화를 위해 수십억 투자",
     "translated": true,
     "summary_ko": "몇몇 OEM은 2026년에 수십억 달러의 투자를 발표했습니다. 올해를 마감하면서 WardsAuto는 가장 주목할만한 투자를 모아 놓았습니다.",
     "companies": [],
     "topic": null,
     "domain": "wardsauto.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "몇몇 OEM은 2026년에 수십억 달러를 미국 제조업 강화에 투자했다.",
+     "WardsAuto는 올해 주목할 만한 투자 사례를 집계했다."
+    ]
    },
    {
     "title": "There’s a Reason Automakers Hide Their In-Car Cameras",
@@ -174,13 +178,17 @@
     "published": "2026-12-24T01:02:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체가 차량용 카메라를 숨기는 이유가 있습니다",
+    "title_ko": "메르세데스 차량 카메라 감지 실험 성공",
     "translated": true,
     "summary_ko": "휴대폰 카메라는 객실 내 모니터링 장치에서 사용되는 근적외선을 포착할 수 있습니다. 그 작은 보라색 눈은 전혀 소름 끼치 지 않습니다.",
     "companies": [],
     "topic": null,
     "domain": "thedrive.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메르세데스 GLS450의 어텐션 모니터가 휴대폰 센서에 포착되는 현상이 확인되었다.",
+     "차량용 카메라는 근적외선을 사용해 밤에도 운전자 주의를 모니터링한다."
+    ]
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
@@ -190,7 +198,7 @@
     "published": "2026-12-24T00:41:04+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타와 닛산이 엔진 협력을 논의 중이라고 소식통은 전했다.",
+    "title_ko": "토요타, 닛산과 엔진 협력 논의 중",
     "translated": true,
     "summary_ko": "도요타가 어려움을 겪고 있는 경쟁사인 닛산의 지분을 확보하기 위한 잠재적인 제휴에 대해 논의 중이라고 닛케이 신문이 수요일 보도했습니다. 이 거래는 일본을 재편할 수 있습니다.",
     "companies": [
@@ -199,7 +207,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "도요타가 닛산과 엔진 협력을 논의 중이다.",
+     "이 협력은 일본 자동차 산업 구조 재편에 영향을 줄 수 있다."
+    ]
    },
    {
     "title": "AITO Becomes One of First Automakers in Beijing's Smart Connected Vehicle Insurance Pilot",
@@ -209,13 +221,17 @@
     "published": "2026-12-23T21:23:24+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "AITO, 베이징의 스마트 커넥티드 차량 보험 파일럿에서 최초의 자동차 제조업체 중 하나가 됨",
+    "title_ko": "AITO, 베이징 스마트 보험 시범 프로그램 참여",
     "translated": true,
     "summary_ko": "12월 23일, AITO는 베이징의 스마트 커넥티드 자동차 보험 시범 프로그램에서 최초의 자동차 제조업체 중 하나가 되었다고 발표했습니다. 앞서, ...",
     "companies": [],
     "topic": null,
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "AITO가 베이징 스마트 커넥티드 차량 보험 시범 프로그램에 참여해 최초 자동차 제조사로 선정되었다.",
+     "371개 L2 모델이 포함된 시범 보험은 사용자 책임 보험과 스마트 운전 보장 확대를 특징으로 한다."
+    ]
    },
    {
     "title": "Toyota Sets 2027 Global Production Target at 10 Million Cars",
@@ -243,7 +259,7 @@
     "published": "2026-12-23T13:14:10+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 2027년 1000만대 생산 예정, 일본 공장 전면 개편 계획",
+    "title_ko": "토요타, 2027년 1000만대 생산 및 생산라인 개편 계획",
     "translated": true,
     "summary_ko": "토요타자동차는 2027년 전 세계적으로 올해보다 약 3% 증가한 1,000만 대의 차량을 생산하고, 생산 라인을 대대적으로 혁신할 계획이다.",
     "companies": [
@@ -251,7 +267,11 @@
     ],
     "topic": "생산·공장",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "토요타 2027년 전 세계적으로 1000만대 차량을 생산할 예정이다.",
+     "2027년 생산라인을 대폭 개편하여 효율을 높일 계획이다."
+    ]
    },
    {
     "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars",
@@ -281,7 +301,7 @@
     "published": "2026-12-23T02:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타는 자사의 전고체 EV 배터리가 2027년이나 2028년에 출시될 것이라고 밝혔습니다.",
+    "title_ko": "토요타, 전고체 배터리 2027~2028년 출시 목표",
     "translated": true,
     "summary_ko": "Toyota는 수년 동안 판도를 바꾸는 고체 배터리에 대해 이야기해 왔지만 회사는 현재 개발이 진행 중이라고 말합니다.",
     "companies": [
@@ -289,7 +309,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "토요타는 전고체 배터리 생산 준비 중이며 2027년 또는 2028년에 시장에 출시할 계획이다.",
+     "내구성 문제 해결을 통해 상용화에 가까워졌으며, 745마일 주행 거리 제공 가능하다."
+    ]
    },
    {
     "title": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility",
