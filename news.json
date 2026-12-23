@@ -1,7 +1,108 @@
 {
- "updated": "2026-12-23T11:57:13.148859+09:00",
+ "updated": "2026-12-23T17:03:48.379355+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "'목적 기반, 압도적 상품 경쟁력' 기아 PV5, 글로벌 누적 판매 7만대 돌파",
+    "link": "https://auto.danawa.com/news/6091390",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PbGtJQldTVnduZ3ZGQlhRRmcwOHZ4bjBKT1FfZUQzNWFSWFZlMGxFaFFMQ3RqYnFyNGNYOW41WWQ3bURsazdQNk1XeG4?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-23T17:00:26+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "auto.danawa.com",
+    "coverage": 12
+   },
+   {
+    "title": "지원의 중심에 사람을 두다, 현대차 정몽구 재단의 2026년",
+    "link": "https://www.hyundaimotorgroup.com/ko/story/hyundai-motor-chung-mong-koo-foundation-2026-programs",
+    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHh4T3M2aldMbF9ydnpQYVh6SWp5cEp2eXpPQkJ1YVNFbWRqMUx5VE1wMFpDc3JnY1Foc2tPSmRUN1N5aWRld0c2djBDWW1wWkExcjVsaUtWTlV1RGN6amRaM0lncEZmRHpsampaZ3JJMFRDZmYwMjZnWGJmVlhGcm1yYXdsUElpZHhTV1ZUalBlVEo5QmpuREhwcUw?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-23T16:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 1
+   },
+   {
+    "title": "제네시스PE, 허윤홍 대표 등 GS건설 전·현직 경영진 6명 고발",
+    "link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380169.html",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb0p6QUxEUjU3Y2hKOUR6TVVWLUlBRzZ1QmFOTUdCNW9jazhPUE8tbmJ5c0wzWjl5YllJZUZ2TDdwcjZvTDI2UmVJODdXR3R0UFp4RUYzREVUdDB2RnRvS3FxOVI2b29hSkR4UjF1djJwaVJSLWNWQzNlVnVzWTFYcTZaUQ?oc=5",
+    "source": "인베스트조선",
+    "published": "2026-12-23T16:41:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "제네시스"
+    ],
+    "topic": null,
+    "domain": "investchosun.com",
+    "coverage": 1
+   },
+   {
+    "title": "“전기차 보급 넘어 안전･충전인프라 관리 강화해야”",
+    "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170365",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1saEFMX3FoLVRwMUxtNUVIVHo0OWdyYnNGbmhJbnlRdE1qNmo4TllPUFlkSUlQdEZlcEFNZm9RQjhNdlJhaDZTT2t0TUJrNGJRLTFLRFBQR001SG94Mlp0NHRyaGVMM0RQ?oc=5",
+    "source": "한국아파트신문",
+    "published": "2026-12-23T16:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hapt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "자동차 시장 격동",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSXh3V0JkWjBwTXM0ZHZMeURtOGhKZ0NWalBQZUhLa2NtMWkya19zNWotRktGcFZKaXVwU1NsWFFjaE9XUGJlei0zRFJFazNqWGNzUTdpUlJSeU8tNGZxTUlpMF9pVVAwQ2dXUdIBcEFVX3lxTE5Vel9yZ1poN1hka0FLMFBXczh3aFYtT28xWXZxRG82ZEozRktURDh0WHQ2b0loU0o2aXhjRkh1X1JCT3Jxb3BzU2k2RmJBV3hScjg0VVZsbW52X19pMzZ1M2kxb2lsaE5vc3dNWTAtSkw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSXh3V0JkWjBwTXM0ZHZMeURtOGhKZ0NWalBQZUhLa2NtMWkya19zNWotRktGcFZKaXVwU1NsWFFjaE9XUGJlei0zRFJFazNqWGNzUTdpUlJSeU8tNGZxTUlpMF9pVVAwQ2dXUdIBcEFVX3lxTE5Vel9yZ1poN1hka0FLMFBXczh3aFYtT28xWXZxRG82ZEozRktURDh0WHQ2b0loU0o2aXhjRkh1X1JCT3Jxb3BzU2k2RmJBV3hScjg0VVZsbW52X19pMzZ1M2kxb2lsaE5vc3dNWTAtSkw?oc=5",
+    "source": "전라일보",
+    "published": "2026-12-23T15:33:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "[2027 해외 유망주] CATL 차기 승부수① ESS·차세대 배터리에 거는 기대",
+    "link": "https://contents.premium.naver.com/gam/money/contents/261223153236651kc",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96R0l4Nml4OXV4enhsZlp2WVJsbklSbl83U1laSlhpYV9xOHB4Nml5ckxGLS15T24zd3NxMF9HNHg5a3lLTWhBZ1ZOQ1FOeV9aUnJ3YlEtYTljb1BOcDN0bmlvQ2YyNWVrZjduVng1UmF3bHY0NnpOMHgtOA?oc=5",
+    "source": "네이버 프리미엄콘텐츠",
+    "published": "2026-12-23T15:32:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "CATL"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "contents.premium.naver.com",
+    "coverage": 1
+   },
+   {
+    "title": "아우디 코리아, 내년 퀀텀점프 이룰까… 신차 출시 기대",
+    "link": "https://www.sisaweek.com/news/articleView.html?idxno=239692",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zN3NWX2dUYzNaTzVnVnBSYXVtd01TWGtiR2JvODVvZmNIZGU2T3pJb2hIZXJTajJVUmgwX3FESFNqZU45RnpzbHJUeF9raG5mdDhpQVN5MUU0bGo4REl2V08xUEx4VWxUWmV30gFvQVVfeXFMUEN4Zjl5ZmFSTGtDZjhkNXdXUlB1MkVHTVpialRjY3dDVE5ockoxRVVDdDdyd3ZXYmFSb0FWYjhHVTdsUDJOSDNfYS1BbFhHenhQN0Y1aVk1c1AwYUdyRUpnRTl1eG92OGF1TU1LaUdr?oc=5",
+    "source": "시사위크",
+    "published": "2026-12-23T14:53:24+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "아우디"
+    ],
+    "topic": "신차·제품",
+    "domain": "sisaweek.com",
+    "coverage": 1
+   },
    {
     "title": "美, 중국산 자동차 15년간 ‘빗장’…韓 자동차업계 반사이익?",
     "link": "https://www.newstree.kr/article/view/ntr202612230006",
@@ -13,19 +114,6 @@
     "companies": [],
     "topic": null,
     "domain": "newstree.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[Q&AI] 겨울만 되면 왜 전기차 주행거리가 줄어들까?",
-    "link": "https://newsroom.posco.com/kr/qai-%EA%B2%A8%EC%9A%B8%EB%A7%8C-%EB%90%98%EB%A9%B4-%EC%99%9C-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EC%A3%BC%ED%96%89%EA%B1%B0%EB%A6%AC%EA%B0%80-%EC%A4%84%EC%96%B4%EB%93%A4%EA%B9%8C/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdjU3TjBtYUNGU3k0bGRvd0NDNF8zajA0NTdneG1mbHNXTTZGaXFvaEpzd25JNGI5WWo2TzRFRTB2WHlkb2JCaTMySjlFUGE3WlhQMHBjdmJfeWRCS1lOcEttVU03UW16Ul8yS1ZTeGpyUG1lQXVnVWQ0YTBIWDNSU2wxRlBCS01SaUduN0VZbGl2a0JxT2MtakxLRURUdm5UeW9LU05Mc0hvR2kwUEhURUl1Sm9ub3NTS3lwUXBzNERTazh1Sk5DZUtXZHk1Z1NSZnlpMGg3XzJYT0U2ZFl0VzBDXy13QXl2N2xaWnBtem9XZERveGVlWVpEVlU1TTZGRnVDNWlyZXkxY2o1YlN0Nk1rNFhuQmxDNC1Rc05xU2ZXTlA4M1BudUJn?oc=5",
-    "source": "포스코그룹 뉴스룸",
-    "published": "2026-12-23T11:20:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "newsroom.posco.com",
     "coverage": 1
    },
    {
@@ -45,21 +133,6 @@
     "coverage": 1
    },
    {
-    "title": "공소청, '전기차 배터리 제조사 속여 판매' 벤츠 불기소",
-    "link": "https://www.yna.co.kr/view/AKR20261223054000004",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeDhYTGgzM0ZoV20tblhZVzhidDZCQWRiZmV2M3dPWXF1b081RkV3ekFMNFVBbUI5dHhVaXpFM0VvUWc5enlCdTNmSUVMYWM2RXNGaWcwaFBFSGvSAWBBVV95cUxQYzN1V29JeEhCLXowZi1TT2FhOHNxSklLcXFnUzNnSDg2MnBqLVVuZG5QN0pkcXpNb0VGN2V1RmxHcWdBMG9EaVJndHZrRjhQX0NxUTJaZXdTNVpQSGdnMTU?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-23T10:21:35+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "실적·판매",
-    "domain": "yna.co.kr",
-    "coverage": 3
-   },
-   {
     "title": "[자동차업계 동향] 기아ㆍ롯데렌터카ㆍSK렌터카 (12.23)",
     "link": "https://www.weeklytoday.com/news/articleView.html?idxno=806659",
     "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xa1dPbUh0bFk0c2V1bUpqNlA3aExuWEN2Tmx6QTJXdWxmclFLSWlodUFFWEJTV2J4Z0QxZUIyOFFJVkJhTU53cURwbVRoZGtjTjBIcWdkZnFtempVb0ZuRFM5SHNuNE9jRmo3OWNhNA?oc=5",
@@ -73,80 +146,79 @@
     "topic": null,
     "domain": "weeklytoday.com",
     "coverage": 1
-   },
-   {
-    "title": "기아 PV5, 누적 판매 7만대 돌파…인도 대기 6개월 ‘흥행 질주’",
-    "link": "https://www.metroseoul.co.kr/article/20261223500176",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WnNFSTl5RFk1LUVVNGd0TEFVOWpQSXZIams1VjNBWFNSbjd3Zmo2VUxoVVQwRlMxb3BhYkZPUno5Zm5ETF95OTdGMTRmWDhPZ1pXOUNBV1QwMVBlT1FHWA?oc=5",
-    "source": "메트로신문",
-    "published": "2026-12-23T10:14:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "실적·판매",
-    "domain": "metroseoul.co.kr",
-    "coverage": 17
-   },
-   {
-    "title": "아틀라스가 배웅하는 로보택시… 현대차그룹, CES 전 모셔널 알린다",
-    "link": "https://biz.chosun.com/industry/car/2026/12/23/RAHB6T5T4RBPPCYOUYANEBUZ4Q/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQmhBWUlUcmhZckNRbVNudk92V1JBYXF3VVVHajJ5V0hVX2JZRHVVNDVITTdPOWxyNGNJTWh5WWFBMl8tT2h2d0FHTXYzeDNkZUE0Ti1fU0dTNEtvOGYyODc0LXU4ckZua1BzRTRfeWh2bGo3c0FOUnpDRTRXcHPSAZMBQVVfeXFMTk5WbGRTQ1VRUUhhXzFZUnkxQm0xQmFtUjRVblpzeXBSQ1FUVGpHclRfbFBkc2Vya2t4WjV5TjFidVBhVkYzdTBDd3NHbnAwaHlkbDc5eDlDOFhJQ19oZWNNUXlBSFZmdHE1NkRacFJWczdQMVZBM0VHVnNYV2tJNHN5LV9KWUt0dG5qVkxycWVJLTVn?oc=5",
-    "source": "Chosunbiz",
-    "published": "2026-12-23T09:18:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "biz.chosun.com",
-    "coverage": 12
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/all/6091152",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11by1XRzlWTFlINFM3dE9rODNSRFhLc0NQNFhVTHB0MkVFNVFDTHpNSXUxUWhsQWg4SkthQTFOcnJMZHQ2VzRjWi1IN1JHeEs4eUE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-23T09:08:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "미, 중국산 자동차 2042년까지 금지…소비자 반발",
-    "link": "https://www.radiokorea.com/news/article.php?uid=513474",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zUDhIb0JDQzNfVllBVE9QVEl2VTJWT0VwQTlaeEtLMmk5eTJjTU5jMnY3ejg2ZURYN2NpTHVTdXpYRS1RY081WkdvT2pnRjQyTkRFZEJCZVotQWI0bzdEOVAtV1A?oc=5",
-    "source": "라디오코리아",
-    "published": "2026-12-23T08:34:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "radiokorea.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 개발자 콘퍼런스 ‘Pleos 27’ 참가자 모집",
-    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-pleos-27-developer-conference-registration",
-    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa3NZXzU4dklZS3ZyTXJYMFJBbDZXQXJhZHZMNEdvRTRKbVE3T28zUkN3VWg3WEhIZ2pYQXRZcHV3X0g0M0RNTlJkeUJYbXp1NnBjbURKYlRFZFEtS2oyc3ZzbDhGelE0T2NudW91cnlURDhPc2RFakNsb2M3U2ZPa0dRTU50aFNyanI4LUVRRGVBQlZfc1FCai1BcXY5ZWRNSDRfUVp1bw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-23T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hyundaimotorgroup.com",
-    "coverage": 10
    }
   ],
   "global": [
+   {
+    "title": "XPeng first Chinese automaker to launch self-developed robotaxi service",
+    "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KcThzWG1LRVZGa2RUYzBYSXhydXVrd3pJMTgxSUlPRkItb1MxOVVCT3hUWVo0bHZ6c0RWUnl2SU5tNnpERDlRdFJWcjF4RkZrd2Z3X0tHZmRJSDhiV25mbTBFRzRpUmxVQzFkdEFULUF2OUFUMzZQR0JFWE1SUQ?oc=5",
+    "source": "China Daily",
+    "published": "2026-12-23T15:51:58+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "XPeng, 중국 자동차 제조사 최초로 자체 개발한 로보택시 서비스 출시",
+    "translated": true,
+    "summary_ko": "XPeng은 광둥성 광저우에서 대중에게 로봇택시 서비스를 공개했으며, 차량과 자율주행 시스템을 모두 자체 개발했습니다.",
+    "companies": [
+     "샤오펑"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "chinadaily.com.cn",
+    "coverage": 1
+   },
+   {
+    "title": "Bill would require carmakers to share repair data with owners, independent shops",
+    "link": "https://www.kltv.com/2026/12/23/bill-would-require-carmakers-share-repair-data-with-owners-independent-shops/",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQano1dlBRb1hTMFpFeExPUXhVMUFncEVqdklFMkJ6bTRxZ1dJX1lvV2J4U2dlOGFncUloTlE4ODZJb1JBaTU5N05KYVZ6MFdoVEYyRmNoLU0xYzgzVHJENFlxYUh1bFZiZ1lWakx1UVE0ZFQxRXNNLUgtVzFHN0tDZFl3d2VEOGJhemc5UUdwOWxNS0JNbmRCZWRmWDlkTHk2d2xnYnBwN1kwckNodEHSAcIBQVVfeXFMUG1SVTNwV2wwVHhJXy1WdmpaRG1jVURSdUpVaXZMMGVNV2cwOHU5cVJRZG5FeDJHYTBiQVVpQjAxaHhhVVlzU0oyZi1NODQtVk5fMmI4UGlLSFhjYXJ1NVpkZE9XTXJoSVQtVGp5bmFldXNKMjRRQUg1RVhaMXhzNDBkTklmbjRkLUk1SUxUdVpCaXpDenF3UUc5S2tFbV82MGRlYXVvVTQ3R21UTmdYcHFEZld2bzZ3aXpRQS1RaGt1b3c?oc=5",
+    "source": "KLTV.com",
+    "published": "2026-12-23T13:41:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "법안은 자동차 제조업체가 소유자, 독립 상점과 수리 데이터를 공유하도록 요구합니다.",
+    "translated": true,
+    "summary_ko": "Tyler에서 독립적인 수리점을 운영하고 있는 Shawn Todd는 일부 자동차 제조업체는 수리를 완료하는 데 필요한 것을 자신과 같은 상점에 제공하지 않을 것이라고 말합니다. 동부 텍사스 주 상원의원 밥 홀(Bob Hall)은 다음과 같은 법안을 제출했습니다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "kltv.com",
+    "coverage": 1
+   },
+   {
+    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-23T10:02:03+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
+    "translated": true,
+    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
+    "points": [
+     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
+     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
+    ],
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars",
+    "link": "https://insideevs.com/news/819589/evs-cheaper-without-battery-breakthrough/",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkJrUGN2YmRTZ2FjeHJ3ZGhWcGNOQjZTclNqZHgxX05DYWpsSUNtLU82U3dNVFJoUVVacjltaWx4TDBfaFZLeU1fYzhqcUlnTXk0b2VwWlRKcWhkR2doY2VIbTRpSGtaWHNGY0hMdlo1amlwbGllek5CQUVVRzY2TA?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-23T05:39:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "EV는 휘발유 자동차보다 저렴해지기 위해 배터리 혁신이 필요하지 않습니다.",
+    "translated": true,
+    "summary_ko": "Roush 연구에서는 더 저렴한 LFP 배터리와 제조 개선으로 325마일 전기 세단의 가격을 25,000달러까지 낮출 수 있다고 예상합니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
    {
     "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
     "link": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/",
@@ -166,90 +238,6 @@
     "topic": "자율주행·SW",
     "domain": "247wallst.com",
     "coverage": 2
-   },
-   {
-    "title": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility",
-    "link": "https://www.reuters.com/world/india/indias-maruti-suzuki-flags-35000-units-production-hit-after-fire-supplier-2026-12-22/",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFVETzVOb2N1dEFWc2FqZlM2RF9heVc0Qm5BOUhVbXZhcmh2V0dETTlibFJCOWhybTlRSUllRFpGUEFWUE9fQVhhWVRnM1BBbU5INHczLWJKbG5VMTF1ZExpc3d1ZlpTaXMxWHZOVHlSWTFOdV81MkpxazJpTWJYVjQ3TVBoTmJIVVN5WHYzcDJFWFdxbHFaTE5LamZMY09qcTdUZzhHQjREdEpiU1o5dlQ3dVpxbFEydllOdWd3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-22T21:55:16+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "마루티 스즈키, 공급업체 화재로 35,000대 생산 영향",
-    "translated": true,
-    "summary_ko": "인도의 마루티 스즈키(Maruti Suzuki)는 화요일 공급업체에서 발생한 화재 사고로 인해 2026~27 회계연도 생산량이 약 35,000대의 영향을 받을 것이라고 밝혔습니다. • 인도 최대의 자동차 제조업체…",
-    "points": [
-     "마루티 스즈키, 공급업체 화재로 2026~27 회계연도 생산량 35,000대 감소 예상",
-     "화재로 차량 부품 공급 차질 발생해 생산 일정 방해"
-    ],
-    "companies": [
-     "스즈키"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto",
-    "link": "https://www.reuters.com/business/autos-transportation/stellantis-raises-cash-with-228-million-sale-argentina-copper-stake-rio-tinto-2026-12-22/",
-    "gnews": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkdiaXFUZFhaMzJyakdfLTktVEt6QnFINm1mMWx3SUlRYjl5T0pTTWdKNkpEd3ZKYnhmY2ZDM0c0Z0hmVElwMDREWEtpV2hBVlYxWGNwcFdfQ19lVnZsQUNNTnpYOTQ1VHFZTi1pdjZEcUpvbHo0OTE5RHhwcTE0dUl0WkxvU1BYclR6S29EeDlyU3ZVNEY3cUQyU1VzcWlCaDFyY3UtbTljb0kxOWZ5SDFvV2djYWZ4NTJKekNSUE5Da0JJRVFUYWxJREEzTWZaVklycHBQTmVLR1k?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-22T20:01:46+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 아르헨티나 구리 지분 매각으로 현금 조달",
-    "translated": true,
-    "summary_ko": "Stellantis는 어려움을 겪고 있는 자동차 제조업체가 현금을 보존하고 자원에 집중하기 위해 노력함에 따라 아르헨티나 구리 광산 프로젝트의 지분을 Rio Tinto에 2억 2,800만 달러에 매각했습니다.",
-    "points": [
-     "스텔란티스가 Rio Tinto에 아르헨티나 구리 지분 2억 2,800만 달러 매각했다.",
-     "현금 조달을 통해 자원에 집중하고 자동차 사업에 투자할 계획이다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 2
-   },
-   {
-    "title": "January–November Automaker Sales Rankings: BYD, SAIC and Geely Lead the Top 10",
-    "link": "https://autonews.gasgoo.com/articles/news/januarynovember-automaker-sales-rankings-byd-saic-and-geely-lead-the-top-10-2135262664699678721",
-    "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcVFVRy1OazZvWTM5ZVlRa3FQa1ZNUGNkdUdod3pweVVCOERUYWJWeGltZEdGSUpVQlBoeXlRa0MyX2FwX2Y0TVNrTUlDTkQtczg1UDA4ZHRHX0J2QmdQZC1HYU80RzFNNW0zejNFLTE1UV91aWNNb2ZCMnJhcFhTNk5CM3pUSHJNVTJET0xuZFV0NlFpMkZ5YWk0WVpRcDc4SGNlQVNtZjU0V0drLXZ0dmZOSnBfVWtxYnpvc3ZlT3AwcXI4TTlZSXRTajhsMGN2UkpR?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-22T15:34:24+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2026년 1~11월 자동차 판매량 BYD, SAIC, Geely 선두",
-    "translated": true,
-    "summary_ko": "Gasgoo 뮌헨 - 12월 21일 중국 자동차 제조업체 협회(CAAM)는 상위 10개 기업 그룹이 총 24,885대를 판매했다고 보고했습니다.",
-    "points": [
-     "2026년 1~11월 중국 상위 10개 자동차 제조사가 총 2,488만5천 대를 판매해 전체 판매량의 84.7%를 차지했다.",
-     "BYD, SAIC Motor, Geely Holding이 상위 10위를 차지하며 매출 성장세를 보였다."
-    ],
-    "companies": [
-     "BYD",
-     "SAIC",
-     "지리"
-    ],
-    "topic": "실적·판매",
-    "domain": "autonews.gasgoo.com",
-    "coverage": 2
-   },
-   {
-    "title": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever",
-    "link": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMVBxUVNMbGwyZEV4R0poYmJmUGpzWlhCS09PYWZ0Mk9wZ1dzNTZENi1RTnNYMjg5dEZPdEFKQk1VQkt1dVk2eldmYnVtaEw2bWVCZlFyTlladnBmLXRZZWFmXy1ZNDdFME5uck5Ec250eUsx?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-22T08:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "11월에는 전 세계 자동차 판매의 4분의 1 이상이 사상 처음으로 완전 전기 자동차로 판매되었습니다.",
-    "translated": true,
-    "summary_ko": "전 세계적으로 휘발유 구동 차량의 상황은 그다지 좋아 보이지 않습니다. 에너지 싱크탱크인 Ember에 따르면 지난 달 완전 전기 자동차는 전 세계 신차 판매의 4분의 1 이상을 차지했습니다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "insideevs.com",
-    "coverage": 1
    },
    {
     "title": "Exploding Airbag Risk Returns as 30 Million Cars Face Scrutiny",
@@ -308,52 +296,48 @@
     "coverage": 1
    },
    {
-    "title": "Volkswagen faces potential union warning strikes in new year",
-    "link": "https://www.reuters.com/business/world-at-work/ig-metalls-bargaining-committee-paves-way-strikes-volkswagen-2026-12-21/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3Bud0N5RGRLaW8tOWlRUnJWbDdubDAzZVQtdjBXbFF5bkFPZDczN3BuTHFQaS1aX1lWNXlCN1R3cm9pLVp3RHR0dWp3RGMzcFpPc3JGd0JoOEhRZ2Z3MlB2b0tvNThqbG5fSXpZQ1oxaDRqSTd5YU9FZkhTUGRZTDh5TzFwMUNzZnd6aDlJaWpjVFUxeXUwSDJNTUdqR1BZX3pkLXlFa19icWwtMGFwcHhIeTl2QmlsZXBZ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-22T00:54:41+09:00",
+    "title": "Stellantis Pulls Out of CES as CEO Filosa Accelerates Cuts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/stellantis-pulls-out-of-ces-as-ceo-filosa-accelerates-on-cuts",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQalU5RnFjRTlSLWdwcy1nVjJVZ1diQ290Vm12eVFHOTBacEVHYVM1aVF4dm9KZW9kWnNwWHUtbUdsUG4xMHdUb0RxM04zeWJYUXY3VXVzT3RiOVJvRlRnMVkydHduakJkdTJXMjQ4T0NrQmxDYXZHczJZeXJPQUdaRlF1MTR6WmlTXzlleVhOQXpYNm5RcE1jZ001dE9uc1JzcGJ2czNwbkdXcTJmcGxDU0R3?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-22T00:42:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 노조 파업 투표로 급여 분쟁 확대",
+    "title_ko": "Stellantis, CEO 필로사 예산 삭감 가속화로 CES 철수",
     "translated": true,
-    "summary_ko": "노동조합 IG 메탈(IG Metall)은 월요일 폭스바겐에서 다음 달 잠재적인 파업 조치에 투표하면서 급여 분쟁을 확대했다.",
+    "summary_ko": "Stellantis NV는 비용 절감을 위한 CEO Antonio Filosa의 노력의 일환으로 세계 최대 기술 전시회인 CES 2027 참석을 취소했습니다.",
     "points": [
-     "폭스바겐 노조 IG 메탈이 다음 달 파업 조치 투표에 들어갔다.",
-     "급여 분쟁이 노조 파업으로 확대되고 있다."
+     "Stellantis, CEO 필로사의 예산 삭감 노력으로 CES 2027 참석 철수했다.",
+     "비용 절감을 위한 회사 전략의 일환으로 CES 참석을 중단했다."
     ],
     "companies": [
-     "폭스바겐"
+     "스텔란티스"
     ],
     "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 2
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
-    "title": "Volkswagen's crisis in five charts",
-    "link": "https://www.reuters.com/business/volkswagens-crisis-five-charts-2026-12-21/",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1RDdnQxTWhuTVVQYXZRcGk2ckRBaTczTWpGWG9CQXU4U3RONkpLSmJtY3ktQjVlVU4tXzFETXlGZWxDU1dhdjJ2NjhNZW10cG5qOWhKdnEtSnVmWnlMNnVOc1NtLWdZQzZQSlczSUhhM2pVelNCbkhZWTJ2WEYxOA?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-21T23:44:23+09:00",
+    "title": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBxaVpSQlpNb2VOMUh1d2RsSDVZSmtJa01jYVpnODFKYnh6NjV5M2xHVDVrcnlUT1JDTlVOT25jeUdGSmNfamJHTmcza05qZEItSmVNYng5WWJ0a1BodDgwV0JDZDVUTzRzeF9CZ2hmX1VmT205MlZYLTNQc1pzZVNEa3lKeXFHSWRWM1pJR2V2dE40c0s3STZqdUlxdGNSS1hTYndFd1JudENPS2c?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-22T00:37:08+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐 파업으로 위기 심화",
+    "title_ko": "영국과 EU는 브렉시트 이후 EV 거래에 관세를 다시 연기하는 데 동의",
     "translated": true,
-    "summary_ko": "독일 노조 IG Metall은 월요일부터 폭스바겐 파업을 위한 길을 열었고, 높은 비용으로 인한 위기를 심화시켰습니다.",
-    "points": [
-     "독일 노조 IG Metall이 폭스바겐 파업을 시작해 비용 증가로 위기 심화",
-     "파업으로 인한 추가 비용이 회사의 재정 압박을 가중시키고 있다"
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
+    "summary_ko": "영국과 유럽연합(EU)은 브렉시트 이후 전기 자동차에 대한 관세를 두 번째로 연기하기로 합의해 압박을 받고 있는 지역 자동차 제조업체들에게 안도감을 안겼다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "bloomberg.com",
     "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "automaker OR carmaker site:reuters.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
