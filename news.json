@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-23T10:52:40.799240+09:00",
+ "updated": "2026-12-23T11:57:13.148859+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "美, 중국산 자동차 15년간 ‘빗장’…韓 자동차업계 반사이익?",
+    "link": "https://www.newstree.kr/article/view/ntr202612230006",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nejhpdk5JZ0RpVDMyckhZQWxwU180dmpDLWhXTFNDT2VmU1dzSVJuTkJOaDctLVBwblFIcmtSaDltZWhUV3kyM0tTVENfVDhKXzN4Tnk2ZjFxd2UwbUh2eF9R?oc=5",
+    "source": "뉴스;트리",
+    "published": "2026-12-23T11:29:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "newstree.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[Q&AI] 겨울만 되면 왜 전기차 주행거리가 줄어들까?",
+    "link": "https://newsroom.posco.com/kr/qai-%EA%B2%A8%EC%9A%B8%EB%A7%8C-%EB%90%98%EB%A9%B4-%EC%99%9C-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EC%A3%BC%ED%96%89%EA%B1%B0%EB%A6%AC%EA%B0%80-%EC%A4%84%EC%96%B4%EB%93%A4%EA%B9%8C/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdjU3TjBtYUNGU3k0bGRvd0NDNF8zajA0NTdneG1mbHNXTTZGaXFvaEpzd25JNGI5WWo2TzRFRTB2WHlkb2JCaTMySjlFUGE3WlhQMHBjdmJfeWRCS1lOcEttVU03UW16Ul8yS1ZTeGpyUG1lQXVnVWQ0YTBIWDNSU2wxRlBCS01SaUduN0VZbGl2a0JxT2MtakxLRURUdm5UeW9LU05Mc0hvR2kwUEhURUl1Sm9ub3NTS3lwUXBzNERTazh1Sk5DZUtXZHk1Z1NSZnlpMGg3XzJYT0U2ZFl0VzBDXy13QXl2N2xaWnBtem9XZERveGVlWVpEVlU1TTZGRnVDNWlyZXkxY2o1YlN0Nk1rNFhuQmxDNC1Rc05xU2ZXTlA4M1BudUJn?oc=5",
+    "source": "포스코그룹 뉴스룸",
+    "published": "2026-12-23T11:20:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "newsroom.posco.com",
+    "coverage": 1
+   },
+   {
+    "title": "렉서스 ‘ES’에 볼보도 ‘ES’로 맞불···수입차 5위 쟁탈전",
+    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425955",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zSzJlTkRtM2FvNFFwbWdNRklYQzk2akY5SUswSjROQ0xZdWo3ZXpLY3pNa3EzZWtQV3JnbC1YUmdiQWhSSmJ4NGQ1aExFMTNCZTZYZEMyYzF5bk1pS00wZmlDQzV0VW5BemVrN0h5aW9ZZ9IBdkFVX3lxTE8xSFVDc2t6UmY3OWprb2FnRU5jNGg0TmhVZGN6T2I3eVlMZGhBUmx0VUZUSEV3ZHNnYzVzWTFZN1hUeXl3NnkyQWR1YndaejJfaEhPRWFta1B0OEFvMk1aNFJjaFU2ODl2MnhzNWkyTnh0d3I5WlE?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-23T10:50:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "도요타",
+     "볼보"
+    ],
+    "topic": null,
+    "domain": "sisajournal-e.com",
+    "coverage": 1
+   },
    {
     "title": "공소청, '전기차 배터리 제조사 속여 판매' 벤츠 불기소",
     "link": "https://www.yna.co.kr/view/AKR20261223054000004",
@@ -19,8 +61,8 @@
    },
    {
     "title": "[자동차업계 동향] 기아ㆍ롯데렌터카ㆍSK렌터카 (12.23)",
-    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806659",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DVWVnOWN4RnY2YWtkdDh4cnUwTnlfMF9XOGZjSVgtRlNiRE92cnpEWV9qdk1aTVMzOWkydUtBZ3MwRlpUVXdaQlFSYWpJMkEtZURWUmdOd3JwSzhsODM3YnJGWHVYQjZQeGtGeFBB?oc=5",
+    "link": "https://www.weeklytoday.com/news/articleView.html?idxno=806659",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xa1dPbUh0bFk0c2V1bUpqNlA3aExuWEN2Tmx6QTJXdWxmclFLSWlodUFFWEJTV2J4Z0QxZUIyOFFJVkJhTU53cURwbVRoZGtjTjBIcWdkZnFtempVb0ZuRFM5SHNuNE9jRmo3OWNhNA?oc=5",
     "source": "위클리오늘",
     "published": "2026-12-23T10:20:23+09:00",
     "category": "domestic",
@@ -33,45 +75,19 @@
     "coverage": 1
    },
    {
-    "title": "[카드뉴스] 쿵푸에 쓰러진 거인",
-    "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098412",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsQ1JhN0lpb1gyMTU1aGpKb01jN1RxMHlEZUN5dGZZLWplczBDb0xGZnN1dmNHWUxDakF5YjNfUjNlQ2RCNjlWSzFRZFBFcXp4M2c2bkFYbFRaZl9YRlBoY3ZZWFY5SWI1SjJNMmpnTHc?oc=5",
-    "source": "신아일보",
-    "published": "2026-12-23T10:01:50+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "shinailbo.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "태웅로직스, 스페인·포르투갈 잇는 완성차 복합운송 구축…유럽 공략 속도",
-    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324237",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YQi1WSEswU2c4X19feGhfX3ZMRnkyTE41RGh1eDgxUVBIZ1ExVklYWTBBMVh1UWRjZk54TVBLaVluVGJvME1oMEsxR0JjN3dPSDYxaVR5elhvSGlvcWFHZ0hJRlM3dE9LMkhN?oc=5",
-    "source": "물류신문",
-    "published": "2026-12-23T09:50:53+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "klnews.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "\"2003년부터 매년\"..현대차그룹, '희망나눔 캠페인'에 250억원 기탁",
-    "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309322992775",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11aExGQ1VKR21OSVJMdGMyVEZ2dDFNSVpDcWppM1k2S09ZOHM3NjBsMlJlMjExQmY0R3ZPZk9sNV9wRTdhbWtJWWxpWmQ0NE42TDlqZ1Q3VVZEdW96RzNjcVk5Y0FmcE9VR3dlQtIBckFVX3lxTFBobzB6ZzE1RXEtNktsdXhPZVJ2T2JPdVdiY2lNU3lYM3d3SlhwQjRNaTcxLW5naE1oTzhTUV9HVlhrc1VyWW1zSkNQTVZEZXAxT2VUc3h2NEp2ek5EY1B6ZF9BMkc3d3BGR1phdjlQZV9YZw?oc=5",
-    "source": "머니투데이",
-    "published": "2026-12-23T09:34:51+09:00",
+    "title": "기아 PV5, 누적 판매 7만대 돌파…인도 대기 6개월 ‘흥행 질주’",
+    "link": "https://www.metroseoul.co.kr/article/20261223500176",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WnNFSTl5RFk1LUVVNGd0TEFVOWpQSXZIams1VjNBWFNSbjd3Zmo2VUxoVVQwRlMxb3BhYkZPUno5Zm5ETF95OTdGMTRmWDhPZ1pXOUNBV1QwMVBlT1FHWA?oc=5",
+    "source": "메트로신문",
+    "published": "2026-12-23T10:14:11+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차그룹"
+     "기아"
     ],
-    "topic": null,
-    "domain": "mt.co.kr",
-    "coverage": 1
+    "topic": "실적·판매",
+    "domain": "metroseoul.co.kr",
+    "coverage": 17
    },
    {
     "title": "아틀라스가 배웅하는 로보택시… 현대차그룹, CES 전 모셔널 알린다",
@@ -86,32 +102,19 @@
     ],
     "topic": "자율주행·SW",
     "domain": "biz.chosun.com",
-    "coverage": 14
+    "coverage": 12
    },
    {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "link": "https://auto.danawa.com/news/6091152",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcXlpWWREVmxOcXBZN25UNkd5Qk1oSFgtaVlhclZEQ2p0cWprOTVUU3lIUnFVcVRoZGh1OXdISGlhbV9uUFJUTXo3SlY?oc=5",
+    "link": "https://auto.danawa.com/news/all/6091152",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11by1XRzlWTFlINFM3dE9rODNSRFhLc0NQNFhVTHB0MkVFNVFDTHpNSXUxUWhsQWg4SkthQTFOcnJMZHQ2VzRjWi1IN1JHeEs4eUE?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-23T09:04:53+09:00",
+    "published": "2026-12-23T09:08:38+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
     "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "EVAR(에바), 젠트로피·JR배터리시스템과 'BSS 기반 전기차 긴급출동 이동식 충전' MOU 체결",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221430404410442",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVFQwMmpPcjZtLVAtNThvbGdVOFMyX1p2a1BiQXFYejJCLU9Rbm5SdVVrOHE1R3pHRUJmUmlUWGY1VVpBNUtfdGxKTFVldWRNUlhFVjdPZVV3bkIyYWlfeGFTdHR0WDBWVlVHSTFiUGs2cXAw?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-23T09:00:34+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "dnews.co.kr",
     "coverage": 1
    },
    {
@@ -140,7 +143,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 11
+    "coverage": 10
    }
   ],
   "global": [
@@ -231,6 +234,22 @@
     "topic": "실적·판매",
     "domain": "autonews.gasgoo.com",
     "coverage": 2
+   },
+   {
+    "title": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever",
+    "link": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMVBxUVNMbGwyZEV4R0poYmJmUGpzWlhCS09PYWZ0Mk9wZ1dzNTZENi1RTnNYMjg5dEZPdEFKQk1VQkt1dVk2eldmYnVtaEw2bWVCZlFyTlladnBmLXRZZWFmXy1ZNDdFME5uck5Ec250eUsx?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-22T08:15:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "11월에는 전 세계 자동차 판매의 4분의 1 이상이 사상 처음으로 완전 전기 자동차로 판매되었습니다.",
+    "translated": true,
+    "summary_ko": "전 세계적으로 휘발유 구동 차량의 상황은 그다지 좋아 보이지 않습니다. 에너지 싱크탱크인 Ember에 따르면 지난 달 완전 전기 자동차는 전 세계 신차 판매의 4분의 1 이상을 차지했습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Exploding Airbag Risk Returns as 30 Million Cars Face Scrutiny",
@@ -330,26 +349,6 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 1
-   },
-   {
-    "title": "JAC Slumps After Recalling 25,000 Huawei-Backed Luxury Cars",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/jac-slumps-after-recalling-25-000-huawei-backed-luxury-cars",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUXFfX2I3bm12OThtSnlNRjc3czdRbGdpb3NMNHNvS3V0T25lVV85SlVRMnJ4S3N4c0s4ZUdnWkw5bmdmV29RU1hOampyOVM1eEQxc2U5RzYxWGFkb3FOdE9WUVMtcEJxWHktM3BhenF4Mm45OVBuUVdfMzhFRFAwT1JxUGFORlNPYjJHaTZONk1OdWxHbV9SajBUZzY2QmhWV05EZGdMRG1DUnVuMjRv?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-21T11:35:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "JAC, 화웨이 지원 럭셔리 자동차 25,000대 리콜 후 주가 하락",
-    "translated": true,
-    "summary_ko": "안후이 장화이 자동차 그룹(Anhui Jianghuai Automobile Group Corp.) 주가는 월요일 중국 자동차 제조사가 규제 당국의 비난으로 인해 브레이크 결함으로 운행 중인 거의 모든 Maextro 고급차를 리콜한 후 7.1%나 하락했습니다.",
-    "points": [
-     "JAC는 브레이크 결함으로 25,000대 럭셔리 차량을 리콜했다.",
-     "리콜 발표 후 JAC 주가는 7.1% 하락했다."
-    ],
-    "companies": [],
-    "topic": null,
-    "domain": "bloomberg.com",
     "coverage": 1
    }
   ]
