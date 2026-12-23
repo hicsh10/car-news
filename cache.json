@@ -45,7 +45,15 @@
 "summary_en": "XPeng has opened its robotaxi service to the public in Guangzhou, Guangdong province, with both the vehicle and self-driving system entirely developed in-house.",
 "title_ko": "XPeng, 중국 자동차 제조사 최초로 자체 개발한 로보택시 서비스 출시",
 "summary_ko": "XPeng은 광둥성 광저우에서 대중에게 로봇택시 서비스를 공개했으며, 차량과 자율주행 시스템을 모두 자체 개발했습니다.",
-"url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html"
+"url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b6f8fe4b03ebf851a3fe0.html",
+"ai": {
+"title": "XPeng, 자체 개발 로보택시 서비스 출시",
+"points": [
+"XPeng, 광저우에서 자체 개발 차량과 자율주행 시스템으로 로보택시 서비스를 시작했다.",
+"YOYO 서비스는 5,000명 이상의 사용자에게 제공되고 10,000회 이상의 테스트 주행을 완료했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0FyR3JKQVdPZHE2eXFZMDBISlo1bFN2R1Jfdm5xREk0WGc4VDk4Q2FsaGRLWDFZeEcxOUpfTmRiNmhZV25HeXR5aUczV1FNYjhaUlg4bDB2UV9MR2RodWtyMDZJU1BGMDcwWWEwYUs0M3l0Z1ZHajQ1emRXUGx4ZXFmZnI3WWczdUdpc21vWnNPM0VXV0t0Qk8zbVVCUFVaeHNXdTNR?oc=5": {
 "t": "2026-12-23T17:04:10.020578+09:00",
@@ -61,7 +69,15 @@
 "summary_en": "A Roush study projects that cheaper LFP batteries and manufacturing improvements could bring the price of a 325-mile electric sedan down to $25,000.",
 "title_ko": "EV는 휘발유 자동차보다 저렴해지기 위해 배터리 혁신이 필요하지 않습니다.",
 "summary_ko": "Roush 연구에서는 더 저렴한 LFP 배터리와 제조 개선으로 325마일 전기 세단의 가격을 25,000달러까지 낮출 수 있다고 예상합니다.",
-"url": "https://insideevs.com/news/819589/evs-cheaper-without-battery-breakthrough/"
+"url": "https://insideevs.com/news/819589/evs-cheaper-without-battery-breakthrough/",
+"ai": {
+"title": "LFP 배터리로 전기차 가격 25,000달러로 낮아질 전망",
+"points": [
+"Roush 연구는 LFP 배터리와 제조 개선으로 전기 세단 가격을 25,000달러로 낮출 수 있다고 예상한다.",
+"더 저렴한 LFP 배터리가 전기차의 경쟁력 강화에 기여할 것으로 분석된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxQano1dlBRb1hTMFpFeExPUXhVMUFncEVqdklFMkJ6bTRxZ1dJX1lvV2J4U2dlOGFncUloTlE4ODZJb1JBaTU5N05KYVZ6MFdoVEYyRmNoLU0xYzgzVHJENFlxYUh1bFZiZ1lWakx1UVE0ZFQxRXNNLUgtVzFHN0tDZFl3d2VEOGJhemc5UUdwOWxNS0JNbmRCZWRmWDlkTHk2d2xnYnBwN1kwckNodEHSAcIBQVVfeXFMUG1SVTNwV2wwVHhJXy1WdmpaRG1jVURSdUpVaXZMMGVNV2cwOHU5cVJRZG5FeDJHYTBiQVVpQjAxaHhhVVlzU0oyZi1NODQtVk5fMmI4UGlLSFhjYXJ1NVpkZE9XTXJoSVQtVGp5bmFldXNKMjRRQUg1RVhaMXhzNDBkTklmbjRkLUk1SUxUdVpCaXpDenF3UUc5S2tFbV82MGRlYXVvVTQ3R21UTmdYcHFEZld2bzZ3aXpRQS1RaGt1b3c?oc=5": {
 "t": "2026-12-23T17:04:04.836240+09:00",
@@ -69,7 +85,15 @@
 "summary_en": "Shawn Todd, who owns an independent repair shop in Tyler, says some car manufacturers won’t give shops like his what they need to complete repairs. East Texas state Sen. Bob Hall has filed a bill that …",
 "title_ko": "법안은 자동차 제조업체가 소유자, 독립 상점과 수리 데이터를 공유하도록 요구합니다.",
 "summary_ko": "Tyler에서 독립적인 수리점을 운영하고 있는 Shawn Todd는 일부 자동차 제조업체는 수리를 완료하는 데 필요한 것을 자신과 같은 상점에 제공하지 않을 것이라고 말합니다. 동부 텍사스 주 상원의원 밥 홀(Bob Hall)은 다음과 같은 법안을 제출했습니다.",
-"url": "https://www.kltv.com/2026/12/23/bill-would-require-carmakers-share-repair-data-with-owners-independent-shops/"
+"url": "https://www.kltv.com/2026/12/23/bill-would-require-carmakers-share-repair-data-with-owners-independent-shops/",
+"ai": {
+"title": "자동차 수리 데이터 공유 의무화 법안 논의 중",
+"points": [
+"상원 법안 436은 자동차 제조사가 소유자와 독립 수리점에 수리 데이터를 공유하도록 의무화한다.",
+"법안에 따라 제조사는 수리 관련 데이터를 무료로 제공해야 하며, 비용은 공정하고 합리적인 수준으로 제한된다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSXh3V0JkWjBwTXM0ZHZMeURtOGhKZ0NWalBQZUhLa2NtMWkya19zNWotRktGcFZKaXVwU1NsWFFjaE9XUGJlei0zRFJFazNqWGNzUTdpUlJSeU8tNGZxTUlpMF9pVVAwQ2dXUdIBcEFVX3lxTE5Vel9yZ1poN1hka0FLMFBXczh3aFYtT28xWXZxRG82ZEozRktURDh0WHQ2b0loU0o2aXhjRkh1X1JCT3Jxb3BzU2k2RmJBV3hScjg0VVZsbW52X19pMzZ1M2kxb2lsaE5vc3dNWTAtSkw?oc=5": {
 "t": "2026-12-23T17:04:02.262458+09:00",
@@ -203,7 +227,15 @@
 "summary_en": "The UK and European Union agreed to postpone post-Brexit tariffs on electric vehicles for a second time, providing relief to the region’s under-pressure carmakers.",
 "title_ko": "영국과 EU는 브렉시트 이후 EV 거래에 관세를 다시 연기하는 데 동의",
 "summary_ko": "영국과 유럽연합(EU)은 브렉시트 이후 전기 자동차에 대한 관세를 두 번째로 연기하기로 합의해 압박을 받고 있는 지역 자동차 제조업체들에게 안도감을 안겼다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again"
+"url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+"ai": {
+"title": "영국·EU, 전기차 관세 연기 합의",
+"points": [
+"영국과 EU가 브렉시트 후 전기차 관세를 다시 연기하기로 합의했다.",
+"이로 인해 지역 자동차 제조사의 압박에 대한 대응이 가능해졌다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOczJmdzJiYVlvTVhkYlRsNnd5OE9YeGx1WXlFemVyVnQzbkkwemFHd1NDWXZEc1ptNDBqNE43QzkzZnFUeHNkcmpsOE45S2ZrMDlFQmt5dXJUWjRVUG1sMmZWN21ZRElkMThjN2NZemNLUmkyVlhKc1NRWF9xcVhuYUIzUFdNTkRtQUZJ?oc=5": {
 "t": "2026-12-23T06:45:16.048769+09:00",
