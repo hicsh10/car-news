@@ -162,13 +162,17 @@
     "published": "2026-12-24T21:01:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 자동차 제조사, 빠르게 성장하는 중국의 위협에 맞서기 위해 힘을 합치다",
+    "title_ko": "일본 자동차사, 중국 경쟁에 대응해 협력 강화",
     "translated": true,
     "summary_ko": "파이낸셜타임스는 닛산이 혼다와의 합병 협상을 재개했으며, 도요타와 엔진 기술 개발 협력을 논의 중이라고 전했다.",
     "companies": [],
     "topic": null,
     "domain": "semafor.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "닛산이 혼다와 합병 협상을 재개하고 엔진 기술 개발에 협력한다.",
+     "토요타가 중국 제조사로부터 배우며 생산 프로세스 개선에 투자한다."
+    ]
    },
    {
     "title": "Chinese Automakers Seek Scale in Global ADAS Development",
@@ -178,13 +182,17 @@
     "published": "2026-12-24T20:37:53+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 제조업체, 글로벌 ADAS 개발 규모 확대 모색",
+    "title_ko": "중국 자동차, 글로벌 ADAS 개발에 규모 확대 나선다",
     "translated": true,
     "summary_ko": "Chery의 iCAR 브랜드에서는 올해 전 세계 지역 영업팀으로부터 더욱 발전된 운전자 지원에 대한 요청이 들어왔습니다. 엔지니어들은…",
     "companies": [],
     "topic": null,
     "domain": "autonews.gasgoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "iCAR, 해외 ADAS 개발을 위해 Horizon Robotics 칩을 선택해 공통 기반 구축한다.",
+     "공통 플랫폼을 통해 투자 효율성 높이고, 각 시장 별 개발 비용 절감 가능하다."
+    ]
    },
    {
     "title": "China competition, software costs push Nissan towards Japanese rivals",
@@ -194,7 +202,7 @@
     "published": "2026-12-24T20:31:28+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 경쟁, 소프트웨어 비용으로 닛산이 일본 경쟁사로 밀려남",
+    "title_ko": "닛산, 중국 경쟁과 소프트웨어 비용으로 일본 경쟁사와 협력 추진",
     "translated": true,
     "summary_ko": "중국 자동차 제조업체와의 경쟁 심화와 막대한 소프트웨어 투자의 필요성으로 인해 Nissan은 경쟁사인 Toyota 및 Honda와의 협력을 추진하고 있습니다.",
     "companies": [
@@ -202,7 +210,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "닛산은 중국 자동차 제조사와의 경쟁 심화로 일본 경쟁사와 협력 의사를 밝혔다.",
+     "소프트웨어 투자 비용 증가로 인해 닛산이 일본 경쟁사와의 협력이 필요하다."
+    ]
    },
    {
     "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
@@ -253,13 +265,17 @@
     "published": "2026-12-24T07:06:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국에서 가장 저렴한 신형 EV가 마침내 조립 라인에서 출시됩니다. [동영상]",
+    "title_ko": "Slate Auto 전기 트럭, 인디애나 조립라인에서 출시",
     "translated": true,
     "summary_ko": "수년간의 티저, 프로토타입, 그랜드 오프닝, 그리고 많은 비용이 들지 않는 기본으로 돌아가는 픽업에 대한 약속 끝에 Slate…",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Slate Auto 전기 트럭이 인디애나 조립라인에서 생산 시작하며 $24,950의 시작 가격을 갖춘다.",
+     "200마일 이상의 전기 주행 거리와 180마력의 전기 모터를 탑재해 기본 4기통 Ford Ranger보다 65마력 높다."
+    ]
    },
    {
     "title": "Survey Says Honda Is the Most Reliable Automaker, Ram Is the Least",
