@@ -160,7 +160,7 @@
     "published": "2026-12-24T23:46:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "내가 크리스마스에 원하는 것은 진짜 전기 스포츠카뿐이고, 닛산은 그것을 만들어야 한다",
+    "title_ko": "닛산, 다음 전기 스포츠카로 Z 선택",
     "translated": true,
     "summary_ko": "닛산은 터보차지 6기통 엔진, 수동변속기, 후륜을 갖춘 ​​차세대 스카이라인을 공개했습니다.",
     "companies": [
@@ -168,7 +168,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "닛산은 다음 전기화 대상 차량으로 Z를 선택했다.",
+     "Z는 일본 최초의 GT로 유럽 GT의 성능과 일본 자동차의 신뢰성을 결합했다."
+    ]
    },
    {
     "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
@@ -242,13 +246,17 @@
     "published": "2026-12-24T13:12:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "인도의 최신 자동차 제조업체로서 JSW의 야망을 뒷받침하는 중국 기술",
+    "title_ko": "JSW, 중국 기술 의존해 인도 자동차 사업 시작",
     "translated": true,
     "summary_ko": "인도 철강 재벌 Sajjan Jindal의 인도 승용차 시장 진출을 위한 10년 간의 야망이 마침내 구체화되고 있지만 중국에 대한 의존도가 매우 높습니다.",
     "companies": [],
     "topic": null,
     "domain": "bloomberg.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "JSW, 중국 기술을 활용해 인도 자동차 제조 사업 진출",
+     "10년간의 자동차 사업 진출 계획이 마침내 구체화됨"
+    ]
    },
    {
     "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
@@ -304,7 +312,7 @@
     "published": "2026-12-23T23:57:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "기아차는 PV5로 히트를 쳤고, 전기 밴 라인업은 곧 성장할 예정이다.",
+    "title_ko": "기아차 PV5 전기 밴, 유럽 시장에서 성공적 판매 기록",
     "translated": true,
     "summary_ko": "기아차의 첫 전기 밴이 예상보다 큰 성공을 거뒀다는 것이 입증됐다. PV5는 이미 전 세계 판매량 70,000대를 돌파했으며, 이는 자사에서 판매된 전기 밴 3대 중 약 1대를 차지합니다.",
     "companies": [
@@ -312,7 +320,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "기아차 PV5는 유럽에서 전기 밴 시장 32.2% 점유율을 기록하며 성공을 이어가고 있다.",
+     "2026년 말까지 PV5 누적 판매량 8만대를 넘을 것으로 예상된다."
+    ]
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
