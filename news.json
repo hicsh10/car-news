@@ -1,82 +1,119 @@
 {
- "updated": "2026-12-24T06:43:56.219092+09:00",
+ "updated": "2026-12-24T11:05:06.223533+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "기아 슬로바키아 전기차, EU 보조금 막히나…부품 규제 내년으로",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122405421134802bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0VJSm05ajBncVhiUDlGOG5qR0p2Q3RPSzlBLTZBTW5sVzF0aVIzRkF5WjlkMDhWQ1dYTkEtYm5UdFF6YmRQV2Q5WmJzckVydjZfcE42U3hDUjEzS3RfSzYtTENPQ2JzLXRvUFdIUlE0UVNNbE12R1R3aVdaY2dGRG93?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-24T05:56:09+09:00",
+    "title": "日 자동차 라이벌 도요타·닛산, 협력 모색…업계 지각변동 주목",
+    "link": "https://www.newsis.com/view/NISX20261224_0003922277",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbVM5Z0oyUHFaS1dxOFduOTd1dkVZVFloaElMenhmekM1eEx3T3pmYjBfMmtuRFNISnE4ZkFEWF9tSi02ajJCenUzY1B1UjRFX1phWW40al9FNXYxemRPcdIBeEFVX3lxTE5HWmRFMDNkVGpBenNiZUZmS0NaWTVyVUphTWVwenpQZG9XQm5lS1JXdlVQZ0hscU92RTNUb00xMzdNU0dYNDYwWGV2QjJPeFlVZWJkbUI3UFpwazhVQjhWYjQ5Q0huekppdzljaE1QMzBpRHAwZl9scQ?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-24T10:50:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "도요타",
+     "닛산"
     ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
+    "topic": null,
+    "domain": "newsis.com",
     "coverage": 1
    },
    {
-    "title": "거점재편·흡수합병… SK, 배터리 군살 뺀다",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231355491920608",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hX0RuOUJZamhYZXBKRWV2anI5M0Z6cGpxYUZ4Z29sWGgyQ3pISTR5SEZtdjZHQUpkNTIybXk0dUV3NnU2ZVF6NWZ3Y0FJNDZZT0NUU0JTdzBpQWNpZnZGSWRTUVkwN3FnLUhEbWxmSkZ5LWY4?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-24T05:20:18+09:00",
+    "title": "日 닛산·혼다 합병설 재점화…현대차 다시 넘보나",
+    "link": "https://www.ekn.kr/web/view.php?key=20261224025237733",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GalFJQmlnWVJHT3FXSkprMVRaOW8zZnUyOXlPamM2UjladDVnTDZqRzhZLVpPNXVHY0FxZ1FxNUJFOWhlWGxubGVTVXpqdEVKMUMxek1oelVka2JHUlJqUXhrUQ?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-24T10:11:07+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "닛산",
+     "혼다",
+     "현대차"
+    ],
     "topic": "인사·경영",
-    "domain": "dnews.co.kr",
+    "domain": "ekn.kr",
     "coverage": 1
    },
    {
-    "title": "테슬라, 자율주행 사업 확장에 주목…사이버캡 상용화 기대감 부각",
-    "link": "https://www.jemin.com/news/articleView.html?idxno=854718",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNGVqUS1BRWJOdjlYVWV4dFJaOU5UdEgzWHkxWERfd3NiNFZKVlB5c1pqMlJMb0dMWEFCMy1KNzAxX1hXSnlQd0VnelUwQ09GbXNMSVJRN3BLWFpkbGVWR3Q4ZG1OMEk?oc=5",
-    "source": "제민일보",
-    "published": "2026-12-24T04:56:12+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "jemin.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 이웃사랑 성금 250억… 24년간 4890억",
-    "link": "https://www.donga.com/news/People/article/all/20261224/135259299/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSlE5WVIxeWlGeGRkRENiVVJxSW9HZklITFYtSldpeHBkbTJxQnFnZ3BNSXJGMDF4dzZ5OVVxdEtFWlBRTGo1NHVwbzFzRkVsWHhlMnA4blFmX2YxN2JSUFV3VERLZm0tRzVQV2R1Qlh5akZE0gFmQVVfeXFMT3hhRXR6SzdMQjZlZ2ZqXzNfQkwwZWNGMGxIeDNDYThGdGVfeUhnQ3BEdko4YktndmRFYnBtbmRBUmY4SUVNWEFybWx0QzFqUkJQdkY1RjVzbW5fSmg2V3I1c1JhOThR?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-24T04:30:00+09:00",
+    "title": "[특징주] 현대차그룹株, ‘CES 2027’ 기대감에 강세",
+    "link": "https://biz.chosun.com/stock/stock_general/2026/12/24/CVG5IHXGBVBSPBPXFJPOY53ITY/",
+    "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXNGVWF4YkphRUFYcm9WME51LXJEMkR0am9OYTZBZDFTQnR4SDJuYmZmTTVPbl9YYWFMc3Y4d2J2RXozSmN6d002U01WMVNNTm85eFoxUnUyNDFYVTNQS0lraVQ0MUN1Uzl2QkN0ekZtX1VCTEZWc2RERENLWEhnLUV2WjZoeG9h0gGcAUFVX3lxTE9xNk53ZVRhTXVaRDVCbVQxM3ZPOEtnUVNBODlWeWliUFNFMEpneGVKeHNtRVRySGJyTXQ4eXBSeUpaNnRrM0N1cmtmQzFoXzJxd19DdURDS0tuLUJlN1Bkek1ZdHZsVkxYOU13QVZGcnkxVVlxeWN0dnVIYzdsSE1Tbnp6THkxQ0pndlRHQ3l5YlVpWVdKZTFtajdmbQ?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-24T09:29:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
     "topic": null,
-    "domain": "donga.com",
-    "coverage": 9
+    "domain": "biz.chosun.com",
+    "coverage": 2
    },
    {
-    "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들",
-    "link": "https://www.chosun.com/international/us/2026/12/24/65R3MF6FNVF3DKWTDHAB437DB4/",
-    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWZTNExYSWJRcTNSQU1GVGVNY3FHSWFtTlpGY3pUV2VBYWpzdm56cnJodjlPNV9GSzNTaW1zYXNYY0FfVXR3dHNqa2Y4RENUVHRzRWU1WThZYXYyNW1HV0F2YkowMTZ1ZkQ0YW1xQms5bjQzV0c1VFJLcHJzc0c2Rld6R1U?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-24T04:02:41+09:00",
+    "title": "중국 니오·CATL, 전략적 파트너십 확대… 대형 원통형 배터리 핵심 축으로 협력 강화",
+    "link": "https://auto.danawa.com/news/6091582",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92UkNBXzIwWUFSLWt0RFpBWU9helA2S3VGQm0zb3NGdWtxbm42TjZkWXdmRS1zNmtlQjdfYVRnejVBcU9IN2tZLTIyNmE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-24T09:05:39+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "니오",
+     "CATL"
     ],
-    "topic": null,
-    "domain": "chosun.com",
+    "topic": "전기차·배터리",
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
-    "title": "〔자동차인사이드〕 토요타·닛산 하이브리드 공급 논의 보도…일본 완성차 재편 시험대",
+    "title": "美 '커넥티드 차량 보안법' 의회 통과…현대차·기아도 영향 가능성",
+    "link": "https://www.spnews.co.kr/news/articleView.html?idxno=113829",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wLWlGS3N4ZTFOaEE2UnRtZ0toVjlFWkRPRGRacFFZSWxEaDl3Q1lBQ25aaWFCdUgwbTNzZHUxcDI2d3RzYUxoc3Y0bkhuYW1XanZzdkgxWG5zdEFqLUZvaWdNYVIzRGdIekhn?oc=5",
+    "source": "SPN 서울평양뉴스",
+    "published": "2026-12-24T08:03:52+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "정책·규제",
+    "domain": "spnews.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "2027년 '신차 라인업', 렉스턴 PHEV부터 BMW i3까지 5",
+    "link": "https://www.esquirekorea.co.kr/article/1915468",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95RUVlbTlmZzZBd09OQU83TjRHYzdXTVJpUkcyYnpSRUR1TlpYNW5KRENvcnd3aHAyRElabk1yR2VYQVV5MkU2emk5TDNyLUtyWF9pX240ZFNRZw?oc=5",
+    "source": "에스콰이어 코리아",
+    "published": "2026-12-24T08:00:11+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BMW"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "esquirekorea.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "테슬라, 운전대 없는 ‘사이버캡’ 첫 고객 인도…구매자 집까지 자율주행",
+    "link": "https://www.ddaily.co.kr/page/view/2026122405340249382",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VOF9SSDJtTWlYaF80Nkx0TThCN3hhY3FPRm1pQWtFOWlMMWlRbGM1MXd5a3NrWWVaMm9UeGhFbWxjUGtnTkh6c08xTFlxN1o4dDVkUHp3S01Qb2V1SkprUVByWFQ?oc=5",
+    "source": "디지털데일리",
+    "published": "2026-12-24T05:34:10+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "ddaily.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "[자동차 인사이드] 토요타·닛산 하이브리드 공급 논의 보도…일본 완성차 재편 시험대",
     "link": "https://www.g-enews.com/article/World/2026/12/2026122320203195662bd56fbc3c_1",
     "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUtVNUdVT0QwYW1yNXBPYnVlN080YmROMlpNYVFyTmtDSUZkN0JqNDV6ZnZlNGJhQ0E5cEFCS1YzVDBwcjdUZU02MFVTalg1SzRrTldMVE0tV3E0RUxQTVhYaVdDazdjMjVqLWRXUmhSc1dTNUI0Vk1Md3VjSFk5Um53?oc=5",
     "source": "글로벌이코노믹",
@@ -119,37 +156,47 @@
     "topic": null,
     "domain": "yna.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "‘계속 신차가 되는 SUV’ 업데이트로 진화하는 르노 그랑 콜레오스",
-    "link": "https://auto.danawa.com/news/5928258",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtWktBeTVmWkNZSHBSTURqd2tORG15ZDVFRm5DMUtOR2hSbUVJR0NYTThYeXByWTVlN1Jqdndta2VYc2hucjRmYW9oRDY?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-23T16:02:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "르노"
-    ],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "美, 중국산 자동차 15년간 ‘빗장’…韓 자동차업계 반사이익?",
-    "link": "https://www.newstree.kr/article/view/ntr202612230006",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nejhpdk5JZ0RpVDMyckhZQWxwU180dmpDLWhXTFNDT2VmU1dzSVJuTkJOaDctLVBwblFIcmtSaDltZWhUV3kyM0tTVENfVDhKXzN4Tnk2ZjFxd2UwbUh2eF9R?oc=5",
-    "source": "뉴스;트리",
-    "published": "2026-12-23T11:29:08+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "newstree.kr",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Nissan Resumes Talks to Combine With Honda, Financial Times Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says",
+    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXNFQVBlLTg4dWNZbDJHaUVzak9Qd0lpc2Nja09ZN2ZuRnhvV0dDR29mZGo5d1NhVFlHMEwtd1ZDQzVuZ3J5S3pKOS1pdUlVbXE3LVZVQUZpZnB5MWN5NGtwR0xadXBPNzRua3pVUEgyQ2xOZU9QLW1xRWVSYnNwTlFBT0hSekZka0xIcjhaMjBGalFQTk9acEF6dGNwNG5xbG9iSmNNOVVidTRmRFdzdmo1WWE?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-24T09:17:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산, 혼다와의 합병 협상 재개",
+    "translated": true,
+    "summary_ko": "파이낸셜 타임즈(Financial Times)에 따르면 닛산 자동차는 일본 자동차 제조업체들이 일시적인 합동 시도를 취소한 지 약 2년 만에 혼다 자동차와 합병 협상을 재개했다고 보도했습니다.",
+    "companies": [
+     "닛산",
+     "혼다"
+    ],
+    "topic": "인사·경영",
+    "domain": "bloomberg.com",
+    "coverage": 1
+   },
+   {
+    "title": "Honda Makes the Most Reliable Cars While Ram Makes the Least, According to Consumer Reports Survey",
+    "link": "https://www.caranddriver.com/news/a74776939/most-least-reliable-car-brands-survey-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnZxeDBVcjNYNnVjT0NXUmVFT0tjQ2t5aGNtYWZpNnpoSWlnTmRHUktYZ2F4N0ZnMV9WNGdZLUFTN0VWMzhIWTVhMWI3RWluSjFGWV9TY2xlQ3RUbUdNcXUxYnZVUXFFdW1YTGNDcnEtdWdITnd0NWtpRnhVS0FpNkw2dzJOaGFsZGdPdXExY3Q?oc=5",
+    "source": "Car and Driver",
+    "published": "2026-12-24T07:02:04+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "소비자 보고서 조사에 따르면 Honda는 가장 신뢰할 수 있는 자동차를 만들고 Ram은 가장 낮은 자동차를 만듭니다.",
+    "translated": true,
+    "summary_ko": "컨슈머 리포트(Consumer Reports)는 지난 12개월 동안 보고된 문제를 바탕으로 320,000명의 소유주를 대상으로 가장 신뢰할 수 있는 브랜드와 가장 신뢰도가 낮은 브랜드 순위를 매겼습니다.",
+    "companies": [
+     "혼다",
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "caranddriver.com",
+    "coverage": 1
+   },
    {
     "title": "Automakers committed billions of dollars in 2026 to bolster US manufacturing",
     "link": "https://www.wardsauto.com/news/automakers-committed-billions-of-dollars-in-2026-to-bolster-us-manufacturin/886743/",
@@ -161,34 +208,14 @@
     "title_ko": "자동차 제조사, 미국 제조업 강화를 위해 수십억 투자",
     "translated": true,
     "summary_ko": "몇몇 OEM은 2026년에 수십억 달러의 투자를 발표했습니다. 올해를 마감하면서 WardsAuto는 가장 주목할만한 투자를 모아 놓았습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "wardsauto.com",
-    "coverage": 1,
     "points": [
      "몇몇 OEM은 2026년에 수십억 달러를 미국 제조업 강화에 투자했다.",
      "WardsAuto는 올해 주목할 만한 투자 사례를 집계했다."
-    ]
-   },
-   {
-    "title": "There’s a Reason Automakers Hide Their In-Car Cameras",
-    "link": "https://www.thedrive.com/news/theres-a-reason-automakers-hide-their-in-car-cameras",
-    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHA1MzhCX1p0NXhTT2dKQTUwcHc5V2V3MXlmYi1RZEdLVXVPXzBoN0FlMFRoeXVPRjlabS1YelJmUTBMeVF5T3h6QTMxTGl1bUFnQi1SVWJNWVJhXzRnYUU2S0g2YjJlbkRRUm50alZRbWQ4dk5xT1JQcG53T2VNdzRZQ1BGUGlXa3c?oc=5",
-    "source": "The Drive",
-    "published": "2026-12-24T01:02:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "메르세데스 차량 카메라 감지 실험 성공",
-    "translated": true,
-    "summary_ko": "휴대폰 카메라는 객실 내 모니터링 장치에서 사용되는 근적외선을 포착할 수 있습니다. 그 작은 보라색 눈은 전혀 소름 끼치 지 않습니다.",
+    ],
     "companies": [],
     "topic": null,
-    "domain": "thedrive.com",
-    "coverage": 1,
-    "points": [
-     "메르세데스 GLS450의 어텐션 모니터가 휴대폰 센서에 포착되는 현상이 확인되었다.",
-     "차량용 카메라는 근적외선을 사용해 밤에도 운전자 주의를 모니터링한다."
-    ]
+    "domain": "wardsauto.com",
+    "coverage": 1
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
@@ -201,77 +228,17 @@
     "title_ko": "토요타, 닛산과 엔진 협력 논의 중",
     "translated": true,
     "summary_ko": "도요타가 어려움을 겪고 있는 경쟁사인 닛산의 지분을 확보하기 위한 잠재적인 제휴에 대해 논의 중이라고 닛케이 신문이 수요일 보도했습니다. 이 거래는 일본을 재편할 수 있습니다.",
+    "points": [
+     "도요타가 닛산과 엔진 협력을 논의 중이다.",
+     "이 협력은 일본 자동차 산업 구조 재편에 영향을 줄 수 있다."
+    ],
     "companies": [
      "도요타",
      "닛산"
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 3,
-    "points": [
-     "도요타가 닛산과 엔진 협력을 논의 중이다.",
-     "이 협력은 일본 자동차 산업 구조 재편에 영향을 줄 수 있다."
-    ]
-   },
-   {
-    "title": "AITO Becomes One of First Automakers in Beijing's Smart Connected Vehicle Insurance Pilot",
-    "link": "https://autonews.gasgoo.com/articles/ev/aito-becomes-one-of-first-automakers-in-beijings-smart-connected-vehicle-insurance-pilot-2135712879302938625",
-    "gnews": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWEdpdEY4OEYtVzBpaENucGR0WV8yb2sxczdjd0JfVGpSdWxGZUpmMEpOWG9lLTVCY1BDWUVQcEhpQ3FISGg2ZkhzMURvZ1dKOEx0U0JFWTZXWTQwdDJBdV9NWVlIZHI0N2tFNGZoNl9iMnI0SWwtYU5VU2NadEUyTUpkUmdmcjNmNDVVTnAwc3pxeTVicGFJemgydng4NVdLcGMtMlN4bUs0amZZZnJHd1dVMm5YQnU3SWFLQm9nX3JBNDZXZGJBazJCVnNrekNGeVNlMHlqWW5pUnliaVVHT2R3?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-23T21:23:24+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "AITO, 베이징 스마트 보험 시범 프로그램 참여",
-    "translated": true,
-    "summary_ko": "12월 23일, AITO는 베이징의 스마트 커넥티드 자동차 보험 시범 프로그램에서 최초의 자동차 제조업체 중 하나가 되었다고 발표했습니다. 앞서, ...",
-    "companies": [],
-    "topic": null,
-    "domain": "autonews.gasgoo.com",
-    "coverage": 1,
-    "points": [
-     "AITO가 베이징 스마트 커넥티드 차량 보험 시범 프로그램에 참여해 최초 자동차 제조사로 선정되었다.",
-     "371개 L2 모델이 포함된 시범 보험은 사용자 책임 보험과 스마트 운전 보장 확대를 특징으로 한다."
-    ]
-   },
-   {
-    "title": "Toyota Sets 2027 Global Production Target at 10 Million Cars",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/toyota-sets-2027-production-target-at-10-million-cars-globally",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHlUcUFPQ2dzSkFpU0tIdDAtenFVa2NZN1FoSV9jMFI2VThqOXN4QTdIdFpjZmh5aGlaWlQ1SFpLZkNEa2kzaVd6V3haN3JVaTVrTHhrVm5WTDlUM3NyVVk0N1h4cWYxNkhJcXhhVllCRWt0SFJfOVNwQUN6b092bkN3OE1BMzRaVHJ4NDFMOWREdDBRbUJiVFZwUXFOTmJwX2ZnZUNPeDFyRUVsc01oTFZSYw?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-23T15:25:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2027년 글로벌 생산 목표 1000만대 설정",
-    "translated": true,
-    "summary_ko": "Toyota는 2027년에 인기 있는 RAV4 하이브리드 스포츠 유틸리티 차량의 북미 생산을 강화하기를 희망하고 있으며, 중국에서는 올해 후반기에 현지에서 개발된 EV를 추가할 계획입니다.",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "생산·공장",
-    "domain": "bloomberg.com",
-    "coverage": 2
-   },
-   {
-    "title": "Toyota to produce 10 million vehicles in 2027, plans Japan plant overhaul",
-    "link": "https://www.reuters.com/business/autos-transportation/toyota-produce-10-million-vehicles-2027-plans-japan-plant-overhaul-2026-12-23/",
-    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-23T13:14:10+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2027년 1000만대 생산 및 생산라인 개편 계획",
-    "translated": true,
-    "summary_ko": "토요타자동차는 2027년 전 세계적으로 올해보다 약 3% 증가한 1,000만 대의 차량을 생산하고, 생산 라인을 대대적으로 혁신할 계획이다.",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "생산·공장",
-    "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "토요타 2027년 전 세계적으로 1000만대 차량을 생산할 예정이다.",
-     "2027년 생산라인을 대폭 개편하여 효율을 높일 계획이다."
-    ]
+    "coverage": 3
    },
    {
     "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars",
@@ -304,16 +271,34 @@
     "title_ko": "토요타, 전고체 배터리 2027~2028년 출시 목표",
     "translated": true,
     "summary_ko": "Toyota는 수년 동안 판도를 바꾸는 고체 배터리에 대해 이야기해 왔지만 회사는 현재 개발이 진행 중이라고 말합니다.",
+    "points": [
+     "토요타는 전고체 배터리 생산 준비 중이며 2027년 또는 2028년에 시장에 출시할 계획이다.",
+     "내구성 문제 해결을 통해 상용화에 가까워졌으며, 745마일 주행 거리 제공 가능하다."
+    ],
     "companies": [
      "도요타"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 3,
-    "points": [
-     "토요타는 전고체 배터리 생산 준비 중이며 2027년 또는 2028년에 시장에 출시할 계획이다.",
-     "내구성 문제 해결을 통해 상용화에 가까워졌으며, 745마일 주행 거리 제공 가능하다."
-    ]
+    "coverage": 3
+   },
+   {
+    "title": "VW is already upgrading its ID.4 replacement, with more range and faster charging",
+    "link": "https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORl9JZHpRcms0MEpHdkhRWTFCYXpsak9jX0xteFVwamdNOWI1UnU0NUxDMnF6RlJUaWhxaUhyMzBqWXhjZ3Z6ZFdYWUNrY29UZTZQaDNqUUdweFRjTXFSUTl0UG14cXhkNmlRWFUtRFdaUGZJUll5Q282V1Q1STRnTGxjQTVoVWNJVmRKS21wMDhrVnNWc21CMnVXMG53ZTdFN05pdVMzOG0?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-23T00:29:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "VW는 이미 ID.4 대체품을 업그레이드하고 있으며 더 넓은 범위와 더 빠른 충전 기능을 제공합니다.",
+    "translated": true,
+    "summary_ko": "폭스바겐은 이미 ID를 업그레이드하고 있다. 티구안, ID.4를 대체할 예정, 더 커진 배터리, 더 넓어진 주행거리, 그리고…",
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
    },
    {
     "title": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility",
@@ -357,7 +342,29 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis to extend stoppages at French factories to cut excess stock",
+    "link": "https://www.reuters.com/world/stellantis-extend-stoppages-french-factories-cut-excess-stock-2026-12-22/",
+    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWhFUUU1OTNvVGJCRXBOcS1CcnhVS0hUSEhnVWJaRzQ3UTRPRUo3UVlvRTV4WDBhdF9LMEpMR0tvdFFfMkpXMW9CTVBHMEtmNEFmY3hrVTNDQl9OenZBN2NqN0JNOGhaaFdYODN0RG5Vd3NNNnVNb1p1YUdNX2FoMUlqUEo2VlE5MEpMT0lmWllLbDlSeEk4VmJvWHlFUGtlRlNnR1Vn?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-22T19:08:21+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "스텔란티스, 프랑스 공장 가동 중단 연장",
+    "translated": true,
+    "summary_ko": "스텔란티스는 화요일에 2월 중 프랑스 서부 렌에 있는 자동차 공장의 생산을 중단할 것이라고 밝혔습니다.",
+    "points": [
+     "스텔란티스가 프랑스 렌 공장 생산을 2월 중에 중단하기로 했다.",
+     "과잉 재고를 줄이기 위해 가동 중단을 연장했다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "생산·공장",
+    "domain": "reuters.com",
+    "coverage": 3
    }
   ]
  },
