@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-25T01:56:17.113550+09:00",
+ "updated": "2026-12-25T06:46:19.476141+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "中, 순수 전기차 점유율 사상 첫 50% 돌파… 11월 신차 판매 54.4%",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122419075331990c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUY3SFNqSkdzRHFsY0hWdWVDckd0c2plZ2ltQzd5ZzQ5RWs0Ykg3Sjh1YTExQTRkeU51U0ZLejJLSkhad2NscGZUY3d2Z2FBUmhMYVB5MExiY1dVX3F3OEpmMWJHM25DNE5EM3FiWlZQWThYUW9CYjQxT2lMcGV1WmhR?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-25T06:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
+    "link": "https://www.ekn.kr/web/view.php?key=20261224025577505",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
+    "source": "에너지경제신문",
+    "published": "2026-12-25T06:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "ekn.kr",
+    "coverage": 1
+   },
+   {
+    "title": "［CES 2027 인사이드①］현대차그룹 물류 로봇 글로벌 현장 운영…CES서 사업 확장 예고",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122419375939722bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOak1vNDZ1QmdEblVZdWtGWnhFTFhYTzhtWHlfNVktOVJLUGpBS3RBRmJSVlNZaG9LZXZ5ajlfX3RNWldRNkdXak1LRERRRExwOFhiY1ByNGRlYnRSem1YdXRFeXcyWURmRGJmLXNWbTRRaUhmXzNiZ3d0NXBzZnBpVVl3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-25T03:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "인사·경영",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "전주시 전기차 보조금 벌써 동나…시민 불만 고조",
+    "link": "https://mobile.kbs.co.kr/news/view.do?ncd=8233493",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyQ0hybXhQZktVS2NGTUtqdS1HTkxZM3pIaWUzUm9sTWJFZ2VPMDUzQmZKX3pZd3JDM2Fkb1dERzZCTXNiSXV5YWhjVExabGZhYWwxM0h1dXBXTXB5bmc?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-25T01:21:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "mobile.kbs.co.kr",
+    "coverage": 1
+   },
    {
     "title": "유럽, 中전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹",
     "link": "https://www.chosun.com/economy/auto/2026/12/25/RRZCFKIM7JGZHC4SCRTWNE4BXA/",
@@ -33,32 +87,6 @@
     "coverage": 1
    },
    {
-    "title": "이것저것 따져보자, 전기차 구매 전 체크해야 할 진짜 스펙 6",
-    "link": "https://www.gqkorea.co.kr/2026/12/24/%EC%9D%B4%EA%B2%83%EC%A0%80%EA%B2%83-%EB%94%B0%EC%A0%B8%EB%B3%B4%EC%9E%90-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EA%B5%AC%EB%A7%A4-%EC%A0%84-%EC%B2%B4%ED%81%AC%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%A7%84%EC%A7%9C/",
-    "gnews": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNN1ctREI1WUlSdWdqclBJQkNXZEpYYl9wbnhES2RBTDgwN2ptcGYtUVhpR09icnRXX1lfLUtvaHc0dkVhYnJzRU4xLXlhaXhUaEVvWWRjM1J5T2MyRjhHMG1MUWlfczB0aG10WHZCRXRtaFgtTjNwOTlXcXFKSzhEQ0tTWEpsSlNEUkl4MUROWmQwc0tGcnVfQXN6SkZUTVFNb0V6eTB4ZkZmaTc4WHlhWTF5dnlnY1NSdmdrLWFMMGlseUVzeE9wdm5xYjN5SE9nMkNGNlMtajl3RkJjRXJOUm1tNmVsQkpqS1pXcjVBVGI4QlJRTU0ycS02dklCZlY4bFhXaG9lZUc5YjI5ZjYxcGg5V0ZOX2FRMXJtSVNqV1dYYTVHT3lyQkhiWllZcFl3YVBwM1ZaSXBNX201WnNEemRVTG53TUQ0MU5ublhXVEk4eU1W?oc=5",
-    "source": "지큐 코리아 (GQ Korea)",
-    "published": "2026-12-24T21:28:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "gqkorea.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[기고]전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
-    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206533",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVnFwVl9BYWJRdEk5UWtyNHZ4MDdsbndDZXZQVW1tNWJMd3MxWFhTdlBGb0NMZXlSajdCVFFfVHIyVGhZaUFfSmpNNnU3WEhhbkhiZHNWbzNiWnV6YVNENVFSblpHWHFXNm82MTh1NDh3dw?oc=5",
-    "source": "에너지데일리",
-    "published": "2026-12-24T20:08:32+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "energydaily.co.kr",
-    "coverage": 1
-   },
-   {
     "title": "美 신차 대세는 HEV… 현대차·기아 '미소'",
     "link": "https://www.fnnews.com/news/202612241810230650",
     "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hSTl3b0RKWFhEQXlEbUdmUDZldzBtaTlYS0Q5c0xaN2FiRWRwdkhIQWIxWkViMHYxRDlKaHVicjVadTh3WnFjMmM2SzVaT1RDcUlQY2l4a2tkZw?oc=5",
@@ -72,21 +100,6 @@
     ],
     "topic": "신차·제품",
     "domain": "fnnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "연말의 설렘을 따라 달리는 기아 쏘렌토 하이브리드",
-    "link": "https://www.hyundaimotorgroup.com/ko/tv/kia-sorento-hybrid-year-end-drive",
-    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5MWY5NVoxemhnckpFLUNrME9XclExenlZLWR3VUU4V1ZwdUM1dkZyeWZibjBEcnE1alNSWEpfNkZhNkNSZVhEWmdDUzgwQW9Pbm1jekpodktEbkVxdUpUMTRzZ1dlWDFUelVmZVN3RWlhUkpLRnMybXR3b3lFZw?oc=5",
-    "source": "Hyundai Motor Group",
-    "published": "2026-12-24T16:49:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "hyundaimotorgroup.com",
     "coverage": 1
    },
    {
@@ -104,21 +117,6 @@
     "topic": "신차·제품",
     "domain": "edaily.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "메르세데스 벤츠 '고급화·전동화' 역대급 신차 공세 '3년간 30종' 투입",
-    "link": "https://auto.danawa.com/news/all/5971297?p=&pcUse=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pSnhWX2F5V0tkTDNoMlhMb25DZGplQkZNemI3Zng1amxPdnBucVdzOVpNbGZVWDZTcHdpSDJfS1gweUQ5UEwwcG1QLXpyNTdYYktUUlplZmRMU2FIUXhlRA?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-24T14:12:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
    },
    {
     "title": "도요타·닛산, 엔진 분야 협력 추진… 일본 자동차 업계 지각변동 예고",
@@ -155,6 +153,24 @@
   ],
   "global": [
    {
+    "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
+    "link": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1J2OFJMSUl6U2E2VWh1OFh4UzdtaG1Majh3RW9vQjBWYUhxNU10cGFScnUtTFhrQTJmS2NsSWlFRHBHVG15VTVhc3BaNndDTHhrWktvYmZjc1U5TGRuY3E5QW51TlozNjJtYkFDWVJVd2lVcFdWeV9EcFEzV0NkQ1BMNXUzN3lHM2FMaDZ4WFpkTmVXY1R5NFhuQkRpV0oxaGxmX2J0UFlsWDBOWlRSNTZqMA?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-24T23:46:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "내가 크리스마스에 원하는 것은 진짜 전기 스포츠카뿐이고, 닛산은 그것을 만들어야 한다",
+    "translated": true,
+    "summary_ko": "닛산은 터보차지 6기통 엔진, 수동변속기, 후륜을 갖춘 ​​차세대 스카이라인을 공개했습니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
+   },
+   {
     "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
     "link": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlZtWENVdGJLNHZ5WV96MXhMclM5UVVKTnE0Z1FkRzB6cVZvMndUWXhlRzZhcjBIYUFnUHVDUFpzTDVxdjZDLW5nZGZXOURTRXVBVmRrdzJwNEM5MkVIZk0tYkU0UnFHOVpGRGRXSmxkY1hRaExSbm5SVFc2OVh5LU9KTnhGTkctSFVJbTVYYW52STFSand4N0Jfbi0tbGh1Q2lFNXc4ZEFfSjhRNHRJMEZ3?oc=5",
@@ -165,34 +181,18 @@
     "title_ko": "일본 자동차사, 중국 경쟁에 대응해 협력 강화",
     "translated": true,
     "summary_ko": "파이낸셜타임스는 닛산이 혼다와의 합병 협상을 재개했으며, 도요타와 엔진 기술 개발 협력을 논의 중이라고 전했다.",
-    "companies": [],
-    "topic": null,
-    "domain": "semafor.com",
-    "coverage": 2,
     "points": [
      "닛산이 혼다와 합병 협상을 재개하고 엔진 기술 개발에 협력한다.",
      "토요타가 중국 제조사로부터 배우며 생산 프로세스 개선에 투자한다."
-    ]
-   },
-   {
-    "title": "Chinese Automakers Seek Scale in Global ADAS Development",
-    "link": "https://autonews.gasgoo.com/articles/icv/chinese-automakers-seek-scale-in-global-adas-development-2136063814504022017",
-    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMVRPdkVQV0p1SUt5NC15V0lBWmEwallxaklZcXBOSUNfVVRSRkdacDl5Wk4zNERsQ0JfSVpZNDZkNUFYNE9IYUdYeEVTaGJYWnJKQkg1NlU0X1ozdVhtUFY2TmZ0cVhTMFRLMlU2bzJnS2cxWGNSemd4a1d4bHJJSGlVUXZSNHpJM2tJZWFLZU51MWRmZWRFd3FVb3RGekhwZjlmajRobFFXYlJwVDhfcExNWDFoOG1u?oc=5",
-    "source": "Gasgoo",
-    "published": "2026-12-24T20:37:53+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차, 글로벌 ADAS 개발에 규모 확대 나선다",
-    "translated": true,
-    "summary_ko": "Chery의 iCAR 브랜드에서는 올해 전 세계 지역 영업팀으로부터 더욱 발전된 운전자 지원에 대한 요청이 들어왔습니다. 엔지니어들은…",
-    "companies": [],
-    "topic": null,
-    "domain": "autonews.gasgoo.com",
-    "coverage": 1,
-    "points": [
-     "iCAR, 해외 ADAS 개발을 위해 Horizon Robotics 칩을 선택해 공통 기반 구축한다.",
-     "공통 플랫폼을 통해 투자 효율성 높이고, 각 시장 별 개발 비용 절감 가능하다."
-    ]
+    ],
+    "companies": [
+     "닛산",
+     "혼다",
+     "도요타"
+    ],
+    "topic": "인사·경영",
+    "domain": "semafor.com",
+    "coverage": 2
    },
    {
     "title": "China competition, software costs push Nissan towards Japanese rivals",
@@ -205,16 +205,16 @@
     "title_ko": "닛산, 중국 경쟁과 소프트웨어 비용으로 일본 경쟁사와 협력 추진",
     "translated": true,
     "summary_ko": "중국 자동차 제조업체와의 경쟁 심화와 막대한 소프트웨어 투자의 필요성으로 인해 Nissan은 경쟁사인 Toyota 및 Honda와의 협력을 추진하고 있습니다.",
+    "points": [
+     "닛산은 중국 자동차 제조사와의 경쟁 심화로 일본 경쟁사와 협력 의사를 밝혔다.",
+     "소프트웨어 투자 비용 증가로 인해 닛산이 일본 경쟁사와의 협력이 필요하다."
+    ],
     "companies": [
      "닛산"
     ],
     "topic": "자율주행·SW",
     "domain": "reuters.com",
-    "coverage": 3,
-    "points": [
-     "닛산은 중국 자동차 제조사와의 경쟁 심화로 일본 경쟁사와 협력 의사를 밝혔다.",
-     "소프트웨어 투자 비용 증가로 인해 닛산이 일본 경쟁사와의 협력이 필요하다."
-    ]
+    "coverage": 4
    },
    {
     "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
@@ -235,26 +235,19 @@
     "coverage": 1
    },
    {
-    "title": "Toyota and Nissan in talks on engine cooperation, source says",
-    "link": "https://www.reuters.com/business/toyota-nissan-talks-engine-supply-capital-tie-up-nikkei-says-2026-12-23/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-24T11:39:34+09:00",
+    "title": "Chinese Tech Powers JSW’s Ambitions as India’s Newest Carmaker",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/chinese-tech-powers-jsw-s-ambitions-as-india-s-newest-carmaker",
+    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWhId29DNGc4c0l4WkN5OGEtRUVNM2VibWhGYTE4NE41V3hqVVhsOHJSNGNkemFOQWR2c2hRZEs5Nno3Y21ScGZYV1VyUjRfSUZWQ053ektMSV9hLU1HUEswTnFOV2ZmZTRQNUdKeFgtVUdQTTVZQTdoYV96UFZWRV9lSTRIeExaUmpRQ3Zpal9ueVFlOU9Sa0xaUFItVU5nNEdZb3FSbVhIN2pHVklkS1lrcw?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-24T13:12:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 닛산과 엔진 협력 논의 중",
+    "title_ko": "인도의 최신 자동차 제조업체로서 JSW의 야망을 뒷받침하는 중국 기술",
     "translated": true,
-    "summary_ko": "도요타가 어려움을 겪고 있는 경쟁사인 닛산의 지분을 확보하기 위한 잠재적인 제휴에 대해 논의 중이라고 닛케이 신문이 수요일 보도했습니다. 이 거래는 일본을 재편할 수 있습니다.",
-    "points": [
-     "도요타가 닛산과 엔진 협력을 논의 중이다.",
-     "이 협력은 일본 자동차 산업 구조 재편에 영향을 줄 수 있다."
-    ],
-    "companies": [
-     "도요타",
-     "닛산"
-    ],
+    "summary_ko": "인도 철강 재벌 Sajjan Jindal의 인도 승용차 시장 진출을 위한 10년 간의 야망이 마침내 구체화되고 있지만 중국에 대한 의존도가 매우 높습니다.",
+    "companies": [],
     "topic": null,
-    "domain": "reuters.com",
+    "domain": "bloomberg.com",
     "coverage": 3
    },
    {
@@ -268,17 +261,19 @@
     "title_ko": "Slate Auto 전기 트럭, 인디애나 조립라인에서 출시",
     "translated": true,
     "summary_ko": "수년간의 티저, 프로토타입, 그랜드 오프닝, 그리고 많은 비용이 들지 않는 기본으로 돌아가는 픽업에 대한 약속 끝에 Slate…",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "Slate Auto 전기 트럭이 인디애나 조립라인에서 생산 시작하며 $24,950의 시작 가격을 갖춘다.",
      "200마일 이상의 전기 주행 거리와 180마력의 전기 모터를 탑재해 기본 4기통 Ford Ranger보다 65마력 높다."
-    ]
+    ],
+    "companies": [
+     "포드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
-    "title": "Survey Says Honda Is the Most Reliable Automaker, Ram Is the Least",
+    "title": "Honda Makes the Most Reliable Cars While Ram Makes the Least, According to Consumer Reports Survey",
     "link": "https://www.caranddriver.com/news/a74776939/most-least-reliable-car-brands-survey-2027/",
     "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnZxeDBVcjNYNnVjT0NXUmVFT0tjQ2t5aGNtYWZpNnpoSWlnTmRHUktYZ2F4N0ZnMV9WNGdZLUFTN0VWMzhIWTVhMWI3RWluSjFGWV9TY2xlQ3RUbUdNcXUxYnZVUXFFdW1YTGNDcnEtdWdITnd0NWtpRnhVS0FpNkw2dzJOaGFsZGdPdXExY3Q?oc=5",
     "source": "Car and Driver",
@@ -302,6 +297,47 @@
     "coverage": 1
    },
    {
+    "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
+    "link": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVg2UzFrQUNYRUlEN1RVaTJ4dnF6Q3RLNDlKdXdKWlpDSE5zSThCRHVJRk9PazBDNE5iRk9GS2xJdlVfcGozRGlOZk5RQ2ZFc2UtU0RoQXBfczJFaEhoZ2F4ZWs1U1NGZHVVME1CR3VtaURTZVc5UGVuandNTEkzR2pYRQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-23T23:57:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "기아차는 PV5로 히트를 쳤고, 전기 밴 라인업은 곧 성장할 예정이다.",
+    "translated": true,
+    "summary_ko": "기아차의 첫 전기 밴이 예상보다 큰 성공을 거뒀다는 것이 입증됐다. PV5는 이미 전 세계 판매량 70,000대를 돌파했으며, 이는 자사에서 판매된 전기 밴 3대 중 약 1대를 차지합니다.",
+    "companies": [
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Toyota and Nissan in talks on engine cooperation, source says",
+    "link": "https://www.reuters.com/business/toyota-nissan-talks-engine-supply-capital-tie-up-nikkei-says-2026-12-23/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-23T17:43:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 닛산과 엔진 협력 논의 중",
+    "translated": true,
+    "summary_ko": "도요타가 어려움을 겪고 있는 경쟁사인 닛산의 지분을 확보하기 위한 잠재적인 제휴에 대해 논의 중이라고 닛케이 신문이 수요일 보도했습니다. 이 거래는 일본을 재편할 수 있습니다.",
+    "points": [
+     "도요타가 닛산과 엔진 협력을 논의 중이다.",
+     "이 협력은 일본 자동차 산업 구조 재편에 영향을 줄 수 있다."
+    ],
+    "companies": [
+     "도요타",
+     "닛산"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 3
+   },
+   {
     "title": "Toyota to produce 10 million vehicles in 2027, plans Japan plant overhaul",
     "link": "https://www.reuters.com/business/autos-transportation/toyota-produce-10-million-vehicles-2027-plans-japan-plant-overhaul-2026-12-23/",
     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5",
@@ -322,48 +358,6 @@
     "topic": "생산·공장",
     "domain": "reuters.com",
     "coverage": 1
-   },
-   {
-    "title": "EVs Don't Need A Battery Breakthrough To Get Cheaper Than Gas Cars",
-    "link": "https://insideevs.com/news/819589/evs-cheaper-without-battery-breakthrough/",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkJrUGN2YmRTZ2FjeHJ3ZGhWcGNOQjZTclNqZHgxX05DYWpsSUNtLU82U3dNVFJoUVVacjltaWx4TDBfaFZLeU1fYzhqcUlnTXk0b2VwWlRKcWhkR2doY2VIbTRpSGtaWHNGY0hMdlo1amlwbGllek5CQUVVRzY2TA?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-23T05:39:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "LFP 배터리로 전기차 가격 25,000달러로 낮아질 전망",
-    "translated": true,
-    "summary_ko": "Roush 연구에서는 더 저렴한 LFP 배터리와 제조 개선으로 325마일 전기 세단의 가격을 25,000달러까지 낮출 수 있다고 예상합니다.",
-    "points": [
-     "Roush 연구는 LFP 배터리와 제조 개선으로 전기 세단 가격을 25,000달러로 낮출 수 있다고 예상한다.",
-     "더 저렴한 LFP 배터리가 전기차의 경쟁력 강화에 기여할 것으로 분석된다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
-    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-    "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzdGLU5WYnY5cDBGUmFJbzBFY0l5YXdTbWdFZUtFMi1yUzR2WEpxQVRNdWVtbWpMRTF1TEJmQkFQUDRCckRsejdJV0tuOGxJVWVPQkJRVHJ6MmtMN2xiZTZycmNWS0xiV0g0QVhrY294RUE2dXFIWXRSWk5Cc2xrVEhwc1JZZTlycllYdEtxMmVvb1k?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-23T02:29:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 전고체 배터리 2027~2028년 출시 목표",
-    "translated": true,
-    "summary_ko": "Toyota는 수년 동안 판도를 바꾸는 고체 배터리에 대해 이야기해 왔지만 회사는 현재 개발이 진행 중이라고 말합니다.",
-    "points": [
-     "토요타는 전고체 배터리 생산 준비 중이며 2027년 또는 2028년에 시장에 출시할 계획이다.",
-     "내구성 문제 해결을 통해 상용화에 가까워졌으며, 745마일 주행 거리 제공 가능하다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 3
    }
   ]
  },
