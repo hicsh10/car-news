@@ -1,59 +1,7 @@
 {
- "updated": "2026-12-26T01:08:06.445433+09:00",
+ "updated": "2026-12-26T06:46:18.565220+09:00",
  "categories": {
   "domestic": [
-   {
-    "title": "[사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
-    "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268310/2",
-    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hOGFkTU9mYjlaMU4zSnVtUEN1WXVIeDc5cFMtTjNEdUl3NmlEYmZBSmtsT1NreXdXVE0tc3JDQ1FDN0hFYmNiZ2FWZk81UkVuekFDNWRITlR4Uy1qMzU1OEkyUXBMZlkwSEJEZW84MXF2REpkVkHSAWZBVV95cUxOXzhLVGhfVWJfME40cl9uQkdvNXU4U2R6azVPa21ldzEyQWRfb201N0d6cktiLUdKYVNsZXZfOTVQdl8yTExqV0FfcVBkaHlDWlhaX2NCNHVIZTVlMWhkMUd0SVFtZkE?oc=5",
-    "source": "동아일보",
-    "published": "2026-12-25T23:24:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "donga.com",
-    "coverage": 1
-   },
-   {
-    "title": "오늘의 신차 - 마세라티 MC20 첼로, 5억원짜리 한정판 완판 (2023.04.05)",
-    "link": "https://auto.danawa.com/news/5317110?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53VFpCQ0xDTEROY3lIUTBIV0NSaHktNEVhMW9JbzhfNW13dEt4SkVDdXdiLWU1eGlzbTlVOHNrRExaekdMSWEySHk4UUFoNkkwMUdSc3FRblhsQ1RHOEE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-25T23:03:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차 무섭게 팔려나가더니…결국 벌어진 '대역전'",
-    "link": "https://www.hankyung.com/article/2026122523881",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wZkhIUWc5LW5zSkMwTXRucVd6MjBEbDdPYmh4OGdqdDg5Rm9wRmdtNzdKcUw0VzIzMXg3bi16cFcxVk5WU2lHR3luNVZ0bDNFTF96VVExMGlaQQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-25T17:37:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "완성차 판매 넘어 ‘기술 수출’에 눈 돌린 중국…중국 의존 심화 우려",
-    "link": "https://www.khan.co.kr/article/202612251645001",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIYmVrWkQwdHQ2ZkE1OHpKczI1T0xpSHhLdnkzZEoxVGRIUFNMRnd1YjZNLTdvVnZLYmxRMzVVb0JoQlIycElyYUo4ZzdSLTc2cnROY215VUFzQdIBX0FVX3lxTFBpdW93WWVuV01vQm1uODJ1MXlTajJYYkVGcWkwR3p2c3UwREp0ZHd4Ulh6Q0Yyck41MTAtbjBmdlZNX2V5NVdndXc3RWFpSEpWa2JQWFl6SVA1dFhDNWhV?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-25T16:45:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "khan.co.kr",
-    "coverage": 1
-   },
    {
     "title": "韓 떠나는 혼다, 닛산과 다시 손잡나 … 中 공세에 日 자동차업계 합종연횡",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QN1p6WldvWGxiVlBDb3QzVGlSR3dRVTFQd29rRVJzMUNnOGs5VGtqOWFsNGdMRW02NEZ5LXAxYnhSYWY4U01kaFA0bnZoS2dKLTBCOUR6SXg3ME1HSDVuYUx0YnFBckRySDBBekVTb3h1SWtPOUVLZmIwb9IBgAFBVV95cUxQM0VNUzZ2WklxaDM1VjlERC1jNWFzOFVWYWVhanRNb1hqUnlaRE5xVjJRZ2RTNFZFVzN5Tkx5OS1Td0pFNE56bW1YdnhkeE1VTWs0bV8tSllBQlJkV2lPTEx6dHVnNlNwUHhPWDY4ZjlDd0JUOFBPdk96Yzhlb0tGVw?oc=5",
@@ -71,6 +19,19 @@
     "coverage": 2
    },
    {
+    "title": "'잘나가면 뭐하나, 다 거기서 거긴데'… 중국車에 무슨 일이 [최수진의 모빌리티톡]",
+    "link": "https://www.hankyung.com/article/202612240498g",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoMVNHZDNrQU9EX1d2emUxdTNRN0NEeXZWM0ZtYnVFY3lJbDQ5UnlVLWE1WXVwMURfS3FTUFZacVNSeFdIcmJCSEc3WEZBRTdGcHo5MzdzSlRpdw?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-25T16:00:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
     "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
     "link": "https://www.joongang.co.kr/article/25490825",
     "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lQll2enBEb2E4dkRtb21jV1BXT1g4MjEzdWx5X2VkM2s3M0JYNGVIWERreG1ZMWpVZVJkNVRnT0w3X3lOcnZnV204RXRpV3lEcXJmNV9n?oc=5",
@@ -84,19 +45,19 @@
     "coverage": 1
    },
    {
-    "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
-    "link": "https://www.mtnews.net/news/articleView.html?idxno=26936",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZU05bjhGa1JQOGthNW00MXRKU21fdFJ0dnk1LVlmVVE5SXMwQ24tOTJSMGhSRmFkWjJNTlpKeHpURGJfazRzZTBFZElZcXNKbDFoaTJHUWZzeEpueHBEWnFaMFg3SE0?oc=5",
-    "source": "기계신문",
-    "published": "2026-12-25T15:07:52+09:00",
+    "title": "아우디 美 첫 생산···K부품에 새 판 열린다",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646638",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNjhlYkxId3BkZ2VMLUdYa19ZZVE0YUcxRThSUTU3SjhwckxKVllxcHgta29hZDZMWHlwNWlVcmJwT1ZyQmlaQS1YeWxfTXJObG9vU0Z2cFpEem5OTkQwS3cyNVNkVDFDTFE?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-25T14:30:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "아우디"
     ],
-    "topic": "자율주행·SW",
-    "domain": "mtnews.net",
-    "coverage": 2
+    "topic": "생산·공장",
+    "domain": "seoulfn.com",
+    "coverage": 1
    },
    {
     "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
@@ -113,6 +74,19 @@
     "topic": null,
     "domain": "yna.co.kr",
     "coverage": 2
+   },
+   {
+    "title": "중국 전기차에 흔들리는 세계 자동차 산업",
+    "link": "https://dspdaily.com/news/view.php?no=28547",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xd09xMm1NSjJyTl9BNFFmaE56Yk5JY3VocFRzTnExZGhtU0pCZWlYZXlGMUM0bktQdkhKOFFEcUVLU2RTY3hfanhpZFVzY3NjR0VIVHFR?oc=5",
+    "source": "인터내셔널포커스",
+    "published": "2026-12-25T14:00:42+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "dspdaily.com",
+    "coverage": 1
    },
    {
     "title": "벤츠·BMW도 제쳤던 혼다... 22년 만에 한국서 시동 껐다",
@@ -132,41 +106,83 @@
     "coverage": 1
    },
    {
-    "title": "기아 K7, '카덴자'라는 이름으로 북미 사냥 나선다",
-    "link": "https://auto.danawa.com/news/2298649?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bjg4T2ktNUhsRUV4YU1MUzIwNzIzOGhkQXFXRFk1UzVMSmU3NUhOZE9NYzVVNnAtSGZyTkprNzJ2b3FYOU94anJCSnVfclh0Y2xNRkt0eTE4bFJsaWc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-25T12:45:06+09:00",
+    "title": "테슬라, 전기차 판매 넘어 ‘자율주행 구독’ 수익 확대 승부",
+    "link": "https://www.choicestock.co.kr/stock/news_view/198330?bu=",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNTFRSUhveGgtM1lHVFpHWlNiZG9HT194VW91eUM1MTFHcjl1ajA5VWkzM0FJOWdWV0dMZTFXaVpPTmFwMEItcVFzNjdOemlxRlNtcjRiZVNzeDFFOVZkLUVfRm5Pb1U?oc=5",
+    "source": "초이스스탁US",
+    "published": "2026-12-25T13:12:23+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "기아"
+     "테슬라"
+    ],
+    "topic": "실적·판매",
+    "domain": "choicestock.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "한미 관세 협상 타결, 국내 자동차 업계에 닥친 변화는?",
+    "link": "https://auto.danawa.com/news/column/5858397?page=47",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lLTB5U3pNZHdBbXFHTUZBNkxxZVdCMmxVMFRlajBpeW9qNDljRldGODRSZTctQnM5NE9HWXVkMzhvSURpSmxsQ09MOUNESDBmRXFoTDdiUmhab0p1V0dWdg?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-25T11:02:57+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "[오늘 일본은] 혼다, 닛산에 자본 제휴 제안…토요타까지 가세한 자동차업계 재편 움직임",
+    "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15RUVGLVVWWXNiUFVjSzdwYjZYbm9LUzdJa1R1TVNkeFFLaFI1dk94aV9kZmEwUWNaRFVyN21pMXJHR05mRk5NUTMyOGg1dmx0R2NsMFJqdkFMdWk2aGY2dUg2bHU4c0EzdUE?oc=5",
+    "source": "포인트경제",
+    "published": "2026-12-25T09:28:31+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "혼다",
+     "닛산",
+     "도요타"
     ],
     "topic": null,
-    "domain": "auto.danawa.com",
+    "domain": "pointe.co.kr",
     "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Japan's auto parts imports jump 70% in five years as automakers turn to China for cost savings, industry insider says",
-    "link": "https://www.globaltimes.cn/page/202612/1376895.shtml",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lTmNGcmRFU090LUhhNVhiQ2pfNk12TXFSMEVJQlBVODdiOU1meVhSZ0lyUmhCT3A0dE5GcWk2bkVrdUs0RkpEWFNLb3RwVzRUb3BzS3JPYlNCcFo4X3pGNTZR?oc=5",
-    "source": "Global Times",
-    "published": "2026-12-25T17:47:00+09:00",
+    "title": "Japan automakers log record China investment deficit as sales drop",
+    "link": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWtadXB6Z25VaTlTdWo3dV81U1ZjeTd5UFg1dV9weEVJRlktbmtoY2RRM3BmWFBuRUhwNllUWjI4U0JOTEtnSkZHLVFpeXowWnMzdlN6Q01RNXpSd2pkeGU0dUJXWE1FRXBwdDFjWU9qbE1qLXNIUTh5WW1zalhCb3Z5TnJrTTRPQmJMS3hhdWllaFA2alhqd1dNMzZXbEhXdC1INlJFZkkwRzktaEpoTQ?oc=5",
+    "source": "Nikkei Asia",
+    "published": "2026-12-26T01:31:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 자동차 부품 수입 5년 만에 70% 증가",
+    "title_ko": "일본 자동차 제조사들은 판매 감소로 중국 투자 적자를 기록했다.",
     "translated": true,
-    "summary_ko": "2026년 7월 21일 중국 동부 장쑤성 쑤첸에 있는 한 자동차 부품 회사 작업장에서 작업자가 수출 차량용 응축 시스템 부품을 점검하고 있습니다. 2025년 장쑤성 매출…",
+    "summary_ko": "일본 자동차 업계는 판매 부진으로 인해 1~6월보다 중국 투자에서 478억엔(2억9500만달러)을 더 많이 회수했는데, 이는 지금까지 최대 순 회수액이다.",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "globaltimes.cn",
-    "coverage": 1,
-    "points": [
-     "일본 자동차 부품 수입이 5년 만에 70% 증가했다.",
-     "자동차 제조사가 중국으로부터 부품을 수입하며 비용 절감을 추구하고 있다."
-    ]
+    "topic": "실적·판매",
+    "domain": "asia.nikkei.com",
+    "coverage": 1
+   },
+   {
+    "title": "Bentley Used To Outsell Rolls-Royce By 3 To 1. Not Anymore",
+    "link": "https://www.motor1.com/news/807183/rolls-royce-vs-bentley-sales-figures/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iN0dSTm1qeThlam8za0hBSVotZWN5d2xpNlNRY3Z6bkdfbFc2X0Jjc05mVkVQc2VUWXV6MzlJX3F0dm1pY1B5bXp1SXluaWFvX2sxRUs5bXJfQjdXWS1JV1ZialphdEtBQmVTM1F5ZjRrMzdzUHlCM2g1LTc?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-25T16:33:13+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Bentley는 Rolls-Royce보다 3 대 1로 더 많이 팔았습니다. 더 이상은 아닙니다.",
+    "translated": true,
+    "summary_ko": "Rolls-Royce는 Bentley와의 판매 격차를 꾸준히 줄여 왔으며, 이는 상당 부분 고급 시장으로의 진출과 Cullinan의 엄청난 성공 덕분입니다. 페라리가 슈퍼카의 벤치마크라면…",
+    "companies": [],
+    "topic": null,
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -179,16 +195,17 @@
     "title_ko": "토요타, 전기 Previa 복귀 가능성 제기",
     "translated": true,
     "summary_ko": "토요타의 기발한 달걀 모양 미니밴이 제2의 삶을 살 수 있으며, 이번에는 전기화될 수도 있습니다. 이다 …",
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
     "points": [
      "GAC Toyota가 전기 미니밴 복귀를 암시하는 티저 이미지 공유",
      "2027년 일본 모빌리티 쇼에서 컨셉 데뷔, 2028년 생산 모델 출시 가능성"
-    ]
+    ],
+    "companies": [
+     "도요타",
+     "GAC"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 2
    },
    {
     "title": "China competition, software costs push Nissan towards Japanese rivals",
@@ -213,6 +230,29 @@
     "coverage": 3
    },
    {
+    "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+    "link": "https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-24T16:58:18+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산 주가, 도요타 협상 소식에 2년 만에 최대 급등",
+    "translated": true,
+    "summary_ko": "닛산의 주가는 목요일에 거의 15% 급등해 2년 만에 가장 가파른 상승세를 보일 것으로 예상되며, 동료 일본 자동차 제조업체와 제휴 협상을 진행 중이라는 보도가 나왔습니다.",
+    "points": [
+     "닛산 주가는 도요타와의 협상 소식에 15% 급등했다.",
+     "닛산은 동료 일본 자동차 제조사와 제휴 협상을 진행 중이다."
+    ],
+    "companies": [
+     "닛산",
+     "도요타"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
     "link": "https://www.bloomberg.com/news/articles/2026-12-24/toyota-car-sales-fall-for-tenth-month-as-china-slump-worsens",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTF9YYmtFd3JDcFJZcGhCNm5maEsyUWU5ajdRcGNmR1ZyY2gxTDJJUl9jMFVIbE1uOUhPNThmSk1qbFd4NTdHNlZTbHpVVjdxUGZCSXNrVV9WdEtyVmU4VC1qdDF5WWFKUHA2bkxkbmk0ZUVFeG42bk9mbTB0VFpRMmxmMW5LaUFZZ3RTeFF3TGhwdm0yZXp6TzhhaW1Gd011cHltVW9zNUsxWjU3OVRLVQ?oc=5",
@@ -235,7 +275,7 @@
     "link": "https://www.reuters.com/world/asia-pacific/honda-has-approached-nissan-ties-including-capital-tie-up-nhk-reports-2026-12-24/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9OdXA5SHhNeFVYNnZoTjhfM0VYN0VJRldiUmwtWk5DUVd4U3Z0LXEzdGR2VFdIaWJtZnppUVRTVXFaN3JXX21tN2tMN2J3eDZNRG9Xc1FTdDVUUFBfYi1SZ2VWeUcwdTBZU25ON2hybGh3Z1VNem1zRFVVcFNhZV9OLXZUTTB2U1pHVGNZUWhzbFdrd1hlTjhFMWhqMGNnZExVYjEwdGFjTGVBbzdnbzlTczEwdDhtRXlFeEwwTERkdw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-24T14:27:00+09:00",
+    "published": "2026-12-24T14:29:18+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "혼다, 닛산과 자본제휴 논의",
@@ -272,29 +312,6 @@
     "topic": null,
     "domain": "bloomberg.com",
     "coverage": 3
-   },
-   {
-    "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-    "link": "https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-24T09:45:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산 주가, 도요타 협상 소식에 2년 만에 최대 급등",
-    "translated": true,
-    "summary_ko": "닛산의 주가는 목요일에 거의 15% 급등해 2년 만에 가장 가파른 상승세를 보일 것으로 예상되며, 동료 일본 자동차 제조업체와 제휴 협상을 진행 중이라는 보도가 나왔습니다.",
-    "points": [
-     "닛산 주가는 도요타와의 협상 소식에 15% 급등했다.",
-     "닛산은 동료 일본 자동차 제조사와 제휴 협상을 진행 중이다."
-    ],
-    "companies": [
-     "닛산",
-     "도요타"
-    ],
-    "topic": null,
-    "domain": "reuters.com",
-    "coverage": 1
    },
    {
     "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
@@ -341,33 +358,13 @@
     "topic": "전기차·배터리",
     "domain": "caranddriver.com",
     "coverage": 1
-   },
-   {
-    "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat",
-    "link": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/",
-    "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDh6Z2lJYWpxNURVVzIyNVhSd2V5VE51QllUcnFfSmROMGo3ZDRyY3hMSlk5dVloN0I3TzBzNjRycmk4MkJrVmRpQjNyUWxaeDlrZ0R2NzRoQ3BFYTVJbzUwRkRVZmMwbEs5TFNCWmZjdlo2VERYSjNtTzFPM2JvQVNOSjN1OUdRVWROblZXalFWT1pKZVUyRXI0aE83ZEtZLThKak1SR25UNGJMNzY1QUpBbGZwUnVYYjVIbnBURVV2Ql9vRU43QjE2SzlCSzQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-24T05:08:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Rivian R2, Electrek 2026 올해의 차량 선정",
-    "translated": true,
-    "summary_ko": "이를 종합하면 Point to Point 기능을 갖춘 Rivian의 R2가 Electrek의 올해의 차량입니다. 과거 Electrek의 올해의 차량은 다음과 같습니다. Rivian은 이제 R1T로 두 번 우승한 유일한 제조업체입니다.",
-    "companies": [
-     "리비안"
-    ],
-    "topic": null,
-    "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "Rivian R2는 Point-to-Point 자율주행 기능을 갖춘 전기 SUV로 Electrek의 2026년 올해의 차량으로 선정되었다.",
-     "R2 Premium RWD는 53,485달러에 최대 345마일 주행 가능하며 2027년에 기본 트림 출시 예정이다."
-    ]
    }
   ]
  },
  "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests"
+  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests",
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests",
+  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
