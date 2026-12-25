@@ -21,7 +21,15 @@
 "summary_en": "A worker checks condensing system components for export vehicles at the workshop of an auto parts company in Suqian, East China's Jiangsu Province, on July 21, 2026. In 2025, revenue of Jiangsu's …",
 "title_ko": "자동차 제조업체들이 비용 절감을 위해 중국으로 눈을 돌리면서 일본의 자동차 부품 수입이 5년 만에 70% 증가했다고 업계 관계자가 밝혔습니다.",
 "summary_ko": "2026년 7월 21일 중국 동부 장쑤성 쑤첸에 있는 한 자동차 부품 회사 작업장에서 작업자가 수출 차량용 응축 시스템 부품을 점검하고 있습니다. 2025년 장쑤성 매출…",
-"url": "https://www.globaltimes.cn/page/202612/1376895.shtml"
+"url": "https://www.globaltimes.cn/page/202612/1376895.shtml",
+"ai": {
+"title": "일본 자동차 부품 수입 5년 만에 70% 증가",
+"points": [
+"일본 자동차 부품 수입이 5년 만에 70% 증가했다.",
+"자동차 제조사가 중국으로부터 부품을 수입하며 비용 절감을 추구하고 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bjg4T2ktNUhsRUV4YU1MUzIwNzIzOGhkQXFXRFk1UzVMSmU3NUhOZE9NYzVVNnAtSGZyTkprNzJ2b3FYOU94anJCSnVfclh0Y2xNRkt0eTE4bFJsaWc?oc=5": {
 "t": "2026-12-26T01:08:17.104793+09:00",
@@ -139,7 +147,15 @@
 "summary_en": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. Is …",
 "title_ko": "토요타의 달걀 모양 미니밴이 이번에는 EV로 돌아올 수도 있다.",
 "summary_ko": "토요타의 기발한 달걀 모양 미니밴이 제2의 삶을 살 수 있으며, 이번에는 전기화될 수도 있습니다. 이다 …",
-"url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/"
+"url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
+"ai": {
+"title": "토요타, 전기 Previa 복귀 가능성 제기",
+"points": [
+"GAC Toyota가 전기 미니밴 복귀를 암시하는 티저 이미지 공유",
+"2027년 일본 모빌리티 쇼에서 컨셉 데뷔, 2028년 생산 모델 출시 가능성"
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5": {
 "t": "2026-12-25T11:46:58.357319+09:00",
@@ -219,7 +235,15 @@
 "summary_en": "Put them together, and Rivian’s R2 with Point to Point is Electrek’s Vehicle of the Year. In the past Electrek’s vehicle of the year were: Rivian is now the only maker to win twice with the R1T …",
 "title_ko": "지점 간 자율성을 갖춘 Rivian R2는 Electrek의 2026년 올해의 차량이자 마침내 진정한 Model Y 위협입니다.",
 "summary_ko": "이를 종합하면 Point to Point 기능을 갖춘 Rivian의 R2가 Electrek의 올해의 차량입니다. 과거 Electrek의 올해의 차량은 다음과 같습니다. Rivian은 이제 R1T로 두 번 우승한 유일한 제조업체입니다.",
-"url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/"
+"url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/",
+"ai": {
+"title": "Rivian R2, Electrek 2026 올해의 차량 선정",
+"points": [
+"Rivian R2는 Point-to-Point 자율주행 기능을 갖춘 전기 SUV로 Electrek의 2026년 올해의 차량으로 선정되었다.",
+"R2 Premium RWD는 53,485달러에 최대 345마일 주행 가능하며 2027년에 기본 트림 출시 예정이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDFjVTNPRUYtc2lYaVZHSFhBMkFvblQxZDRBV2FrUGFEVXQ2MlVlZkczMC1YcXM1Qk5ZWmNkUmVZRkg2a2lYYXMzaGM4SXE5SmZnejB1NHNFZ0REcEY0NFowdENLYV9lcHFmTjJTZDJtNE5IVF9iRktTTlRBWFYzcE1JWmZrc3NDUXdaLXBUSTJxTXhMSnFKUThlNy14aHd1?oc=5": {
 "t": "2026-12-25T06:46:30.725919+09:00",
