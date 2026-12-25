@@ -1,60 +1,105 @@
 {
- "updated": "2026-12-25T06:46:19.476141+09:00",
+ "updated": "2026-12-25T10:59:43.929038+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中, 순수 전기차 점유율 사상 첫 50% 돌파… 11월 신차 판매 54.4%",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122419075331990c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUY3SFNqSkdzRHFsY0hWdWVDckd0c2plZ2ltQzd5ZzQ5RWs0Ykg3Sjh1YTExQTRkeU51U0ZLejJLSkhad2NscGZUY3d2Z2FBUmhMYVB5MExiY1dVX3F3OEpmMWJHM25DNE5EM3FiWlZQWThYUW9CYjQxT2lMcGV1WmhR?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-25T06:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
-    "link": "https://www.ekn.kr/web/view.php?key=20261224025577505",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OFFleHlkajQ0UFI5NGRPU2QxaTVUZlRGVnhLejVZbUpYeFc3WEY1eFpOVjZ4elo5bU1GTkR2SWd1QU0wRVRvTHk5cWFET1lQdE1UclE5aVNMZXM5NWhIWEdnbw?oc=5",
-    "source": "에너지경제신문",
-    "published": "2026-12-25T06:00:00+09:00",
+    "title": "겨울철 전기차 1회 충전 주행거리 20~30% 감소 원인과 관리 방법",
+    "link": "https://welaunch.kr/post/welaunch/Si6KawENwLeRL2PjJ5jP",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zVjJGeWVpczNRd19xWVB1NDNiLVV1MUQydGNKX0tOZWNtRGducnU5eXJ4cXVWc1J3ZWJPMkMyQjRoUW1ZTDgxckxLQjQ4WDFXN2lPenQtcUZTSnNBcFVULWJMUmc?oc=5",
+    "source": "위런치",
+    "published": "2026-12-25T10:00:16+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "ekn.kr",
+    "domain": "welaunch.kr",
     "coverage": 1
    },
    {
-    "title": "［CES 2027 인사이드①］현대차그룹 물류 로봇 글로벌 현장 운영…CES서 사업 확장 예고",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122419375939722bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOak1vNDZ1QmdEblVZdWtGWnhFTFhYTzhtWHlfNVktOVJLUGpBS3RBRmJSVlNZaG9LZXZ5ajlfX3RNWldRNkdXak1LRERRRExwOFhiY1ByNGRlYnRSem1YdXRFeXcyWURmRGJmLXNWbTRRaUhmXzNiZ3d0NXBzZnBpVVl3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-25T03:40:00+09:00",
+    "title": "中 배터리 못 끊은 유럽···전기차 규제 또 미루나",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646523",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CZkduSlV0QVc3MHhXZG9jYlNUNDM2OW9HWFJTSHhpdjVLQ01mU3Jhb3NBVTMtcS1ldERLWnNLdmJtT0tSZGdONjJnRlJuSEFNRE9jMnlBeDEwWnlndWZRX29CMWNkdGdWMkE?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-25T10:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645682128&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDBoeDQyOWhnYnEzcWtLUDc4ZnZTUzJMLUp0Yk9CSFhFbmtObzFrcXRjWTZlT3NTRDNrdzNncG9rbEwzdmE2ekprOGVMQlFwVlFiaFV0dFk0aTdLRllEN0IzRE15elgyTUh6R000dEZrMmZhb1pyRTRiTEEtSDVzcQ?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-25T09:46:42+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
-    "topic": "인사·경영",
-    "domain": "g-enews.com",
+    "topic": null,
+    "domain": "edaily.co.kr",
     "coverage": 1
    },
    {
-    "title": "전주시 전기차 보조금 벌써 동나…시민 불만 고조",
-    "link": "https://mobile.kbs.co.kr/news/view.do?ncd=8233493",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyQ0hybXhQZktVS2NGTUtqdS1HTkxZM3pIaWUzUm9sTWJFZ2VPMDUzQmZKX3pZd3JDM2Fkb1dERzZCTXNiSXV5YWhjVExabGZhYWwxM0h1dXBXTXB5bmc?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-25T01:21:27+09:00",
+    "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]",
+    "link": "https://www.hankyung.com/article/2026122497156",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VE5vZjIya1ozQzB0RUNOMGFhemtZb25WZG01OGx2YTZJN0ZqUlJHTGRra3B5U0pvMVl0S1NzQ2tKY0Jub19Lbm5MREVXWUJvTnBPRHNJREVLUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-25T09:00:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "로봇·모빌리티",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "[연말 기획 / 중국차 성적표 ②] 차값 다음은 유지 부담···수입차 4위 BYD 사후관리 시험대",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646560",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSERLSXlxNUt1MmtfNlVVZlR5bVpxRGRZWW04TGZmWm9KWWFDV0JVYmxuZXJSb0kyVTVzZTliSTJFUGJnM1Qta3h5WWU5M0xTeFNPNmY2Nm1YWVFsN1BTLVdUSkNSbldEZ0E?oc=5",
+    "source": "서울파이낸스",
+    "published": "2026-12-25T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
+    "topic": null,
+    "domain": "seoulfn.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신",
+    "link": "https://www.etnews.com/20261225000011",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzSlFCWVFwNEtzMjJBOWw4OFBkVEFGenJEd085NWJxN1VFT215UzhNa3cwOTBRT0IwQWxkR2p5WEhYb1hOZHV0UVVyXzE1QQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-25T07:52:15+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "실적·판매",
+    "domain": "etnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "유럽 전동화 전환 가속…연간 전기차 판매 첫 300만대 돌파",
+    "link": "https://www.yna.co.kr/view/AKR20261224138100003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CekhYUWRTXzF1S201MVNydjdGM3VZYVl2eXB4WTZvWmtsd0ZOVG9Qb0k5ZTd2RGpnM1RnZzJYZE45MFNvSkx1NVI4cFkzOHp6VXM0d0dtcWF2aVnSAWBBVV95cUxQUUhNR2l1ZFR4X1J5WTVZUHk4NjhHRXZ5QktGOW05NXZMTTdLaktQZjRtYWhDOE5wakozTXFhcVlidUR3UjBHVTQ0bTU3R2pveEtQSnljTTlTWkJsUm5hWmw?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-25T07:01:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "mobile.kbs.co.kr",
-    "coverage": 1
+    "topic": "실적·판매",
+    "domain": "yna.co.kr",
+    "coverage": 4
    },
    {
     "title": "유럽, 中전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹",
@@ -67,39 +112,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "BYD의 EU 약진…현대차 이어 기아도 제쳐",
-    "link": "https://www.joongang.co.kr/article/25490709",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Q1ZTLWFhRUNRbFNkUEIwbWNDUkRiQkN1dUJhdzVadHprLXhXVHlSNF9LNTROQlFiUGFZaXRXbmNQZUE0cm56aEFBQl9TZjBuczVNbGJR?oc=5",
-    "source": "중앙일보",
-    "published": "2026-12-25T00:03:39+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD",
-     "현대차",
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美 신차 대세는 HEV… 현대차·기아 '미소'",
-    "link": "https://www.fnnews.com/news/202612241810230650",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hSTl3b0RKWFhEQXlEbUdmUDZldzBtaTlYS0Q5c0xaN2FiRWRwdkhIQWIxWkViMHYxRDlKaHVicjVadTh3WnFjMmM2SzVaT1RDcUlQY2l4a2tkZw?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-24T18:10:07+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "fnnews.com",
     "coverage": 1
    },
    {
@@ -116,22 +128,6 @@
     ],
     "topic": "신차·제품",
     "domain": "edaily.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "도요타·닛산, 엔진 분야 협력 추진… 일본 자동차 업계 지각변동 예고",
-    "link": "https://www.jk-daily.co.kr/news/articleView.html?idxno=42467",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tXzFCTEVfNkJtZk1ZZVZLTWtjNkc3VTlpVzFJT01JRnE3VzVyZ3dyZHNCdUNNZ1QzVkdDdkl5T2ZRWmtIQXhXd3FBN29wWklDOENnVG04T3JtN3J0NTg4V1VtM3RucmJKNDlxaQ?oc=5",
-    "source": "재팬코리아데일리",
-    "published": "2026-12-24T13:49:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "도요타",
-     "닛산"
-    ],
-    "topic": null,
-    "domain": "jk-daily.co.kr",
     "coverage": 2
    },
    {
@@ -152,28 +148,6 @@
    }
   ],
   "global": [
-   {
-    "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-    "link": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
-    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1J2OFJMSUl6U2E2VWh1OFh4UzdtaG1Majh3RW9vQjBWYUhxNU10cGFScnUtTFhrQTJmS2NsSWlFRHBHVG15VTVhc3BaNndDTHhrWktvYmZjc1U5TGRuY3E5QW51TlozNjJtYkFDWVJVd2lVcFdWeV9EcFEzV0NkQ1BMNXUzN3lHM2FMaDZ4WFpkTmVXY1R5NFhuQkRpV0oxaGxmX2J0UFlsWDBOWlRSNTZqMA?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-24T23:46:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "닛산, 다음 전기 스포츠카로 Z 선택",
-    "translated": true,
-    "summary_ko": "닛산은 터보차지 6기통 엔진, 수동변속기, 후륜을 갖춘 ​​차세대 스카이라인을 공개했습니다.",
-    "companies": [
-     "닛산"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 2,
-    "points": [
-     "닛산은 다음 전기화 대상 차량으로 Z를 선택했다.",
-     "Z는 일본 최초의 GT로 유럽 GT의 성능과 일본 자동차의 신뢰성을 결합했다."
-    ]
-   },
    {
     "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
     "link": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
@@ -196,7 +170,7 @@
     ],
     "topic": "인사·경영",
     "domain": "semafor.com",
-    "coverage": 2
+    "coverage": 1
    },
    {
     "title": "China competition, software costs push Nissan towards Japanese rivals",
@@ -249,14 +223,14 @@
     "title_ko": "JSW, 중국 기술 의존해 인도 자동차 사업 시작",
     "translated": true,
     "summary_ko": "인도 철강 재벌 Sajjan Jindal의 인도 승용차 시장 진출을 위한 10년 간의 야망이 마침내 구체화되고 있지만 중국에 대한 의존도가 매우 높습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "bloomberg.com",
-    "coverage": 3,
     "points": [
      "JSW, 중국 기술을 활용해 인도 자동차 제조 사업 진출",
      "10년간의 자동차 사업 진출 계획이 마침내 구체화됨"
-    ]
+    ],
+    "companies": [],
+    "topic": null,
+    "domain": "bloomberg.com",
+    "coverage": 3
    },
    {
     "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
@@ -315,16 +289,32 @@
     "title_ko": "기아차 PV5 전기 밴, 유럽 시장에서 성공적 판매 기록",
     "translated": true,
     "summary_ko": "기아차의 첫 전기 밴이 예상보다 큰 성공을 거뒀다는 것이 입증됐다. PV5는 이미 전 세계 판매량 70,000대를 돌파했으며, 이는 자사에서 판매된 전기 밴 3대 중 약 1대를 차지합니다.",
-    "companies": [
-     "기아"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "기아차 PV5는 유럽에서 전기 밴 시장 32.2% 점유율을 기록하며 성공을 이어가고 있다.",
      "2026년 말까지 PV5 누적 판매량 8만대를 넘을 것으로 예상된다."
-    ]
+    ],
+    "companies": [
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "China’s $32,000 Electric Sports Car Is Far More Expensive In Europe",
+    "link": "https://insideevs.com/news/819884/sc01-ev-sports-car-europe/",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DMHlSV01GNUd4V3dQT0VwcXFPOHoxaWRBNG04UjNwOTVkR29RMEhVMTliTHZIVzlrM3VCdjBxSElVRUpBSzhvdmRRWTZ0NWotU25WVW55QWJtUEJIam1WQnlnQ3B5THFOVjQyNQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-23T20:19:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국의 32,000달러짜리 전기 스포츠카는 유럽에서 훨씬 더 비쌉니다",
+    "translated": true,
+    "summary_ko": "샤오미가 지원하는 SC01 전기 스포츠카는 2027년 5월부터 이탈리아에서 조립될 예정이며, 유럽으로 향하는 예는 단 1,000개에 불과합니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
