@@ -308,13 +308,17 @@
     "published": "2026-12-23T20:19:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국의 32,000달러짜리 전기 스포츠카는 유럽에서 훨씬 더 비쌉니다",
+    "title_ko": "중국 전기 스포츠카 유럽 가격 상승",
     "translated": true,
     "summary_ko": "샤오미가 지원하는 SC01 전기 스포츠카는 2027년 5월부터 이탈리아에서 조립될 예정이며, 유럽으로 향하는 예는 단 1,000개에 불과합니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "샤오미 지원 SC01 전기 스포츠카 2027년 5월 이탈리아에서 조립 시작한다.",
+     "유럽 시장에 유통되는 SC01은 단 1,000대만 판매 예정이다."
+    ]
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
