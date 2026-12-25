@@ -21,7 +21,15 @@
 "summary_en": "TOKYO -- Japan's auto industry repatriated 47.8 billion yen ($295 million) more in Chinese investments than it made between January and June, the largest net withdrawal to date, as sluggish sales …",
 "title_ko": "일본 자동차 제조사들은 판매 감소로 중국 투자 적자를 기록했다.",
 "summary_ko": "일본 자동차 업계는 판매 부진으로 인해 1~6월보다 중국 투자에서 478억엔(2억9500만달러)을 더 많이 회수했는데, 이는 지금까지 최대 순 회수액이다.",
-"url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
+"url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+"ai": {
+"title": "일본 자동차 업계, 중국 투자 순회수액 기록",
+"points": [
+"일본 자동차 제조사들이 1~6월 중국 투자에서 478억엔을 순회수했다.",
+"이번 회수액은 일본 자동차 업계 역사상 최대 규모다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iN0dSTm1qeThlam8za0hBSVotZWN5d2xpNlNRY3Z6bkdfbFc2X0Jjc05mVkVQc2VUWXV6MzlJX3F0dm1pY1B5bXp1SXluaWFvX2sxRUs5bXJfQjdXWS1JV1ZialphdEtBQmVTM1F5ZjRrMzdzUHlCM2g1LTc?oc=5": {
 "t": "2026-12-26T06:46:33.257850+09:00",
@@ -29,7 +37,15 @@
 "summary_en": "Rolls-Royce has steadily narrowed the sales gap with Bentley, thanks in large part to its move further upmarket and the runaway success of the Cullinan. If Ferrari is the benchmark for supercars, then …",
 "title_ko": "Bentley는 Rolls-Royce보다 3 대 1로 더 많이 팔았습니다. 더 이상은 아닙니다.",
 "summary_ko": "Rolls-Royce는 Bentley와의 판매 격차를 꾸준히 줄여 왔으며, 이는 상당 부분 고급 시장으로의 진출과 Cullinan의 엄청난 성공 덕분입니다. 페라리가 슈퍼카의 벤치마크라면…",
-"url": "https://www.motor1.com/news/807183/rolls-royce-vs-bentley-sales-figures/"
+"url": "https://www.motor1.com/news/807183/rolls-royce-vs-bentley-sales-figures/",
+"ai": {
+"title": "Bentley, Rolls-Royce 판매 격차 줄여",
+"points": [
+"Rolls-Royce가 Bentley와의 판매 격차를 줄이고 있다.",
+"Cullinan 모델의 성공이 판매 증가에 기여했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiakFVX3lxTE15RUVGLVVWWXNiUFVjSzdwYjZYbm9LUzdJa1R1TVNkeFFLaFI1dk94aV9kZmEwUWNaRFVyN21pMXJHR05mRk5NUTMyOGg1dmx0R2NsMFJqdkFMdWk2aGY2dUg2bHU4c0EzdUE?oc=5": {
 "t": "2026-12-26T06:46:30.136194+09:00",

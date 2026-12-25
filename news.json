@@ -160,13 +160,17 @@
     "published": "2026-12-26T01:31:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 자동차 제조사들은 판매 감소로 중국 투자 적자를 기록했다.",
+    "title_ko": "일본 자동차 업계, 중국 투자 순회수액 기록",
     "translated": true,
     "summary_ko": "일본 자동차 업계는 판매 부진으로 인해 1~6월보다 중국 투자에서 478억엔(2억9500만달러)을 더 많이 회수했는데, 이는 지금까지 최대 순 회수액이다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "asia.nikkei.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "일본 자동차 제조사들이 1~6월 중국 투자에서 478억엔을 순회수했다.",
+     "이번 회수액은 일본 자동차 업계 역사상 최대 규모다."
+    ]
    },
    {
     "title": "Bentley Used To Outsell Rolls-Royce By 3 To 1. Not Anymore",
@@ -176,13 +180,17 @@
     "published": "2026-12-25T16:33:13+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Bentley는 Rolls-Royce보다 3 대 1로 더 많이 팔았습니다. 더 이상은 아닙니다.",
+    "title_ko": "Bentley, Rolls-Royce 판매 격차 줄여",
     "translated": true,
     "summary_ko": "Rolls-Royce는 Bentley와의 판매 격차를 꾸준히 줄여 왔으며, 이는 상당 부분 고급 시장으로의 진출과 Cullinan의 엄청난 성공 덕분입니다. 페라리가 슈퍼카의 벤치마크라면…",
     "companies": [],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Rolls-Royce가 Bentley와의 판매 격차를 줄이고 있다.",
+     "Cullinan 모델의 성공이 판매 증가에 기여했다."
+    ]
    },
    {
     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
