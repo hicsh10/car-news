@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-25T10:59:43.929038+09:00",
+ "updated": "2026-12-25T11:46:56.722636+09:00",
  "categories": {
   "domestic": [
-   {
-    "title": "겨울철 전기차 1회 충전 주행거리 20~30% 감소 원인과 관리 방법",
-    "link": "https://welaunch.kr/post/welaunch/Si6KawENwLeRL2PjJ5jP",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zVjJGeWVpczNRd19xWVB1NDNiLVV1MUQydGNKX0tOZWNtRGducnU5eXJ4cXVWc1J3ZWJPMkMyQjRoUW1ZTDgxckxLQjQ4WDFXN2lPenQtcUZTSnNBcFVULWJMUmc?oc=5",
-    "source": "위런치",
-    "published": "2026-12-25T10:00:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "welaunch.kr",
-    "coverage": 1
-   },
    {
     "title": "中 배터리 못 끊은 유럽···전기차 규제 또 미루나",
     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646523",
@@ -41,6 +28,19 @@
     ],
     "topic": null,
     "domain": "edaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "다 쓴 전기차 배터리는 어디로 갈까···커지는 배터리 순환산업",
+    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426018",
+    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5",
+    "source": "시사저널e",
+    "published": "2026-12-25T09:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "sisajournal-e.com",
     "coverage": 1
    },
    {
@@ -99,7 +99,7 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "yna.co.kr",
-    "coverage": 4
+    "coverage": 5
    },
    {
     "title": "유럽, 中전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹",
@@ -311,14 +311,16 @@
     "title_ko": "중국 전기 스포츠카 유럽 가격 상승",
     "translated": true,
     "summary_ko": "샤오미가 지원하는 SC01 전기 스포츠카는 2027년 5월부터 이탈리아에서 조립될 예정이며, 유럽으로 향하는 예는 단 1,000개에 불과합니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
     "points": [
      "샤오미 지원 SC01 전기 스포츠카 2027년 5월 이탈리아에서 조립 시작한다.",
      "유럽 시장에 유통되는 SC01은 단 1,000대만 판매 예정이다."
-    ]
+    ],
+    "companies": [
+     "샤오미"
+    ],
+    "topic": "실적·판매",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Toyota and Nissan in talks on engine cooperation, source says",
