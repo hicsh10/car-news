@@ -152,13 +152,17 @@
     "published": "2026-12-27T07:28:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이 중국 자동차 제조업체는 역대 가장 효율적인 엔진을 만들었습니다.",
+    "title_ko": "제일자동차, 역대 최고 효율 하이브리드 파워트레인 개발",
     "translated": true,
     "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
     "companies": [],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "제일자동차가 48.4%의 열 효율을 달성한 새로운 하이브리드 파워트레인 개발했다.",
+     "중국 자동차 산업이 전통적인 기술을 넘어 최고 수준으로 성장하고 있다."
+    ]
    },
    {
     "title": "China's cheap EVs are squeezing automakers 'like a vice grip' — now competitors are having to team up to try and cope",
@@ -168,13 +172,17 @@
     "published": "2026-12-27T06:22:01+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국의 값싼 EV가 자동차 제조업체를 '바이스 그립'처럼 압박하고 있습니다. 이제 경쟁업체는 협력하여 대처해야 합니다.",
+    "title_ko": "닛산, 토요타·혼다와 협력해 중국 EV 경쟁 대응",
     "translated": true,
     "summary_ko": "닛산은 미국에서 14억 달러와 1,500개의 일자리를 약속했습니다. 현재 현금이 부족하고 혼다와의 합병 협상이 진행 중인 것으로 알려졌습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "moneywise.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "닛산은 중국 EV 경쟁으로 인해 토요타와 협력해 하이브리드 기술 공급을 논의 중이다.",
+     "중국 제조사는 유럽·동남아 시장에서 일본 자동차 기업의 점유율을 높여가고 있다."
+    ]
    },
    {
     "title": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
@@ -184,7 +192,7 @@
     "published": "2026-12-27T01:24:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "NIO 대 Stellantis: 2027년에는 어느 자동차 제조업체 주식이 더 나은 매수인가?",
+    "title_ko": "NIO와 Stellantis, 2027년 주식 매수 비교",
     "translated": true,
     "summary_ko": "NIO는 지난 회계연도에 약 33% 증가한 약 130억 달러의 매출을 올렸지만 여전히 약 22억 달러의 순 손실을 기록했습니다.",
     "companies": [
@@ -193,7 +201,11 @@
     ],
     "topic": null,
     "domain": "finance.yahoo.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "NIO는 배터리 교체 기술을 활용해 중국과 유럽 시장에서 경쟁하고 있다.",
+     "NIO는 2025년 매출 130억 달러를 기록했으나 순손실 22억 달러를 보고했다."
+    ]
    },
    {
     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -203,13 +215,17 @@
     "published": "2026-12-27T01:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Disrupt Startup Battlefield의 상위 17개 자동차, 운송, 우주 및 방위 기술 스타트업",
+    "title_ko": "Disrupt Startup Battlefield에서 선정된 자동차 및 운송 스타트업",
     "translated": true,
     "summary_ko": "매년 TechCrunch의 Startup Battlefield 피치 콘테스트에는 수천 명의 지원자가 모입니다. 다음은 자동차/교통 및 우주 스타트업 Battlefield 200 선정 대상의 전체 목록입니다.",
     "companies": [],
     "topic": null,
     "domain": "techcrunch.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Cautio는 AI 대시캠과 차량 소프트웨어를 판매하며 실시간으로 위험 운전을 감지한다.",
+     "Laplace는 AI 에이전트가 3D 시뮬레이션에서 다양한 시나리오를 연습할 수 있도록 한다."
+    ]
    },
    {
     "title": "The Rivian R2PD Is The First R2 Police Car",
@@ -219,7 +235,7 @@
     "published": "2026-12-26T23:24:23+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Rivian R2PD는 최초의 R2 경찰차입니다.",
+    "title_ko": "Rivian R2PD, 첫 경찰차로 선정",
     "translated": true,
     "summary_ko": "Rivian은 R2를 사람들이 평소에는 갈 수 없는 장소로 데려가기 위해 제작된 차량으로 홍보했습니다. 캘리포니아의 한 업피터는 여기에 감옥이 포함된다고 결정했습니다. HedFleet은 \"세계의 ...",
     "companies": [
@@ -227,7 +243,11 @@
     ],
     "topic": null,
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Rivian R2PD가 최초의 경찰차로 채택되었다.",
+     "캘리포니아 업피터가 감옥을 포함한 장소로 R2를 활용했다."
+    ]
    },
    {
     "title": "Your next car could cost more in 2027 as automakers line up price hikes from January",
@@ -237,13 +257,17 @@
     "published": "2026-12-26T21:54:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조업체들이 1월부터 가격 인상을 준비하고 있기 때문에 2027년에 다음 차의 가격이 더 높아질 수 있습니다.",
+    "title_ko": "2027년 자동차 가격 상승 가능성",
     "translated": true,
     "summary_ko": "자동차 제조업체는 투입 비용과 물류 비용이 상승하는 가운데 최대 5%의 가격 인상을 발표했으며 일부 상한선은 최대 ₹35,000까지 인상되었습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "auto.economictimes.indiatimes.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "자동차 제조사들이 1월부터 최대 5% 가격 인상을 발표했다.",
+     "일부 차종의 가격은 최대 ₹35,000 상승할 수 있다."
+    ]
    },
    {
     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -323,7 +347,7 @@
     "published": "2026-12-25T21:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐은 중국 자동차 탄광의 카나리아다.",
+    "title_ko": "폭스바겐, 중국 시장 악화로 65억 달러 손실 기록",
     "translated": true,
     "summary_ko": "폭스바겐은 Dieselgate의 333억 달러 손실에서 살아남았지만 65억 달러의 손실, 중국 판매 붕괴, 느린 소프트웨어는 완전히 다른 위협입니다.",
     "companies": [
@@ -331,7 +355,11 @@
     ],
     "topic": null,
     "domain": "theverge.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐 2026년 3분기 65억 달러 손실 기록, 중국 시장 악화 영향",
+     "중국 합작 회사 2026년 매출 30% 감소, 손실 확대"
+    ]
    }
   ]
  },
