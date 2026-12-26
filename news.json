@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:56:05.016497+09:00",
+ "updated": "2026-12-26T11:39:41.680441+09:00",
  "categories": {
   "domestic": [
    {
@@ -64,18 +64,18 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고 없어",
-    "link": "https://www.greened.kr/news/articleView.html?idxno=358676",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMmpsLWFvNElaSGllcDJWeGxCT3RCbzI2blRWTDdDM0NCWTBnRk0xd1pNb0dOUl9pdU8xT2JaYlpnb1c0ZGEweks3aE1TQS12SlRYNkhjVmctRUF0OHR0MTlsUTFCY1Mz?oc=5",
-    "source": "녹색경제신문",
-    "published": "2026-12-26T08:58:27+09:00",
+    "title": "[현대차, 시대를 달리다③] 인류를 위한 진보, 피지컬 AI로 잇다",
+    "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131965",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZnNVd3JsY0U0bml3ZGVXa1lzcHRBSzFRZmVRaTVQZG9KNHZNV1lRa0tHSGJrWW1xc245OERkc0hqeEZCX1ZwNEVSQThZTksyNVRXcUZPc1JVZWdvbjZPWE9oaGU0SmlRbl800gFvQVVfeXFMUFhEdmk0UXBvNGFGSk15M1lueFVseTVlUS10QjdGM2l2YXFsOE12eUE3YzM0VlhJX3dnTjJCZ1NKenBYOGZFR0xfNEQ2T3VkQTdwelRQcTBHS2Rwb2w3OTFFSFZkd0RLNDdSM1RreWVV?oc=5",
+    "source": "투데이신문",
+    "published": "2026-12-26T09:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
-    "topic": null,
-    "domain": "greened.kr",
+    "topic": "자율주행·SW",
+    "domain": "ntoday.co.kr",
     "coverage": 1
    },
    {
@@ -149,23 +149,19 @@
   ],
   "global": [
    {
-    "title": "Japan's auto parts imports jump 70% in five years as automakers turn to China for cost savings, industry insider says",
-    "link": "https://www.globaltimes.cn/page/202612/1376895.shtml",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lTmNGcmRFU090LUhhNVhiQ2pfNk12TXFSMEVJQlBVODdiOU1meVhSZ0lyUmhCT3A0dE5GcWk2bkVrdUs0RkpEWFNLb3RwVzRUb3BzS3JPYlNCcFo4X3pGNTZR?oc=5",
-    "source": "Global Times",
-    "published": "2026-12-25T17:47:00+09:00",
+    "title": "Ban, copy, deals, and quotas: Competing playbooks against China's auto rise",
+    "link": "https://www.tradingview.com/news/seekingalpha:6273d7396094b:0-ban-copy-deals-and-quotas-competing-playbooks-against-china-s-auto-rise/",
+    "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVl9HMkdLVVliT3l6YlJONnQ5ZV9SN0pDY3cySllRLTNWWnV4RS01NXJKc0otOWx1ZGNnbGtuRUFWQUEzVEhQZGE0eGV0TV8wdHlvVDNHeC1ERjdSaG1UZFhIY0pnUkJoeTJkWGU3X1ZOX1psU3ZITkVDTHRiclNXMWtHXzRYamRsYzg2bVd4cVBIbnU2YUtpM1pSdzB0eEh6OHlVWFNmM1dZbVVWYXpQMFB6YzZxbkszYkFBZDdpb3pocFp6UWhvTW0tbjVUU0E?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-25T22:15:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 자동차 부품 수입 5년 만에 70% 증가",
+    "title_ko": "금지, 복사, 거래 및 할당량: 중국의 자동차 부상에 맞서는 경쟁 플레이북",
     "translated": true,
-    "summary_ko": "2026년 7월 21일 중국 동부 장쑤성 쑤첸에 있는 한 자동차 부품 회사 작업장에서 작업자가 수출 차량용 응축 시스템 부품을 점검하고 있습니다. 2025년 장쑤성 매출…",
-    "points": [
-     "일본 자동차 부품 수입이 5년 만에 70% 증가했다.",
-     "자동차 제조사가 중국으로부터 부품을 수입하며 비용 절감을 추구하고 있다."
-    ],
+    "summary_ko": "글로벌 자동차 산업은 중국의 다가오는 위협에 어떻게 대처하고 새로운 모빌리티 시대에서 시장 점유율을 방어할 방법에 대한 기로에 서 있습니다. 기존 자동차 제조사들이 새로운 길을 개척하고 있습니다.",
     "companies": [],
     "topic": "정책·규제",
-    "domain": "globaltimes.cn",
+    "domain": "tradingview.com",
     "coverage": 1
    },
    {
@@ -199,16 +195,16 @@
     "title_ko": "현대차 신형 아이오닉 P EV, 대형 화면과 첨단 인포테인먼트 시스템 탑재",
     "translated": true,
     "summary_ko": "현대의 신형 IONIQ P는 인도에서 더 작고 저렴한 전기 SUV로 Creta Electric 아래에 위치할 것입니다. 신형 소형 전기 SUV는 현대차가 인도에서 최초로 현지 생산한 전기차가 될 예정이다.",
+    "points": [
+     "현대차 신형 아이오닉 P EV는 차세대 인포테인먼트 시스템과 레벨 2 ADAS를 탑재할 예정이다.",
+     "IONIQ P는 인도에서 2027년 1월 16일 공식 데뷔하고 연말부터 판매에 들어갈 예정이다."
+    ],
     "companies": [
      "현대차"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "현대차 신형 아이오닉 P EV는 차세대 인포테인먼트 시스템과 레벨 2 ADAS를 탑재할 예정이다.",
-     "IONIQ P는 인도에서 2027년 1월 16일 공식 데뷔하고 연말부터 판매에 들어갈 예정이다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
