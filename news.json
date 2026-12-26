@@ -196,7 +196,7 @@
     "published": "2026-12-25T03:40:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "대형 화면과 첨단 실내공간을 갖춘 현대차 신형 아이오닉 P EV가 포착됐다. [영상]",
+    "title_ko": "현대차 신형 아이오닉 P EV, 대형 화면과 첨단 인포테인먼트 시스템 탑재",
     "translated": true,
     "summary_ko": "현대의 신형 IONIQ P는 인도에서 더 작고 저렴한 전기 SUV로 Creta Electric 아래에 위치할 것입니다. 신형 소형 전기 SUV는 현대차가 인도에서 최초로 현지 생산한 전기차가 될 예정이다.",
     "companies": [
@@ -204,7 +204,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대차 신형 아이오닉 P EV는 차세대 인포테인먼트 시스템과 레벨 2 ADAS를 탑재할 예정이다.",
+     "IONIQ P는 인도에서 2027년 1월 16일 공식 데뷔하고 연말부터 판매에 들어갈 예정이다."
+    ]
    },
    {
     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
