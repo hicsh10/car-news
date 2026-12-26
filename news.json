@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-26T06:46:18.565220+09:00",
+ "updated": "2026-12-26T10:56:05.016497+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "혼다, 닛산 지분 인수 검토…전기차 배터리 협력 조건",
+    "link": "https://www.sentv.co.kr/article/view/sentv202612260011",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CMEdMODJ1WW5nTXdseXFHX1VpUGw2Y3F1bG5mMUNSU3doLTdxeW5ubmxXLVRwd0NWSC1MaElqbktjZVRYUmQ0MDBxMTRnYnlvbm1PY2dWQkhRN242ZnNranJQZk4?oc=5",
+    "source": "서울경제TV",
+    "published": "2026-12-26T10:14:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "혼다",
+     "닛산"
+    ],
+    "topic": "인사·경영",
+    "domain": "sentv.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "로봇·자율주행에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는 눈",
+    "link": "https://www.ddaily.co.kr/page/view/2026122321495860815",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BNFJsNlpDdGJPTU5WMGNDS0hkZkZ5TFlWT3Qwc29NMG5maEpvRGM4SllQdC1hMFU5ZDVadE93UEo2Y2hvV3lGcmRGNEFOXzI2R0pEMldzd3VEeVhJLVJMZm9kWEE?oc=5",
+    "source": "디지털데일리",
+    "published": "2026-12-26T10:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "ddaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "테슬라 사이버캡 첫 개인 고객 인도…충전소까지 무인 자율주행",
+    "link": "https://www.g-enews.com/article/Economy/2026/12/202612260944436037112616b072_1",
+    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzV5a1ZIangtMTFYdl9ZQ0NqWG9pejZkWWFVZ3lpOWlsbnllZkpQcnFnOTlLaU9pTURhbDl1dGowR2h4MGZZLW4yQ2NtXzVhUUVEdENWZ1lGOWxyZVJWY1NpUVM0YmpiVVl4TXNwRzNienV3S1BncmZnOGxKTjY3eFpiUUc?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-26T09:47:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "테슬라"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "g-enews.com",
+    "coverage": 2
+   },
+   {
+    "title": "현대차, 동남아 전담 본부 신설…현지 생산·판매 전략 고도화",
+    "link": "https://www.press9.kr/news/articleView.html?idxno=90974",
+    "gnews": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SjNPUzFCVllhbk9Mc1NPcWdYbGY0akg3VVNvWFFpdUN3M2xLekhhNGJnWEprMlBuZ3o4cDMtZTZKTlBNM0I5bWtvOWxBUFhRamV2dTRaRlhvOGd6MVF2MklNUzJZQQ?oc=5",
+    "source": "PRESS9",
+    "published": "2026-12-26T09:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "press9.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고 없어",
+    "link": "https://www.greened.kr/news/articleView.html?idxno=358676",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMmpsLWFvNElaSGllcDJWeGxCT3RCbzI2blRWTDdDM0NCWTBnRk0xd1pNb0dOUl9pdU8xT2JaYlpnb1c0ZGEweks3aE1TQS12SlRYNkhjVmctRUF0OHR0MTlsUTFCY1Mz?oc=5",
+    "source": "녹색경제신문",
+    "published": "2026-12-26T08:58:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "greened.kr",
+    "coverage": 1
+   },
+   {
+    "title": "전기차 ‘캐즘’ 딛고 반등… 국내 신차 4대 중 1대꼴",
+    "link": "https://www.donga.com/news/Economy/article/all/20261226/135268345/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91Vi05UnVnUWVyN2tZSEtJZFU4UlRiZmdLWkpxbE9hNkJhRW5kdExEN3ZhMnNYX0x4VzhKVHVhUWgyZHdkWmU0ckJQZ2haMHp2VXVLMzNyaDYtc1ctd2pXeXNyNlA1RTFxR2Npb0NLVGxKMHFlQkHSAWZBVV95cUxQTHNWemtqdzNJV0ViMTc0QzZ6OVZsNVdtUVpQV0tibDNCc1hyNFYxTlRmTHdaUDFueHJrLWpxSWhMRVVucHB6SURDWkZnWEJXV19PNTZTc1Z0XzVXZzM4NEFrSUtKNUE?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-26T01:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "donga.com",
+    "coverage": 1
+   },
+   {
+    "title": "완성차 판매 넘어 ‘기술 수출’에 눈 돌린 중국…중국 의존 심화 우려",
+    "link": "https://www.khan.co.kr/article/202612251645001",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIYmVrWkQwdHQ2ZkE1OHpKczI1T0xpSHhLdnkzZEoxVGRIUFNMRnd1YjZNLTdvVnZLYmxRMzVVb0JoQlIycElyYUo4ZzdSLTc2cnROY215VUFzQdIBX0FVX3lxTFBpdW93WWVuV01vQm1uODJ1MXlTajJYYkVGcWkwR3p2c3UwREp0ZHd4Ulh6Q0Yyck41MTAtbjBmdlZNX2V5NVdndXc3RWFpSEpWa2JQWFl6SVA1dFhDNWhV?oc=5",
+    "source": "경향신문",
+    "published": "2026-12-25T16:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "khan.co.kr",
+    "coverage": 1
+   },
    {
     "title": "韓 떠나는 혼다, 닛산과 다시 손잡나 … 中 공세에 日 자동차업계 합종연횡",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QN1p6WldvWGxiVlBDb3QzVGlSR3dRVTFQd29rRVJzMUNnOGs5VGtqOWFsNGdMRW02NEZ5LXAxYnhSYWY4U01kaFA0bnZoS2dKLTBCOUR6SXg3ME1HSDVuYUx0YnFBckRySDBBekVTb3h1SWtPOUVLZmIwb9IBgAFBVV95cUxQM0VNUzZ2WklxaDM1VjlERC1jNWFzOFVWYWVhanRNb1hqUnlaRE5xVjJRZ2RTNFZFVzN5Tkx5OS1Td0pFNE56bW1YdnhkeE1VTWs0bV8tSllBQlJkV2lPTEx6dHVnNlNwUHhPWDY4ZjlDd0JUOFBPdk96Yzhlb0tGVw?oc=5",
@@ -19,19 +121,6 @@
     "coverage": 2
    },
    {
-    "title": "'잘나가면 뭐하나, 다 거기서 거긴데'… 중국車에 무슨 일이 [최수진의 모빌리티톡]",
-    "link": "https://www.hankyung.com/article/202612240498g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoMVNHZDNrQU9EX1d2emUxdTNRN0NEeXZWM0ZtYnVFY3lJbDQ5UnlVLWE1WXVwMURfS3FTUFZacVNSeFdIcmJCSEc3WEZBRTdGcHo5MzdzSlRpdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-25T16:00:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "로봇·모빌리티",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
     "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
     "link": "https://www.joongang.co.kr/article/25490825",
     "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lQll2enBEb2E4dkRtb21jV1BXT1g4MjEzdWx5X2VkM2s3M0JYNGVIWERreG1ZMWpVZVJkNVRnT0w3X3lOcnZnV204RXRpV3lEcXJmNV9n?oc=5",
@@ -42,82 +131,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "joongang.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "아우디 美 첫 생산···K부품에 새 판 열린다",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646638",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNjhlYkxId3BkZ2VMLUdYa19ZZVE0YUcxRThSUTU3SjhwckxKVllxcHgta29hZDZMWHlwNWlVcmJwT1ZyQmlaQS1YeWxfTXJObG9vU0Z2cFpEem5OTkQwS3cyNVNkVDFDTFE?oc=5",
-    "source": "서울파이낸스",
-    "published": "2026-12-25T14:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "아우디"
-    ],
-    "topic": "생산·공장",
-    "domain": "seoulfn.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
-    "link": "https://www.yna.co.kr/view/AKR20261225036900073",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WY0xCQVREZDlHd3lYVUxSUFZ1MFQteE1SYzRKLUxuWEItWEJ6QTc3UVJ1SndwcGxDbEpCT1BuX2tZTzFnMGhJbFE0TG5BUXRjNTFSSUh4OUlaclU?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-25T14:20:24+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "혼다",
-     "닛산"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "중국 전기차에 흔들리는 세계 자동차 산업",
-    "link": "https://dspdaily.com/news/view.php?no=28547",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xd09xMm1NSjJyTl9BNFFmaE56Yk5JY3VocFRzTnExZGhtU0pCZWlYZXlGMUM0bktQdkhKOFFEcUVLU2RTY3hfanhpZFVzY3NjR0VIVHFR?oc=5",
-    "source": "인터내셔널포커스",
-    "published": "2026-12-25T14:00:42+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "dspdaily.com",
-    "coverage": 1
-   },
-   {
-    "title": "벤츠·BMW도 제쳤던 혼다... 22년 만에 한국서 시동 껐다",
-    "link": "https://www.chosun.com/economy/auto/2026/12/25/BXUAZIZZPNHWHFWIF2GGGNHVOE/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNFFwZjRabkIzUmJLY2ZseVpMOHFsZTBNeWNsM3B1bkt1Ry1WVm1BcnNBdHI3LXFKc3lMeWNTYUZ3TTM1OUJpMTdaZ0YzY28xZk0tTlM4RjJLdEJpWnZKREdwNjRscGZhYWtZd3dmc3lhOGFWWDBFNnpOcEFWcWM?oc=5",
-    "source": "조선일보",
-    "published": "2026-12-25T13:57:41+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠",
-     "BMW",
-     "혼다"
-    ],
-    "topic": null,
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "테슬라, 전기차 판매 넘어 ‘자율주행 구독’ 수익 확대 승부",
-    "link": "https://www.choicestock.co.kr/stock/news_view/198330?bu=",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNTFRSUhveGgtM1lHVFpHWlNiZG9HT194VW91eUM1MTFHcjl1ajA5VWkzM0FJOWdWV0dMZTFXaVpPTmFwMEItcVFzNjdOemlxRlNtcjRiZVNzeDFFOVZkLUVfRm5Pb1U?oc=5",
-    "source": "초이스스탁US",
-    "published": "2026-12-25T13:12:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "실적·판매",
-    "domain": "choicestock.co.kr",
     "coverage": 1
    },
    {
@@ -132,65 +145,66 @@
     "topic": "정책·규제",
     "domain": "auto.danawa.com",
     "coverage": 1
-   },
-   {
-    "title": "[오늘 일본은] 혼다, 닛산에 자본 제휴 제안…토요타까지 가세한 자동차업계 재편 움직임",
-    "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15RUVGLVVWWXNiUFVjSzdwYjZYbm9LUzdJa1R1TVNkeFFLaFI1dk94aV9kZmEwUWNaRFVyN21pMXJHR05mRk5NUTMyOGg1dmx0R2NsMFJqdkFMdWk2aGY2dUg2bHU4c0EzdUE?oc=5",
-    "source": "포인트경제",
-    "published": "2026-12-25T09:28:31+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "혼다",
-     "닛산",
-     "도요타"
-    ],
-    "topic": null,
-    "domain": "pointe.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Japan automakers log record China investment deficit as sales drop",
-    "link": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWtadXB6Z25VaTlTdWo3dV81U1ZjeTd5UFg1dV9weEVJRlktbmtoY2RRM3BmWFBuRUhwNllUWjI4U0JOTEtnSkZHLVFpeXowWnMzdlN6Q01RNXpSd2pkeGU0dUJXWE1FRXBwdDFjWU9qbE1qLXNIUTh5WW1zalhCb3Z5TnJrTTRPQmJMS3hhdWllaFA2alhqd1dNMzZXbEhXdC1INlJFZkkwRzktaEpoTQ?oc=5",
-    "source": "Nikkei Asia",
-    "published": "2026-12-26T01:31:00+09:00",
+    "title": "Japan's auto parts imports jump 70% in five years as automakers turn to China for cost savings, industry insider says",
+    "link": "https://www.globaltimes.cn/page/202612/1376895.shtml",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lTmNGcmRFU090LUhhNVhiQ2pfNk12TXFSMEVJQlBVODdiOU1meVhSZ0lyUmhCT3A0dE5GcWk2bkVrdUs0RkpEWFNLb3RwVzRUb3BzS3JPYlNCcFo4X3pGNTZR?oc=5",
+    "source": "Global Times",
+    "published": "2026-12-25T17:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일본 자동차 업계, 중국 투자 순회수액 기록",
+    "title_ko": "일본 자동차 부품 수입 5년 만에 70% 증가",
     "translated": true,
-    "summary_ko": "일본 자동차 업계는 판매 부진으로 인해 1~6월보다 중국 투자에서 478억엔(2억9500만달러)을 더 많이 회수했는데, 이는 지금까지 최대 순 회수액이다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "asia.nikkei.com",
-    "coverage": 1,
+    "summary_ko": "2026년 7월 21일 중국 동부 장쑤성 쑤첸에 있는 한 자동차 부품 회사 작업장에서 작업자가 수출 차량용 응축 시스템 부품을 점검하고 있습니다. 2025년 장쑤성 매출…",
     "points": [
-     "일본 자동차 제조사들이 1~6월 중국 투자에서 478억엔을 순회수했다.",
-     "이번 회수액은 일본 자동차 업계 역사상 최대 규모다."
-    ]
+     "일본 자동차 부품 수입이 5년 만에 70% 증가했다.",
+     "자동차 제조사가 중국으로부터 부품을 수입하며 비용 절감을 추구하고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "globaltimes.cn",
+    "coverage": 1
    },
    {
-    "title": "Bentley Used To Outsell Rolls-Royce By 3 To 1. Not Anymore",
-    "link": "https://www.motor1.com/news/807183/rolls-royce-vs-bentley-sales-figures/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iN0dSTm1qeThlam8za0hBSVotZWN5d2xpNlNRY3Z6bkdfbFc2X0Jjc05mVkVQc2VUWXV6MzlJX3F0dm1pY1B5bXp1SXluaWFvX2sxRUs5bXJfQjdXWS1JV1ZialphdEtBQmVTM1F5ZjRrMzdzUHlCM2g1LTc?oc=5",
+    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-25T16:33:13+09:00",
+    "published": "2026-12-25T08:50:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Bentley, Rolls-Royce 판매 격차 줄여",
+    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
     "translated": true,
-    "summary_ko": "Rolls-Royce는 Bentley와의 판매 격차를 꾸준히 줄여 왔으며, 이는 상당 부분 고급 시장으로의 진출과 Cullinan의 엄청난 성공 덕분입니다. 페라리가 슈퍼카의 벤치마크라면…",
-    "companies": [],
-    "topic": null,
-    "domain": "motor1.com",
-    "coverage": 1,
+    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
     "points": [
-     "Rolls-Royce가 Bentley와의 판매 격차를 줄이고 있다.",
-     "Cullinan 모델의 성공이 판매 증가에 기여했다."
-    ]
+     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
+     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
+    ],
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
+    "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+    "link": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdU5tamxjN3ZyZzh3cGVxb21aLW40U2I1eFJYRVhyYnRLZHNEUVhyc3VrQjhxTmxocTZ3TnJJTUE5RVE5VUdlU2VyTUN6Vm8td1FVSHFZdEpBOGJzSGNXVzdUdTVHaHktdVYzMHlDczhNdnV5dm00SkdrbkpFMF9aT3p3QWM4UUJvYmxMZUNB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-25T03:40:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "대형 화면과 첨단 실내공간을 갖춘 현대차 신형 아이오닉 P EV가 포착됐다. [영상]",
+    "translated": true,
+    "summary_ko": "현대의 신형 IONIQ P는 인도에서 더 작고 저렴한 전기 SUV로 Creta Electric 아래에 위치할 것입니다. 신형 소형 전기 SUV는 현대차가 인도에서 최초로 현지 생산한 전기차가 될 예정이다.",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -214,6 +228,30 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 2
+   },
+   {
+    "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
+    "link": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlZtWENVdGJLNHZ5WV96MXhMclM5UVVKTnE0Z1FkRzB6cVZvMndUWXhlRzZhcjBIYUFnUHVDUFpzTDVxdjZDLW5nZGZXOURTRXVBVmRrdzJwNEM5MkVIZk0tYkU0UnFHOVpGRGRXSmxkY1hRaExSbm5SVFc2OVh5LU9KTnhGTkctSFVJbTVYYW52STFSand4N0Jfbi0tbGh1Q2lFNXc4ZEFfSjhRNHRJMEZ3?oc=5",
+    "source": "Semafor",
+    "published": "2026-12-24T21:01:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "일본 자동차사, 중국 경쟁에 대응해 협력 강화",
+    "translated": true,
+    "summary_ko": "파이낸셜타임스는 닛산이 혼다와의 합병 협상을 재개했으며, 도요타와 엔진 기술 개발 협력을 논의 중이라고 전했다.",
+    "points": [
+     "닛산이 혼다와 합병 협상을 재개하고 엔진 기술 개발에 협력한다.",
+     "토요타가 중국 제조사로부터 배우며 생산 프로세스 개선에 투자한다."
+    ],
+    "companies": [
+     "닛산",
+     "혼다",
+     "도요타"
+    ],
+    "topic": "인사·경영",
+    "domain": "semafor.com",
+    "coverage": 1
    },
    {
     "title": "China competition, software costs push Nissan towards Japanese rivals",
@@ -283,7 +321,7 @@
     "link": "https://www.reuters.com/world/asia-pacific/honda-has-approached-nissan-ties-including-capital-tie-up-nhk-reports-2026-12-24/",
     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9OdXA5SHhNeFVYNnZoTjhfM0VYN0VJRldiUmwtWk5DUVd4U3Z0LXEzdGR2VFdIaWJtZnppUVRTVXFaN3JXX21tN2tMN2J3eDZNRG9Xc1FTdDVUUFBfYi1SZ2VWeUcwdTBZU25ON2hybGh3Z1VNem1zRFVVcFNhZV9OLXZUTTB2U1pHVGNZUWhzbFdrd1hlTjhFMWhqMGNnZExVYjEwdGFjTGVBbzdnbzlTczEwdDhtRXlFeEwwTERkdw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-24T14:29:18+09:00",
+    "published": "2026-12-24T14:27:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "혼다, 닛산과 자본제휴 논의",
@@ -320,60 +358,10 @@
     "topic": null,
     "domain": "bloomberg.com",
     "coverage": 3
-   },
-   {
-    "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
-    "link": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzFKeDhNcmtYZHFaZWx1M0U1ZWw0eVRjQkVObXM1bXZBemZGMlJRSWdiMml3clI3OGtzSG82UzJ5bnBfN1k1bkNZNm1LcFdYSW9mMkRIc2xNbVJmcUpZN3RKbjhfXzNVTW9YRFFFN2xDMHBRRTk4RmFyaHZhSXEzSWx4UndyTGo4RlRMbFh0R0hYZ3gxQ0ROTUhiX3o5U2cwYzV4VlVzLUt5S2lqVDBN?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-24T07:06:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Slate Auto 전기 트럭, 인디애나 조립라인에서 출시",
-    "translated": true,
-    "summary_ko": "수년간의 티저, 프로토타입, 그랜드 오프닝, 그리고 많은 비용이 들지 않는 기본으로 돌아가는 픽업에 대한 약속 끝에 Slate…",
-    "points": [
-     "Slate Auto 전기 트럭이 인디애나 조립라인에서 생산 시작하며 $24,950의 시작 가격을 갖춘다.",
-     "200마일 이상의 전기 주행 거리와 180마력의 전기 모터를 탑재해 기본 4기통 Ford Ranger보다 65마력 높다."
-    ],
-    "companies": [
-     "포드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Honda Makes the Most Reliable Cars While Ram Makes the Least, According to Consumer Reports Survey",
-    "link": "https://www.caranddriver.com/news/a74776939/most-least-reliable-car-brands-survey-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnZxeDBVcjNYNnVjT0NXUmVFT0tjQ2t5aGNtYWZpNnpoSWlnTmRHUktYZ2F4N0ZnMV9WNGdZLUFTN0VWMzhIWTVhMWI3RWluSjFGWV9TY2xlQ3RUbUdNcXUxYnZVUXFFdW1YTGNDcnEtdWdITnd0NWtpRnhVS0FpNkw2dzJOaGFsZGdPdXExY3Q?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-24T07:02:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다·토요타, 신뢰도 최상위 브랜드로 선정",
-    "translated": true,
-    "summary_ko": "컨슈머 리포트(Consumer Reports)는 지난 12개월 동안 보고된 문제를 바탕으로 320,000명의 소유주를 대상으로 가장 신뢰할 수 있는 브랜드와 가장 신뢰도가 낮은 브랜드 순위를 매겼습니다.",
-    "points": [
-     "혼다와 토요타가 2027년 신뢰도 순위에서 가장 신뢰할 수 있는 브랜드로 선정되었다.",
-     "EV의 신뢰도가 올해 순위에 큰 영향을 미쳤으며 쉐보레 볼트가 가장 신뢰도 높은 EV로 꼽혔다."
-    ],
-    "companies": [
-     "혼다",
-     "스텔란티스",
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "caranddriver.com",
-    "coverage": 1
    }
   ]
  },
- "errors": [
-  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests",
-  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests",
-  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
