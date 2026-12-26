@@ -1,192 +1,198 @@
 {
- "updated": "2026-12-27T04:49:31.961459+09:00",
+ "updated": "2026-12-27T08:14:39.909794+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "［배터리 인사이드］中 정부, 2027년 배터리 생산능력 조절 추진…K배터리 변수",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122622553678792bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmtYLWFVQU9tZmlDWFluUHNwUVYtb0dWZDF2Ujd5cVM3SHd4MWZZakx4WWRYREJfam1uRml1eDJyaDMyWVo4Z0FkT2hIcVFwQjBGdV93dGd4MHJST0lVUzQwNzg0ZTBnWFQwbEVDUnhERnlwX2tZTG1sMFlJOE1tT0N3?oc=5",
+    "title": "中 11월 수입차 44% 급감 속 한국 2위…누계 5위권 밖과 격차",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122707243890142bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbnVWbUlNQUI4VlIwRV9ySDNOTHhrdm5mRmhKZ1pnYVUxOVhTWFlSdTZKOTBzaDZWN3BLZHE0Nko0aHlSR0ZCR1JNVWx2aXVvaGtxTzJfMzZ1MUlPczluQmNRMGFpd0FuZy12dFg3YXVPR0lIU0V6clcxdDVGeHE4T1Z3?oc=5",
     "source": "글로벌이코노믹",
-    "published": "2026-12-27T03:30:00+09:00",
+    "published": "2026-12-27T07:33:44+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "[한국차 유럽 경쟁력의 이면①] 기아, 유럽 판매 늘었지만 비야디와 격차 반토막",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122618340988119a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdW9tRWo1c0hrLWdBYmtRTDJROVAzWGx2a0ppR3l1WVkwVlVyOXZIWE5qdjFYYTNYd01VeXdxd0dnVVl6MWlCeEp0NmZ3ZkJacUN2YWFvd0JzWWRmZHA0R09wcHcwU2tEeUh0cWJxcVU0Rlh0bi05a0pwaG9KdFZSVnh3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-27T03:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아",
-     "BYD"
-    ],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "폭스바겐, 전기차 사업구조 수직 통합 방식으로 구축한다",
-    "link": "https://auto.danawa.com/news/5302368?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WDFqZ2ljWDdzWml6RzVPNWZSOXNteHhOVjRPTHJtTmpYb01GV0lnNzBBNDNNQmNPTnpsZDh5VXVHVkIyN3JNQzR1cDZzZ2luMFRJU0t4VExVSkE4VWc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-27T00:01:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "Golf 신차 견적내기",
-    "link": "https://auto.danawa.com/m/newcar/estimate?Model=4720&Trims=99327&newwindow=2",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOem5FZlRHRGljTFgwRWFFQUlSRGFFdjhGR0FQSUlaWjFac0NKeDk1SXcyYzRXUnAtREJYZVVWU1gwcUlOZUtGZWg4SElSUXdSVFVvbHlGclgxVVA0ZWtLXzc5OXVoUXYwU3hXdFVPbTF6Y1pEZlhwQ2Ffbkw5SnlEVVRn?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T22:28:29+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 가성비 높인 '2027 아이오닉 5' 출시",
-    "link": "https://auto.danawa.com/news/all/6020381?page=434",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Fa0VRMG1ldDBJRUlFWE5GNTluaXJOV1IxZ05PZmUyUWVKbk04TzNGV0NUSmV0MW1BQUlLQ1BoSE1RenFrZXVtQ2g0YmRqaFgwWGRfODkxQnBSVUxYbnc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T20:43:59+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "르노코리아자동차, The New QM6 출시 맞아 LPG 업계와 협업 강화",
-    "link": "https://auto.danawa.com/news/5311007?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45NDRqT1hUUnlHTVBTUm5zVlFHZmZ3emt3SXdvVFc3b0lIaW53ZUQ5WEJ2dld0VjRZb01IYkJLbWNHY1N5cF90Wnh0R1d5ZGhyMzNOTzdaSVBLanlDWmc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T20:43:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "르노"
-    ],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-    "link": "https://www.hankyung.com/article/2026122411216",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBra0hfRy1TQVpDQXZWYkFiZHZjTjhyWTdLOUpucl9ORlA5eHdCa3ItVnd1M1gtZ1JUcjNCNFJvZnVsN3dPR09ZLUpjQjJtaDUyTnZGaWJYVmtoZw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-26T17:00:02+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
     "topic": null,
-    "domain": "hankyung.com",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는",
+    "link": "https://www.yna.co.kr/view/AKR20261224116400003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSlBPS0w3QUxza0xLYnc1RlVHN21YdHR1bnhXZ2VpWHg3MXNka0Q5VkdjS2hGQjRVZVNiVllueW5idHFsTmVYNklOSlNaajNDbDZJSGZFdl9XODTSAWBBVV95cUxNd29Fczk5c1hVQ1B6eXZyVHYtS3c3QXR2OXlsSzdkTFdHbV9zcDgzdjRrWDRlTlpwQy1xU1l6dEx1NXNBUHo4YS1kcWQweGdya3RVa1N5MHJ3Rk1pYUt1Zko?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-27T07:01:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
     "coverage": 2
    },
    {
-    "title": "중국 체리차, 휴머노이드 로봇 M1 일반 판매 개시… 자동차 업계 로봇 대중화 경쟁 가속",
-    "link": "https://mauto.danawa.com/m/news/all/5998008?searchKey=subj&searchWord=M&page=49",
-    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVjVU9MTWlHb1Y2SXAxZkg1M0ZVU1FUa24ydHo1dG8xSWxSbml3ZDZpRXdLS0xXeTEyUzh6YmozaVZCSTQxRWtuUFIwY1RMamk3ZU9JLUVkX3hCamFfX0RLdmEyRndMbnVWNVBWeDQ1VTEwTzZmQUlFaDVBUHN1YVJ4dlVXQQ?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T16:38:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "mauto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "[돋보기] 자동차 수출액 감소…신차 늘고 중고차 줄어",
-    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10558",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IOV9SLVI1aE9JakJZcVlVb0ZFeS1LUjdtenhLTlc1WldsM0U5b3BTeUQwVHIteTN5OElSRUJVREw2ZmVsVEYwMnhOTjV0OVhhTUhCaFRzeEctaW1yS2RsSVZxdHcybnl4?oc=5",
-    "source": "자본시장뉴스",
-    "published": "2026-12-26T15:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "jabon.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "［자동차 인사이드］日 車업계 中투자 478억엔 순회수…닛산·기아 수출시장 '정면충돌'",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122612080382992bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkhHVlRuLW1ZRy02bFhYdXFxVjdZak5LWXZmNTktbHhWclFIZ2hVOW1yY1duN3dxT0s2LWxtR1hhWTNuYnhYNjl1ZmFDZF9rbGRLemRRNUlETnZmMXczdWdtT2NTOVFvTzg2aFM0bWF0cXozcXR0MDdYSnRNbG8xZ05n?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-26T12:15:24+09:00",
+    "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111549",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-27T07:00:17+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "닛산",
+     "현대차",
+     "도요타",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[현대코퍼레이션50년-26]자동차부품 수출과 일본 시장 개척 선두에 서다",
+    "link": "https://www.thebigdata.co.kr/view.php?ud=202612270238448721570d99e4c8_23",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pZE55RnNhMUhGLXNPRUJ6Vm1LM1dwTDBJVzJFZVZmYXcyRmxiYU5SX29iWlVVQnhoa3RpaElLY1ZNNlh5WGROWDR3VXhYbGJaV3FMRnNGRmN2empxZGpjX0FCZGF2TXRwVFZvVzV3OWlkQ2Y3NlhnQXhfUFU?oc=5",
+    "source": "빅데이터뉴스",
+    "published": "2026-12-27T07:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "thebigdata.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
+    "link": "https://www.yna.co.kr/view/AKR20261224155700003",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UXB4U3VwUVRFYUl6MDR5Wjk3a2ZrSk83Rzc5NjMtQm9tMWZ3MVdZUEx0N0xJMHBGS2NNQkthTTNNanZZMFU5SV9FT3pfeHJuUFVuaFZsT0pCaEnSAWBBVV95cUxPaHZVcFA1a1FsMzU2MW5PQUh2V0FTVDl2RGQ0ZEFTcFgyVmV3Z3NCQ3pvX1BmZXpPT3FWZW9kTkd0dWpGcS1hSS0zVlJvSlA2YkVmamlLc1JUNDFJdEFOVFY?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-27T06:31:01+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122617133196130c8c1c064d_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZ2MXhqX3preGZaWXhOcDBFbUtDUHk1bEJYdnZPMmtWWWtjMkJrc0V6VFdPNUwyN1dybTRuN3VIOFJ3M0hTaUp1bjYzT0htMUxHYkRkeXVTbG9tbDF4RFVCMXZPR0RDeTBNYkcwT0FHTlladjhsSFo0WEUxUzhodHVn?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-27T06:05:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026122705084152672bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-27T05:15:26+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
      "기아"
     ],
     "topic": "실적·판매",
     "domain": "g-enews.com",
     "coverage": 1
+   },
+   {
+    "title": "상상력이 현실로, 현대차∙기아 ‘2024 아이디어 페스티벌’",
+    "link": "https://auto.danawa.com/news/5678163?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vNE8waEVhc0dTYVJ4N0xTcVh0VEtWODlGRFpfUGpwOXBZdWxod2dPVzQ2aEFLaTJTdk1uMXdJNnlxT1g3Y0pWZDFLMXpaMG9kX1lfSjBGaGJmbE5IWXc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-27T00:10:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "한국앤컴퍼니, ‘한국(Hankook)’ 브랜드 프리미엄 AGM 배터리 국내 론칭",
+    "link": "https://auto.danawa.com/news/5306409?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KOTJjYXE0RGxmaTRpZzU2Y3ZCd05vaWdLLUpBS1V6eUZ0eE1MRVdZSUVKZUR3ODlBdUp4clhENmkwV2NwU3NiOVNqblhpZVRhUkFkTXgwWGhEUm4yMVE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-26T22:21:37+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "'관세·중국·전동화 삼중고' 북미 자동차 업계 자신감 2년 만에 최저",
+    "link": "https://auto.danawa.com/news/all/6034357?page=346",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZDlvRm9NZmdoVFBpdVdTZFlrSlJmSURnb3VuRXNJWkZieDNaSnBCMExYc3RxaFFsUWF4d1ZnbGl3M2NNcXI0TGhpVUVSUTVaR1doNjdGcWthUENUZ0E?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-26T17:21:27+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "auto.danawa.com",
+    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Toyota Wants To Build 10 Million Cars In 2027, More Than Half Will Be Hybrids",
-    "link": "https://www.motor1.com/news/819840/toyota-10-million-cars-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Z2pOenktY3RFWFdKOThMcmlMMmlvUnYzY0NGbjBxNk96VkFGb1phc3FabDFodjFzemJBeTdlV2VuWjNqbFRWMUFnMHBMNnJrWWlVZFlaRnE2eFdHZ09HU0hhVVpZQ2Q0eEtyeElHaEg?oc=5",
+    "title": "This Chinese Automaker Just Made The Most Efficient Engine Ever",
+    "link": "https://www.motor1.com/news/793204/geely-thermal-efficiency-combuston-engine-record/",
+    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnN3UUxXS2haQS1zaVdBZGY3amU2c2hPVnMyX1NfVUxmSWFqcTdHcENkcDk5eWl6WXZCMjRHSVhybEVJMGtpZXpycnB6QW5tbTNYOE8yYnhMV2J2N2hPdnZCNmZnMzdxSEFId3daR1cxTkFqWDdQYWhDSTFTU05vMjFyLVA5ME5HLUNtdA?oc=5",
     "source": "Motor1.com",
-    "published": "2026-12-27T03:34:59+09:00",
+    "published": "2026-12-27T07:28:57+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 2027년 1천만 대 생산 목표",
+    "title_ko": "이 중국 자동차 제조업체는 역대 가장 효율적인 엔진을 만들었습니다.",
     "translated": true,
-    "summary_ko": "도요타는 하이브리드 생산량을 늘리면서 내년 글로벌 생산량이 3% 증가할 것으로 예상하고 있다.",
-    "points": [
-     "토요타는 2027년까지 1천만 대의 자동차를 생산할 계획이다.",
-     "생산량의 절반 이상이 하이브리드 차량으로 구성될 예정이다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
+    "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
+    "companies": [],
+    "topic": null,
     "domain": "motor1.com",
     "coverage": 1
    },
    {
+    "title": "China's cheap EVs are squeezing automakers 'like a vice grip' — now competitors are having to team up to try and cope",
+    "link": "https://moneywise.com/auto/china-evs-nissan-toyota-honda-cooperation",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XX3RGXzl0cEQtZ2JYdTM1ak1PLWFMZllBLTdjNVRNTnU0ZlJjU3k4d1Foak1jNWNLVXhyMGhQSVRHcWpjZk1XRTZKZ2JFYldZY1pLYVUtX0hhUDlYVlE4QTJhcS1xZFU3dHgtbUtGWGhFUlVMZWlF?oc=5",
+    "source": "Investor Junkie",
+    "published": "2026-12-27T06:22:01+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국의 값싼 EV가 자동차 제조업체를 '바이스 그립'처럼 압박하고 있습니다. 이제 경쟁업체는 협력하여 대처해야 합니다.",
+    "translated": true,
+    "summary_ko": "닛산은 미국에서 14억 달러와 1,500개의 일자리를 약속했습니다. 현재 현금이 부족하고 혼다와의 합병 협상이 진행 중인 것으로 알려졌습니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "moneywise.com",
+    "coverage": 1
+   },
+   {
     "title": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
-    "link": "https://www.nasdaq.com/articles/nio-vs-stellantis-which-automaker-stock-better-buy-2027",
-    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUhLWGgwbGxhbUwwSkV6UUNtYmg3MkZsOTZKYVo5WUFCeEUyWmFPb21uSUVUbm1UUUdPVE8zOXJheG1GM0ZkNHZMWDRhNTE2T1pvVVE2V2RhODYwSDdJSENIRXdSckhpZUoyTHNMVWhRVXR2dGpBdlZ0V1FNNVhPQkFGd0NHUG5hWHVYRGxCSmE?oc=5",
-    "source": "Nasdaq",
-    "published": "2026-12-27T01:24:00+09:00",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-vs-stellantis-automaker-stock-162402665.html",
+    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHU1dTFVYkw5YWFJUUNwdVRaWWp6b0o4SDJOb0ZLWDFlS2tiWjVtbzlJSHkyb1hPdnpGTW1wY0JVY0ZWaHRqSllMSExWS2d5UUpjb3pfeXhtNTMtSnI2dEdXWXd3ZmxLeEtiWHJyMnFVbF9vMGZNYUhPYS1vZHZMSDJXTmRrV1RGZUFrT2J2N1VzOHg1c0RmTTVMSVlVRGM?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-27T01:24:02+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "NIO 대 Stellantis: 2027년에는 어느 자동차 제조업체 주식이 더 나은 매수인가?",
     "translated": true,
-    "summary_ko": "NIO는 지난 회계연도에 매출이 약 33% 증가한 약 130억 달러에 달했지만 여전히 약 22억 달러의 순 손실을 기록했습니다.",
+    "summary_ko": "NIO는 지난 회계연도에 약 33% 증가한 약 130억 달러의 매출을 올렸지만 여전히 약 22억 달러의 순 손실을 기록했습니다.",
     "companies": [
      "니오",
      "스텔란티스"
     ],
     "topic": null,
-    "domain": "nasdaq.com",
+    "domain": "finance.yahoo.com",
     "coverage": 1
    },
    {
@@ -203,6 +209,40 @@
     "companies": [],
     "topic": null,
     "domain": "techcrunch.com",
+    "coverage": 1
+   },
+   {
+    "title": "The Rivian R2PD Is The First R2 Police Car",
+    "link": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xcmFycVB2VC05RW9mbjBXMEdGbkc2T3JibmgxZjlxN1BEd3V4Mm05YzdHQWZFbzY1ckFqdkdNSkh6U1VzLXUwUUt1RW5fTkFqVUJ0TEJNSDROMnpfRF9Sc1hEdWdydkc2VExDbXdzQ2FYUE8yVkNMOVd1ZFdjQQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-26T23:24:23+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Rivian R2PD는 최초의 R2 경찰차입니다.",
+    "translated": true,
+    "summary_ko": "Rivian은 R2를 사람들이 평소에는 갈 수 없는 장소로 데려가기 위해 제작된 차량으로 홍보했습니다. 캘리포니아의 한 업피터는 여기에 감옥이 포함된다고 결정했습니다. HedFleet은 \"세계의 ...",
+    "companies": [
+     "리비안"
+    ],
+    "topic": null,
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "Your next car could cost more in 2027 as automakers line up price hikes from January",
+    "link": "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/your-next-car-could-cost-more-in-2027-as-automakers-line-up-price-hikes-from-january/137062064",
+    "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUktuRUdrRE05Nk1PRWlKZmRaWDNOZ2l4RGdfMERyQnJKWF9DekUxTTZFVnVYajZLalhWNDI2Y2I2NGhCSVR2bUh1VWotWTRZRlR4bjgtS0RCU3c2RFpDTkU4b3cxUG5vbWhRZGt6MkZpdU05MEZQdkhSaDVJRXBmM1RtSkJlZFZIY2VOX0xnQWRESmZ4TEpiLVB0ckg0UDBCRjBoT0FkenFJaDhNRm1jdWFnQWljZUQ4R0NQMG0wZ0dyZE5hVWNSY1diVXc2dXVMOE9FRi1JVDIzMkxjc3kzd0hrLURUREJHcjdjaDgwNy3SAfYBQVVfeXFMTmNQcFM3bGtzbWx6dFFtc21DRE1pVjNRRXU1QXY2OXFtWVNIREwzLXY5LTR2STdvVjg0ajF4SlQ2bHlxcHYtYXN0ZF91UWpNcmNyUXBMV2ZlT0RoSE5DekpucmxHS1MwQmRuMjQzNVZsS0U4TjU0czNwQ19OcTFqZGpVTlBpazhpLUtfOVlORFNOV1ZtblpmWlF0WFB1Z2g1VVUyQmlTQ21ZMmJnc2NpYmxFdlNGMFk0RWZwbU5BNUhUWHN6X0dqclZvNWRYQk1lbS1NX2hJM0tlSm1Eb3N5dzVuUWR3cjBHUF9US2ZTOFA4VmZyZ2xn?oc=5",
+    "source": "ET Auto",
+    "published": "2026-12-26T21:54:31+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "자동차 제조업체들이 1월부터 가격 인상을 준비하고 있기 때문에 2027년에 다음 차의 가격이 더 높아질 수 있습니다.",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 투입 비용과 물류 비용이 상승하는 가운데 최대 5%의 가격 인상을 발표했으며 일부 상한선은 최대 ₹35,000까지 인상되었습니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "auto.economictimes.indiatimes.com",
     "coverage": 1
    },
    {
@@ -276,42 +316,6 @@
     "coverage": 1
    },
    {
-    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
-    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-26T05:46:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
-    "translated": true,
-    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
-    "points": [
-     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
-     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
-    ],
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
-    "link": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaEtPdlFyWGphM2xqeFZuRnlaUGZadUhMaThKaEdTZGNFdlM3bTF6eTlKVFVGNW5oUUxvOTdnNDc0bUFHREx0c0hsc21BRzBhOEY3dFhmWHlHdFEyel9VTlJlZlluLXlyMXR3?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-26T04:33:08+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "1,000마일의 겨울 도로 여행에 얼마나 많은 충전 시간이 필요합니까? 그다지 많지는 않은 것 같습니다.",
-    "translated": true,
-    "summary_ko": "새로운 BMW i3 겨울 도로 여행 테스트는 한 가지 사실을 입증합니다. 최고의 최신 EV는 도로 여행을 문제가 되지 않게 만든다는 것입니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1
-   },
-   {
     "title": "Volkswagen is the canary in China’s automotive coal mine",
     "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUN3YVVjS1I0eXFJdm94YW4tUW95UllnQ0tGZFV4dHQ0S0xsM3p3LVJLWHlzbmxxdE5fckU0RGVZb2U1VWxvNjJydWQ2Q1RXOHk2bkNER1dmeUkwZjVka1lWS0oyS0tUYUx0QUNRTm1aNHBRV2FuWEVzbkxUYW9Tb1VaTkEyalZKUlJYak14SkhBYzN4cUl6Wg?oc=5",
@@ -328,32 +332,12 @@
     "topic": null,
     "domain": "theverge.com",
     "coverage": 1
-   },
-   {
-    "title": "HONDA MOTOR CO., LTD. (7267.T)",
-    "link": "https://www.reuters.com/markets/companies/7267.T/",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NUHlMaXdsMGlOMWV5Z0I3aUtFOHJlRlNDNjktOWJzTGVBZi13VEU2emJNb2FqSU93U0xialR4Vjdwal9tam1kdTRGTWRQX2tOaDdpVlQtQ3Nud0JZTGc?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-25T05:20:02+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "혼다 주가 실시간 시세 및 거래량 정보 제공",
-    "translated": true,
-    "summary_ko": "주식: 실시간 미국 주식 시세는 Nasdaq을 통해 보고된 거래만 반영합니다. 포괄적인 견적 및 거래량은 모든 시장의 거래를 반영하며 최소 15분 지연됩니다. 해외 주식…",
-    "points": [
-     "혼다 주식은 Nasdaq을 통해 실시간 시세를 반영하고 있습니다.",
-     "포괄적인 견적 및 거래량은 모든 시장 거래를 반영하며 15분 지연됩니다."
-    ],
-    "companies": [
-     "혼다"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
