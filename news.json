@@ -156,13 +156,17 @@
     "published": "2026-12-25T22:15:02+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "금지, 복사, 거래 및 할당량: 중국의 자동차 부상에 맞서는 경쟁 플레이북",
+    "title_ko": "중국 자동차 확장에 대응하는 글로벌 전략",
     "translated": true,
     "summary_ko": "글로벌 자동차 산업은 중국의 다가오는 위협에 어떻게 대처하고 새로운 모빌리티 시대에서 시장 점유율을 방어할 방법에 대한 기로에 서 있습니다. 기존 자동차 제조사들이 새로운 길을 개척하고 있습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "tradingview.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국은 2042년까지 중국 자동차 수입을 금지하는 법안을 통과시켰다.",
+     "유럽은 무역 장벽과 현지화 정책을 결합해 중국 자동차 진출을 억제하고 있다."
+    ]
    },
    {
     "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
