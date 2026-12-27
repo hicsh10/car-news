@@ -154,13 +154,17 @@
     "published": "2026-12-27T11:44:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조사 CVC들이 투자 테이블에 조용히 자리잡고 있는데, IPO를 대량으로 쏟아내는 것은 누구인가?",
+    "title_ko": "자동차 제조사 CVC, IPO 대량 출시로 투자 테이블 확장",
     "translated": true,
     "summary_ko": "산업 체인 리더의 명백한 자본 전략: 글로벌 산업 체인의 선두 기업을 위한 완전한 가치 체인 경쟁력, 산업 생태계 통합 및 지속 가능한 성장 리더십을 촉진하는 투명한 자본 레이아웃, 지배적인 시장 확장 전략 및 개방형 공동 투자 전략 공개",
     "companies": [],
     "topic": null,
     "domain": "eu.36kr.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "SAIC 파벌은 1년에 10개의 IPO를 통해 반도체 투자에 집중했다.",
+     "GAC Capital은 반도체 분야에 사전 수요 전략으로 투자하며 기술 생태계를 구축했다."
+    ]
    },
    {
     "title": "China's cheap EVs are squeezing automakers 'like a vice grip' — now competitors are having to team up to try and cope",
@@ -216,13 +220,17 @@
     "published": "2026-12-27T02:14:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중고 Polestar 2는 현재 이용 가능한 최고의 EV 거래일 수 있습니다.",
+    "title_ko": "중고 폴스타 2, 현재 최고 EV 가격 경쟁력 보여",
     "translated": true,
     "summary_ko": "더 높은 마일의 예는 $14,000의 적은 비용으로 구입할 수 있습니다. 폴스타가 미국 시장에서 철수한 것을 고려하더라도 이는 대단한 일이다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중고 폴스타 2는 14,000달러에 고마일 차량을 구입할 수 있다.",
+     "폴스타가 미국 시장에서 철수했음에도 가격 경쟁력이 높다."
+    ]
    },
    {
     "title": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
