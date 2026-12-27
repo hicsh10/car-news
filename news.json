@@ -1,18 +1,39 @@
 {
- "updated": "2026-12-27T08:14:39.909794+09:00",
+ "updated": "2026-12-27T10:56:40.049650+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "中 11월 수입차 44% 급감 속 한국 2위…누계 5위권 밖과 격차",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122707243890142bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbnVWbUlNQUI4VlIwRV9ySDNOTHhrdm5mRmhKZ1pnYVUxOVhTWFlSdTZKOTBzaDZWN3BLZHE0Nko0aHlSR0ZCR1JNVWx2aXVvaGtxTzJfMzZ1MUlPczluQmNRMGFpd0FuZy12dFg3YXVPR0lIU0V6clcxdDVGeHE4T1Z3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-27T07:33:44+09:00",
+    "title": "중국차 누가 사냐더니 BYD 4위⋯ 현대차·기아 내년 반격 신차는",
+    "link": "https://www.viva100.com/article/20261227500116",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NUxUTUtLRVFiS0VTNDhPWnpjdWFvVHhJakRndHdPTVdpNENGU3NINlRFUUhheC1abXJLTElIbWZPbUctX0N4Y0pXMHhkNVExcTFwNVY1Z08yQQ?oc=5",
+    "source": "브릿지경제",
+    "published": "2026-12-27T09:39:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
+    "companies": [
+     "BYD",
+     "현대차",
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "viva100.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111549",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
+    "source": "더구루",
+    "published": "2026-12-27T09:17:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "도요타",
+     "기아"
+    ],
     "topic": null,
-    "domain": "g-enews.com",
+    "domain": "theguru.co.kr",
     "coverage": 1
    },
    {
@@ -27,23 +48,6 @@
     "topic": "전기차·배터리",
     "domain": "yna.co.kr",
     "coverage": 2
-   },
-   {
-    "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111549",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-27T07:00:17+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "도요타",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
    },
    {
     "title": "[현대코퍼레이션50년-26]자동차부품 수출과 일본 시장 개척 선두에 서다",
@@ -69,7 +73,7 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "yna.co.kr",
-    "coverage": 2
+    "coverage": 4
    },
    {
     "title": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
@@ -101,18 +105,30 @@
     "coverage": 1
    },
    {
-    "title": "상상력이 현실로, 현대차∙기아 ‘2024 아이디어 페스티벌’",
-    "link": "https://auto.danawa.com/news/5678163?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vNE8waEVhc0dTYVJ4N0xTcVh0VEtWODlGRFpfUGpwOXBZdWxod2dPVzQ2aEFLaTJTdk1uMXdJNnlxT1g3Y0pWZDFLMXpaMG9kX1lfSjBGaGJmbE5IWXc?oc=5",
+    "title": "Model 3 신차 견적내기",
+    "link": "https://auto.danawa.com/m/newcar/estimate?Model=4610&Trims=98462&newwindow=2",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1JDTlVxSE9id3U4WlRMMFJyaEx2TjBwODY4SXRsVXRLM2Z6MmxtelNlX2h0dWU0dlNVSkRCazBsQkVicDVTdFRCM0REdXJvT21Kam5EaVRTNWJvSkpQek1RcXNSWW8xNGlyS3drVkR5end3bVQxTVN5ck50SVhhd193?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-27T00:10:04+09:00",
+    "published": "2026-12-27T05:14:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "기아차, 업계 최초 전공장 ‘에너지경영’ 인증 획득",
+    "link": "https://auto.danawa.com/news/3037818?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLTDFDRWxtZTJDd1BCangwT1A4VldGaDBWbHFPSHRLVTJmV1JoYWppS1owOHdvUHVPeEdSVjEyZWozRFVXNFBod0gtdGxGNFdHR1RKYnlQMnZGaU1OYXc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-27T00:15:24+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
      "기아"
     ],
-    "topic": null,
+    "topic": "생산·공장",
     "domain": "auto.danawa.com",
     "coverage": 1
    },
@@ -126,19 +142,6 @@
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "'관세·중국·전동화 삼중고' 북미 자동차 업계 자신감 2년 만에 최저",
-    "link": "https://auto.danawa.com/news/all/6034357?page=346",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZDlvRm9NZmdoVFBpdVdTZFlrSlJmSURnb3VuRXNJWkZieDNaSnBCMExYc3RxaFFsUWF4d1ZnbGl3M2NNcXI0TGhpVUVSUTVaR1doNjdGcWthUENUZ0E?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T17:21:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
     "domain": "auto.danawa.com",
     "coverage": 1
    }
@@ -155,14 +158,14 @@
     "title_ko": "제일자동차, 역대 최고 효율 하이브리드 파워트레인 개발",
     "translated": true,
     "summary_ko": "Geely의 새로운 하이브리드 파워트레인은 48.4%의 열 효율을 달성할 수 있습니다. 자동차 분야에서 중국의 스타는 단순히 떠오르는 것 이상으로 최고 수준으로 치솟고 있습니다. 전통적인 것만으로도 충분합니다 ...",
-    "companies": [],
-    "topic": null,
-    "domain": "motor1.com",
-    "coverage": 1,
     "points": [
      "제일자동차가 48.4%의 열 효율을 달성한 새로운 하이브리드 파워트레인 개발했다.",
      "중국 자동차 산업이 전통적인 기술을 넘어 최고 수준으로 성장하고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "China's cheap EVs are squeezing automakers 'like a vice grip' — now competitors are having to team up to try and cope",
@@ -175,14 +178,40 @@
     "title_ko": "닛산, 토요타·혼다와 협력해 중국 EV 경쟁 대응",
     "translated": true,
     "summary_ko": "닛산은 미국에서 14억 달러와 1,500개의 일자리를 약속했습니다. 현재 현금이 부족하고 혼다와의 합병 협상이 진행 중인 것으로 알려졌습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "moneywise.com",
-    "coverage": 1,
     "points": [
      "닛산은 중국 EV 경쟁으로 인해 토요타와 협력해 하이브리드 기술 공급을 논의 중이다.",
      "중국 제조사는 유럽·동남아 시장에서 일본 자동차 기업의 점유율을 높여가고 있다."
-    ]
+    ],
+    "companies": [
+     "닛산",
+     "도요타",
+     "혼다"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "moneywise.com",
+    "coverage": 1
+   },
+   {
+    "title": "Toyota Wants To Build 10 Million Cars In 2027, More Than Half Will Be Hybrids",
+    "link": "https://www.motor1.com/news/819840/toyota-10-million-cars-2027/",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Z2pOenktY3RFWFdKOThMcmlMMmlvUnYzY0NGbjBxNk96VkFGb1phc3FabDFodjFzemJBeTdlV2VuWjNqbFRWMUFnMHBMNnJrWWlVZFlaRnE2eFdHZ09HU0hhVVpZQ2Q0eEtyeElHaEg?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-27T05:24:32+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 2027년 1천만 대 생산 목표",
+    "translated": true,
+    "summary_ko": "도요타는 하이브리드 생산량을 늘리면서 내년 글로벌 생산량이 3% 증가할 것으로 예상하고 있다.",
+    "points": [
+     "토요타는 2027년까지 1천만 대의 자동차를 생산할 계획이다.",
+     "생산량의 절반 이상이 하이브리드 차량으로 구성될 예정이다."
+    ],
+    "companies": [
+     "도요타"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
@@ -195,17 +224,17 @@
     "title_ko": "NIO와 Stellantis, 2027년 주식 매수 비교",
     "translated": true,
     "summary_ko": "NIO는 지난 회계연도에 약 33% 증가한 약 130억 달러의 매출을 올렸지만 여전히 약 22억 달러의 순 손실을 기록했습니다.",
+    "points": [
+     "NIO는 배터리 교체 기술을 활용해 중국과 유럽 시장에서 경쟁하고 있다.",
+     "NIO는 2025년 매출 130억 달러를 기록했으나 순손실 22억 달러를 보고했다."
+    ],
     "companies": [
      "니오",
      "스텔란티스"
     ],
-    "topic": null,
+    "topic": "실적·판매",
     "domain": "finance.yahoo.com",
-    "coverage": 1,
-    "points": [
-     "NIO는 배터리 교체 기술을 활용해 중국과 유럽 시장에서 경쟁하고 있다.",
-     "NIO는 2025년 매출 130억 달러를 기록했으나 순손실 22억 달러를 보고했다."
-    ]
+    "coverage": 1
    },
    {
     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -218,56 +247,32 @@
     "title_ko": "Disrupt Startup Battlefield에서 선정된 자동차 및 운송 스타트업",
     "translated": true,
     "summary_ko": "매년 TechCrunch의 Startup Battlefield 피치 콘테스트에는 수천 명의 지원자가 모입니다. 다음은 자동차/교통 및 우주 스타트업 Battlefield 200 선정 대상의 전체 목록입니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "techcrunch.com",
-    "coverage": 1,
     "points": [
      "Cautio는 AI 대시캠과 차량 소프트웨어를 판매하며 실시간으로 위험 운전을 감지한다.",
      "Laplace는 AI 에이전트가 3D 시뮬레이션에서 다양한 시나리오를 연습할 수 있도록 한다."
-    ]
-   },
-   {
-    "title": "The Rivian R2PD Is The First R2 Police Car",
-    "link": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
-    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xcmFycVB2VC05RW9mbjBXMEdGbkc2T3JibmgxZjlxN1BEd3V4Mm05YzdHQWZFbzY1ckFqdkdNSkh6U1VzLXUwUUt1RW5fTkFqVUJ0TEJNSDROMnpfRF9Sc1hEdWdydkc2VExDbXdzQ2FYUE8yVkNMOVd1ZFdjQQ?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-26T23:24:23+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Rivian R2PD, 첫 경찰차로 선정",
-    "translated": true,
-    "summary_ko": "Rivian은 R2를 사람들이 평소에는 갈 수 없는 장소로 데려가기 위해 제작된 차량으로 홍보했습니다. 캘리포니아의 한 업피터는 여기에 감옥이 포함된다고 결정했습니다. HedFleet은 \"세계의 ...",
-    "companies": [
-     "리비안"
     ],
-    "topic": null,
-    "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "Rivian R2PD가 최초의 경찰차로 채택되었다.",
-     "캘리포니아 업피터가 감옥을 포함한 장소로 R2를 활용했다."
-    ]
-   },
-   {
-    "title": "Your next car could cost more in 2027 as automakers line up price hikes from January",
-    "link": "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/your-next-car-could-cost-more-in-2027-as-automakers-line-up-price-hikes-from-january/137062064",
-    "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUktuRUdrRE05Nk1PRWlKZmRaWDNOZ2l4RGdfMERyQnJKWF9DekUxTTZFVnVYajZLalhWNDI2Y2I2NGhCSVR2bUh1VWotWTRZRlR4bjgtS0RCU3c2RFpDTkU4b3cxUG5vbWhRZGt6MkZpdU05MEZQdkhSaDVJRXBmM1RtSkJlZFZIY2VOX0xnQWRESmZ4TEpiLVB0ckg0UDBCRjBoT0FkenFJaDhNRm1jdWFnQWljZUQ4R0NQMG0wZ0dyZE5hVWNSY1diVXc2dXVMOE9FRi1JVDIzMkxjc3kzd0hrLURUREJHcjdjaDgwNy3SAfYBQVVfeXFMTmNQcFM3bGtzbWx6dFFtc21DRE1pVjNRRXU1QXY2OXFtWVNIREwzLXY5LTR2STdvVjg0ajF4SlQ2bHlxcHYtYXN0ZF91UWpNcmNyUXBMV2ZlT0RoSE5DekpucmxHS1MwQmRuMjQzNVZsS0U4TjU0czNwQ19OcTFqZGpVTlBpazhpLUtfOVlORFNOV1ZtblpmWlF0WFB1Z2g1VVUyQmlTQ21ZMmJnc2NpYmxFdlNGMFk0RWZwbU5BNUhUWHN6X0dqclZvNWRYQk1lbS1NX2hJM0tlSm1Eb3N5dzVuUWR3cjBHUF9US2ZTOFA4VmZyZ2xn?oc=5",
-    "source": "ET Auto",
-    "published": "2026-12-26T21:54:31+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2027년 자동차 가격 상승 가능성",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 투입 비용과 물류 비용이 상승하는 가운데 최대 5%의 가격 인상을 발표했으며 일부 상한선은 최대 ₹35,000까지 인상되었습니다.",
     "companies": [],
     "topic": "실적·판매",
-    "domain": "auto.economictimes.indiatimes.com",
-    "coverage": 1,
-    "points": [
-     "자동차 제조사들이 1월부터 최대 5% 가격 인상을 발표했다.",
-     "일부 차종의 가격은 최대 ₹35,000 상승할 수 있다."
-    ]
+    "domain": "techcrunch.com",
+    "coverage": 1
+   },
+   {
+    "title": "Dodge, Jeep, And Ram Prices Are Going Up: Report",
+    "link": "https://www.motor1.com/news/819780/stellantis-price-hikes-january/",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FUEthaXVCQUxIbWdZaUlGMjhhbmw4WGJyc0JadTcwZGxhdzFNRlQteDkyeGhuRm1GQzNFOUhON1VUNVJDbW8xT1ZOb180Z3dCMDlHTkNydGVrZjJaeHBDYk42bFd0ZFBFS2ZuXy1qcS1EbDRz?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-27T00:54:34+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Dodge, Jeep 및 Ram 가격이 상승하고 있습니다 : 보고서",
+    "translated": true,
+    "summary_ko": "스텔란티스는 AI 칩 수요 증가로 인해 다음 달 차량 가격을 최소 2% 인상할 것으로 알려졌다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
@@ -316,27 +321,23 @@
     "coverage": 2
    },
    {
-    "title": "Even Automakers Think Their Own Dealers Are Crooks",
-    "link": "https://www.newsbreak.com/autoguide-com-292435587/5047905786900-even-automakers-think-their-own-dealers-are-crooks",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1hXUllHaWp3TUlvQUlfRzNRa3NKTXZGVW9fNVNmWVhGMUZyT0c1bGVxMlJ1V2ttb2ZzR2JMSTB1T1ZKRzVYUEU5U09hel9xRUIxNE9zN2t3R2tXQXBYVnJvVGlLSk9Cd3F0TEU5N1J4RDNGT0lfRTZBbDdONnU4ZEFCOHV0dHl5ZVVYVG5na0EzYk5EVlIzdjhqWDdhWkJDWHN3dDk0b3hoSXYtVG1aVVhYWkE?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "published": "2026-12-26T10:36:45+09:00",
+    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-26T05:46:43+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드 등 제조사, 딜러 보증 수리 비용 문제 소송",
+    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
     "translated": true,
-    "summary_ko": "온라인 자동차 소유자들은 종종 그들을 도둑질이라고 애칭하며 부르는데, 이제 일부 자동차 제조업체들도 같은 감정을 느끼기 시작했습니다. 포드, 혼다, 스텔란티스, 폭스바겐 등이 연방정부에 소송을 제기했다.",
+    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
     "points": [
-     "포드·혼다·스텔란티스·폭스바겐이 딜러 보증 수리 비용 관련 뉴저지 주를 상대로 소송을 제기했다.",
-     "법이 딜러에게 보증 금액을 부풀리고, 연간 3억 7,500만 달러 이상의 비용을 초래한다고 주장했다."
+     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
+     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
     ],
-    "companies": [
-     "포드",
-     "혼다",
-     "스텔란티스"
-    ],
-    "topic": null,
-    "domain": "newsbreak.com",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "motor1.com",
     "coverage": 1
    },
    {
@@ -350,22 +351,20 @@
     "title_ko": "폭스바겐, 중국 시장 악화로 65억 달러 손실 기록",
     "translated": true,
     "summary_ko": "폭스바겐은 Dieselgate의 333억 달러 손실에서 살아남았지만 65억 달러의 손실, 중국 판매 붕괴, 느린 소프트웨어는 완전히 다른 위협입니다.",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "theverge.com",
-    "coverage": 1,
     "points": [
      "폭스바겐 2026년 3분기 65억 달러 손실 기록, 중국 시장 악화 영향",
      "중국 합작 회사 2026년 매출 30% 감소, 손실 확대"
-    ]
+    ],
+    "companies": [
+     "폭스바겐"
+    ],
+    "topic": "실적·판매",
+    "domain": "theverge.com",
+    "coverage": 1
    }
   ]
  },
- "errors": [
-  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
