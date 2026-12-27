@@ -37,7 +37,15 @@
 "summary_en": "China has lapped the US on EVs and in-vehicle software, but there’s still a serious race in autonomous driving. Who has the edge right now — and is it a tech advantage or a regulatory one?",
 "title_ko": "중국의 전기차는 어떻게 미국에 실존적 위협이 되었는가",
 "summary_ko": "중국은 EV와 차량 내 소프트웨어 분야에서 미국을 따라잡았지만 자율주행 분야에서는 여전히 심각한 경쟁이 진행되고 있습니다. 지금 누가 우위를 점하고 있나요? 기술 우위인가요, 아니면 규제 우위인가요?",
-"url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+"url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+"ai": {
+"title": "중국 전기차가 미국 자동차 산업에 위협이 되고 있다",
+"points": [
+"중국은 2012년 시진핑 집권 후 차세대 기술 선도를 목표로 EV 및 배터리 분야에 수천억 달러 투자했다.",
+"Tesla의 상하이 Gigafactory 설립으로 중국 소비자에게 전기차에 대한 새로운 인식을 심어줬다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ReFFKV0F3QjdBUFFFb2hic00xMnd2VEJPbkdiWnNJOWNsYlVTbk56LThGdGhaMHBIcFNSQnBWLUU3bTBKRlRENFB0TnBOLUVmQVl5LUdFajR0MzZZR2hqVkhB?oc=5": {
 "t": "2026-12-28T02:12:14.534283+09:00",
@@ -45,7 +53,15 @@
 "summary_en": "Car manuafacturers don't always stick to producing road cars. Sometimes manaufacturers get involved in building, designing, and powering battle tanks.",
 "title_ko": "세계대전 중 탱크를 제작한 미국 자동차 제조사 5곳",
 "summary_ko": "자동차 제조업체가 항상 도로용 자동차 생산에만 집착하는 것은 아닙니다. 때로는 제조업체가 전투 탱크 제작, 설계 및 전력 공급에 참여하기도 합니다.",
-"url": "https://carbuzz.com/american-automakers-built-tanks/"
+"url": "https://carbuzz.com/american-automakers-built-tanks/",
+"ai": {
+"title": "미국 자동차 회사가 세계대전 중 탱크 개발에 참여",
+"points": [
+"Buick은 제2차 세계대전 중 M18 Hellcat 탱크 개발에 직접 참여했다.",
+"M18 Hellcat은 2,507대만 생산되었으며 기동성으로 유명하다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rbmd4aGRkNFg3OXZ6d3VaZUs5Rlo5WVdZVFVBYVJnU1UxM0VoVXY3MkpNWFAzVDZKQmJrZG55ZHR4V3NWaUF6dGJVMGpzeHpHbkRtMWg2UDlETVNFaTUzbXdDQlpBTWRQT0J2c0Z4RkdCSEhBVzlVM0lOcw?oc=5": {
 "t": "2026-12-28T02:12:11.677192+09:00",
@@ -550,7 +566,8 @@
 "summary_en": "NIO grew revenue by about 33% to roughly $13 billion last fiscal year, yet still posted a net loss of nearly $2.2 billion.",
 "title_ko": "NIO 대 Stellantis: 2027년에는 어느 자동차 제조업체 주식이 더 나은 매수인가?",
 "summary_ko": "NIO는 지난 회계연도에 매출이 약 33% 증가한 약 130억 달러에 달했지만 여전히 약 22억 달러의 순 손실을 기록했습니다.",
-"url": "https://www.nasdaq.com/articles/nio-vs-stellantis-which-automaker-stock-better-buy-2027"
+"url": "https://www.nasdaq.com/articles/nio-vs-stellantis-which-automaker-stock-better-buy-2027",
+"ai_fail": 1
 },
 "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WDFqZ2ljWDdzWml6RzVPNWZSOXNteHhOVjRPTHJtTmpYb01GV0lnNzBBNDNNQmNPTnpsZDh5VXVHVkIyN3JNQzR1cDZzZ2luMFRJU0t4VExVSkE4VWc?oc=5": {
 "t": "2026-12-27T04:49:41.049345+09:00",

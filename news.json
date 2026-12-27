@@ -170,13 +170,17 @@
     "published": "2026-12-27T21:01:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "세계대전 중 탱크를 제작한 미국 자동차 제조사 5곳",
+    "title_ko": "미국 자동차 회사가 세계대전 중 탱크 개발에 참여",
     "translated": true,
     "summary_ko": "자동차 제조업체가 항상 도로용 자동차 생산에만 집착하는 것은 아닙니다. 때로는 제조업체가 전투 탱크 제작, 설계 및 전력 공급에 참여하기도 합니다.",
     "companies": [],
     "topic": null,
     "domain": "carbuzz.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Buick은 제2차 세계대전 중 M18 Hellcat 탱크 개발에 직접 참여했다.",
+     "M18 Hellcat은 2,507대만 생산되었으며 기동성으로 유명하다."
+    ]
    },
    {
     "title": "How China’s EVs became an existential threat to the US",
@@ -186,13 +190,17 @@
     "published": "2026-12-27T21:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국의 전기차는 어떻게 미국에 실존적 위협이 되었는가",
+    "title_ko": "중국 전기차가 미국 자동차 산업에 위협이 되고 있다",
     "translated": true,
     "summary_ko": "중국은 EV와 차량 내 소프트웨어 분야에서 미국을 따라잡았지만 자율주행 분야에서는 여전히 심각한 경쟁이 진행되고 있습니다. 지금 누가 우위를 점하고 있나요? 기술 우위인가요, 아니면 규제 우위인가요?",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "theverge.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "중국은 2012년 시진핑 집권 후 차세대 기술 선도를 목표로 EV 및 배터리 분야에 수천억 달러 투자했다.",
+     "Tesla의 상하이 Gigafactory 설립으로 중국 소비자에게 전기차에 대한 새로운 인식을 심어줬다."
+    ]
    },
    {
     "title": "Dodge, Jeep, And Ram Prices Are Going Up: Report",
