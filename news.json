@@ -1,19 +1,117 @@
 {
- "updated": "2026-12-27T12:34:16.673557+09:00",
+ "updated": "2026-12-27T19:50:42.158703+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "'강남 심야 자율주행택시' 28일부터 셔클와 티머니GO로도 호출",
-    "link": "https://www.yna.co.kr/view/AKR20261226033400004",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ei1lcFE3RnYtaGdFSGVkQW9Va2p4V2dWeTl0ZnpXZGxOSzdyUkwwZXVmVWpsMGhKQmdLZUN1dl9ZTGM0MDl5SHJhRHhGTVY5Z3JJX242S2w4RWPSAWBBVV95cUxPNkpRZ2prZ0NyUFYwRjZoMWswbkJoS3pBTEZxVGNzZUVBYmJFMV9KSGEtWEhWYUVSSUhZV3U3ek1fUUVoc0RBYjBvaXo5eUJkS0hTNU12TXVyOU1xdzA4MmM?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-27T11:15:02+09:00",
+    "title": "정부 자율주행 실증 확대에 도내 시군 ‘동행’",
+    "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045321",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neEoya2ZXdmdicnRQdVlQdjBMYmcwTkRnSE14alNVZzVYV3lYVVkza21GX3hBUGV3NlpjSXNoSWdtWWJqSEdNYnlYVU5HUk9LeWVpVkpJQVRsWk5FZjF6M2lKMGxaZlg4a1JGdGtJRQ?oc=5",
+    "source": "기호일보",
+    "published": "2026-12-27T18:00:10+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "yna.co.kr",
-    "coverage": 5
+    "topic": "정책·규제",
+    "domain": "kihoilbo.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "웨이모 로보택시 5배 늘려…현대차 아이오닉5 판매 확대 수혜 [스타즈IR]",
+    "link": "https://www.sedaily.com/article/20131346",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MLVNIb3Q4Szh0QUdEb2NxS09WeTZKd3EweFhXa3hBcGRjR3dLdy1kQTFfbko5ZURqLWxhTFFyM0JLeHhUTHZMVUV2dHdHNFNJMVHSAVNBVV95cUxQUDdHNjRpNS1SWC1PcVNTWHo1bHJPQjBmbHE1YW1EbnVTMUhzRTlLQjh6NUhJLUY1TXZHcGdiX2dfb3VNRV9EWkZSQ1ZoZlcwNnJUWQ?oc=5",
+    "source": "서울경제",
+    "published": "2026-12-27T17:30:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "웨이모",
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "sedaily.com",
+    "coverage": 1
+   },
+   {
+    "title": "[친절한 경제] 중국 전자업계 이익률, 자동차의 2.2배…1년 만에 역전",
+    "link": "https://www.standingout.kr/news/articleView.html?idxno=2279",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycHlLblVpTWRSUjNCOVRmOVdTWENJa09oYlJrZU5oQXRJQmtGQ1JnSE44MkxXckVOZHlTV3JOUms1S1N0dW5mbDR1Mnp0QnpSbXJBZkN2WlJGaDJrRnowTV9GRldWcnRjTVlJ?oc=5",
+    "source": "https://www.standingout.kr/",
+    "published": "2026-12-27T17:24:34+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "standingout.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
+    "link": "https://www.hankyung.com/article/2026122741021",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UThDRl90Y1FpWVkwbEN3aUh3RHMxdUQ1YXdCSDJiSGcwU1RoQzZQbUwyc1BaNDQ1RTJxQzNYbEF4ajRXRHM0VTlhZU9UMHFhS0dpTzN6cXdMUQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-27T17:21:17+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "완성차 생산도시 '인천'…그 틈 노리는 '中전기차'",
+    "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340227",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pZGI3SHRNaW5fU3Y3SWVjMXZHR21KN21XVFpEdzdUVV93ZURJYTNkMlVUSWpnb2Y2eVp0YnhleWFTMmk4MUJkSDVIWE52aUg4VU5CM2hwTldOTW4yMU40VWlnMUI2Q3IzYndhcEEwazU?oc=5",
+    "source": "인천일보",
+    "published": "2026-12-27T16:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "incheonilbo.com",
+    "coverage": 1
+   },
+   {
+    "title": "이재용 계약에 관심 후끈...이번에도 '현대차' 선택 [자막뉴스]",
+    "link": "https://m.ytn.co.kr/news_view.amp.php?param=0134_202612271539002251",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JY29ZWmlqMjBObERja3A4YUxKb210T1E0WnJYbmhWRm42ejRhT3hGVFEzRFZfejBCUnpRV1F6UzFBM3hreWo2MWEtV1lHVmRJTWJVU2U0WG45RXZsckxnR3VNbFV0Z1dlUVlvdmpSN2VaTDZaQVE?oc=5",
+    "source": "YTN",
+    "published": "2026-12-27T15:39:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "m.ytn.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "코나·스포티지 풀체인지에 GV70 하이브리드…내년 ‘신차 대전’ 불붙는다",
+    "link": "https://www.donga.com/news/Economy/article/all/20261227/135270870/1",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peWlONGFERVhFSEVzallCb0ExeHBlblgzRmpVT1gwUmJ1RDNKNXkydHpjY1RENXhXX1dFMkZyWEc1U3RNVGFJMXdES3BORVJfbEZkM0FGemRwazBzUVVDOThweEZhY0R2a29qd24zTWoyYjRuWlHSAWZBVV95cUxOcThpdTZva3BLSGREdXU3bW5PQVdXNlpna25DYW1DTEk1T0FxTmIyT2Vqc2lWeXhtNjhscC12NFZzS0psUEdqNmJDUWVkdXQ1M01VRWZMbG43bFh6ZGJ5Z01LcEMxRUE?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-27T14:38:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "donga.com",
+    "coverage": 2
+   },
+   {
+    "title": "中 자동차, 유럽서 안전평가 호평…구매 장벽은 여전",
+    "link": "https://www.metroseoul.co.kr/article/20261227500266",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RTEZHT3RaVVJkdENnemNQMklKM1BtY0pzQUVRS2E5UDFYaDZKNjBPbmYwRTJRQkIwbzh1SHpPQ1VCU2NTRUp5VWNmWS1jWUVUR2s4Y0ZlMHY0Nnc4Rk1pUQ?oc=5",
+    "source": "메트로신문",
+    "published": "2026-12-27T13:12:37+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "metroseoul.co.kr",
+    "coverage": 1
    },
    {
     "title": "[김성우 시평] 배터리 산업의 도전과 기회",
@@ -26,107 +124,6 @@
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "edata.ekn.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[기획] 르망에 선 제네시스…한국 모터스포츠의 다음 과제",
-    "link": "https://www.gpkorea.com/news/articleView.html?idxno=150003",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JWDdIOTRkMVhTdURsZFpucnJIZDdWLW9IdWpPMjd1LWpWT19OWEsxdkg2T1JHMTQyenF1V2RZOEx2T0dtc0NkUGlqa2FtWnZ2azhOVmJtWFFlZWR2alRJMnlVUGxSMl8yOXfSAW5BVV95cUxNVjFDVGJzQTA4WlN5LXJ1UEdYZHJtMUxzNUVudDlpTWNGTkMtaExhQlFBWW5ucF9iQWtFcEs5Nkpyc1JWN00yZ2NTRjFPeHVaTExSUEpqYnpqMHRNSF90MmNUb1o3VFlnNS1wRzFKUQ?oc=5",
-    "source": "지피코리아",
-    "published": "2026-12-27T10:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "제네시스"
-    ],
-    "topic": null,
-    "domain": "gpkorea.com",
-    "coverage": 1
-   },
-   {
-    "title": "중국차 누가 사냐더니 BYD 4위⋯ 현대차·기아 내년 반격 신차는",
-    "link": "https://www.viva100.com/article/20261227500116",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NUxUTUtLRVFiS0VTNDhPWnpjdWFvVHhJakRndHdPTVdpNENGU3NINlRFUUhheC1abXJLTElIbWZPbUctX0N4Y0pXMHhkNVExcTFwNVY1Z08yQQ?oc=5",
-    "source": "브릿지경제",
-    "published": "2026-12-27T09:39:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "BYD",
-     "현대차",
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "viva100.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111549",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
-    "source": "더구루",
-    "published": "2026-12-27T09:17:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "도요타",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "E-Class 신차 견적내기",
-    "link": "https://auto.danawa.com/m/newcar/estimate?Model=4516&Trims=99492&Conf=",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sVHhmRDU1YXlMUFMtUUw5TjVxSWVtNlhkbVplUGtqUTdlUGotMFJGdXUzYzJwQWppbUdBbHQwYzdOczQxRHpyU2xFbkR0dXcwODVBTlNXMjdRTGs4QmJHRFhLRTFQWFB5S3pYMnhFa3JkRGVQV1o4Ykdn?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-27T07:06:16+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는",
-    "link": "https://www.yna.co.kr/view/AKR20261224116400003",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSlBPS0w3QUxza0xLYnc1RlVHN21YdHR1bnhXZ2VpWHg3MXNka0Q5VkdjS2hGQjRVZVNiVllueW5idHFsTmVYNklOSlNaajNDbDZJSGZFdl9XODTSAWBBVV95cUxNd29Fczk5c1hVQ1B6eXZyVHYtS3c3QXR2OXlsSzdkTFdHbV9zcDgzdjRrWDRlTlpwQy1xU1l6dEx1NXNBUHo4YS1kcWQweGdya3RVa1N5MHJ3Rk1pYUt1Zko?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-27T07:01:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "yna.co.kr",
-    "coverage": 2
-   },
-   {
-    "title": "[현대코퍼레이션50년-26]자동차부품 수출과 일본 시장 개척 선두에 서다",
-    "link": "https://www.thebigdata.co.kr/view.php?ud=202612270238448721570d99e4c8_23",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pZE55RnNhMUhGLXNPRUJ6Vm1LM1dwTDBJVzJFZVZmYXcyRmxiYU5SX29iWlVVQnhoa3RpaElLY1ZNNlh5WGROWDR3VXhYbGJaV3FMRnNGRmN2empxZGpjX0FCZGF2TXRwVFZvVzV3OWlkQ2Y3NlhnQXhfUFU?oc=5",
-    "source": "빅데이터뉴스",
-    "published": "2026-12-27T07:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "thebigdata.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122617133196130c8c1c064d_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZ2MXhqX3preGZaWXhOcDBFbUtDUHk1bEJYdnZPMmtWWWtjMkJrc0V6VFdPNUwyN1dybTRuN3VIOFJ3M0hTaUp1bjYzT0htMUxHYkRkeXVTbG9tbDF4RFVCMXZPR0RDeTBNYkcwT0FHTlladjhsSFo0WEUxUzhodHVn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-27T06:05:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "g-enews.com",
     "coverage": 1
    },
    {
@@ -147,6 +144,38 @@
   ],
   "global": [
    {
+    "title": "Japan automakers double lineup of foreign-built cars sold at home",
+    "link": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTBDX20wSURmNTktRTNjM3RONWZoZVpjMjFLdnVWbDRzOW5Sb20tSzJFY2ZOU3ptZTQ4LWtaeVRxVEV6ZmdZOVFQRXJPdUM4bFBIR0hkWk5MZ1RTNkE5Z1VYX0FQX0U4R1dmYnhCRmFyVjZBc2hvc2o0LTYxV1JYMFBLZXZ0U3pJMjQxdkwzdDdGeE1ReVlwc0VLR0t2dDRYSUE0aVdSRnlyVWhGQWpB?oc=5",
+    "source": "Nikkei Asia",
+    "published": "2026-12-27T15:40:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "일본 자동차 제조사, 국내에서 판매되는 외제차 라인업 2배로 늘어",
+    "translated": true,
+    "summary_ko": "도쿄 -- 일본 자동차 제조사들이 해외에서 생산하는 자동차 수입을 급격히 늘리고 있으며, 2026년 모델 수는 전년 대비 두 배로 늘어나 사상 최대인 26개 모델이 될 것으로 예상됩니다.",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "asia.nikkei.com",
+    "coverage": 1
+   },
+   {
+    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pSFBXVmgybVlPUnNqekZ4U0F6NmFCc3NLd2tTLVhFVDhiSVp3ZmZxR2ZTb3d5aE5jSnAzdWFrem9obk85NGk0dWlvd2lSSVB0b01ScFI0aGZHQTl6X2VIdTJGSWFiZXZpaHE3WDBtODlnMnlCMk9Tak1JQkFRUQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-27T15:00:01+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국의 유사 자동차가 서구 자동차 제조업체를 두 가지 전선에서 싸우게 만들고 있습니다.",
+    "translated": true,
+    "summary_ko": "BYD가 랜드로버 디펜더의 영국 디자인 권리에 도전하고 있고, 이보크와 닮은 체리의 재쿠 7이 영국 신차 차트 1위를 차지했다.",
+    "companies": [],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
+   {
     "title": "Automaker CVCs are quietly taking their seats at the investment table, who is churning out IPOs in batches?",
     "link": "https://eu.36kr.com/en/p/4129807893505801",
     "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RTUdPU3RJQURWam1WckxFMm5JTFY4SjJaZDUtazFzQ2FYd3pPd0hoWlM2OXMzbDVpamNoUUs2djlncS1pWnN1TERLREpqbkNfVG5B?oc=5",
@@ -157,14 +186,33 @@
     "title_ko": "자동차 제조사 CVC, IPO 대량 출시로 투자 테이블 확장",
     "translated": true,
     "summary_ko": "산업 체인 리더의 명백한 자본 전략: 글로벌 산업 체인의 선두 기업을 위한 완전한 가치 체인 경쟁력, 산업 생태계 통합 및 지속 가능한 성장 리더십을 촉진하는 투명한 자본 레이아웃, 지배적인 시장 확장 전략 및 개방형 공동 투자 전략 공개",
-    "companies": [],
-    "topic": null,
-    "domain": "eu.36kr.com",
-    "coverage": 2,
     "points": [
      "SAIC 파벌은 1년에 10개의 IPO를 통해 반도체 투자에 집중했다.",
      "GAC Capital은 반도체 분야에 사전 수요 전략으로 투자하며 기술 생태계를 구축했다."
-    ]
+    ],
+    "companies": [
+     "SAIC",
+     "GAC"
+    ],
+    "topic": "신차·제품",
+    "domain": "eu.36kr.com",
+    "coverage": 2
+   },
+   {
+    "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+    "link": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaEtPdlFyWGphM2xqeFZuRnlaUGZadUhMaThKaEdTZGNFdlM3bTF6eTlKVFVGNW5oUUxvOTdnNDc0bUFHREx0c0hsc21BRzBhOEY3dFhmWHlHdFEyel9VTlJlZlluLXlyMXR3?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-27T07:13:23+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "1,000마일의 겨울 도로 여행에 얼마나 많은 충전 시간이 필요합니까? 그다지 많지는 않은 것 같습니다.",
+    "translated": true,
+    "summary_ko": "새로운 BMW i3 겨울 도로 여행 테스트는 한 가지 사실을 입증합니다. 최고의 최신 EV는 도로 여행을 문제가 되지 않게 만든다는 것입니다.",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "China's cheap EVs are squeezing automakers 'like a vice grip' — now competitors are having to team up to try and cope",
@@ -211,26 +259,6 @@
     "topic": "전기차·배터리",
     "domain": "motor1.com",
     "coverage": 1
-   },
-   {
-    "title": "A Used Polestar 2 Might Be The Best EV Deal Available Right Now",
-    "link": "https://insideevs.com/news/819823/polestar-used-car-buy-good/",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUNDZZTkpvWGNKRTBZRlg1VnVVckVUcS1zTV9ld19YM0FxZUM4SnduWkFnc3g4NVRSeUtaejdTcVB4Q3VtMjNrWHFMNjlybHRLdlUyOHhFcXF2UmlXZkRRemJYbVFZTUkzNi1xQk5n?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-27T02:14:25+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중고 폴스타 2, 현재 최고 EV 가격 경쟁력 보여",
-    "translated": true,
-    "summary_ko": "더 높은 마일의 예는 $14,000의 적은 비용으로 구입할 수 있습니다. 폴스타가 미국 시장에서 철수한 것을 고려하더라도 이는 대단한 일이다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "중고 폴스타 2는 14,000달러에 고마일 차량을 구입할 수 있다.",
-     "폴스타가 미국 시장에서 철수했음에도 가격 경쟁력이 높다."
-    ]
    },
    {
     "title": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
@@ -298,49 +326,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "theverge.com",
-    "coverage": 1
-   },
-   {
-    "title": "Carmakers Are Breaking up With Their Rear Badges",
-    "link": "https://www.businessinsider.com/carmakers-are-breaking-up-with-their-rear-badges-2026-12",
-    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXJwcGthR0VsMVMxMFB3NlczVzlqUUJub3B5RnBFVUZiYWE5eUhTYk8yd0FRZkV4MnJnMnZFSDdqOHUwQlJfbDJkbkxLUHo0WDVvQmVpcWpqblRPSGdKQUtNVEF3b2ZPNGZTSzhZQzAxdHlkUmduQWwwNlhCQlczTzlJdmdGcGNxaDJMZHhZTXVTdw?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-26T18:43:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "자동차 제조사, 후면 배지 사용 줄여가며 디자인 변화",
-    "translated": true,
-    "summary_ko": "우리는 319대의 차량 백엔드를 검토한 결과 거의 절반에 눈에 띄는 워드마크가 있는 것을 발견했습니다. 전통적인 배지도 사라지고 있습니다.",
-    "points": [
-     "2027년 모델 자동차 중 22.6%는 후면에 배지 없이 제조사 이름을 표시했다.",
-     "폭스바겐과 메르세데스-벤츠는 여전히 배지를 사용하고 있다."
-    ],
-    "companies": [
-     "폭스바겐",
-     "벤츠"
-    ],
-    "topic": "신차·제품",
-    "domain": "businessinsider.com",
-    "coverage": 2
-   },
-   {
-    "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
-    "link": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
-    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbzFqWENjM2ZkN1ZVNEdJR3JfOHVaV2ctR0tPeWVVTnBPU1E2WGh4cm1zUEh1b0VJaFF3eGxmNk1iUG55MDlDZG45dlA2Y0hqS0JYX0ExOFh1MG1EOWxpNlZ1OVZfY3pIUHR6bW1kdE9pMG95Y0NLMmd3?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-26T05:46:43+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국 자동차 사장, 일본·유럽 기술 우위 지적",
-    "translated": true,
-    "summary_ko": "호주의 새로운 중국 자동차 브랜드 대표에 따르면 일본과 유럽은 기술 면에서 앞서가고 있다고 합니다.",
-    "points": [
-     "중국 자동차 브랜드 대표가 일본과 유럽의 기술 우위를 인정했다.",
-     "호주에서 활동하는 중국 자동차 회사가 기술 경쟁에서 뒤처진다고 분석했다."
-    ],
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "motor1.com",
     "coverage": 1
    },
    {
