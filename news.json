@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T10:50:48.710088+09:00",
+ "updated": "2026-12-28T11:25:25.792842+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[연말기획/BYD 1년①] BYD 수입차 4위 이끈 40대",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10555",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZ0VjcGNHTDVLSWpHSzBqS0JfN1ZOb1VDT2haMVQ0ZlNVNDQ5amJkZTdQOVNNM1hqVmJrbEJlMERxUmg2VkZybEplbC1jLVM5eWh3NXZfc0xjWEN3ejdCS3paSmJpbXpE?oc=5",
+    "source": "자본시장뉴스",
+    "published": "2026-12-28T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
+    "topic": null,
+    "domain": "jabon.co.kr",
+    "coverage": 1
+   },
    {
     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
     "link": "https://www.yna.co.kr/view/AKR20261228037900017",
@@ -14,21 +29,6 @@
     "topic": "자율주행·SW",
     "domain": "yna.co.kr",
     "coverage": 17
-   },
-   {
-    "title": "미국 시장서 사라지는 ‘2만달러 미만’ 신차…현대·기아차 기회될까",
-    "link": "https://m.segye.com/ampView/20261228502503",
-    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5aHI5MEhrd2FxS3M2S0drNXV5QW5pUUJkdDgzUm9mV1MwblBtVTlnMS1vYUVnT3Fnd3UzdXRvS0JheUVEaTVKZS1ZTTFBU3c0T05wZg?oc=5",
-    "source": "세계일보",
-    "published": "2026-12-28T08:58:07+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "신차·제품",
-    "domain": "m.segye.com",
-    "coverage": 1
    },
    {
     "title": "\"현대차·기아, 하이브리드 인기에 로봇 상용화…내년부터 실적 회복 기대\"",
@@ -75,7 +75,7 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 19
+    "coverage": 20
    },
    {
     "title": "﻿[2026 산업결산-자동차] 관세 충격 딛는 K자동차…하이브리드가 버팀목",
@@ -152,68 +152,39 @@
   ],
   "global": [
    {
-    "title": "Hyundai Motor Group Leads Global Automakers in 2026 IIHS Safety Awards for Third Straight Year",
-    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284724",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gd3oyeHNRUjhCMkg3Tnpod1lmWUhHRnlRWGduYVYzMUs2Q2lJVGhKcFdGSkpQdnBMWDRRaEd1enVTaEZrbGxVZWRGOHdpakNNNndRNGl5N2VzLVNBbHZtZWtualMyMVJuV3lWTXlmMkhfdC1X?oc=5",
-    "source": "Businesskorea",
-    "published": "2026-12-28T10:13:52+09:00",
+    "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+    "link": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXRxQWd0aHBkTXZjWGNTa0daV05HRUFvVWxyZGFsb2JUNmlramw3ckx4Y3k1bjZmTzNDRmRjclFkTU5WeVg2Zjhpcm9MblRia3FadzV5d3BzaGRpQ001OEE3VTN5LWUtM3RIRTNUWUJXcFNpZnowMElNOGZoUnFVRW9QVC1DSTZEX2FFY0JKcjQ4TWItb2tuTUtB?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-28T06:53:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대차그룹, 2026 IIHS 안전 어워드 3년 연속 1위",
+    "title_ko": "새로운 BMW 전기 M3가 BMW M4 GT4보다 빠른 것으로 입증되었습니다. [동영상]",
     "translated": true,
-    "summary_ko": "현대자동차그룹이 미국의 권위 있는 자동차 안전 평가에서 글로벌 자동차 제조사 중 가장 높은 순위를 3년 연속 획득했습니다. 가혹한 평가에도 불구하고…",
+    "summary_ko": "순수 전기 BMW M3가 생산, 테스트 및 놀림을 향해 나아가고 있습니다! – 일정은 그대로 유지됩니다…",
     "companies": [
-     "현대차",
-     "현대차그룹"
+     "BMW"
     ],
-    "topic": null,
-    "domain": "businesskorea.co.kr",
-    "coverage": 2,
-    "points": [
-     "현대차그룹이 2026년 IIHS 평가에서 18개 모델이 톱 세이프티 픽 수상해 3년 연속 1위를 기록했다.",
-     "IIHS는 더 엄격한 기준으로 전방 충돌 방지 시스템 장착 차량만 수상 자격을 부여했다."
-    ]
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
-    "title": "60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms",
-    "link": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
-    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUZ6aFN1eVNhZTVGQ1N4UGpacmw5TW9OdFBnZWVWNXB2LUh0UUVOYm5GaDNtcmFicFV2bXRsdUVnYk5ZbHZ4V3BwTTlnLTVvMUk4MHBVUkY5OUpLV0tOMlVWX3B1cXdlemNWYVQ2clhOYURGT1FZc3lVMm0zaUhvQnZuYzNRLTRDRHNFMkxpYzhyNGFOc3hIR1JUbGR1Vkppbk9UNjRSRTlnb3MxbUtVUTFBZVozUDgteVBCeEg0RQ?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-28T09:30:14+09:00",
+    "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+    "link": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmE1UXRFU2NsLXdicDUzTHA4M0JpN3A4TGMtY2tVTTlEYmlJZk9MUDBtQnlBOUpCd3V5SVRTTC1JWUQ5UWxST0FMZExteE1aT3RnOEtUNjMtRG1yc1BicGFkV0JfYWFvdGd6YV8yZDNnZlFZNFNZeDNXUFpuVUYya21zbkNIMVB5ZWV6ZXQtdmZ6QmpZX1RaYkVxRTV6QQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-28T01:36:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 세계 최대 EV 제조사로 성장",
+    "title_ko": "BYD, 중국의 가장 추운 고속도로에 1,500kW 플래시 충전 제공",
     "translated": true,
-    "summary_ko": "세계에서 가장 인기 있는 EV 중 하나는 관세와 제한으로 인해 미국에서는 구입할 수 없습니다. 60분은 미국 운전자들이 무엇을 놓치고 있는지 알아보기 위해 중국으로 향했습니다.",
+    "summary_ko": "BYD는 중국의 가장 가혹한 추운 날씨 고속도로 중 하나를 따라 3,000번째 고속도로 플래시 충전소를 개설하여 또 다른 주요…",
     "companies": [
      "BYD"
     ],
     "topic": "전기차·배터리",
-    "domain": "cbsnews.com",
-    "coverage": 1,
-    "points": [
-     "BYD는 지난해 전 세계적으로 460만 대의 자동차를 판매하며 세계 최대의 EV 제조사가 되었다.",
-     "BYD Seagull의 가격은 1만 달러로, 가족용 차량으로서 경쟁력 있는 가격을 제공한다."
-    ]
-   },
-   {
-    "title": "Innoviz Lowers 2026 Revenue Guidance After Automaker Delays Production",
-    "link": "https://primexbt.com/news/innoviz-lowers-2026-revenue-guidance-after-automaker-delays-production/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnl1NW1uQkxTQXhSaV9Ha3NHbUlVQkhWTXBmbzJrY1VlYklfSEI1QlRCZmluOUZsemVBd3lsdkZaOElLZnFjejZUdkZBOUFtNzVuaDBlaXRqWlhNUVk1XzJ4SHhKVENrYjZsQnFETU9qVnJBZmFNN0cxeE96bVNxN0dlQ3U3Ny0xVlJrRlV2a0lJaGR4bHlYS0xINGJwZw?oc=5",
-    "source": "PrimeXBT",
-    "published": "2026-12-28T06:02:16+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "이노비즈, 자동차 고객 생산 지연으로 2026년 매출 하향",
-    "translated": true,
-    "summary_ko": "이노비즈는 자동차 제조사가 생산 개시를 2027년으로 추진함에 따라 퍼시즈를 통해 고가 방산 판매에 기대고 있다.",
-    "points": [
-     "이노비즈는 자동차 고객의 생산 지연으로 2026년 매출을 4,400만~4,600만 달러로 낮췄다.",
-     "국방 분야로 사업 확장하며 2026년 4분기 약 20% 인력 감축을 발표했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "primexbt.com",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -325,6 +296,22 @@
     "coverage": 1
    },
    {
+    "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini",
+    "link": "https://www.motor1.com/news/819892/polestar-4-gemini-custom-actions/",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-27T16:40:16+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Polestar 4, Google Gemini를 통해 32가지 기능을 핸즈프리로 제어 가능",
+    "translated": true,
+    "summary_ko": "운전자는 Polestar 4에서 32개의 Gemini 기반 음성 명령을 사용하여 운전 모드, 실내 편의성, 안전 경고 및 충전 설정을 조정할 수 있습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "motor1.com",
+    "coverage": 1
+   },
+   {
     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
     "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
     "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pSFBXVmgybVlPUnNqekZ4U0F6NmFCc3NLd2tTLVhFVDhiSVp3ZmZxR2ZTb3d5aE5jSnAzdWFrem9obk85NGk0dWlvd2lSSVB0b01ScFI0aGZHQTl6X2VIdTJGSWFiZXZpaHE3WDBtODlnMnlCMk9Tak1JQkFRUQ?oc=5",
@@ -372,7 +359,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "automaker OR carmaker: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
