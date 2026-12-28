@@ -159,7 +159,7 @@
     "published": "2026-12-28T10:13:52+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대자동차그룹, 2026 IIHS 안전 어워드에서 3년 연속 글로벌 자동차 제조사 1위",
+    "title_ko": "현대차그룹, 2026 IIHS 안전 어워드 3년 연속 1위",
     "translated": true,
     "summary_ko": "현대자동차그룹이 미국의 권위 있는 자동차 안전 평가에서 글로벌 자동차 제조사 중 가장 높은 순위를 3년 연속 획득했습니다. 가혹한 평가에도 불구하고…",
     "companies": [
@@ -168,7 +168,11 @@
     ],
     "topic": null,
     "domain": "businesskorea.co.kr",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "현대차그룹이 2026년 IIHS 평가에서 18개 모델이 톱 세이프티 픽 수상해 3년 연속 1위를 기록했다.",
+     "IIHS는 더 엄격한 기준으로 전방 충돌 방지 시스템 장착 차량만 수상 자격을 부여했다."
+    ]
    },
    {
     "title": "60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms",
@@ -178,7 +182,7 @@
     "published": "2026-12-28T09:30:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "60분 대본: 세계 최고의 EV 생산업체인 BYD는 중국 이외 지역의 자동차 제조업체들에 경고를 보내고 있습니다.",
+    "title_ko": "BYD, 세계 최대 EV 제조사로 성장",
     "translated": true,
     "summary_ko": "세계에서 가장 인기 있는 EV 중 하나는 관세와 제한으로 인해 미국에서는 구입할 수 없습니다. 60분은 미국 운전자들이 무엇을 놓치고 있는지 알아보기 위해 중국으로 향했습니다.",
     "companies": [
@@ -186,7 +190,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "cbsnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 지난해 전 세계적으로 460만 대의 자동차를 판매하며 세계 최대의 EV 제조사가 되었다.",
+     "BYD Seagull의 가격은 1만 달러로, 가족용 차량으로서 경쟁력 있는 가격을 제공한다."
+    ]
    },
    {
     "title": "Innoviz Lowers 2026 Revenue Guidance After Automaker Delays Production",
