@@ -1,7 +1,110 @@
 {
- "updated": "2026-12-28T06:42:38.996248+09:00",
+ "updated": "2026-12-28T10:50:48.710088+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+    "link": "https://www.yna.co.kr/view/AKR20261228037900017",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LbjRNN2hNeHJOTGVEVU1uM3oyOGdPSmQyYlIzX2FjdzBwMXJlM1pCM2Q1WkZVR1JVMWxhU2hkRnB1ZnpJSEdqbzYyaGpPeGl4VHIwRnNYSDRtbkHSAWBBVV95cUxNWDZUd2NBUjFpc1ZveEZUVngxdEpzOWNHclNNTTRUWlNwUW5lTmNoSkxnWXpuM3N3ZF9faVF5a0E0cm9uSjFhSkpwdDZNS19MYlFxRERHRlhqWWlLV0oxdnU?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-28T09:56:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "yna.co.kr",
+    "coverage": 17
+   },
+   {
+    "title": "미국 시장서 사라지는 ‘2만달러 미만’ 신차…현대·기아차 기회될까",
+    "link": "https://m.segye.com/ampView/20261228502503",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5aHI5MEhrd2FxS3M2S0drNXV5QW5pUUJkdDgzUm9mV1MwblBtVTlnMS1vYUVnT3Fnd3UzdXRvS0JheUVEaTVKZS1ZTTFBU3c0T05wZg?oc=5",
+    "source": "세계일보",
+    "published": "2026-12-28T08:58:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "m.segye.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"현대차·기아, 하이브리드 인기에 로봇 상용화…내년부터 실적 회복 기대\"",
+    "link": "https://www.hankyung.com/article/202612284782i",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CcGlsN2hQZFRWdmZudjZZWGJyajY0SHdOcFhHRGlrVTBLMEprV1NyQ29NMlJUY2FKUkFKeG1TTlBCYmRFdjBiVUhpY0daMzYwYUpLR3ZRRkc1QQ?oc=5",
+    "source": "한국경제",
+    "published": "2026-12-28T08:42:39+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "실적·판매",
+    "domain": "hankyung.com",
+    "coverage": 1
+   },
+   {
+    "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
+    "link": "https://www.yna.co.kr/view/AKR20261228023300008",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nRUVzRDE5a1RxTHdJYnc4NzJNcjkxV0hGQXZhZ0w0RXZNMkxwUlBGY2cxMjlRWTRuaEtET3FXaS1qRDdtUWxlVW9ISE85TGJiYmYzQkdueEJRSm_SAWBBVV95cUxPT19sc3ItWGVWUFVBalFEbWJINTNVUHJYdUZ0MHNWbGhiZkszZ2lJRnl2NUt6WThVU1dzSFRxbFJhaWtPbUFSRHRFRExXNVQtS0x4QUY3LWVnNzJFbWg2eVQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-28T08:37:53+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 3년 연속 美 IIHS 톱 세이프티 어워즈 최다 수상",
+    "link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-iihs-top-safety-pick-awards-most-wins",
+    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RQR1hPMmJqeEw3UHM2NnhnSmhTbldOSUlCUF9QWWlkU01RUlczNGRIRjlZY2Y4SmE0TllaN3BXemdaY001eGZBUGhLWGlDTGNEUjVyOEMtSUtybVFNM2g5dmNhUGNIbkg4aFVVa2JSbWpfOUZjcUJBSWFMTS1qWGNKQkNUal8wcnhSNjc2QUxHY2lsZXBDM2NPWGd1SFo3?oc=5",
+    "source": "Hyundai Motor Group",
+    "published": "2026-12-28T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "hyundaimotorgroup.com",
+    "coverage": 19
+   },
+   {
+    "title": "﻿[2026 산업결산-자동차] 관세 충격 딛는 K자동차…하이브리드가 버팀목",
+    "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372865",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xZXZUaFYzcExVejUwZTUxRjhDNHNIaXRpOEJ0NHNrME5LRWVabVNXLTQ3Z0hCNW9TdVdKTld4cVQ4di1iT0NYdUpSdHZlTUdTdEVJQ3hIWnVCNDU2QUIxMG1ueFpZYTVQZ0HSAW5BVV95cUxPNFlzX1ZHWlJZY3lMQTZmMjR0Y29oRmh5TnlRaEN4aUFMS29BUElwbXZ0RGJVTUUycnZlRHFuYVVTRUp6ajI0U0E1eE02bDBTUkJabktXUjRRcElYM3QzVEdmcjducE9QRm1BRllwZw?oc=5",
+    "source": "파이낸셜투데이",
+    "published": "2026-12-28T07:25:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "ftoday.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[오늘의 경제뉴스] 현대차 해외 생산 확대…국내 자동차 부품업계 일감 '비상'",
+    "link": "https://www.newsverse.kr/news/articleView.html?idxno=12393",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZjhLQWJRc1pURFpsdDFJWVFQT0lXbVZLelF1WjAxZFYtU3BFakJ5dUtSMU1VbkJsdU13TXZocU1zdWNtZTdVUVhNRVhySVhnSGZHMG95alBuRW5fbVI1UEpHU1JiV1lWX2fSAW5BVV95cUxOMXl0VklfMUpfLTYtS0xmQno2bnMzOHkzdzJEM3czMURlSHdLOVJ5N0tIZTNjUWh0SUJiZmd1OWZWcGplMFFHZTNqclhmcEJxX0piNlVYMWpLYkxLaGdmcGt6SXlaTXpLYWx6U3k5UQ?oc=5",
+    "source": "뉴스버스",
+    "published": "2026-12-28T06:50:22+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "생산·공장",
+    "domain": "newsverse.kr",
+    "coverage": 1
+   },
    {
     "title": "[2027 K-자동차, 성장의 해법] ① 중국차 해외 생산 560만대 시대…현대차·기아 '현지화'가 승부처",
     "link": "https://www.newspim.com/news/view/20261223000983",
@@ -16,22 +119,6 @@
     ],
     "topic": "생산·공장",
     "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
-    "title": "웨이모, 현대차 아이오닉5 자율주행 시험…중국산 로보택시 대체할까 [오토노머스 크로니클]",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271414403810883",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wS25md0syZFo1MGkzSDl2VkQtT1RZSnJlSGhUdkR6T0RnQ3FVXzZtRjhrbWQ2UF9TUTFqaGtkcU90MDY1WGQwdnVZM0M1dUdacklReGI1U1dBXzVIdTJqRUJwcXpHQlRXb190VUpJU3dGUVky?oc=5",
-    "source": "대한경제",
-    "published": "2026-12-28T05:00:11+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "웨이모",
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "dnews.co.kr",
     "coverage": 2
    },
    {
@@ -50,52 +137,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
-    "link": "https://www.daily25news.com/news/articleView.html?idxno=10858",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
-    "source": "데일리25",
-    "published": "2026-12-28T04:45:39+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "엔비디아"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "daily25news.com",
-    "coverage": 1
-   },
-   {
-    "title": "[한국차 유럽 경쟁력의 이면②] 기아, 유럽 판매 증가분 92%가 EU에 쏠렸다",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026122718021386339a1f309431_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHVhYnRib2xDbW91OEpYSmdOVDg2N0w0TlRKdENIek52NVdGSkc5YVBWSmJQejdNQnJQbXc1Qndsbzg4emhHeTN6MHNGci1sNG5GcGlKdXJGbDVlUXRDVVVadi0wT1ZhRnBTbGdKVi1pNWtsdlhBa0NGNXluYTh2aVpn?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-28T03:00:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": "정책·규제",
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "美 테슬라, 완전 자율주행차 ‘사이버캡’ 첫 개인 고객 인도",
-    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50291",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nVU9FYUZsZzFiR1A0QW1YUlM0YVV1TVhPdW1ZUUhLUUFnT1V1R2djNmYwSElpXzV1UTd6OEJSZ20zSHZhV0NwdktCUFpZYlBhWEVtendFSXFyWmJxWWlrNnJ4Y0oyQ2MyZWFmXw?oc=5",
-    "source": "로봇신문",
-    "published": "2026-12-28T02:23:50+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "irobotnews.com",
-    "coverage": 1
-   },
-   {
     "title": "내년 코나·스포티지 신차 출격… 젊은 층 ‘첫차 수요’ 선점 나선다",
     "link": "https://www.chosun.com/economy/auto/2026/12/28/O4PKW46GOFAVVIG3FVEMT4RC6M/",
     "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNTNmZGl6WnpaSzExV0lTYWVYaFZiNHVkZ05JcG5vQW4yeXZTV1BXQWVLdWFkdkMzN191RDM3cEJUbXRkbTVjbk9SWkVfMjdUdHl4bklUN2pRNElsZEQ1UW0zY3pOMjhaQ2VvdG1Xb2MyaHFKU1dseGNGSUxlTkk?oc=5",
@@ -107,48 +148,46 @@
     "topic": "신차·제품",
     "domain": "chosun.com",
     "coverage": 1
-   },
-   {
-    "title": "수입 전기차 공세에 국산차 ‘주춤’…연말 신차 효과로 반등 채비",
-    "link": "https://m.yeongnam.com/view.php?key=20261227022228137",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5Zk1FQm5wQzd3WmhXNEZ1cW9BZ291YkszcU8tWDY4OXRjOVZiN21JRC1DQU10TUpJMUduMF9ndUdBOXRFU1d4aHpucllURGcyR3FDU19MaFRaRHJHTHhra29YQQ?oc=5",
-    "source": "영남일보",
-    "published": "2026-12-27T17:42:36+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "m.yeongnam.com",
-    "coverage": 1
-   },
-   {
-    "title": "[친절한 경제] 중국 전자업계 이익률, 자동차의 2.2배…1년 만에 역전",
-    "link": "https://www.standingout.kr/news/articleView.html?idxno=2279",
-    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycHlLblVpTWRSUjNCOVRmOVdTWENJa09oYlJrZU5oQXRJQmtGQ1JnSE44MkxXckVOZHlTV3JOUms1S1N0dW5mbDR1Mnp0QnpSbXJBZkN2WlJGaDJrRnowTV9GRldWcnRjTVlJ?oc=5",
-    "source": "https://www.standingout.kr/",
-    "published": "2026-12-27T17:24:34+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "standingout.kr",
-    "coverage": 1
-   },
-   {
-    "title": "'관세·중국·전동화 삼중고' 북미 자동차 업계 자신감 2년 만에 최저",
-    "link": "https://auto.danawa.com/news/all/6034357?page=346",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZDlvRm9NZmdoVFBpdVdTZFlrSlJmSURnb3VuRXNJWkZieDNaSnBCMExYc3RxaFFsUWF4d1ZnbGl3M2NNcXI0TGhpVUVSUTVaR1doNjdGcWthUENUZ0E?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-26T17:21:27+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "auto.danawa.com",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Hyundai Motor Group Leads Global Automakers in 2026 IIHS Safety Awards for Third Straight Year",
+    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284724",
+    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gd3oyeHNRUjhCMkg3Tnpod1lmWUhHRnlRWGduYVYzMUs2Q2lJVGhKcFdGSkpQdnBMWDRRaEd1enVTaEZrbGxVZWRGOHdpakNNNndRNGl5N2VzLVNBbHZtZWtualMyMVJuV3lWTXlmMkhfdC1X?oc=5",
+    "source": "Businesskorea",
+    "published": "2026-12-28T10:13:52+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "현대자동차그룹, 2026 IIHS 안전 어워드에서 3년 연속 글로벌 자동차 제조사 1위",
+    "translated": true,
+    "summary_ko": "현대자동차그룹이 미국의 권위 있는 자동차 안전 평가에서 글로벌 자동차 제조사 중 가장 높은 순위를 3년 연속 획득했습니다. 가혹한 평가에도 불구하고…",
+    "companies": [
+     "현대차",
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "businesskorea.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms",
+    "link": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
+    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUZ6aFN1eVNhZTVGQ1N4UGpacmw5TW9OdFBnZWVWNXB2LUh0UUVOYm5GaDNtcmFicFV2bXRsdUVnYk5ZbHZ4V3BwTTlnLTVvMUk4MHBVUkY5OUpLV0tOMlVWX3B1cXdlemNWYVQ2clhOYURGT1FZc3lVMm0zaUhvQnZuYzNRLTRDRHNFMkxpYzhyNGFOc3hIR1JUbGR1Vkppbk9UNjRSRTlnb3MxbUtVUTFBZVozUDgteVBCeEg0RQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-28T09:30:14+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "60분 대본: 세계 최고의 EV 생산업체인 BYD는 중국 이외 지역의 자동차 제조업체들에 경고를 보내고 있습니다.",
+    "translated": true,
+    "summary_ko": "세계에서 가장 인기 있는 EV 중 하나는 관세와 제한으로 인해 미국에서는 구입할 수 없습니다. 60분은 미국 운전자들이 무엇을 놓치고 있는지 알아보기 위해 중국으로 향했습니다.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "cbsnews.com",
+    "coverage": 1
+   },
    {
     "title": "Innoviz Lowers 2026 Revenue Guidance After Automaker Delays Production",
     "link": "https://primexbt.com/news/innoviz-lowers-2026-revenue-guidance-after-automaker-delays-production/",
@@ -160,34 +199,14 @@
     "title_ko": "이노비즈, 자동차 고객 생산 지연으로 2026년 매출 하향",
     "translated": true,
     "summary_ko": "이노비즈는 자동차 제조사가 생산 개시를 2027년으로 추진함에 따라 퍼시즈를 통해 고가 방산 판매에 기대고 있다.",
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "primexbt.com",
-    "coverage": 1,
     "points": [
      "이노비즈는 자동차 고객의 생산 지연으로 2026년 매출을 4,400만~4,600만 달러로 낮췄다.",
      "국방 분야로 사업 확장하며 2026년 4분기 약 20% 인력 감축을 발표했다."
-    ]
-   },
-   {
-    "title": "Expert reveals why car companies are ‘notoriously bad’ investments but says there’s one automaker that’s simply different",
-    "link": "https://supercarblondie.com/car-investment-tips-stocks-toby-newbatt/",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RVXBYekNKS3plcnhEcTNkR0ttTFNVQnNubzlLci1UWi1RaVpnaVJrQ2JHY0tfUWJldDVISXFIUWg5MXRENFFXS21uRjF5RHMxVDM1YUlFM29PTjlRSjVHZFpMZzhoc25PcDVBZWliRk9oV0F0Rkk4?oc=5",
-    "source": "supercarblondie.com",
-    "published": "2026-12-28T03:15:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "자동차 회사 투자 위험과 예외 사례",
-    "translated": true,
-    "summary_ko": "이 전문가는 자동차 제조업체가 투자에 '악명 높다'고 말했지만, 그 규칙에서 예외인 한 회사가 있습니다.",
+    ],
     "companies": [],
-    "topic": "신차·제품",
-    "domain": "supercarblondie.com",
-    "coverage": 1,
-    "points": [
-     "자동차 회사 주가는 사업 성과와 별개로 변동하며 투자 위험이 크다.",
-     "페라리는 럭셔리 브랜드로 평가되며 주가가 높은 반면, 포드는 손실을 기록하고 있다."
-    ]
+    "topic": "실적·판매",
+    "domain": "primexbt.com",
+    "coverage": 1
    },
    {
     "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
@@ -200,16 +219,16 @@
     "title_ko": "4Gen, 20대 볼보 전기 세미 트럭 도입",
     "translated": true,
     "summary_ko": "많은 미국 트럭 운송 회사는 다른 사람이 대규모로 세미 트럭을 배송하기 시작할 때까지 계속 기다리고 있지만…",
+    "points": [
+     "4Gen Logistics, 롱비치 항구에 20대 볼보 VNR Electric 세미 트럭 도입했다.",
+     "항구 내 30개 충전소와 10개 1.2MW 충전기로 24시간 무공해 운영 가능하다."
+    ],
     "companies": [
      "볼보"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "4Gen Logistics, 롱비치 항구에 20대 볼보 VNR Electric 세미 트럭 도입했다.",
-     "항구 내 30개 충전소와 10개 1.2MW 충전기로 24시간 무공해 운영 가능하다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
@@ -222,14 +241,14 @@
     "title_ko": "지멘스, 하이브리드 기관차로 화물 운송 효율 높인다",
     "translated": true,
     "summary_ko": "머리 위의 전차선 전력으로 작동하고 디젤 발전기로 원활하게 전환하도록 설계된 강력한 전기 구동 모터를 갖추고 있습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1,
     "points": [
      "지멘스가 개발한 Vectron X 듀얼 모드 기관차는 전기와 디젤을 병행해 사용해 화물 운송 효율을 높인다.",
      "유럽 주요 물류 회사가 60대를 주문하며 2028년에 첫 배송을 예정하고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 1
    },
    {
     "title": "Toyota Wants To Build 10 Million Cars In 2027, More Than Half Will Be Hybrids",
@@ -251,26 +270,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "5 American Automakers That Built Tanks During The World Wars",
-    "link": "https://carbuzz.com/american-automakers-built-tanks/",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ReFFKV0F3QjdBUFFFb2hic00xMnd2VEJPbkdiWnNJOWNsYlVTbk56LThGdGhaMHBIcFNSQnBWLUU3bTBKRlRENFB0TnBOLUVmQVl5LUdFajR0MzZZR2hqVkhB?oc=5",
-    "source": "CarBuzz",
-    "published": "2026-12-27T21:01:11+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "미국 자동차 회사가 세계대전 중 탱크 개발에 참여",
-    "translated": true,
-    "summary_ko": "자동차 제조업체가 항상 도로용 자동차 생산에만 집착하는 것은 아닙니다. 때로는 제조업체가 전투 탱크 제작, 설계 및 전력 공급에 참여하기도 합니다.",
-    "points": [
-     "Buick은 제2차 세계대전 중 M18 Hellcat 탱크 개발에 직접 참여했다.",
-     "M18 Hellcat은 2,507대만 생산되었으며 기동성으로 유명하다."
-    ],
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "carbuzz.com",
     "coverage": 1
    },
    {
