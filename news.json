@@ -157,7 +157,7 @@
     "published": "2026-12-29T01:11:40+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 미국에 15년 금지령이 다가옴에 따라 그곳에서 자동차 생산을 허용해 달라고 요청",
+    "title_ko": "BYD, 미국 자동차 생산 허용 요청",
     "translated": true,
     "summary_ko": "Stella Li는 CBS의 60 Minutes에 'BYD는 군대와 거래가 전혀 없습니다'라고 말했습니다. 미국은 지난 6월 이 회사를 국방부 명단에 올렸고 의회는 이를 공개하기를 원했습니다.",
     "companies": [
@@ -165,7 +165,11 @@
     ],
     "topic": "정책·규제",
     "domain": "thenextweb.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD 임원은 미국에 자동차 생산 허용을 요청하며 관세 의존보다 경쟁해야 한다고 강조했다.",
+     "미국 상원에서 중국 자동차 판매 금지법안이 통과된 상황에서 BYD의 요청이 나왔다."
+    ]
    },
    {
     "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
@@ -175,7 +179,7 @@
     "published": "2026-12-28T23:43:11+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Wolfe Research는 Disney와 General Motors가 2027년으로 향하는 잠재적 환매 승자 중 하나로 꼽혔다고 밝혔습니다.",
+    "title_ko": "Wolfe Research, Disney와 GM이 2027년 자사주 매입 혜택 기대",
     "translated": true,
     "summary_ko": "대형 기술 하이퍼스케일러의 자사주 매입이 줄어들고 있을 수 있지만 Wolfe Research는 2027년 대규모 자사주 매입 프로그램의 혜택을 누릴 준비가 된 기업 그룹을 식별했습니다. Wolfe Research는 최근…",
     "companies": [
@@ -183,7 +187,11 @@
     ],
     "topic": null,
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Wolfe Research는 Disney와 General Motors가 2027년 자사주 매입 혜택을 받을 수 있는 기업으로 분석했다.",
+     "대형 기술 하이퍼스케일러의 자사주 매입이 줄고 있지만, 2027년 대규모 매입 프로그램의 혜택을 기대할 수 있는 기업이 있다."
+    ]
    },
    {
     "title": "Italy asks Stellantis to update national plans ahead of January talks",
@@ -193,7 +201,7 @@
     "published": "2026-12-28T22:45:23+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이탈리아, 스텔란티스에게 1월 회담에 앞서 국가 계획 업데이트 요청",
+    "title_ko": "이탈리아, 스텔란티스 국가 계획 업데이트 요청",
     "translated": true,
     "summary_ko": "Stellantis는 유럽 자동차 산업에 부담을 주는 위기와 EU 규정의 변경 가능성을 반영하기 위해 이탈리아에 대한 계획을 업데이트해야 한다고 이탈리아 산업부 장관은 말했습니다.",
     "companies": [
@@ -201,7 +209,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "이탈리아 산업부 장관이 스텔란티스에 국가 계획 업데이트를 요청했다.",
+     "유럽 자동차 산업 위기와 EU 규정 변화 반영을 위한 업데이트 필요하다."
+    ]
    },
    {
     "title": "Automaker Fees to Use Installed Smart Driving Systems Rankle Chinese Consumers",
@@ -211,13 +223,17 @@
     "published": "2026-12-28T22:38:55+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "설치된 스마트 운전 시스템을 사용하는 자동차 제조업체의 수수료로 인해 중국 소비자가 당황함",
+    "title_ko": "중국 소비자, 자동차 스마트 운전 요금에 불만",
     "translated": true,
     "summary_ko": "자신들이 사기를 당하고 있다고 느끼는 자동차 구매자들은 비용 상승과 마진 하락에 곤경에 처한 제조업체를 동정하지 않습니다.",
     "companies": [],
     "topic": null,
     "domain": "citynewsservice.cn",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "XPeng, 2027년 2분기부터 신차에 스마트 운전 구독료 도입 계획 발표",
+     "BMW iX3 소유자는 3년 후 연간 4,999위안의 갱신 비용 지불해야 함"
+    ]
    },
    {
     "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -227,13 +243,17 @@
     "published": "2026-12-28T22:00:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프, 1월 1일부터 캐나다 자동차 및 자동차 부품에 대한 관세를 50%로 인상할 수도 있음",
+    "title_ko": "트럼프, 1월 1일 자동차 관세 50% 인상 가능성",
     "translated": true,
     "summary_ko": "도널드 트럼프 대통령은 양국 간 무역 협상이 진전이 없는 가운데 지난 8월 트루스 소셜(Truth Social) 포스트에서 1월 1일 마감일을 발표했다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "트럼프 대통령이 1월 1일 캐나다 자동차 및 부품에 50% 관세 인상 시한을 발표했다.",
+     "관세 시행 여부는 양국 무역 협상 진전에 따라 지연될 수 있으며, 현재 명령은 내려지지 않았다."
+    ]
    },
    {
     "title": "China's Leapmotor targets sales of 1.4 million vehicles in 2027",
@@ -243,7 +263,7 @@
     "published": "2026-12-28T11:52:33+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 Leapmotor, 2027년 140만대 판매 목표",
+    "title_ko": "Leapmotor, 2027년 140만대 판매 목표 발표",
     "translated": true,
     "summary_ko": "중국 전기차 제조사 리프모터(Leapmotor)는 올해 100만대 판매 목표를 달성한 뒤 2027년 140만대 판매를 목표로 한다고 월요일 밝혔다. …",
     "companies": [
@@ -251,7 +271,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "Leapmotor, 올해 100만대 판매 후 2027년 140만대 판매 목표 설정",
+     "2027년까지 전기차 시장 점유율 확대를 위한 전략 강화 예정"
+    ]
    },
    {
     "title": "60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms",
