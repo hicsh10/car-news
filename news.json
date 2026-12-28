@@ -1,61 +1,107 @@
 {
- "updated": "2026-12-28T18:03:33.575781+09:00",
+ "updated": "2026-12-29T05:28:39.513194+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "경기도교육청 \"학생들이 직접 만든 자율주행차로 대회 치렀다\"",
-    "link": "https://www.newspim.com/news/view/20261228001059",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rTnB6WTJBdjFvb1RyNXlzdmNhNWhMNEQ5OGtxM3VVM0V2c2dBV21EMDdwZWw0SkRnOEhLNUZGb2otNGpadnBJV2FQOWt6a0NSWDZqcmZKWkpTUzJn?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-28T17:22:00+09:00",
+    "title": "'자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달'",
+    "link": "https://www.mt.co.kr/industry/2026/12/29/2026122819520843854",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WZWIwWEJqUEx5VWdVM1NNNmV2OTlUVkxIcUhvelNhZ3B3MHZIUzNqS3puYkcwb1NIVjU3NHFhamEtV211VWtyUTVSUHc2MlBidksyODRoMjhXRE5mano0UDQxaG1KM0s5Nk9DbNIBckFVX3lxTE1nUU5IZkR3eUc2NHZZSnpWcjl3U2VGRG1LTC1SalhqMm1XeFAzanRCajFZQzlPZ1NYMkRlR05Pd0ltMHE1WWhZYnBHUUlNMGtFOW4tMms3TC12S3VBT2N1bW8wYnd6THVXbVRiQ3JqMXE0Zw?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-29T04:10:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다",
+    "link": "https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/",
+    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMm8yYTVXRllwWUFSREpsSFVjY2h5QXlDZjB3Smg3bW1UalJLdEU4MUY2Q3dOMkxoaG1JNUV6OUxoOVdWYTZWaGJmVzE4UW9XYmVSSTZhM3kzSXBvY19rSWlaQ2ZrTkVnVDV1QUJXNDVvc3JVZldKcTAyLWttOTQ?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-29T00:31:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "chosun.com",
+    "coverage": 2
+   },
+   {
+    "title": "“현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기술 개발 속도”",
+    "link": "https://www.donga.com/news/Economy/article/all/20261228/135279054/2",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdUpQbTM0MmZrRzNTMWRqME44MTFSbno5Zm9rcG8tUjVoWm1tOWgxaVgtR3lLX2psOWJMcGZ4Wl8wME94T1k2T3ozQ0JOeExBendKcGdqa2FwR25kRGRPc3dfNjB5dk5wdEZFZGpYS0RKblYzWEHSAWZBVV95cUxQSS05MGU3MHpRQUZucXRnai1UV1VCbU12QnpvTUtMUTVYZWJPNloza0VZWU5rbVdNQUwyY3VKUkIxcEV2Nmdjd0c2VmNZMndlY003Zl9IMnNoN0VEMWxSN0dIaDEzb1E?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-29T00:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "donga.com",
+    "coverage": 1
+   },
+   {
+    "title": "던롭 ‘e 스포츠 맥스’, 렉서스 3열 전기 SUV 'TZ' 신차용 타이어 선정",
+    "link": "https://www.autoview.co.kr/ko-kr/articles/103353",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XSjVLQWlhRFNXSUREczZGR1hqX1JQcG9hNmdVbmZmX3pOZlpKUi1hdVlnT3ZsS2xFYjJ0NG4yeUdlSnc5dVpmd29PMVZZR2preGpNZEVjaDBKN1p6?oc=5",
+    "source": "오토뷰",
+    "published": "2026-12-28T21:54:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "도요타"
+    ],
+    "topic": "신차·제품",
+    "domain": "autoview.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 49만원·기아 18만원 목표 주가 유지…내년 주가 움직일 변수는 - 전남일보|진일보",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099836",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0lMMEtZTV8yVDU0dFVJZ3FOVkJ4Y2FxbWt3VGJfTFVCZWRJcmQwNzVpX2haZ3k2LTFCNGV5dWg2elRta3YySEVIa0p3NEFQUWZocGJ5VHFRMWJRU0JFQzJRT2VQLVk5ZF9JWDNIcw?oc=5",
+    "source": "전남일보|진일보",
+    "published": "2026-12-28T19:45:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "jnilbo.com",
+    "coverage": 1
+   },
+   {
+    "title": "車업계, 10년 만에 최대 수출에도…새해 전망 '먹구름'",
+    "link": "http://www.newsdream.kr/news/articleView.html?idxno=125278",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5taFVYWWN3N0NRbzdpaUh2TmJiVUhYUHI2RVZITVNlcVcxZlktcGZyR193S3B6S0hHT3pUaWZxX3BhR1Y2Y3FRWmlKdFF5ZTgzNWJ1Nm1manU2aTZaeDNvZVUwV25rSUI4ZHfSAW5BVV95cUxNX3k0R0JPdnZkX2c0Tnp2SGZKRUs1b1JzeUMwY2dWcHN3eXV0LVVDR2k4UUlfZHNxbG1kUFNpTXBPN2M5M3hlVTJVNlRScGpoWWFHcVVoZ2EwS09pVVRZSnhrNHNuNkdaTTF0TVNWZw?oc=5",
+    "source": "뉴스드림",
+    "published": "2026-12-28T17:16:11+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "newspim.com",
+    "topic": "실적·판매",
+    "domain": "newsdream.kr",
     "coverage": 1
    },
    {
     "title": "국민차 세대교체에도 수입차 역대급 질주…달라진 내수 시장",
-    "link": "https://m.ddaily.co.kr/page/view/2026122808323845619",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PdmZoQlppTFU0UlcxQXU1R0pjcWFoa0ZIbjhlYUR5N3Q0VW43UFdBQ184bGt3UHdpVUs4NzNaaXFLUHhKaW5lMm5LQ1ZWbnpEZFBPeDQzbk9FVHFxU2RGbXln?oc=5",
+    "link": "https://www.ddaily.co.kr/page/view/2026122808323845619",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzQzRRTzVzLWQ1SGUwa256d2RUWkZZQXlGX3lVTmNiM3dmODN2c2NrWUZkNEZnT2ltYlFGcTZWUWZSbEduQUpDYnVHdW9FempCeVhXZGlYY1o4RlpSdV8yQ2MtcE8?oc=5",
     "source": "디지털데일리",
     "published": "2026-12-28T16:44:21+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "m.ddaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[특징주] 현대차 4.75% 급락…로봇보다 실적 걱정",
-    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10649",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yTUR0Wm5HbURyUkhQLTlhaE5OYUx0ZWQtXzh2OWtSWHhxdzBheHdfSDBYTXlBS3FhUi1tUWphR1poNlVQWjFaOU5MLThJWnRrazNzb09QMXUwT2Jrci1DOFI3dGpKelVs?oc=5",
-    "source": "자본시장뉴스",
-    "published": "2026-12-28T16:16:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "jabon.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "[단독] 자율주행 속도전 나선 현대차 … 美 실리콘밸리에 레벨4 전담 조직 꾸린다",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850277.html",
-    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54MGdYMG43T3Y0TlVLQnM5cU9qQUpUblJ0VjZPREg1d09pbGo5MWRpekE4MHJCV2JPbkZ5eUMxdUkwUHVVS0RKZk9aZnJxSlBMMUsxWXQ0SWY5MGRkTThId0FRLXVoakRkS1JhdUFVNHpCMzZ5aENYbW9FUdIBgAFBVV95cUxOMnVyZTFrRXhzOUxrMUc0UmdoUzJEYWRjRElTcGNFNmJlOXIzSFN4TzA3MU1weldwNm9EQ1RoNmVVY0h2OUoxVkp6ZHdaSHBkcWV5allNbDVVRFh2eUM2VEp1Z05PRFdYVVAyUFJHcjdBNkd3bGZldThzWTQzb0lTQQ?oc=5",
-    "source": "뉴데일리 경제",
-    "published": "2026-12-28T16:05:43+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "biz.newdaily.co.kr",
+    "domain": "ddaily.co.kr",
     "coverage": 1
    },
    {
@@ -72,49 +118,6 @@
     "topic": null,
     "domain": "m.science.ytn.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "요즘 3000만원대 수입차가 어딨어요 ll 폭스바겐 골프&제타",
-    "link": "https://auto.danawa.com/news/5427459?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iV0RHSVNWb0ZKQ0FTWnNQM0N4S3dhWHR2NlUzcl9QVmV4RDZtMzhVTEM5UnVyQzRVWm9FVE1HOWxSMWNucWthSDNoZEVuLXpaZE91VmVNTkxxVkRNMmc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-28T13:51:09+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "아주자동차대, 충남 자동차정비업계 대상 하이브리드차 진단·제어 교육 운영",
-    "link": "http://www.cbiz.kr/news/articleView.html?idxno=31629",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtUTB0UXhCZy1rRkxXN1l3ZDc1ZVRGbHM3V0ZTUFlSdEpDdUhENkVwWmV3c3JqY01ERUUwb1l1TTJMTlFDVll4Ny1TTG9QZGhPY0VQWUFNcG82UGFjSGxjUVVR?oc=5",
-    "source": "충청비즈",
-    "published": "2026-12-28T13:25:32+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "cbiz.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 美 IIHS '톱 세이프티'에 18개 차종…글로벌 최다",
-    "link": "https://www.hankyung.com/article/202612285307g",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PLW5HQmt2bXg3ejFOTXpoTV9Pd1ZhT2tDWk9LbjRtMlcwUlo3M3FjLUVVLUVjX05XWFhjVjUtRU5ENzdHMDg2SkpIb3EtNFZmNUd0SWRqWTMzdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-28T13:13:50+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 11
    },
    {
     "title": "일본 경제산업상 “자동차 업계 협력 움직임 긍정적”",
@@ -147,6 +150,92 @@
   ],
   "global": [
    {
+    "title": "BYD asks the US to let it build cars there as a 15-year ban nears",
+    "link": "https://thenextweb.com/news/byd-stella-li-ford-farley-tariffs-us-ban",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01X3dUTjRjbWFELVRERFdBeWowcHUwbUI1QllGV0xhZDEtblVLN0Y0c25WbmtnZktwX0tFNDhFV21wNHN1eE01OHVvUHJITndrMEkyczF5Q0FOLXZNV1FuQ3ZUS0hTSkZYU0tiY3F4aEpHeXJVbTk0?oc=5",
+    "source": "The Next Web",
+    "published": "2026-12-29T01:11:40+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD, 미국에 15년 금지령이 다가옴에 따라 그곳에서 자동차 생산을 허용해 달라고 요청",
+    "translated": true,
+    "summary_ko": "Stella Li는 CBS의 60 Minutes에 'BYD는 군대와 거래가 전혀 없습니다'라고 말했습니다. 미국은 지난 6월 이 회사를 국방부 명단에 올렸고 의회는 이를 공개하기를 원했습니다.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "정책·규제",
+    "domain": "thenextweb.com",
+    "coverage": 1
+   },
+   {
+    "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
+    "link": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VdGRMQVBYMmNWR0dHT1RxaXkxYzQzQXV4VTI0Smd4bFZHd2Zrb0tnV0Rxdk0xaXZUZ1FTbnZERk9uSWdTT19DSENWa2NhUkRvOExIdFJQeGoyaEtXZTVCczI1aXNyY2xFWGRVNlRkdjdxSXU5WllpWl9USC0?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-28T23:43:11+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Wolfe Research는 Disney와 General Motors가 2027년으로 향하는 잠재적 환매 승자 중 하나로 꼽혔다고 밝혔습니다.",
+    "translated": true,
+    "summary_ko": "대형 기술 하이퍼스케일러의 자사주 매입이 줄어들고 있을 수 있지만 Wolfe Research는 2027년 대규모 자사주 매입 프로그램의 혜택을 누릴 준비가 된 기업 그룹을 식별했습니다. Wolfe Research는 최근…",
+    "companies": [
+     "GM"
+    ],
+    "topic": null,
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
+   {
+    "title": "Italy asks Stellantis to update national plans ahead of January talks",
+    "link": "https://www.reuters.com/business/italy-asks-stellantis-update-national-plans-ahead-january-talks-2026-12-28/",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk80bjZSa3VaSUtSd2hsbUZsRmwwOFdrTXpSZm5ndldvVVdTTW5ZckN4Nkk5a0tsajc3VjBVbHRfbUpmY3BFSE5CRWdqZDJjYjRQNU9WdjBUWWROemRGTHhSRnQtU0tvSnluMTROa1c2NUFxdWlZQTEzUnRaMlcya1ByM2o1dlM1Wi1ibGtWREozV21MaHVXYkFyYW9UelJLb24ya0w5aEw3UUd4?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-28T22:45:23+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "이탈리아, 스텔란티스에게 1월 회담에 앞서 국가 계획 업데이트 요청",
+    "translated": true,
+    "summary_ko": "Stellantis는 유럽 자동차 산업에 부담을 주는 위기와 EU 규정의 변경 가능성을 반영하기 위해 이탈리아에 대한 계획을 업데이트해야 한다고 이탈리아 산업부 장관은 말했습니다.",
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": null,
+    "domain": "reuters.com",
+    "coverage": 2
+   },
+   {
+    "title": "Automaker Fees to Use Installed Smart Driving Systems Rankle Chinese Consumers",
+    "link": "https://www.citynewsservice.cn/articles/china-biz-buzz/auto/automaker-fees-to-use-installed-smart-driving-systems-rankle-chinese-consumers-zmppzwom",
+    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPREFrYUpNNHBxOFh1YmtXcnR5QWRFZVBvYWlUZzJObmtVM3lLdGsyYzhKTXhMUWhDMm41LWN6QS1YQ2l5NERGUTYtT0l1dnNNdm82eDREWjV2aHB4TXlGRkdibzBnRmxZYjdYQU9SU1I4S2ZRYktUMTg4UGJaYnZKdWc4SDNjMmYyaUNDMXg0a2xjZVlSVjIzRFEyT00yd1pCWDBGd0syNW10RXpmaTBKV05PWjkzSEc5UVlETXc4ZmZYeFZ6VzVqWTRCc3ZvdXN3UTlGbFl5amVSdTFqR0N1Mw?oc=5",
+    "source": "www.citynewsservice.cn",
+    "published": "2026-12-28T22:38:55+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "설치된 스마트 운전 시스템을 사용하는 자동차 제조업체의 수수료로 인해 중국 소비자가 당황함",
+    "translated": true,
+    "summary_ko": "자신들이 사기를 당하고 있다고 느끼는 자동차 구매자들은 비용 상승과 마진 하락에 곤경에 처한 제조업체를 동정하지 않습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "citynewsservice.cn",
+    "coverage": 1
+   },
+   {
+    "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hS1owS1Q3VkotdGJ6TXA4bzlIVEhsaEpoWnBoSEVlX1Y2YmU2VVBqMHFZMXJTYnRtUnlNX0I4RE1aZzUzRVZDYkdCUTh4dmgwN3VjekN3WGVrSTBlWjRjczdRYklVa21RRmtwNEt4Nk1ka1psczhF0gF8QVVfeXFMTWZRV3BKNEhRM0U5MmkwUWxFMksyTnJLWmlocTVNMUdBUk9QbzFGendkNWNYRmNXWU1tYlUyMkYxbmJCR3h3azk3SmJaQms2aEhqOElUcFZ0OUFIdXE5THlFd1ZXeExrZWtoWnlheGhEd3NZNDltc2pFd1hocQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-28T22:00:16+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "트럼프, 1월 1일부터 캐나다 자동차 및 자동차 부품에 대한 관세를 50%로 인상할 수도 있음",
+    "translated": true,
+    "summary_ko": "도널드 트럼프 대통령은 양국 간 무역 협상이 진전이 없는 가운데 지난 8월 트루스 소셜(Truth Social) 포스트에서 1월 1일 마감일을 발표했다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 1
+   },
+   {
     "title": "China's Leapmotor targets sales of 1.4 million vehicles in 2027",
     "link": "https://www.reuters.com/world/asia-pacific/chinas-leapmotor-targets-sales-14-million-vehicles-2027-2026-12-28/",
     "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZTeFRnNWpobWpxNWN2d3VyX01PcFhiTGdLR0I3cXBVQUFwSDMxaUVXdXhzOWxTaUZfYjYzTGVYMEZiNVNYYUQzeTJXTFdqd0pPTUU1VHBZbGxGN21jalF0WDlhNFZwbG13NmtPWk1vZk9vODRFMnBlM0xrcHIxM0VOU0NwX3RTVW9nWXFZZTFmYm9NV2ZtYU9PY2VKZkNFRXI0OV9ud19taURGT1d3?oc=5",
@@ -163,28 +252,6 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "Toyota Wants To Build 10 Million Cars In 2027, More Than Half Will Be Hybrids",
-    "link": "https://www.motor1.com/news/819840/toyota-10-million-cars-2027/",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Z2pOenktY3RFWFdKOThMcmlMMmlvUnYzY0NGbjBxNk96VkFGb1phc3FabDFodjFzemJBeTdlV2VuWjNqbFRWMUFnMHBMNnJrWWlVZFlaRnE2eFdHZ09HU0hhVVpZQ2Q0eEtyeElHaEg?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-28T11:44:22+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2027년 1천만 대 생산 목표",
-    "translated": true,
-    "summary_ko": "도요타는 하이브리드 생산량을 늘리면서 내년 글로벌 생산량이 3% 증가할 것으로 예상하고 있다.",
-    "points": [
-     "토요타는 2027년까지 1천만 대의 자동차를 생산할 계획이다.",
-     "생산량의 절반 이상이 하이브리드 차량으로 구성될 예정이다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "motor1.com",
-    "coverage": 1
    },
    {
     "title": "60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms",
@@ -231,87 +298,25 @@
     "coverage": 1
    },
    {
-    "title": "Innoviz Lowers 2026 Revenue Guidance After Automaker Delays Production",
-    "link": "https://primexbt.com/news/innoviz-lowers-2026-revenue-guidance-after-automaker-delays-production/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnl1NW1uQkxTQXhSaV9Ha3NHbUlVQkhWTXBmbzJrY1VlYklfSEI1QlRCZmluOUZsemVBd3lsdkZaOElLZnFjejZUdkZBOUFtNzVuaDBlaXRqWlhNUVk1XzJ4SHhKVENrYjZsQnFETU9qVnJBZmFNN0cxeE96bVNxN0dlQ3U3Ny0xVlJrRlV2a0lJaGR4bHlYS0xINGJwZw?oc=5",
-    "source": "PrimeXBT",
-    "published": "2026-12-28T06:02:16+09:00",
+    "title": "How China’s EVs became an existential threat to the US",
+    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdZZlcxVy1JbUVFQlJOY3czYlJQWEZER3VlMUxPdDdoenZGMjZmWjVfZEVNUG1NTGdXSm5UQlZKaV9XUV9hWkxHRUI3d2daUzNSbVFWZHY4cmhQcDBMZEdIcXNfX2RlNElzS1B2bDFPWE9ZcF9qc0lrZVZYeVdNWkpXWEVfRnQwWTdqZ1VGTlg?oc=5",
+    "source": "The Verge",
+    "published": "2026-12-27T21:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "이노비즈, 자동차 고객 생산 지연으로 2026년 매출 하향",
+    "title_ko": "중국 전기차가 미국 자동차 산업에 위협이 되고 있다",
     "translated": true,
-    "summary_ko": "이노비즈는 자동차 제조사가 생산 개시를 2027년으로 추진함에 따라 퍼시즈를 통해 고가 방산 판매에 기대고 있다.",
+    "summary_ko": "중국은 EV와 차량 내 소프트웨어 분야에서 미국을 따라잡았지만 자율주행 분야에서는 여전히 심각한 경쟁이 진행되고 있습니다. 지금 누가 우위를 점하고 있나요? 기술 우위인가요, 아니면 규제 우위인가요?",
     "points": [
-     "이노비즈는 자동차 고객의 생산 지연으로 2026년 매출을 4,400만~4,600만 달러로 낮췄다.",
-     "국방 분야로 사업 확장하며 2026년 4분기 약 20% 인력 감축을 발표했다."
-    ],
-    "companies": [],
-    "topic": "실적·판매",
-    "domain": "primexbt.com",
-    "coverage": 1
-   },
-   {
-    "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
-    "link": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
-    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcXlFdFcyR1NnXzdBX29BMUhTTFRIUzdWZzIwSWx2Mzlyc2UwOElRdGFjeUNmT29IVjhrbnhDQ2dJMUNmSnJKdGRPbk5NRGZxUTJnVnB0ZGhDYVprV2FpY1UzNVlrbmJuX0cwVmdhbjhQdFZjOU1yRkpHV0JWdUYwU1dIZDYxQUFzZnh4T2t5Ql83bml3NElkVzBBNlBpZGJYcjZBOHJDZFNQY0tYaWVONw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-28T00:11:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "4Gen, 20대 볼보 전기 세미 트럭 도입",
-    "translated": true,
-    "summary_ko": "많은 미국 트럭 운송 회사는 다른 사람이 대규모로 세미 트럭을 배송하기 시작할 때까지 계속 기다리고 있지만…",
-    "points": [
-     "4Gen Logistics, 롱비치 항구에 20대 볼보 VNR Electric 세미 트럭 도입했다.",
-     "항구 내 30개 충전소와 10개 1.2MW 충전기로 24시간 무공해 운영 가능하다."
+     "중국은 2012년 시진핑 집권 후 차세대 기술 선도를 목표로 EV 및 배터리 분야에 수천억 달러 투자했다.",
+     "Tesla의 상하이 Gigafactory 설립으로 중국 소비자에게 전기차에 대한 새로운 인식을 심어줬다."
     ],
     "companies": [
-     "볼보"
+     "테슬라"
     ],
     "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
-    "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
-    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlZITkFTQ2Zac2R0czRacFhyTjVVcmpLZFZtSmpzU3dQcDdLZFFkUTlIT0FiNmV4ZGJvRDJZV1B5bUhzWmVEM1ZwQmZxZWpQdUhKN210djNsZGJPNVpQZVplOWxnU0ZtclZBazI4Sks4V01WNjhBX1VVZ3JXMHlfMFl1R25USk0yOXVVTzBUY1dhM3ZRVEdha1V4WlZ1bGJXUTZEWWZvWUx5MllQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-27T23:19:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "지멘스, 하이브리드 기관차로 화물 운송 효율 높인다",
-    "translated": true,
-    "summary_ko": "머리 위의 전차선 전력으로 작동하고 디젤 발전기로 원활하게 전환하도록 설계된 강력한 전기 구동 모터를 갖추고 있습니다.",
-    "points": [
-     "지멘스가 개발한 Vectron X 듀얼 모드 기관차는 전기와 디젤을 병행해 사용해 화물 운송 효율을 높인다.",
-     "유럽 주요 물류 회사가 60대를 주문하며 2028년에 첫 배송을 예정하고 있다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Dodge, Jeep, And Ram Prices Are Going Up: Report",
-    "link": "https://www.motor1.com/news/819780/stellantis-price-hikes-january/",
-    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FUEthaXVCQUxIbWdZaUlGMjhhbmw4WGJyc0JadTcwZGxhdzFNRlQteDkyeGhuRm1GQzNFOUhON1VUNVJDbW8xT1ZOb180Z3dCMDlHTkNydGVrZjJaeHBDYk42bFd0ZFBFS2ZuXy1qcS1EbDRz?oc=5",
-    "source": "Motor1.com",
-    "published": "2026-12-27T19:52:04+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "스텔란티스, 차량 가격 2% 인상 예고",
-    "translated": true,
-    "summary_ko": "스텔란티스는 AI 칩 수요 증가로 인해 다음 달 차량 가격을 최소 2% 인상할 것으로 알려졌다.",
-    "points": [
-     "스텔란티스, AI 칩 수요 증가로 차량 가격 2% 인상 예정이다.",
-     "Dodge, Jeep, Ram 차량 가격 상승이 예상된다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "실적·판매",
-    "domain": "motor1.com",
+    "domain": "theverge.com",
     "coverage": 1
    },
    {
@@ -336,29 +341,6 @@
     "topic": "신차·제품",
     "domain": "cnbc.com",
     "coverage": 4
-   },
-   {
-    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-    "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1gzenVkenFzNW0xYXRTcWFJQTVTNTE0MV9zcGtpeVdtbVVpajhjVDhNS1ZlRy1GN2JjelJXQVQ4b0Fqa013dTYwOXFFOGFvLUtwY3diSVpoZEZWT25PdkdQS3A1S01hTUJSekdab3JvcTlDUDNDeW54Y1FNUHVPczAzTnVGVDhKY2lqb3RlVFRnYXY3?oc=5",
-    "source": "The Verge",
-    "published": "2026-12-26T21:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "유럽 EV, 세계적 수준 달성하지만 미국 시장 진출 어려움",
-    "translated": true,
-    "summary_ko": "유럽 ​​자동차 제조사들은 마침내 2027년형 BMW iX3와 메르세데스 GLC가 주행 거리와 충전 속도에서 테슬라를 앞지르는 등 EV 코드를 해독했습니다.",
-    "points": [
-     "BMW iX3 50 xDrive는 430마일 주행 가능해 Tesla Model Y보다 130마일 더 길다.",
-     "유럽 EV 제조사는 800V 아키텍처와 고속 충전으로 중국 차량과 격차 좁히고 있다."
-    ],
-    "companies": [
-     "BMW",
-     "테슬라"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "theverge.com",
-    "coverage": 1
    }
   ]
  },
