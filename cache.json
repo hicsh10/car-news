@@ -29,7 +29,15 @@
 "summary_en": "As the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as …",
 "title_ko": "새로운 BMW 전기 M3가 BMW M4 GT4보다 빠른 것으로 입증되었습니다. [동영상]",
 "summary_ko": "순수 전기 BMW M3가 생산, 테스트 및 놀림을 향해 나아가고 있습니다! – 일정은 그대로 유지됩니다…",
-"url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
+"url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+"ai": {
+"title": "신형 전기 BMW M3, M4 GT4보다 빠른 것으로 확인",
+"points": [
+"신형 전기 BMW M3 프로토타입이 M4 GT4 EVO와 경주에서 우위를 보였습니다.",
+"6개 트랙 챌린지에서 M3 전기 모터의 즉각적인 토크가 우수한 성능을 보여주었습니다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZ0VjcGNHTDVLSWpHSzBqS0JfN1ZOb1VDT2haMVQ0ZlNVNDQ5amJkZTdQOVNNM1hqVmJrbEJlMERxUmg2VkZybEplbC1jLVM5eWh3NXZfc0xjWEN3ejdCS3paSmJpbXpE?oc=5": {
 "t": "2026-12-28T11:25:27.555347+09:00",
@@ -141,7 +149,15 @@
 "summary_en": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major …",
 "title_ko": "BYD, 중국의 가장 추운 고속도로에 1,500kW 플래시 충전 제공",
 "summary_ko": "BYD는 중국의 가장 가혹한 추운 날씨 고속도로 중 하나를 따라 3,000번째 고속도로 플래시 충전소를 개설하여 또 다른 주요…",
-"url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
+"url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+"ai": {
+"title": "BYD, 중국 북동부 고속도로에 3,000번째 플래시 충전소 개장",
+"points": [
+"BYD가 중국 북동부 고속도로에 3,000번째 플래시 충전소를 개장했다.",
+"BYD는 -30°C에서 12분 만에 차량 충전 완료를 시연했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlZITkFTQ2Zac2R0czRacFhyTjVVcmpLZFZtSmpzU3dQcDdLZFFkUTlIT0FiNmV4ZGJvRDJZV1B5bUhzWmVEM1ZwQmZxZWpQdUhKN210djNsZGJPNVpQZVplOWxnU0ZtclZBazI4Sks4V01WNjhBX1VVZ3JXMHlfMFl1R25USk0yOXVVTzBUY1dhM3ZRVEdha1V4WlZ1bGJXUTZEWWZvWUx5MllQ?oc=5": {
 "t": "2026-12-28T06:43:10.164877+09:00",
@@ -862,7 +878,15 @@
 "summary_en": "Drivers can use 32 Gemini-powered voice commands in the Polestar 4 to tweak driving modes, cabin comfort, safety alerts, and charging settings.",
 "title_ko": "Polestar 4, Google Gemini를 통해 32가지 기능을 핸즈프리로 제어 가능",
 "summary_ko": "운전자는 Polestar 4에서 32개의 Gemini 기반 음성 명령을 사용하여 운전 모드, 실내 편의성, 안전 경고 및 충전 설정을 조정할 수 있습니다.",
-"url": "https://www.motor1.com/news/819892/polestar-4-gemini-custom-actions/"
+"url": "https://www.motor1.com/news/819892/polestar-4-gemini-custom-actions/",
+"ai": {
+"title": "포레스터 4, 구글 Gemini로 32가지 기능 제어 가능",
+"points": [
+"포레스터 4 운전자는 Gemini 기반 음성 명령으로 32가지 기능을 조절할 수 있다.",
+"음성 명령을 통해 운전 모드 및 충전 설정 등을 조정할 수 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMifkFVX3lxTE80V25EYk1PWkdyaW9RV2U2ZkM0NFJCQzg5TlZpdG8zRWUtbVRUWE9Cci1NazQ2bGJiSzl4RzQzZW1MTXBFbXZUZHV4QTJ1S3dnd0l3SU52MHhsV0toZWc1aHF5cEI2VzM1NFRFNHJsZXBKZjJPTVlCS3ZqRUxBQQ?oc=5": {
 "t": "2026-12-27T00:26:21.921138+09:00",
