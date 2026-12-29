@@ -154,7 +154,7 @@
     "published": "2026-12-30T02:26:25+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드의 일산화탄소 리콜은 자동차 제조업체가 운전 중 누출이 발생할 수 있다고 경고함에 따라 강화됩니다.",
+    "title_ko": "포드, 일산화탄소 누출 리콜 강화 및 소유자 경고",
     "translated": true,
     "summary_ko": "자동차 제조업체는 현재 수년간 일산화탄소 누출에 대한 정보를 공개하지 않았다는 이유로 여러 차례의 집단 소송에 직면해 있습니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": null,
     "domain": "caranddriver.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드, 운전 중 일산화탄소 누출 위험 경고하며 리콜 대상 차량 70만 대 확대했다.",
+     "리콜 대상 차량은 2020~2024년형 브롱코 스포츠 및 이스케이프 모델 704,152대이다."
+    ]
    },
    {
     "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
@@ -172,13 +176,17 @@
     "published": "2026-12-30T01:28:38+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미국 법원이 구조조정을 승인함에 따라 자동차 부품 제조사 마렐리(Marelli)가 파산 상태에서 벗어나는 데 가까워졌습니다.",
+    "title_ko": "마렐리, 미국 법원 승인으로 파산 탈출 가능",
     "translated": true,
     "summary_ko": "이탈리아-일본 자동차 부품 제조사인 마렐리는 구조조정 계획에 대해 미국 법원의 승인을 얻어 챕터 11에서 벗어날 수 있는 길을 열었다고 화요일 밝혔습니다.",
     "companies": [],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 법원이 마렐리의 구조조정 계획을 승인해 파산에서 벗어날 수 있는 기회를 제공했다.",
+     "마렐리는 이탈리아-일본 자동차 부품 제조사로 챕터 11 파산 절차에서 탈출을 위한 조치를 취했다."
+    ]
    },
    {
     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
@@ -316,7 +324,7 @@
     "published": "2026-12-28T09:30:16+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 BYD가 전기차 판매에서 선두를 달리고 있다. 의회가 미국 내 판매에 제동을 걸고 있다.",
+    "title_ko": "BYD, 전기차 판매에서 테슬라를 앞서고 있다",
     "translated": true,
     "summary_ko": "중국의 BYD는 세계 최고의 전기차 생산업체다. 그러나 운전자는 미국에서 자동차를 구입할 수 없으며, 국회의원들이 미국 자동차 산업을 보호하기 위해 노력하더라도 이러한 상황은 언제든지 바뀔 것 같지 않습니다.",
     "companies": [
@@ -324,7 +332,11 @@
     ],
     "topic": "정책·규제",
     "domain": "cbsnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 5년 만에 460만 대의 자동차를 판매하며 글로벌 전기차 시장에서 테슬라를 앞서고 있다.",
+     "BYD의 플래시 충전 기술로 5분 만에 10~70% 충전이 가능하며, 9분 만에 완전 충전이 가능하다."
+    ]
    },
    {
     "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
