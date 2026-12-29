@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-29T20:51:49.613281+09:00",
+ "updated": "2026-12-30T04:25:44.205030+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "현대차그룹, ‘플레오스 27’서 SDV·자율주행·로보틱스 기술 공개",
+    "link": "https://elec4.co.kr/contents/article_detail?article_idx=39171",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCUUZ1WWpvYXJtOUVIMG5RUnFwUzNia2JUa24wd2s1MkNfRHpXbUFrajJaaFp2X3lFcV9VdVB4UXFqVDlWRmhfc05ONDdvQkM1TjBPVFJXdHJRYnZzNVdJOXhwZVNPNjluaG5TNHhn?oc=5",
+    "source": "elec4",
+    "published": "2026-12-30T04:17:34+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "elec4.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50343",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5",
+    "source": "로봇신문",
+    "published": "2026-12-30T00:56:46+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "irobotnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "금속노조, 내일부터 이틀간 자동차 공동 파업…현대차 생산 차질 불가피",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8640464&ref=A",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiY3YxRFlmS0tVMDhwMEV4c3Rnd2VzX2FrVzlDeGJPby1PdmdNVkUtcFFyRG00LWQyRXV3SWhJbjJqNTVKbU1KX1h5bmRFQkhzeUJRVXRLbkZHZ2dXZ25Cb1VTRzNiMmpmOWRmQUFn?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2026-12-29T23:27:22+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "153에너지, 전기차 배터리 화재 진압 장비· 확산방지 기술 다양하게 확보",
+    "link": "https://www.hankookilbo.com/news/article/A2026122918260005053",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pbkFUeWFMN18zSm9GaDJSQUdlTU9FejJGanlQa2dUMjQzVTRJa2RRdlhDbVA2STR4Wm9KLXZQNEowOC1aZk11UzNZbTNkY04yZ2Z2UUVvdjI3Tm15MXV3UVhhSm9IX1NQQlE1akdB0gFzQVVfeXFMT05QbUVMeTFlcklIV3hmTzFQc2lueVRqZi1HcmZJRlZUQWNoZHdlaF9FQ21mY1ZNNXZLdzhXYW9sUEVzaVFkTFY1bG9sWE9sTlo3ZzVWYkNuSUZ1OWJ3bTBQVlNPRUFkejl0ZzlVUEs0cm8zWQ?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-29T22:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "hankookilbo.com",
+    "coverage": 1
+   },
+   {
+    "title": "[칼럼] 현대차-GM, 글로벌 No.1을 위한 신의 한수...새로운 기회 창출",
+    "link": "https://auto.danawa.com/news/5656056?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03dFFlUzJ0VV94enVkS3lleDk2cWJ0X3Y4ZDVZVVE2YlNnOXV1Tm1RQURmZWY1bGExUmI4R2FnemRLaHEyTTdKakQ0YkJTZ05uMkZha0lCdkdCZVFBWEE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-29T22:21:54+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "GM"
+    ],
+    "topic": null,
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
    {
     "title": "신차용 타이어(OE) 승인 1000건 확보… 피렐리 '일렉트(Elect)' 기술",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMHVrT292QlZxcTgxcm55Znctc2h0QzBRdEs0eXZqZlAxZXhubWpFRW1HYUJibUJCYmxKQkcwNk5QZDNkQ0c4R0VEMk5xampyZUp6T1JXVFluM1Jw?oc=5",
@@ -42,49 +114,6 @@
     "coverage": 1
    },
    {
-    "title": "현대차그룹 자율주행 양산 ‘D-1년’…박민우 사장 “내년은 더 힘든 속도전”",
-    "link": "https://www.electimes.com/news/articleView.html?idxno=376708",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5talZSTWFFUjF0ODVWVHBUQ1hRZDZRUGZYdGlvcDFabkgxYTFCOXRSYmdWc0xHa0pJeTMwdVViTU93OS11RmZxVkJpYWlEOWVCWG9FUmxKQ0lwdUQzeXl6N1IwMHBtMVZlaXVJaNIBcEFVX3lxTE9iaTlGeC1TR083bG16YnZ0dWdLQTlYX2lNQWo2eFhjX2N4ZV9oMUFjc05IQjZkY3lrMkZOMWdzbUN0NVhvY2JvanhZLXRmbmR4UHhDWDl3VmZtZWt0c0cyVF8zU0pYMmpXcEVyMDBfdFk?oc=5",
-    "source": "전기신문",
-    "published": "2026-12-29T16:18:20+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "인사·경영",
-    "domain": "electimes.com",
-    "coverage": 1
-   },
-   {
-    "title": "신차 네 대 중 한 대는 전기차…내연기관 시대 저문다",
-    "link": "https://www.hankyung.com/article/2026122976551",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVkVJWjBOWkVsQ0EzNkVBTjl5ZlN1dU5EZkRTOUVxaENaWllIamZJbURhZGxHV2ZsYjVXejdjWlRpRnVFVE85VDRhWjctbDgxZi1NZTZYRElYdw?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-29T16:02:03+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, 10대 시장 중 6곳서 중국에 밀려…\"2~3년이 고비다\"",
-    "link": "https://www.hankyung.com/article/2026122976581",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MeFgxYWZjOVVJUjlqNG03cGNXSVdTQUQwN3hCOFRqSFVRdjJNaFJYa3k5cnA3TWg3NUhiSDRBSEhhTENTS3lHak5LTDNuU2F5TnpLeTZMMzNNUQ?oc=5",
-    "source": "한국경제",
-    "published": "2026-12-29T16:00:23+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "hankyung.com",
-    "coverage": 1
-   },
-   {
     "title": "'월급 최대 1300만 원' 지리자동차, 차량용 원자력 기술 전문가 채용 공고",
     "link": "https://auto.danawa.com/news/6093198",
     "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wZURld3k0VHJWU1VaRE03U1JKR3BPRjFrdFNZVlpramYzU1hsSGx2dGY1SUFUSDZGV1lTcE14WUY4aE5TYmtsb3BLZ2I?oc=5",
@@ -100,54 +129,63 @@
     "coverage": 1
    },
    {
-    "title": "광주 자율주행 실증, 첫 실증차량 공도 운행 개시",
-    "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231848",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDd2M4dFR2TW43MlhvUFczeFZzMTFiUjZoQ3A1Q3NsTmJ3V1NjcUd5Z1VIdHFaV3IzT1VkV1lJajYzdkd4aFZBZ2FyVVpLcTI5WWFmc3Bybkp3WU1WM0kwdF9JSXFwRTN5UVBZcTFn0gFyQVVfeXFMUGxQblh3d2dmOW50YVhqZERTZUpBVDZVaENCSGswbjFBbWpvWlNJNWgtWjBwb3E5STcyZnlCR3d4WEJKVWpGZjJqcW5YcnRFcDFRNXVKXzVIMXV0aDlyVmNvMWpYQ0IxdTJHZVRjdmRUSzln?oc=5",
-    "source": "법률신문",
-    "published": "2026-12-29T15:37:15+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "lawtimes.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "국산 전기차 구매 100명 중 7명만 ‘신기술 때문’…현대차의 숙제",
-    "link": "https://m.ekn.kr/view.php?key=20261229024509255",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92U0RZOUQ0dC1EMzJOLTRXWGJGcHFRcWw0UGVzMEZncUd6RnlWY2w0ZUwySDF0bmN1MVgyVXE5SVZ1MDFraFpRQmZ3WFdfQkJOOGw3WjBEYUZRWHc?oc=5",
-    "source": "에너지경제신문",
-    "published": "2026-12-29T15:12:08+09:00",
+    "title": "[단독] ‘안방 40% 붕괴’⋯ 현대차, 신차 약발 떨어지고 테슬라에도 치였다",
+    "link": "https://www.viva100.com/article/20261229500586",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpaVptaTRhaDFOTmtjZUp1MklFRW1yS0dEN2pZbldHeDlOOGxRVG80NWR5Q1BZVXFtcHdoYlo4RFpKOWtzUkFOM0Vtd1d0N09oRlhDM2pFemZZZw?oc=5",
+    "source": "브릿지경제",
+    "published": "2026-12-29T14:16:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "현대차",
+     "테슬라"
     ],
-    "topic": "전기차·배터리",
-    "domain": "m.ekn.kr",
-    "coverage": 1
-   },
-   {
-    "title": "자율주행차 이제 전국으로 달린다 - 전체",
-    "link": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978894&pWise=sub&pWiseSub=R3",
-    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUtsTjdjLXI4dGFKTFFGWFkxX3lwMVpFVVc2OHNRZWpVa3g2aTRFbG5wak9UYU9KYmE2cVRRVjBOMExVaGNCRDkxMXJOTFJ5WDd6X2x5bVpzeUJ3NUtfRzJiaktkaDJjQVdRdDlYM3IxTnFrUkRoNFBjWFZwRjBna21YdHdweGhGVnU4?oc=5",
-    "source": "대한민국 정책브리핑",
-    "published": "2026-12-29T10:52:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "korea.kr",
+    "topic": "신차·제품",
+    "domain": "viva100.com",
     "coverage": 1
    }
   ],
   "global": [
    {
+    "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
+    "link": "https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSU5UT3I3YlBFM0EzZ3I1dW1fRmNFaWV1eThDWS1aUmdxVHVxUlJWZmRmbl9MUU1VQWNoemdHeEVlWFg4V0tpOUpIbDA3S3VnTWNXZnJIZnNJa29paHpYaENnNEk1VVVMV080RXJHS1ZNcG85Wk9NM1U1eFFxSk8zQkptc0kzWlRnaVg0eEk0cw?oc=5",
+    "source": "Car and Driver",
+    "published": "2026-12-30T02:26:25+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "포드의 일산화탄소 리콜은 자동차 제조업체가 운전 중 누출이 발생할 수 있다고 경고함에 따라 강화됩니다.",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 현재 수년간 일산화탄소 누출에 대한 정보를 공개하지 않았다는 이유로 여러 차례의 집단 소송에 직면해 있습니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": null,
+    "domain": "caranddriver.com",
+    "coverage": 1
+   },
+   {
+    "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
+    "link": "https://www.reuters.com/legal/litigation/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-2026-12-29/",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZ0akZsaEVoOW10ZzRCTjk3RFlpUF9DaUthbUZGTEhGalJRNmljdklvMDNpdFZvVHVDaHpRcGt2ZEN3QTIyZGxFTFlVcVZYM3VPUWhKYkV2d3dzeEpWRWVUbUN2ak4xYXdENm1tdGkzdW1KMTRpMVg5eS1La21qWC02RFNFYVVFRE05NHhxN3o1cGJMMVNFdDFYOGJFVDZBcVhWTTlVNUtLS0tESUl2dVRRS2RDZi1sQXpzbjhB?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-30T01:28:38+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "미국 법원이 구조조정을 승인함에 따라 자동차 부품 제조사 마렐리(Marelli)가 파산 상태에서 벗어나는 데 가까워졌습니다.",
+    "translated": true,
+    "summary_ko": "이탈리아-일본 자동차 부품 제조사인 마렐리는 구조조정 계획에 대해 미국 법원의 승인을 얻어 챕터 11에서 벗어날 수 있는 길을 열었다고 화요일 밝혔습니다.",
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 1
+   },
+   {
     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
     "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
     "source": "WSJ",
-    "published": "2026-12-29T11:00:00+09:00",
+    "published": "2026-12-29T21:31:39+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국 자동차 제조사, 스페인에서 EV 생산 확대",
@@ -163,32 +201,10 @@
     "coverage": 1
    },
    {
-    "title": "Toyota Reportedly Set to Produce Solid-State Batteries by 2028",
-    "link": "https://www.caranddriver.com/news/a74805967/toyota-solid-state-batteries-on-track-2027-2028/",
-    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlpSNGxFd3A3a3Vna1hNOUZrZXFTaFp1ZHBSelpBYjQzR1R0X3IxUm9qSUdybWtqUUgyYnNGUzZUWEJXWThEd21YaXBEaW54enJ0R3pjSElPS3dPTHN6UzdmUnA0TUlsYkFSa2xwYmVjUWQzdUpDNjBwb2lvVXFuT25KcVl4dGhNX19hdFhYN0Z1VDdDMWhn?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-29T08:11:45+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "토요타, 2028년 전고체 배터리 생산 예정",
-    "translated": true,
-    "summary_ko": "토요타는 2027년에서 2028년 사이에 전고체 배터리를 생산할 예정이며, 이를 통해 첨단 배터리 기술의 자동차 상용화에 앞장설 수 있다고 밝혔습니다.",
-    "points": [
-     "토요타는 2027년 또는 2028년 전고체 배터리 생산을 시작할 계획이다.",
-     "1세대 전고체 배터리는 621마일 이상 주행 거리와 10분 내 80% 충전을 제공한다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "caranddriver.com",
-    "coverage": 2
-   },
-   {
     "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "published": "2026-12-29T08:00:00+09:00",
     "category": "global",
     "lang": "en",
@@ -204,29 +220,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Automakers With The Most Recalls In 2026",
-    "link": "https://www.carpro.com/blog/automakers-with-the-most-recalls-in-2026",
-    "gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xV1FiQ0ZZR1g4azFDWFk5RjdYLUhuYjd3d1p2dkNoZDBIbGZqWGFPZE5nYVFiTFd1UjV1el9Wb3RIZE4yNXdxcWZBdU1LbE9rcTFnQnZjcHhpMFEwS1g0SVNtTVd4ZWFnT1NTdkU3NGZHVE1hUjFB0gGHAUFVX3lxTE10Vm5hVEVzWWVOYkFTU1hiT2pwMkZ3clRYMGtPUEt0LXFQLWpMY29TckMtelp0YXpfdDY5X2dwYlNfMURlRGdTc1FfcjBKS3BaY1c3bTRLZjZTM2NIOWtyOWV5MkozVXpJeE9qWFpwZ2pzQWludVhUbnRUaGNZS2tKTGRUYzNRRQ?oc=5",
-    "source": "CarPro Dealers",
-    "published": "2026-12-29T05:50:50+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "2026년 자동차 리콜 수 많은 제조사 순위",
-    "translated": true,
-    "summary_ko": "2년 연속으로 Ford Motor Company는 명성을 얻었으며 기꺼이 포기할 것이라고 확신합니다. 다시 한번, Blue Oval은 다음 분야에서 미국 자동차 산업을 선도하고 있습니다.",
-    "points": [
-     "포드는 2026년 100건의 리콜을 기록하며 2025년 대비 개선을 보였으나, 도요타 등과 비교해 여전히 많다.",
-     "포드의 리콜은 700만 대 이상의 차량에 영향을 줄 수 있는 대규모 사례를 포함하고 있다."
-    ],
-    "companies": [
-     "포드",
-     "도요타"
-    ],
-    "topic": null,
-    "domain": "carpro.com",
     "coverage": 1
    },
    {
@@ -250,28 +243,6 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
-   },
-   {
-    "title": "Toyota reveals a closer look at the next Corolla [Video]",
-    "link": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
-    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjc5NVRCMmNMeDRzTE1yQ2NxRVdESEZrMkdha1pIaTczUFpDOW1PMXh2Mk41UDIyS0RxOVhPSUR3LXNsWEEyMlNiN3pOaHlUOEdxR2Y3MGNoM3lqbDN6cTFtbWNXeWZSSG9BQ0w5emswVlJRRkJ1NWtBM0dZNGpzUDFSVlNIZkU?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-29T00:39:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "차세대 코롤라 디자인과 전기 버전 공개",
-    "translated": true,
-    "summary_ko": "Toyota의 베스트셀러 차량이 완전히 새롭게 바뀌었고 다음 버전은 전혀 친숙해 보이지 않습니다. 토요타 신형 코롤라…",
-    "points": [
-     "차세대 코롤라는 2025 일본 모빌리티쇼 컨셉 디자인을 대부분 유지하며 낮고 날카로운 프런트 엔드와 독특한 라이트 디자인을 갖춘다.",
-     "다양한 파워트레인으로 구성된 신형 코롤라는 전기 버전을 포함하지만 미국에서는 가솔린 및 하이브리드만 출시할 예정이다."
-    ],
-    "companies": [
-     "도요타"
-    ],
-    "topic": "신차·제품",
-    "domain": "electrek.co",
-    "coverage": 2
    },
    {
     "title": "Italy asks Stellantis to update national plans ahead of January talks",
@@ -336,6 +307,24 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "China's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S.",
+    "link": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/",
+    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SQUFkOUVqRjM1UHJNY0tjdTdhS25NN0FNZ2djMXZOOU8tbGhfa3AzdThwZEpVM3IxZVJ0aTFxV28xclc3NDZrOW5xT29RVWJBNlZWalB5ZlR2YjFOSzhGNFRZV3dtMDJXVmxDVGllTzBSYTNmRTZEQmVXOVQ?oc=5",
+    "source": "CBS News",
+    "published": "2026-12-28T09:30:16+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 BYD가 전기차 판매에서 선두를 달리고 있다. 의회가 미국 내 판매에 제동을 걸고 있다.",
+    "translated": true,
+    "summary_ko": "중국의 BYD는 세계 최고의 전기차 생산업체다. 그러나 운전자는 미국에서 자동차를 구입할 수 없으며, 국회의원들이 미국 자동차 산업을 보호하기 위해 노력하더라도 이러한 상황은 언제든지 바뀔 것 같지 않습니다.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "정책·규제",
+    "domain": "cbsnews.com",
+    "coverage": 1
    },
    {
     "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
