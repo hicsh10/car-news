@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T12:19:43.357738+09:00",
+ "updated": "2026-12-29T13:25:48.560784+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[2027 산업기상도②] 수출 호황 속 제조업 한파…자동차·철강·석화 돌파구",
+    "link": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30535",
+    "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93cVZQWUZpcHlNb1RrbGV5M0hiOW9scmxKOENRUU5VZksxNDNkRzVjNHhfTEFMUngzZ0tQUm5TcEtqVFdpa1ZPXzJQeGRkaWNDVkY5emJIOXNVT1ItZTdvR0JDMWxyWkpXMG9j?oc=5",
+    "source": "대한데일리",
+    "published": "2026-12-29T13:07:07+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "dhdaily.co.kr",
+    "coverage": 1
+   },
    {
     "title": "445. 르노그룹, 기술은 물론 생산과 판매 전 분야에서 글로벌 협업 전략",
     "link": "https://auto.danawa.com/news/6093043",
@@ -58,7 +71,7 @@
     ],
     "topic": "자율주행·SW",
     "domain": "aitimes.kr",
-    "coverage": 14
+    "coverage": 15
    },
    {
     "title": "현대차증권 \"1월 韓·美 주식, 우량 회사채 선호…장기채 신중\"",
@@ -129,21 +142,6 @@
     "topic": "신차·제품",
     "domain": "it.chosun.com",
     "coverage": 1
-   },
-   {
-    "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로",
-    "link": "https://www.newspim.com/news/view/20261224000540",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBySGZMc2szUmczUm5lR1lsZ2p1N1hvbzVKVUw0Rlc4V0ZiT0xUQkpSbkhmcVl2NjRFV3o0WE53b01GRzh1UUgtZXY1YjZ4SUhVMmxzZV93R3RwVVpl?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-29T06:02:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": null,
-    "domain": "newspim.com",
-    "coverage": 1
    }
   ],
   "global": [
@@ -152,20 +150,20 @@
     "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
     "source": "WSJ",
-    "published": "2026-12-29T11:00:00+09:00",
+    "published": "2026-12-29T11:02:21+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국 자동차 제조사, 스페인에서 EV 생산 확대",
     "translated": true,
     "summary_ko": "중국의 탄탄한 자동차 산업, 상대적으로 낮은 생산 비용, 수용적인 정치인 등은 중국 자동차 브랜드를 끌어들이는 자석이 되었습니다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "wsj.com",
-    "coverage": 1,
     "points": [
      "중국 자동차 제조사가 유럽 관세를 피하기 위해 스페인에서 EV 생산을 확대하고 있다.",
      "저비용 생산과 정치적 지원이 중국 자동차 브랜드의 유럽 진출을 촉진하고 있다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "wsj.com",
+    "coverage": 1
    },
    {
     "title": "Toyota Reportedly Set to Produce Solid-State Batteries by 2028",
@@ -178,16 +176,34 @@
     "title_ko": "토요타, 2028년 전고체 배터리 생산 예정",
     "translated": true,
     "summary_ko": "토요타는 2027년에서 2028년 사이에 전고체 배터리를 생산할 예정이며, 이를 통해 첨단 배터리 기술의 자동차 상용화에 앞장설 수 있다고 밝혔습니다.",
+    "points": [
+     "토요타는 2027년 또는 2028년 전고체 배터리 생산을 시작할 계획이다.",
+     "1세대 전고체 배터리는 621마일 이상 주행 거리와 10분 내 80% 충전을 제공한다."
+    ],
     "companies": [
      "도요타"
     ],
     "topic": "전기차·배터리",
     "domain": "caranddriver.com",
-    "coverage": 2,
-    "points": [
-     "토요타는 2027년 또는 2028년 전고체 배터리 생산을 시작할 계획이다.",
-     "1세대 전고체 배터리는 621마일 이상 주행 거리와 10분 내 80% 충전을 제공한다."
-    ]
+    "coverage": 2
+   },
+   {
+    "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
+    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-29T08:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BYD의 유럽 확장으로 자체 EV 플레이북 테스트",
+    "translated": true,
+    "summary_ko": "선전에 본사를 둔 이 회사는 EV 수입에 대한 EU 관세를 피하기 위해 설립된 공장에서 내년 헝가리에서 생산을 시작할 계획입니다.",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
     "title": "Automakers With The Most Recalls In 2026",
@@ -200,36 +216,35 @@
     "title_ko": "2026년 자동차 리콜 수 많은 제조사 순위",
     "translated": true,
     "summary_ko": "2년 연속으로 Ford Motor Company는 명성을 얻었으며 기꺼이 포기할 것이라고 확신합니다. 다시 한번, Blue Oval은 다음 분야에서 미국 자동차 산업을 선도하고 있습니다.",
-    "companies": [],
-    "topic": null,
-    "domain": "carpro.com",
-    "coverage": 1,
     "points": [
      "포드는 2026년 100건의 리콜을 기록하며 2025년 대비 개선을 보였으나, 도요타 등과 비교해 여전히 많다.",
      "포드의 리콜은 700만 대 이상의 차량에 영향을 줄 수 있는 대규모 사례를 포함하고 있다."
-    ]
+    ],
+    "companies": [
+     "포드",
+     "도요타"
+    ],
+    "topic": null,
+    "domain": "carpro.com",
+    "coverage": 1
    },
    {
-    "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
-    "link": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdG5lRDdCNWNYVVFHdlI5TmRubFp4a1RKVTZtQmRmR253T1k1R05pMWFHSWxrSkU4eXNSRUd2NGt1Vm5QVkd6aGowTlJlNndmNXIxRnJ0c0Q0OW14MFI4bDd2N2RGUzlGS0pabGNuTGI2bExOVEk5c295QjY5ajYyN2xnZw?oc=5",
+    "title": "Toyota reveals a closer look at the next Corolla [Video]",
+    "link": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
+    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjc5NVRCMmNMeDRzTE1yQ2NxRVdESEZrMkdha1pIaTczUFpDOW1PMXh2Mk41UDIyS0RxOVhPSUR3LXNsWEEyMlNiN3pOaHlUOEdxR2Y3MGNoM3lqbDN6cTFtbWNXeWZSSG9BQ0w5emswVlJRRkJ1NWtBM0dZNGpzUDFSVlNIZkU?oc=5",
     "source": "Electrek",
-    "published": "2026-12-29T02:36:00+09:00",
+    "published": "2026-12-29T00:39:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐, 저렴한 EV 신형 '업' 첫 모습 드러나",
+    "title_ko": "토요타, 차세대 코롤라 자세히 공개 [동영상]",
     "translated": true,
-    "summary_ko": "폭스바겐은 ID 도입을 준비 중이다. Up은 가장 작고 가장 저렴한 전기 자동차가 될 것입니다.",
+    "summary_ko": "Toyota의 베스트셀러 차량이 완전히 새롭게 바뀌었고 다음 버전은 전혀 친숙해 보이지 않습니다. 토요타 신형 코롤라…",
     "companies": [
-     "폭스바겐"
+     "도요타"
     ],
-    "topic": "전기차·배터리",
+    "topic": "신차·제품",
     "domain": "electrek.co",
-    "coverage": 1,
-    "points": [
-     "폭스바겐의 신형 저가 전기차 '업'이 공식 데뷔 전 첫 스파이 사진 공개",
-     "업은 약 20,000유로(22,000달러)부터 시작해 2027년 출시 예정"
-    ]
+    "coverage": 1
    },
    {
     "title": "Italy asks Stellantis to update national plans ahead of January talks",
@@ -312,28 +327,6 @@
     ],
     "companies": [
      "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
-    "link": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
-    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcXlFdFcyR1NnXzdBX29BMUhTTFRIUzdWZzIwSWx2Mzlyc2UwOElRdGFjeUNmT29IVjhrbnhDQ2dJMUNmSnJKdGRPbk5NRGZxUTJnVnB0ZGhDYVprV2FpY1UzNVlrbmJuX0cwVmdhbjhQdFZjOU1yRkpHV0JWdUYwU1dIZDYxQUFzZnh4T2t5Ql83bml3NElkVzBBNlBpZGJYcjZBOHJDZFNQY0tYaWVONw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-28T00:11:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "4Gen, 20대 볼보 전기 세미 트럭 도입",
-    "translated": true,
-    "summary_ko": "많은 미국 트럭 운송 회사는 다른 사람이 대규모로 세미 트럭을 배송하기 시작할 때까지 계속 기다리고 있지만…",
-    "points": [
-     "4Gen Logistics, 롱비치 항구에 20대 볼보 VNR Electric 세미 트럭 도입했다.",
-     "항구 내 30개 충전소와 10개 1.2MW 충전기로 24시간 무공해 운영 가능하다."
-    ],
-    "companies": [
-     "볼보"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
