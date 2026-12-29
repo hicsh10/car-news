@@ -195,7 +195,7 @@
     "published": "2026-12-29T08:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD의 유럽 확장으로 자체 EV 플레이북 테스트",
+    "title_ko": "BYD, 헝가리에서 EV 생산 시작 계획",
     "translated": true,
     "summary_ko": "선전에 본사를 둔 이 회사는 EV 수입에 대한 EU 관세를 피하기 위해 설립된 공장에서 내년 헝가리에서 생산을 시작할 계획입니다.",
     "companies": [
@@ -203,7 +203,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD는 EU 관세 회피를 위해 헝가리에서 내년 EV 생산을 시작한다.",
+     "BYD는 자체 EV 플레이북을 유럽 시장에서 검증할 계획이다."
+    ]
    },
    {
     "title": "Automakers With The Most Recalls In 2026",
@@ -236,7 +240,7 @@
     "published": "2026-12-29T00:39:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 차세대 코롤라 자세히 공개 [동영상]",
+    "title_ko": "차세대 코롤라 디자인과 전기 버전 공개",
     "translated": true,
     "summary_ko": "Toyota의 베스트셀러 차량이 완전히 새롭게 바뀌었고 다음 버전은 전혀 친숙해 보이지 않습니다. 토요타 신형 코롤라…",
     "companies": [
@@ -244,7 +248,11 @@
     ],
     "topic": "신차·제품",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "차세대 코롤라는 2025 일본 모빌리티쇼 컨셉 디자인을 대부분 유지하며 낮고 날카로운 프런트 엔드와 독특한 라이트 디자인을 갖춘다.",
+     "다양한 파워트레인으로 구성된 신형 코롤라는 전기 버전을 포함하지만 미국에서는 가솔린 및 하이브리드만 출시할 예정이다."
+    ]
    },
    {
     "title": "Italy asks Stellantis to update national plans ahead of January talks",
