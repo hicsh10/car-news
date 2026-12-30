@@ -1,151 +1,194 @@
 {
- "updated": "2026-12-30T04:25:44.205030+09:00",
+ "updated": "2026-12-30T10:01:38.129522+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "현대차그룹, ‘플레오스 27’서 SDV·자율주행·로보틱스 기술 공개",
-    "link": "https://elec4.co.kr/contents/article_detail?article_idx=39171",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCUUZ1WWpvYXJtOUVIMG5RUnFwUzNia2JUa24wd2s1MkNfRHpXbUFrajJaaFp2X3lFcV9VdVB4UXFqVDlWRmhfc05ONDdvQkM1TjBPVFJXdHJRYnZzNVdJOXhwZVNPNjluaG5TNHhn?oc=5",
-    "source": "elec4",
-    "published": "2026-12-30T04:17:34+09:00",
+    "title": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화",
+    "link": "https://www.newsis.com/view/NISX20261230_0003928801",
+    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40V09nU2NBUlN2eHNqSWhDbmdxSl91Y1JCamFoYzBzWHZyU091ODE2MGJySy1OaHZJNG52LWNXVEN2VHBYdjdSR0h4WDJReXR6SjBPRlRLSlhVVXZKel96ddIBeEFVX3lxTFBBMXNqckxIeDNrOWY4RUV3MFlQdHpONjZ5QUxMN0M3OHVMRUZrbnQ4TjhjWS1qYnRBdzBPc3k3WlZoYWhTNFktOF9jc0J4RWo5VVc1NkJOWUpBV0NPbm1XLWR3Q3RRN3FsVlhyZklLRUhJc2JhYnlOeA?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-30T09:18:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "newsis.com",
+    "coverage": 1
+   },
+   {
+    "title": "겉은 유럽차, 속은 중국 기술… 유럽 완성차의 중국 생태계 역수입과 EU의 역내 조달 장벽",
+    "link": "https://auto.danawa.com/news/6093415",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xQWdQcG1Yd3hmY2htNmJ5RWNVa1NHUXNadURjWEdqczd5TGJXUlJFalNEMlR2UXNWTWp2UWQ0UENpUzBfUDVnMFVjWm0?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-30T09:03:35+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령",
+    "link": "https://zdnet.co.kr/view/?no=20261229160341",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM0FQdnN0SUVGdEVSMUpqc185Ums5Wnh1RE9SZTRqT0N0ZHA0Q1ltUkIyTmhYWkdIb1hGU3FzR3puWlBqa2k2aWlxSUxlTWFndWRVRHZ3?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-30T08:53:12+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "zdnet.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 美 50개 주와 엔진 화재 분쟁 8000만달러 합의",
+    "link": "https://www.etnews.com/20261230000054",
+    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeUIxYkxPMFQxY3hieHluN2oyZENiZ2pXVTVjOG9mSFAwN250OUlTUzlhcmhpTmd5NDRsUklWaS1SRFZWSlFBOVNXMy1BUQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-30T08:41:19+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "etnews.com",
+    "coverage": 5
+   },
+   {
+    "title": "BYD 미국 현지생산 제안에도 中 자동차 규제 강화…한국 자동차업계 영향은",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wQ09Eck84em5LSVZpdTFpVjZuQWFuQktQUXRWSHZfNVNRQTAxVzlpbGNLQ25EM1U4WWRHbkFNQXBsaDNubkw4VFpfS01iYnh4QWVFSzhtUWlmTjYwQXQ0S1R6RFA0eVo3?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wQ09Eck84em5LSVZpdTFpVjZuQWFuQktQUXRWSHZfNVNRQTAxVzlpbGNLQ25EM1U4WWRHbkFNQXBsaDNubkw4VFpfS01iYnh4QWVFSzhtUWlmTjYwQXQ0S1R6RFA0eVo3?oc=5",
+    "source": "녹색경제신문",
+    "published": "2026-12-30T08:31:16+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "BYD"
+    ],
+    "topic": "정책·규제",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "[오늘의 브릿지경제 1면] 현대차, 국내 판매량 18년 만에 최저 ‘쇼크’",
+    "link": "https://www.viva100.com/article/20261229501156",
+    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xbm1URnc4OVpiY2s4dUMxYm5KZnc4ckdJbENYZldnSFhyck5nck85OXpLMGxnM1lQLUJXZTBXQTB0SDFfZXhUR0VrMHZqQ2hzcGRGd0QwclRxUQ?oc=5",
+    "source": "브릿지경제",
+    "published": "2026-12-30T08:30:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "viva100.com",
+    "coverage": 1
+   },
+   {
+    "title": "\"AI가 스스로 경로 짜는 자율주행차 개발 …C-트랙 전 구간 주행 시험 마쳐\"",
+    "link": "http://www.cbiz.kr/news/articleView.html?idxno=31675",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IakRablFjRGxlRHphSy1mWi1TOUZPTHhrQW4wTDVNTVJwUVZZUEg2QXA5REJhNkhhUjZ6VUlJQ0QyMldiR25yblJLYk0zRnhUYWVTNTRDZHRtbXc0NVhtOExB?oc=5",
+    "source": "충청비즈",
+    "published": "2026-12-30T08:19:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "cbiz.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 미 50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWlhpU0xPdFQ1VWUzNUIzLTJIZDZHV252aVZEUTE2TUg3NlU4STNTeFg4Y09VOEJJek1DX0hTV0VOcjd1LS1XTWhtQ3B6cmR2YlE?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWlhpU0xPdFQ1VWUzNUIzLTJIZDZHV252aVZEUTE2TUg3NlU4STNTeFg4Y09VOEJJek1DX0hTV0VOcjd1LS1XTWhtQ3B6cmR2YlE?oc=5",
+    "source": "매일경제 마켓",
+    "published": "2026-12-30T08:15:21+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 6
+   },
+   {
+    "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 '피지컬 AI'로 돌파구 찾는다",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbVVsNkdhVW9VNjB0RnBURWctR2hyM0pMb3RidTV6MXFqc1M1N21kRHVseWo3WmxHbGp6ZU9lX0syZE1kbWVXdzBZaFRweTJJSDN1dTRzcWNjUnBS?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbVVsNkdhVW9VNjB0RnBURWctR2hyM0pMb3RidTV6MXFqc1M1N21kRHVseWo3WmxHbGp6ZU9lX0syZE1kbWVXdzBZaFRweTJJSDN1dTRzcWNjUnBS?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-30T06:02:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차그룹"
     ],
     "topic": "자율주행·SW",
-    "domain": "elec4.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입",
-    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50343",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5",
-    "source": "로봇신문",
-    "published": "2026-12-30T00:56:46+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "irobotnews.com",
-    "coverage": 1
-   },
-   {
-    "title": "금속노조, 내일부터 이틀간 자동차 공동 파업…현대차 생산 차질 불가피",
-    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8640464&ref=A",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiY3YxRFlmS0tVMDhwMEV4c3Rnd2VzX2FrVzlDeGJPby1PdmdNVkUtcFFyRG00LWQyRXV3SWhJbjJqNTVKbU1KX1h5bmRFQkhzeUJRVXRLbkZHZ2dXZ25Cb1VTRzNiMmpmOWRmQUFn?oc=5",
-    "source": "KBS 뉴스",
-    "published": "2026-12-29T23:27:22+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "인사·경영",
-    "domain": "news.kbs.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "153에너지, 전기차 배터리 화재 진압 장비· 확산방지 기술 다양하게 확보",
-    "link": "https://www.hankookilbo.com/news/article/A2026122918260005053",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pbkFUeWFMN18zSm9GaDJSQUdlTU9FejJGanlQa2dUMjQzVTRJa2RRdlhDbVA2STR4Wm9KLXZQNEowOC1aZk11UzNZbTNkY04yZ2Z2UUVvdjI3Tm15MXV3UVhhSm9IX1NQQlE1akdB0gFzQVVfeXFMT05QbUVMeTFlcklIV3hmTzFQc2lueVRqZi1HcmZJRlZUQWNoZHdlaF9FQ21mY1ZNNXZLdzhXYW9sUEVzaVFkTFY1bG9sWE9sTlo3ZzVWYkNuSUZ1OWJ3bTBQVlNPRUFkejl0ZzlVUEs0cm8zWQ?oc=5",
-    "source": "한국일보",
-    "published": "2026-12-29T22:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "hankookilbo.com",
-    "coverage": 1
-   },
-   {
-    "title": "[칼럼] 현대차-GM, 글로벌 No.1을 위한 신의 한수...새로운 기회 창출",
-    "link": "https://auto.danawa.com/news/5656056?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03dFFlUzJ0VV94enVkS3lleDk2cWJ0X3Y4ZDVZVVE2YlNnOXV1Tm1RQURmZWY1bGExUmI4R2FnemRLaHEyTTdKakQ0YkJTZ05uMkZha0lCdkdCZVFBWEE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-29T22:21:54+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "GM"
-    ],
-    "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "신차용 타이어(OE) 승인 1000건 확보… 피렐리 '일렉트(Elect)' 기술",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMHVrT292QlZxcTgxcm55Znctc2h0QzBRdEs0eXZqZlAxZXhubWpFRW1HYUJibUJCYmxKQkcwNk5QZDNkQ0c4R0VEMk5xampyZUp6T1JXVFluM1Jw?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMHVrT292QlZxcTgxcm55Znctc2h0QzBRdEs0eXZqZlAxZXhubWpFRW1HYUJibUJCYmxKQkcwNk5QZDNkQ0c4R0VEMk5xampyZUp6T1JXVFluM1Jw?oc=5",
-    "source": "오토뷰",
-    "published": "2026-12-29T20:43:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
     "domain": "news.google.com",
     "coverage": 1
    },
    {
-    "title": "CES 10번째 찾는 정의선…자동차 넘어 로봇·AI로 미래 그린다",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndVZ6RUZjQ3NmNnFYeW5kdWZzRjMycnZjNk9mRjVkNTJZU2NnT0luVDA3bHg2WWctMm81VTZ3UjM2d0VvU09idDhENTVkbTlOYVlNYmpEV0VaTkMxZkt5MHVjNDFMRWRCZmFiUmlR?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-29T17:59:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "asiatoday.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "벼랑 끝 몰린 中 합작 완성차 업계, 연말 대대적 경영진 물갈이로 반등 모색",
-    "link": "https://theguru.co.kr/mobile/article.html?no=111634",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzN2VqZm0tT25iUHFTNzJZSVVKdjZUMng0V2l2QlV2Wmx5ZFI3aXZhVVV0VGxYTjM5Y3JtWHprbkdNVzVqTTRKS2JUQUdFR2VFU0o1NzNJNWFhSDFhM2p1WQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-29T16:50:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "theguru.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "'월급 최대 1300만 원' 지리자동차, 차량용 원자력 기술 전문가 채용 공고",
-    "link": "https://auto.danawa.com/news/6093198",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wZURld3k0VHJWU1VaRE03U1JKR3BPRjFrdFNZVlpramYzU1hsSGx2dGY1SUFUSDZGV1lTcE14WUY4aE5TYmtsb3BLZ2I?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-29T15:43:30+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "지리"
-    ],
-    "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "[단독] ‘안방 40% 붕괴’⋯ 현대차, 신차 약발 떨어지고 테슬라에도 치였다",
-    "link": "https://www.viva100.com/article/20261229500586",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpaVptaTRhaDFOTmtjZUp1MklFRW1yS0dEN2pZbldHeDlOOGxRVG80NWR5Q1BZVXFtcHdoYlo4RFpKOWtzUkFOM0Vtd1d0N09oRlhDM2pFemZZZw?oc=5",
-    "source": "브릿지경제",
-    "published": "2026-12-29T14:16:00+09:00",
+    "title": "현대차·토요타·혼다, 미국 신차 판매량서 GM 등 빅3 첫 추월 전망",
+    "link": "https://www.g-enews.com/article/World/2026/12/2026123005425318642bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHlEMFNUTXIzcWxZZm5IZDZpa3M1bE9JMldNUmJ1eDdadjVnV1p3clZGNXRfTDNXdkh1VWNqZWxZMkVJWEEwM3NZRE1kdFZMVldqN0pQbm11azhPOXVITFBJQTNMa1JSci01QW83UzU1REdWazlZZmN1OXJJOHFKSUx3?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2026-12-30T05:47:25+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차",
-     "테슬라"
+     "도요타",
+     "혼다"
     ],
-    "topic": "신차·제품",
-    "domain": "viva100.com",
+    "topic": "실적·판매",
+    "domain": "g-enews.com",
     "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Toyota, Hyundai and Honda are coming for Detroit Three's sales lead",
+    "link": "https://www.detroitnews.com/story/business/autos/2026/12/29/detroit-three-set-to-lose-sales-crown-to-these-three-rivals/93410253007/",
+    "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjlaWHpETktLakszWV9yRmFaLXl0T3YwaTZFR1poYUFCVmNmZ216SS1kc0lRODJ0QU4xX2lrT21NWDNmOGdLV041VXpzOHZrWGI2OFJNSUNLeFZUc2tWaU5qUlhTczZnOFpBZ2hkYzdrS1RxMS1NRzF1Um5GMDE0Rm54TDdESlZHNF92WjdMN3lSSDJOUnFYUUoydk1kbXItTV9hQnFra1Juajc5cXJ6a3J2S0w4Q0N1SFRZdEhLRmpTN2ZRZTc4ekJXMmo?oc=5",
+    "source": "The Detroit News",
+    "published": "2026-12-30T06:19:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "토요타, 현대, 혼다가 디트로이트 3의 판매 선두로 오고 있다",
+    "translated": true,
+    "summary_ko": "도요타와 다른 아시아 소유 브랜드가 하이브리드와 저렴한 자동차로 디트로이트 3의 뒤를 쫓으면서 미국 최고 판매업체로서의 GM의 지위가 위험에 처해 있습니다.",
+    "companies": [
+     "도요타",
+     "현대차",
+     "혼다"
+    ],
+    "topic": "실적·판매",
+    "domain": "detroitnews.com",
+    "coverage": 3
+   },
+   {
+    "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+    "link": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjZxd3Y0SUtGcERFSzFvVzlDdjBCRi1rTW1iUk1NcTlJb0dlcXB1TmprTGwydm55NG9UWHE5aUhKUHZ5Tm5pS0RWTEU1ZkNVbF9NbXJBU1ZqMkhCbkVZVzlhZVlUeDNQVWtZYWJoQ0c3UWFCWDc1LWFQdWlwV01iUWVnNFN1VUJYNmU1X0h1aHptbVRkZ2tLWnY4RTdWTElTZGxzYQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-30T06:16:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW는 iX5의 주행 거리를 456마일로 늘려 전기 SUV를 Lucid보다 앞서게 했습니다.",
+    "translated": true,
+    "summary_ko": "BMW의 곧 출시될 전기 SUV는 훨씬 더 인상적인 주행 거리 추정치를 얻었으며, 이는 새로운 iX5를 앞서게 했습니다.",
+    "companies": [
+     "BMW",
+     "루시드"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
+    "coverage": 3
+   },
    {
     "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
     "link": "https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/",
@@ -157,16 +200,16 @@
     "title_ko": "포드, 일산화탄소 누출 리콜 강화 및 소유자 경고",
     "translated": true,
     "summary_ko": "자동차 제조업체는 현재 수년간 일산화탄소 누출에 대한 정보를 공개하지 않았다는 이유로 여러 차례의 집단 소송에 직면해 있습니다.",
+    "points": [
+     "포드, 운전 중 일산화탄소 누출 위험 경고하며 리콜 대상 차량 70만 대 확대했다.",
+     "리콜 대상 차량은 2020~2024년형 브롱코 스포츠 및 이스케이프 모델 704,152대이다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": null,
     "domain": "caranddriver.com",
-    "coverage": 1,
-    "points": [
-     "포드, 운전 중 일산화탄소 누출 위험 경고하며 리콜 대상 차량 70만 대 확대했다.",
-     "리콜 대상 차량은 2020~2024년형 브롱코 스포츠 및 이스케이프 모델 704,152대이다."
-    ]
+    "coverage": 1
    },
    {
     "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
@@ -179,14 +222,14 @@
     "title_ko": "마렐리, 미국 법원 승인으로 파산 탈출 가능",
     "translated": true,
     "summary_ko": "이탈리아-일본 자동차 부품 제조사인 마렐리는 구조조정 계획에 대해 미국 법원의 승인을 얻어 챕터 11에서 벗어날 수 있는 길을 열었다고 화요일 밝혔습니다.",
-    "companies": [],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 1,
     "points": [
      "미국 법원이 마렐리의 구조조정 계획을 승인해 파산에서 벗어날 수 있는 기회를 제공했다.",
      "마렐리는 이탈리아-일본 자동차 부품 제조사로 챕터 11 파산 절차에서 탈출을 위한 조치를 취했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 1
    },
    {
     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
@@ -212,7 +255,7 @@
     "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-29T08:00:00+09:00",
     "category": "global",
     "lang": "en",
@@ -315,50 +358,6 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
-   },
-   {
-    "title": "China's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S.",
-    "link": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/",
-    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SQUFkOUVqRjM1UHJNY0tjdTdhS25NN0FNZ2djMXZOOU8tbGhfa3AzdThwZEpVM3IxZVJ0aTFxV28xclc3NDZrOW5xT29RVWJBNlZWalB5ZlR2YjFOSzhGNFRZV3dtMDJXVmxDVGllTzBSYTNmRTZEQmVXOVQ?oc=5",
-    "source": "CBS News",
-    "published": "2026-12-28T09:30:16+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 전기차 판매에서 테슬라를 앞서고 있다",
-    "translated": true,
-    "summary_ko": "중국의 BYD는 세계 최고의 전기차 생산업체다. 그러나 운전자는 미국에서 자동차를 구입할 수 없으며, 국회의원들이 미국 자동차 산업을 보호하기 위해 노력하더라도 이러한 상황은 언제든지 바뀔 것 같지 않습니다.",
-    "companies": [
-     "BYD"
-    ],
-    "topic": "정책·규제",
-    "domain": "cbsnews.com",
-    "coverage": 1,
-    "points": [
-     "BYD는 5년 만에 460만 대의 자동차를 판매하며 글로벌 전기차 시장에서 테슬라를 앞서고 있다.",
-     "BYD의 플래시 충전 기술로 5분 만에 10~70% 충전이 가능하며, 9분 만에 완전 충전이 가능하다."
-    ]
-   },
-   {
-    "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-    "link": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
-    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXRxQWd0aHBkTXZjWGNTa0daV05HRUFvVWxyZGFsb2JUNmlramw3ckx4Y3k1bjZmTzNDRmRjclFkTU5WeVg2Zjhpcm9MblRia3FadzV5d3BzaGRpQ001OEE3VTN5LWUtM3RIRTNUWUJXcFNpZnowMElNOGZoUnFVRW9QVC1DSTZEX2FFY0JKcjQ4TWItb2tuTUtB?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-28T06:53:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "신형 전기 BMW M3, M4 GT4보다 빠른 것으로 확인",
-    "translated": true,
-    "summary_ko": "순수 전기 BMW M3가 생산, 테스트 및 놀림을 향해 나아가고 있습니다! – 일정은 그대로 유지됩니다…",
-    "points": [
-     "신형 전기 BMW M3 프로토타입이 M4 GT4 EVO와 경주에서 우위를 보였습니다.",
-     "6개 트랙 챌린지에서 M3 전기 모터의 즉각적인 토크가 우수한 성능을 보여주었습니다."
-    ],
-    "companies": [
-     "BMW"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
    }
   ]
  },
