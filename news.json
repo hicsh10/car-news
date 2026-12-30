@@ -149,7 +149,7 @@
     "published": "2026-12-31T06:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미시간주, 엔진 화재로 현대/기아차로부터 8천만 달러 합의에 동참",
+    "title_ko": "미시간주, 현대·기아차 엔진 화재 합의금 8천만 달러 지급",
     "translated": true,
     "summary_ko": "문제는 2015년부터 2019년까지 약 250만 대의 차량에 대해 9건의 리콜을 촉발한 자연발생적인 엔진 화재와 엔진 정지입니다.",
     "companies": [
@@ -158,7 +158,11 @@
     ],
     "topic": null,
     "domain": "detroitnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미시간주는 현대·기아차 엔진 화재로 인한 8천만 달러 합의금을 지급한다.",
+     "2015년부터 2019년까지 약 250만 대 차량에 대해 9건의 리콜이 발생했다."
+    ]
    },
    {
     "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
@@ -213,13 +217,17 @@
     "published": "2026-12-30T19:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "유럽은 마침내 EV 충전에 관한 가장 성가신 문제 중 하나를 고치고 있습니다.",
+    "title_ko": "EU, EV 충전기 직불·신용카드 결제 의무화",
     "translated": true,
     "summary_ko": "2027년 1월 1일부터 주요 EU 고속도로를 따라 정격 50kW 이상의 구형 EV 충전기에는 직불카드와 신용카드를 사용할 수 있어야 합니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "2027년 1월 1日起 EU 고속도로 주요 충전기 직불·신용카드 결제 가능",
+     "구형 충전기 50kW 이상은 카드 결제 기능 추가 의무화"
+    ]
    },
    {
     "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
