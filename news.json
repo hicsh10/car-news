@@ -155,13 +155,17 @@
     "published": "2026-12-30T10:05:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "페라리는 기술적으로 도로 통행이 가능한 자동차에 F1 엔진을 장착한 최초의 자동차 제조업체였습니다.",
+    "title_ko": "페라리 F50, F1 기술로드카 최초로 적용",
     "translated": true,
     "summary_ko": "많은 자동차 제조사들은 F1에서 파생된 기술이나 엔진을 로드카에 탑재하는 것을 좋아하지만, 페라리가 이를 처음으로 시도했습니다.",
     "companies": [],
     "topic": null,
     "domain": "carbuzz.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "페라리 F50은 기술적으로 F1 엔진을 로드카에 장착한 최초의 자동차로 인정받음.",
+     "F50은 F1 기술을 엔진, 서스펜션, 복합 터브 등 세 분야에 직접 적용함."
+    ]
    },
    {
     "title": "Toyota, Hyundai and Honda are coming for Detroit Three's sales lead",
@@ -218,7 +222,7 @@
     "published": "2026-12-30T05:00:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산은 불황이 지속되면서 2008년 이후 최악의 해를 기록했습니다.",
+    "title_ko": "닛산, 20년 만에 최악의 연간 손실 기록",
     "translated": true,
     "summary_ko": "Nissan Motor Co.의 주식은 손실이 증가하고 CEO Ivan Espinosa가 자동차 제조업체를 다시 축소하려는 계획에 대한 우려가 커지면서 거의 20년 만에 최악의 해를 향하고 있습니다.",
     "companies": [
@@ -226,7 +230,11 @@
     ],
     "topic": null,
     "domain": "bloomberg.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "닛산 주식은 20년 만에 최악의 연간 손실을 기록 중이다.",
+     "CEO 이반 에스핀소사는 자동차 제조업체 축소 계획을 발표했다."
+    ]
    },
    {
     "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",

@@ -5,7 +5,15 @@
 "summary_en": "Many automakers love to harp on about having F1-derived tech or engines in their road cars, but Ferrari was the first to do it.",
 "title_ko": "페라리는 기술적으로 도로 통행이 가능한 자동차에 F1 엔진을 장착한 최초의 자동차 제조업체였습니다.",
 "summary_ko": "많은 자동차 제조사들은 F1에서 파생된 기술이나 엔진을 로드카에 탑재하는 것을 좋아하지만, 페라리가 이를 처음으로 시도했습니다.",
-"url": "https://carbuzz.com/ferrari-f50-first-automaker-fit-f1-engine-road-legal-car/"
+"url": "https://carbuzz.com/ferrari-f50-first-automaker-fit-f1-engine-road-legal-car/",
+"ai": {
+"title": "페라리 F50, F1 기술로드카 최초로 적용",
+"points": [
+"페라리 F50은 기술적으로 F1 엔진을 로드카에 장착한 최초의 자동차로 인정받음.",
+"F50은 F1 기술을 엔진, 서스펜션, 복합 터브 등 세 분야에 직접 적용함."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JcmQ2eEJTSWF6Q2xvdDZFOVBQSGR3NVRqSTdfRVpHcWIwMktCX0pNV1c0S3gyaTI5MkxGN3F2NU5WVVUzOEw3T2VtSGNmRzVKVEg2eEVfWkVJRF93cmZiWXVmTmc?oc=5": {
 "t": "2026-12-30T12:02:52.596369+09:00",
@@ -48,7 +56,15 @@
 "summary_en": "Nissan Motor Co. shares are heading for their worst year in almost two decades as losses mount and concerns build that Chief Executive Officer Ivan Espinosa’s plan to shrink the automaker back to …",
 "title_ko": "닛산은 불황이 지속되면서 2008년 이후 최악의 해를 기록했습니다.",
 "summary_ko": "Nissan Motor Co.의 주식은 손실이 증가하고 CEO Ivan Espinosa가 자동차 제조업체를 다시 축소하려는 계획에 대한 우려가 커지면서 거의 20년 만에 최악의 해를 향하고 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist"
+"url": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist",
+"ai": {
+"title": "닛산, 20년 만에 최악의 연간 손실 기록",
+"points": [
+"닛산 주식은 20년 만에 최악의 연간 손실을 기록 중이다.",
+"CEO 이반 에스핀소사는 자동차 제조업체 축소 계획을 발표했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUx6bFNiTk91bU80ckotTzJIRHVuY01DaGptb0d1bjNIaVJrZTdXcW4xVDNVeTlTWGRCeThXX0daV3RpdXZJSEVMODJMODUwMy1xeTJLWFdjRWRFVFVCV2I0anlXYWRxdE1nTUMxSnNVTlpEbF8wTEk0VW9PT192VQ?oc=5": {
 "t": "2026-12-30T10:02:03.830316+09:00",
