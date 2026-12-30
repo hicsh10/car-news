@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-31T01:42:23.442335+09:00",
+ "updated": "2026-12-31T07:35:38.952351+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "[미리 보는 2027]ESS로 버티고 전고체로 승부…K배터리 새판 짜기",
+    "link": "https://news.bizwatch.co.kr/article/industry/2026/12/29/0021",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TOGprbnFSRmpQME5Nd19QVGZCV2tWeWdwR3FuaDYxMlhuOWhrU2duRUVmaGVCbGxsNnlBbU5EZ2E3dFVtUWxHeUZ3bUpKZGVKZjBhUllWQ1hNdUxpRlY5NF9JQUN0MjV0QTFtMw?oc=5",
+    "source": "비즈워치",
+    "published": "2026-12-31T06:50:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "news.bizwatch.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[르포] 현대기아 R&D 모터쇼, ‘요즘 화두는 경량화죠’",
+    "link": "https://auto.danawa.com/news/3483887?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sMVBFclV3TXdzUjFxMFhUZEVuWTRUQlpUbmdWT1dWYVg5aHNOYTF4bXhJWHBsLW1JN2xlbDViYWdDVk9MZFM4MzJKdldLMDQ4NjhUTjFsS1p6RFhmUlE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T05:03:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차·기아 '주춤'… 새해 승부수 '신차'",
+    "link": "https://www.mt.co.kr/industry/2026/12/31/2026123019262769462",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bURuX20xX3NwdTFUY0VKX1l0aExjenJYNDFlODdyU05nb0pUcGNLRWRyWV9SRm1DUXlxcGtFOGZsS250UXE0MGhQTGRKZVpKamR6bHdyYWJEWVJKTHZFZkNNY29fTzV4QXdOeNIBckFVX3lxTFBFdVhDRndnWU5BbVRoa2ZZWEIxVEJKRkRNdFhacDIxdnNmY2FWSnZlYy1VazN6UWZSVG11UXhWUWx3UGozMUFKMDd0T3RfTS1nRmc0RWczY2JKbVhUSDRpaVBoS3BoUndZamJIMFNHZXEwUQ?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-31T04:10:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": "신차·제품",
+    "domain": "mt.co.kr",
+    "coverage": 1
+   },
    {
     "title": "전기차 수요 믿었는데… 니켈 투자 기업들 한숨",
     "link": "https://www.chosun.com/economy/industry-company/2026/12/31/7SZO7RNKNVEXLNNAUHZIKDIECY/",
@@ -16,31 +58,15 @@
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 스마트 팩토리 혁신 제조 공유 ‘이포레스트 테크데이 2024’ 개최",
-    "link": "https://auto.danawa.com/news/5675278?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwaUc4RU5JdXBUY0hNekJ1MzZrTzNkY0doZ1Bvd3BsLWVjS0VJLWpPOEVSTjlneUdWZGx1Z29xc3JTU1plN2VzejJXQzFXYzNlSGxEZllzUlNqSk9GcFE?oc=5",
+    "title": "지난달 수입차 판매 전년 동월 대비 11.5% 증가 '베스트셀링 E 클래스'",
+    "link": "https://auto.danawa.com/news/4702104?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzODRHaGQ3bzVNSW9rZ0RwX2tXcXJVbVJQY3hzYmZWSTNqelM3eU04UGxaMV9zOXBCYTNpOEhQeEl5ZlZJM0hDZy1PLWVNLVk3RDFxUGJTaEN2OFh1Z2c?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-30T21:35:54+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "'이탈리아 장인의 새로운 도약' 마세라티코리아 공식 출범 … 신차 2종 첫 공개",
-    "link": "https://auto.danawa.com/news/5616736?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCTzRRWXBITXBTTGRLQl9Nd1B4WGJDVDBjTjVPSWRTaUZTVGNKWDNWWkRXaWRpVUlTYlR6ckZYV0xfbGNpOXZyNGJ6eV9JaFZYYjJ4Ty1TRDlLRFRzSXc?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-30T21:33:45+09:00",
+    "published": "2026-12-30T22:28:07+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "신차·제품",
+    "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
    },
@@ -60,62 +86,31 @@
     "coverage": 3
    },
    {
+    "title": "KGM, 자동차 업계 최초 '참여 이사제' 도입으로 선진 노경 문화 선도",
+    "link": "https://auto.danawa.com/news/all/6003203?page=540",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIUWd4MnhLanVuMnFBQlNobEQ3OGs0ZWxoVzhDVS1KYVRFOFJYYlZ5WllMMzRZOGtVYVJzTGZ5LW9hYzlFQmNZeWx0ZDlZclpJNkJaQ0VGczlTOUVCTXc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-30T20:30:43+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "KGM"
+    ],
+    "topic": null,
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
     "title": "[단독] ‘신차 의무’ 페달 오조작 방지 장치…사실상 무용지물?",
     "link": "https://news.jtbc.co.kr/article/NB12335549",
     "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ed0RPWDd2MGUzeXdXMi1DRW1pSmU4ckgtaUF3cmU3aEpZZUNBNUNsTlQ4eTZJMjN2bmExWjg1VzNoQzRkOTlLUWFVUEI0X0pRQWJXWg?oc=5",
     "source": "JTBC",
-    "published": "2026-12-30T19:55:00+09:00",
+    "published": "2026-12-30T19:59:12+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "신차·제품",
     "domain": "news.jtbc.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "한국타이어, 전기차 전용 올웨더 타이어 아이온 플렉스 클라이밋 국내 출시",
-    "link": "https://auto.danawa.com/news/all/6034282?searchKey=subj&searchWord=%EC%A0%84%EA%B8%B0%EC%B0%A8&page=39",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWNaVWJGRTZIMHZMQmF6SUtoXzYwTXp4aTJVN1ZlOUdsYXFNUHpYalVNOFdIbDBURzBvWkRIUExBQkdFUnkxdWNKdFZPaW5OZmVkdUVIOXFoVkFSdnBYMEV6eHFURDNwMlZRUzFPS0dLdVFydlBEaGFMdy14cV9sZkswYVB3YjBFQUh3VEhiQWE4STVGWU9mdUpKaGdRN3I5eEV1VA?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-30T19:13:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 미 50개 주와 ‘엔진 결함’ 분쟁…8000만달러 합의",
-    "link": "https://www.newstomato.com/ReadNews.aspx?no=1325775",
-    "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRXpOMFA1RVB6SS1EeGZ5aVZsTmM0S3JYemx4dU9kWlB4TktJY3dRN21NSjdyNHJuX2FtUG95cnJJejZtQm42bjA5UXItTTN0MDRZa1BjeldmYWx4b3pXNA?oc=5",
-    "source": "뉴스토마토",
-    "published": "2026-12-30T17:16:57+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "newstomato.com",
-    "coverage": 12
-   },
-   {
-    "title": "현대차·기아, 포드 '턱밑' 맹추격…美 자동차 시장 '지각변동'",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111695",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNkw1ZkFoemhNUGphZEREcWhYOTVOMDNuSHhrYU9wdFVPS0toYkVqUUhsYmZ2SlR4VzhkdHBRd241NjdwR1JwSl90THd6by1YYmdxSy14a3lMdlVfR040MDNVUQ?oc=5",
-    "source": "더구루",
-    "published": "2026-12-30T12:32:36+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아",
-     "포드"
-    ],
-    "topic": null,
-    "domain": "theguru.co.kr",
     "coverage": 1
    },
    {
@@ -147,24 +142,46 @@
   ],
   "global": [
    {
-    "title": "Automakers Are Done With Cheap Cars: TDS",
-    "link": "https://www.thedrive.com/news/automakers-are-done-with-cheap-cars-tds",
-    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvSndlbWZ4ZUFEdEdQVlVXSjJjYVM3M2dWeGRzT2FUc1RudzlpUFEyRzBZLWY1elMwQU5ia3ZIdHFIRklyaS10MzlyVUNGU2pVT2F5Umd5VHd2UUw2SG5jcmJsX0I0R3QzdDFBYzNBVzl1OTRxMl9XUQ?oc=5",
-    "source": "The Drive",
-    "published": "2026-12-31T00:24:03+09:00",
+    "title": "Michigan to join in $80M settlement from Hyundai/Kia over engine fires",
+    "link": "https://www.detroitnews.com/story/business/autos/2026/12/30/hyundai-kia-to-pay-80m-to-settle-engine-fire-lawsuit/93427439007/",
+    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObjl3TXZlZDYxU1lvYXBtQzNOUnVlOUtsdlQtRkF1aE5BYjIzV1hkUE1CUHlrREdacGdRbTdvSmVEZmdnX2txdFBPMWdPNGowbGJ2dUdOV3YyTXF4NXpFX0Z4MENCRU5WOF9HUTJ6ZHVyak10SmdfNWYwMV9wbTY2dzhWX255VWY2Qm1NMU9QUmFWbWRPQlVMR1pTZnMwRTl2WlVNaUdjN1BjVjRyVGdHZUVsbmpEdXRkNUVic1pqcTE2M00?oc=5",
+    "source": "The Detroit News",
+    "published": "2026-12-31T06:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "자동차 제조사, 저렴한 차량 생산 중단",
+    "title_ko": "미시간주, 엔진 화재로 현대/기아차로부터 8천만 달러 합의에 동참",
     "translated": true,
-    "summary_ko": "미국의 마지막 싼 자동차는 더 이상 생산되지 않고, 대체할 것도 없고, 공급도 줄어들고 있습니다. 20,000달러짜리 새 차의 시대가 곧 끝나가고 있습니다.",
-    "companies": [],
+    "summary_ko": "문제는 2015년부터 2019년까지 약 250만 대의 차량에 대해 9건의 리콜을 촉발한 자연발생적인 엔진 화재와 엔진 정지입니다.",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
     "topic": null,
-    "domain": "thedrive.com",
-    "coverage": 1,
+    "domain": "detroitnews.com",
+    "coverage": 1
+   },
+   {
+    "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+    "link": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-31T05:45:30+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "삼성SDI, 스텔란티스 미국 배터리 JV 지분 인수",
+    "translated": true,
+    "summary_ko": "삼성SDI는 스텔란티스가 보유하고 있는 스타플러스에너지 지분 49%를 8억1200만달러에 인수해 미국 배터리 합작법인을 종료하겠다고 밝혔다.",
     "points": [
-     "GM은 대시보드 터치스크린 없이 차량 기능을 확장하는 방안을 마련했다.",
-     "토요타 RAV4 스포티한 모델은 324마력과 저렴한 트림도 제공한다."
-    ]
+     "삼성SDI가 스텔란티스의 미국 배터리 JV 지분 49%를 8억1200만달러에 인수한다.",
+     "이로 인해 미국 배터리 합작법인 운영권이 삼성SDI로 이전된다."
+    ],
+    "companies": [
+     "스텔란티스",
+     "삼성SDI"
+    ],
+    "topic": "인사·경영",
+    "domain": "reuters.com",
+    "coverage": 6
    },
    {
     "title": "Ford names new China president to accelerate transformation",
@@ -177,45 +194,38 @@
     "title_ko": "포드, 중국 사장 임명해 변화 가속화",
     "translated": true,
     "summary_ko": "포드는 수요일부터 전략 실행을 감독하고 운영 효율성을 개선하며 합작 간의 조정을 강화하기 위해 보양을 중국 사장으로 임명했다고 밝혔습니다.",
+    "points": [
+     "포드가 보양을 중국 사장으로 임명해 전략 실행을 감독한다.",
+     "보양의 임명 목적은 운영 효율성 개선과 합작 간 조정 강화이다."
+    ],
     "companies": [
      "포드"
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 1,
-    "points": [
-     "포드가 보양을 중국 사장으로 임명해 전략 실행을 감독한다.",
-     "보양의 임명 목적은 운영 효율성 개선과 합작 간 조정 강화이다."
-    ]
+    "coverage": 1
    },
    {
-    "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-    "link": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-30T19:07:18+09:00",
+    "title": "Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging",
+    "link": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0UjVhMEo3dGJYY3NRcS1UXzBZUXBNWmhnTjhOekdGd0FieUcwZTMzeHMwX2d3OHVISTFIUVZZZGl2R3p2bkFpYWt3WnYzNFVMN3Q3bUVtc1ZXc0x4eGVpemtlT3dGXzZpQkk0OHB6Y1dSREU?oc=5",
+    "source": "InsideEVs",
+    "published": "2026-12-30T19:56:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "삼성SDI, 스텔란티스 미국 배터리 JV 지분 인수",
+    "title_ko": "유럽은 마침내 EV 충전에 관한 가장 성가신 문제 중 하나를 고치고 있습니다.",
     "translated": true,
-    "summary_ko": "삼성SDI는 스텔란티스가 보유하고 있는 스타플러스에너지 지분 49%를 8억1200만달러에 인수해 미국 배터리 합작법인을 종료하겠다고 밝혔다.",
-    "companies": [
-     "스텔란티스",
-     "삼성SDI"
-    ],
+    "summary_ko": "2027년 1월 1일부터 주요 EU 고속도로를 따라 정격 50kW 이상의 구형 EV 충전기에는 직불카드와 신용카드를 사용할 수 있어야 합니다.",
+    "companies": [],
     "topic": "전기차·배터리",
-    "domain": "reuters.com",
-    "coverage": 7,
-    "points": [
-     "삼성SDI가 스텔란티스의 미국 배터리 JV 지분 49%를 8억1200만달러에 인수한다.",
-     "이로 인해 미국 배터리 합작법인 운영권이 삼성SDI로 이전된다."
-    ]
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEdfSlNldFVlV19jVHc3VFRqZ3lJUTNGb2N0ZEJxQzBTT3hGLTlWSlBiTllMLVRYZFNYTGRZT0cxQ2l5X2IwOFcwdmxNWm1TV1cxR2pPUjJqSm5kVVgwLTJ3dUxaS3ducmdwTVF4MGV0dEVnY3JfejhVVEdRamZDdXduU0NDU3JvM2ZNWWlGTVNadl94TnpnTk1SWEhmaDdDdnZTR29iSy1jbWNJVU5wYQ?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-30T17:05:42+09:00",
     "category": "global",
     "lang": "en",
@@ -231,27 +241,27 @@
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 2
    },
    {
     "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales",
     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-30T11:49:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국, 전기차 및 픽업트럭 구매에 보조금 지급",
     "translated": true,
     "summary_ko": "중국은 악화되는 자동차 시장의 대패를 되돌리기 위해 2027년에 새로운 전기 자동차와 하이브리드 구입에 보조금을 지급할 예정입니다. …",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 1,
     "points": [
      "중국이 2027년부터 신규 전기차와 하이브리드 구매에 보조금을 지급한다.",
      "판매 촉진을 위해 자동차 시장 악화 대응 차원에서 발표했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "bloomberg.com",
+    "coverage": 1
    },
    {
     "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
@@ -306,23 +316,23 @@
     "title_ko": "폭스바겐, ID.Up으로 저렴한 전기차 출시",
     "translated": true,
     "summary_ko": "폭스바겐은 곧 출시될 보급형 EV에 대해 친숙한 이름이지만 새로운 ID를 가져옵니다. Up에는 이전 제품이 결코 하지 못했던 기능이 있습니다. 바로 Rivian으로 개발된 소프트웨어입니다. 공식적입니다. 폭스바겐…",
+    "points": [
+     "폭스바겐은 2027년 출시 예정인 ID.Up에 리비안 기술을 적용해 소프트웨어 정의 차량 아키텍처를 도입했다.",
+     "ID.Up은 MEB 플랫폼을 기반으로 개발된 최신 전기차로, 약 €20,000의 가격대에서 판매될 예정이다."
+    ],
     "companies": [
      "폭스바겐",
      "리비안"
     ],
-    "topic": "실적·판매",
+    "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 3,
-    "points": [
-     "폭스바겐은 2027년 출시 예정인 ID.Up에 리비안 기술을 적용해 소프트웨어 정의 차량 아키텍처를 도입했다.",
-     "ID.Up은 MEB 플랫폼을 기반으로 개발된 최신 전기차로, 약 €20,000의 가격대에서 판매될 예정이다."
-    ]
+    "coverage": 4
    },
    {
     "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-29T08:00:00+09:00",
     "category": "global",
     "lang": "en",
@@ -338,28 +348,6 @@
     ],
     "topic": "전기차·배터리",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
-    "link": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
-    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdG5lRDdCNWNYVVFHdlI5TmRubFp4a1RKVTZtQmRmR253T1k1R05pMWFHSWxrSkU4eXNSRUd2NGt1Vm5QVkd6aGowTlJlNndmNXIxRnJ0c0Q0OW14MFI4bDd2N2RGUzlGS0pabGNuTGI2bExOVEk5c295QjY5ajYyN2xnZw?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-29T02:36:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "폭스바겐, 저렴한 EV 신형 '업' 첫 모습 드러나",
-    "translated": true,
-    "summary_ko": "폭스바겐은 ID 도입을 준비 중이다. Up은 가장 작고 가장 저렴한 전기 자동차가 될 것입니다.",
-    "points": [
-     "폭스바겐의 신형 저가 전기차 '업'이 공식 데뷔 전 첫 스파이 사진 공개",
-     "업은 약 20,000유로(22,000달러)부터 시작해 2027년 출시 예정"
-    ],
-    "companies": [
-     "폭스바겐"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
     "coverage": 1
    }
   ]
