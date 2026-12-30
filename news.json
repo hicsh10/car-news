@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-30T10:01:38.129522+09:00",
+ "updated": "2026-12-30T12:02:40.103390+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "베트남, 내연기관車 줄고 전기차 판매 급증…3년 사이 순수EV 판매 6배 ‘쑥’",
+    "link": "https://www.insidevina.com/news/articleView.html?idxno=44858",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41c1lQYVp3dHFXcWE2Mjh5alNYa2VYYTJodzVudjlwb3NuWjdhSU81eXVpbXdUSWJxeWVSTHFPaEtNbUVHYWxRVmQtMkY4UDdLXzJ6NVowMWZwQUFYV2g2anZoNjhZZGY5emxYYw?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-30T11:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "실적·판매",
+    "domain": "insidevina.com",
+    "coverage": 1
+   },
+   {
+    "title": "소비자원 \"전기차 휴대용 충전기, 멀티탭 연결 시 화재 위험\"",
+    "link": "https://www.yna.co.kr/view/AKR20261230057400030",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KNncxZmo5dzVlWmozUUlxajdKM2dKY1BSMTRuR3M4b1doVWUxZ1pDN25wNVdOTWlTcUhHVjhTeVk5Zk4xLVFNM1BveGw0ZkdCT3Qwb2Z1UmJfSlXSAWBBVV95cUxPMm0tZ0YxdUJtUzlrbXBIMmxaQmxtdC13MlEzT1hSMjhNNzAtdmxJUE92OC1uSTBUV2VadnVrYTAyYjZDcVd0YjA2Y3h1QWtHRm02THk5aWxVclNrRGROQXQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-30T10:53:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "yna.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차·기아, 美 50개주와 '엔진 결함' 분쟁 1065억원에 합의",
+    "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149069",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDdk9FM1hCcklVdkMxOVRTLTJ2LUlMM0NpX2h3WFE4djFvcFdSaUpHMW1xNHJpRG5xbzZENUVhTG5FUXcwSXI1bms2OUhSZkVjc0VRNlc1Y1RJQmJrSHB4WjVxWWdyZTB5WU9QX2dNSFo?oc=5",
+    "source": "오피니언뉴스",
+    "published": "2026-12-30T10:53:44+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "opinionnews.co.kr",
+    "coverage": 4
+   },
+   {
+    "title": "현대차·기아, 美 엔진 결함 논란에 1065억원 합의…보증·수리 지원 강화",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2036722",
+    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JcmQ2eEJTSWF6Q2xvdDZFOVBQSGR3NVRqSTdfRVpHcWIwMktCX0pNV1c0S3gyaTI5MkxGN3F2NU5WVVUzOEw3T2VtSGNmRzVKVEg2eEVfWkVJRF93cmZiWXVmTmc?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-30T10:40:56+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "m-i.kr",
+    "coverage": 5
+   },
+   {
+    "title": "한성자동차 힐링 캠프·KGM 팝업…자동차 업계, 연말·신년 고객 접점 확대",
+    "link": "https://www.popcornnews.net/news/articleView.html?idxno=145922",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aRFFWeDBVZjVWa1dLNDR2VTBoQ3RubzgycDJHUWplLXViMVZCUEhOVFFiQzNnRDFpNUdJU25Rd0xTbmpCb0JWeHUtanE1Zk1JQnNxcnJGS21sa05xdUN4Wkkxck95TmZRMlhDSm43UdIBckFVX3lxTE5QOGcxcDRHYzFaRG45VHg3T21DOWF2R01BMG0taG1HbThTZGZGM2FjcjBhTENJM09yM1VUVjdmVUl3Y04yUkdLZ2gzclloZXU0WjFOeWxsV2l5SG0zV0VBVkhQM3FzUGx0SXFXc1pLT1pEdw?oc=5",
+    "source": "팝콘뉴스",
+    "published": "2026-12-30T09:59:13+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "KGM"
+    ],
+    "topic": null,
+    "domain": "popcornnews.net",
+    "coverage": 1
+   },
    {
     "title": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화",
     "link": "https://www.newsis.com/view/NISX20261230_0003928801",
@@ -14,6 +87,22 @@
     "topic": "정책·규제",
     "domain": "newsis.com",
     "coverage": 1
+   },
+   {
+    "title": "현대차·기아, 미 50개 주·워싱턴DC와 '엔진결함' 1천억 원 합의",
+    "link": "https://imnews.imbc.com/news/2026/world/article/10004122_36925.html",
+    "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UzBPX0gzNkhQa1JfQnVSdkFFOUJtSlNRSG13RFBCQTI2dG9VRUtxdGZxc25rZjV3NlRseDZwbFJydXlMMDBCS3NRZEhETjlENnlIYjVEX3F6YnowZjN3N29CblRKZDdwRjBPZEtXUnlER3EzUEHSAXZBVV95cUxQQnFWbmdPWHp0VjJKbmdycGJpbEpYdGRPMHJ0eUNZc0tZcTBpbGo5eHcwenJjZzZqelVrQ1dLMkRZYVhHZnpkQUZMNXJ4ZDVsaHRIYkg2TUhfUU9HWTkxMzFZVHhZVmlDejM0ekdmTE0zRUtSQ2VB?oc=5",
+    "source": "MBC 뉴스",
+    "published": "2026-12-30T09:07:28+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "imnews.imbc.com",
+    "coverage": 19
    },
    {
     "title": "겉은 유럽차, 속은 중국 기술… 유럽 완성차의 중국 생태계 역수입과 EU의 역내 조달 장벽",
@@ -29,33 +118,17 @@
     "coverage": 1
    },
    {
-    "title": "운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령",
-    "link": "https://zdnet.co.kr/view/?no=20261229160341",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM0FQdnN0SUVGdEVSMUpqc185Ums5Wnh1RE9SZTRqT0N0ZHA0Q1ltUkIyTmhYWkdIb1hGU3FzR3puWlBqa2k2aWlxSUxlTWFndWRVRHZ3?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-30T08:53:12+09:00",
+    "title": "신차 페이먼트 월 855불…역대 최고",
+    "link": "https://www.koreadaily.com/article/20261229164239992",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWajc2YzFCUFZsdU9jUFBYVER3WjJIZFBBaTRwTWlyNFVKTFp5VGxXbG9meEtpVWh4VDBycGp5VDBCNWx3eFhLWmVwU2pyWTVoZUM5Wklpc19wYzRzRUFRUkp3?oc=5",
+    "source": "미주중앙일보",
+    "published": "2026-12-30T08:42:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "zdnet.co.kr",
+    "topic": "신차·제품",
+    "domain": "koreadaily.com",
     "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 美 50개 주와 엔진 화재 분쟁 8000만달러 합의",
-    "link": "https://www.etnews.com/20261230000054",
-    "gnews": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeUIxYkxPMFQxY3hieHluN2oyZENiZ2pXVTVjOG9mSFAwN250OUlTUzlhcmhpTmd5NDRsUklWaS1SRFZWSlFBOVNXMy1BUQ?oc=5",
-    "source": "전자신문",
-    "published": "2026-12-30T08:41:19+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "etnews.com",
-    "coverage": 5
    },
    {
     "title": "BYD 미국 현지생산 제안에도 中 자동차 규제 강화…한국 자동차업계 영향은",
@@ -71,96 +144,40 @@
     "topic": "정책·규제",
     "domain": "news.google.com",
     "coverage": 1
-   },
-   {
-    "title": "[오늘의 브릿지경제 1면] 현대차, 국내 판매량 18년 만에 최저 ‘쇼크’",
-    "link": "https://www.viva100.com/article/20261229501156",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xbm1URnc4OVpiY2s4dUMxYm5KZnc4ckdJbENYZldnSFhyck5nck85OXpLMGxnM1lQLUJXZTBXQTB0SDFfZXhUR0VrMHZqQ2hzcGRGd0QwclRxUQ?oc=5",
-    "source": "브릿지경제",
-    "published": "2026-12-30T08:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "viva100.com",
-    "coverage": 1
-   },
-   {
-    "title": "\"AI가 스스로 경로 짜는 자율주행차 개발 …C-트랙 전 구간 주행 시험 마쳐\"",
-    "link": "http://www.cbiz.kr/news/articleView.html?idxno=31675",
-    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IakRablFjRGxlRHphSy1mWi1TOUZPTHhrQW4wTDVNTVJwUVZZUEg2QXA5REJhNkhhUjZ6VUlJQ0QyMldiR25yblJLYk0zRnhUYWVTNTRDZHRtbXc0NVhtOExB?oc=5",
-    "source": "충청비즈",
-    "published": "2026-12-30T08:19:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "cbiz.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·기아, 미 50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWlhpU0xPdFQ1VWUzNUIzLTJIZDZHV252aVZEUTE2TUg3NlU4STNTeFg4Y09VOEJJek1DX0hTV0VOcjd1LS1XTWhtQ3B6cmR2YlE?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWlhpU0xPdFQ1VWUzNUIzLTJIZDZHV252aVZEUTE2TUg3NlU4STNTeFg4Y09VOEJJek1DX0hTV0VOcjd1LS1XTWhtQ3B6cmR2YlE?oc=5",
-    "source": "매일경제 마켓",
-    "published": "2026-12-30T08:15:21+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "news.google.com",
-    "coverage": 6
-   },
-   {
-    "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 '피지컬 AI'로 돌파구 찾는다",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbVVsNkdhVW9VNjB0RnBURWctR2hyM0pMb3RidTV6MXFqc1M1N21kRHVseWo3WmxHbGp6ZU9lX0syZE1kbWVXdzBZaFRweTJJSDN1dTRzcWNjUnBS?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbVVsNkdhVW9VNjB0RnBURWctR2hyM0pMb3RidTV6MXFqc1M1N21kRHVseWo3WmxHbGp6ZU9lX0syZE1kbWVXdzBZaFRweTJJSDN1dTRzcWNjUnBS?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-30T06:02:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차·토요타·혼다, 미국 신차 판매량서 GM 등 빅3 첫 추월 전망",
-    "link": "https://www.g-enews.com/article/World/2026/12/2026123005425318642bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHlEMFNUTXIzcWxZZm5IZDZpa3M1bE9JMldNUmJ1eDdadjVnV1p3clZGNXRfTDNXdkh1VWNqZWxZMkVJWEEwM3NZRE1kdFZMVldqN0pQbm11azhPOXVITFBJQTNMa1JSci01QW83UzU1REdWazlZZmN1OXJJOHFKSUx3?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2026-12-30T05:47:25+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "도요타",
-     "혼다"
-    ],
-    "topic": "실적·판매",
-    "domain": "g-enews.com",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Ferrari Was Technically The First Automaker To Fit An F1 Engine In A Road-Legal Car",
+    "link": "https://carbuzz.com/ferrari-f50-first-automaker-fit-f1-engine-road-legal-car/",
+    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdTdORGRIdEE0RkNVOEFSUTRrWHdLU0h4bmJJaVRoQ3l1RHpfRUtFaFVXeTFENkZVSEdXY1A4NElRRDkyalNuc3NnWTZEcGxJWlpvRU5oZFdOV0tTNTMwbHduWDN5MzRlRWN2TVgxVVREVlg4MW5XYXc2N1Zza250RjJRUQ?oc=5",
+    "source": "CarBuzz",
+    "published": "2026-12-30T10:05:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "페라리는 기술적으로 도로 통행이 가능한 자동차에 F1 엔진을 장착한 최초의 자동차 제조업체였습니다.",
+    "translated": true,
+    "summary_ko": "많은 자동차 제조사들은 F1에서 파생된 기술이나 엔진을 로드카에 탑재하는 것을 좋아하지만, 페라리가 이를 처음으로 시도했습니다.",
+    "companies": [],
+    "topic": null,
+    "domain": "carbuzz.com",
+    "coverage": 1
+   },
    {
     "title": "Toyota, Hyundai and Honda are coming for Detroit Three's sales lead",
     "link": "https://www.detroitnews.com/story/business/autos/2026/12/29/detroit-three-set-to-lose-sales-crown-to-these-three-rivals/93410253007/",
     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjlaWHpETktLakszWV9yRmFaLXl0T3YwaTZFR1poYUFCVmNmZ216SS1kc0lRODJ0QU4xX2lrT21NWDNmOGdLV041VXpzOHZrWGI2OFJNSUNLeFZUc2tWaU5qUlhTczZnOFpBZ2hkYzdrS1RxMS1NRzF1Um5GMDE0Rm54TDdESlZHNF92WjdMN3lSSDJOUnFYUUoydk1kbXItTV9hQnFra1Juajc5cXJ6a3J2S0w4Q0N1SFRZdEhLRmpTN2ZRZTc4ekJXMmo?oc=5",
     "source": "The Detroit News",
-    "published": "2026-12-30T06:19:00+09:00",
+    "published": "2026-12-30T07:38:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "도요타·현대·혼다, 디트로이트 3 판매 경쟁 가열",
     "translated": true,
     "summary_ko": "도요타와 다른 아시아 소유 브랜드가 하이브리드와 저렴한 자동차로 디트로이트 3의 뒤를 쫓으면서 미국 최고 판매업체로서의 GM의 지위가 위험에 처해 있습니다.",
+    "points": [
+     "도요타와 현대·혼다는 하이브리드·저렴한 차로 디트로이트 3를 추격하고 있다.",
+     "GM의 미국 최고 판매업체 지위가 위협받고 있다."
+    ],
     "companies": [
      "도요타",
      "현대차",
@@ -168,11 +185,7 @@
     ],
     "topic": "실적·판매",
     "domain": "detroitnews.com",
-    "coverage": 3,
-    "points": [
-     "도요타와 현대·혼다는 하이브리드·저렴한 차로 디트로이트 3를 추격하고 있다.",
-     "GM의 미국 최고 판매업체 지위가 위협받고 있다."
-    ]
+    "coverage": 3
    },
    {
     "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
@@ -185,17 +198,35 @@
     "title_ko": "BMW, iX5 주행 거리 456마일로 Lucid보다 앞서",
     "translated": true,
     "summary_ko": "BMW의 곧 출시될 전기 SUV는 훨씬 더 인상적인 주행 거리 추정치를 얻었으며, 이는 새로운 iX5를 앞서게 했습니다.",
+    "points": [
+     "BMW iX5는 456마일의 EPA 주행 거리를 예측하며 Lucid Gravity보다 우위를 점한다.",
+     "신형 iX5는 144kWh 배터리와 800V 아키텍처를 적용해 빠른 충전과 효율성 향상"
+    ],
     "companies": [
      "BMW",
      "루시드"
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 3,
-    "points": [
-     "BMW iX5는 456마일의 EPA 주행 거리를 예측하며 Lucid Gravity보다 우위를 점한다.",
-     "신형 iX5는 144kWh 배터리와 800V 아키텍처를 적용해 빠른 충전과 효율성 향상"
-    ]
+    "coverage": 3
+   },
+   {
+    "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist",
+    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEdfSlNldFVlV19jVHc3VFRqZ3lJUTNGb2N0ZEJxQzBTT3hGLTlWSlBiTllMLVRYZFNYTGRZT0cxQ2l5X2IwOFcwdmxNWm1TV1cxR2pPUjJqSm5kVVgwLTJ3dUxaS3ducmdwTVF4MGV0dEVnY3JfejhVVEdRamZDdXduU0NDU3JvM2ZNWWlGTVNadl94TnpnTk1SWEhmaDdDdnZTR29iSy1jbWNJVU5wYQ?oc=5",
+    "source": "Bloomberg.com",
+    "published": "2026-12-30T05:00:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "닛산은 불황이 지속되면서 2008년 이후 최악의 해를 기록했습니다.",
+    "translated": true,
+    "summary_ko": "Nissan Motor Co.의 주식은 손실이 증가하고 CEO Ivan Espinosa가 자동차 제조업체를 다시 축소하려는 계획에 대한 우려가 커지면서 거의 20년 만에 최악의 해를 향하고 있습니다.",
+    "companies": [
+     "닛산"
+    ],
+    "topic": null,
+    "domain": "bloomberg.com",
+    "coverage": 2
    },
    {
     "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
@@ -244,7 +275,7 @@
     "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
     "source": "WSJ",
-    "published": "2026-12-29T21:31:39+09:00",
+    "published": "2026-12-29T23:33:44+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국 자동차 제조사, 스페인에서 EV 생산 확대",
@@ -257,28 +288,6 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "wsj.com",
-    "coverage": 1
-   },
-   {
-    "title": "BYD’s Europe Expansion Puts Its In-House EV Playbook to the Test",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test",
-    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWpsTDIzaFJKLUhDS2g2Vl9vRjRZV293MGh1TUFETjA4Y19qNHROYUFKUVZhNE5Fa1R4YUJza3kyYk04VFBJOGRsMWU0aVFCdzcyeW9mVnlDbnRSZVItcUVFRFZkNGV6bVh3bFpGSjlUbVd4TVdkTFdENUp5VkRQNjZYbTdOWkp6SlRrbzA4b29UeDdjeVMxWFg4dk5LSDhReGtXSDRjSjNkWnB6NDFnWnljZVFrUQ?oc=5",
-    "source": "Bloomberg",
-    "published": "2026-12-29T08:00:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD, 헝가리에서 EV 생산 시작 계획",
-    "translated": true,
-    "summary_ko": "선전에 본사를 둔 이 회사는 EV 수입에 대한 EU 관세를 피하기 위해 설립된 공장에서 내년 헝가리에서 생산을 시작할 계획입니다.",
-    "points": [
-     "BYD는 EU 관세 회피를 위해 헝가리에서 내년 EV 생산을 시작한다.",
-     "BYD는 자체 EV 플레이북을 유럽 시장에서 검증할 계획이다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "bloomberg.com",
     "coverage": 1
    },
    {
@@ -344,28 +353,6 @@
     "topic": "정책·규제",
     "domain": "cnbc.com",
     "coverage": 1
-   },
-   {
-    "title": "China's Leapmotor targets sales of 1.4 million vehicles in 2027",
-    "link": "https://www.reuters.com/world/asia-pacific/chinas-leapmotor-targets-sales-14-million-vehicles-2027-2026-12-28/",
-    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZTeFRnNWpobWpxNWN2d3VyX01PcFhiTGdLR0I3cXBVQUFwSDMxaUVXdXhzOWxTaUZfYjYzTGVYMEZiNVNYYUQzeTJXTFdqd0pPTUU1VHBZbGxGN21jalF0WDlhNFZwbG13NmtPWk1vZk9vODRFMnBlM0xrcHIxM0VOU0NwX3RTVW9nWXFZZTFmYm9NV2ZtYU9PY2VKZkNFRXI0OV9ud19taURGT1d3?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-28T11:52:33+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Leapmotor, 2027년 140만대 판매 목표 발표",
-    "translated": true,
-    "summary_ko": "중국 전기차 제조사 리프모터(Leapmotor)는 올해 100만대 판매 목표를 달성한 뒤 2027년 140만대 판매를 목표로 한다고 월요일 밝혔다. …",
-    "points": [
-     "Leapmotor, 올해 100만대 판매 후 2027년 140만대 판매 목표 설정",
-     "2027년까지 전기차 시장 점유율 확대를 위한 전략 강화 예정"
-    ],
-    "companies": [
-     "링파오"
-    ],
-    "topic": "실적·판매",
-    "domain": "reuters.com",
-    "coverage": 2
    }
   ]
  },
