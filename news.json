@@ -158,7 +158,7 @@
     "published": "2026-12-30T06:19:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "토요타, 현대, 혼다가 디트로이트 3의 판매 선두로 오고 있다",
+    "title_ko": "도요타·현대·혼다, 디트로이트 3 판매 경쟁 가열",
     "translated": true,
     "summary_ko": "도요타와 다른 아시아 소유 브랜드가 하이브리드와 저렴한 자동차로 디트로이트 3의 뒤를 쫓으면서 미국 최고 판매업체로서의 GM의 지위가 위험에 처해 있습니다.",
     "companies": [
@@ -168,7 +168,11 @@
     ],
     "topic": "실적·판매",
     "domain": "detroitnews.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "도요타와 현대·혼다는 하이브리드·저렴한 차로 디트로이트 3를 추격하고 있다.",
+     "GM의 미국 최고 판매업체 지위가 위협받고 있다."
+    ]
    },
    {
     "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
@@ -178,7 +182,7 @@
     "published": "2026-12-30T06:16:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW는 iX5의 주행 거리를 456마일로 늘려 전기 SUV를 Lucid보다 앞서게 했습니다.",
+    "title_ko": "BMW, iX5 주행 거리 456마일로 Lucid보다 앞서",
     "translated": true,
     "summary_ko": "BMW의 곧 출시될 전기 SUV는 훨씬 더 인상적인 주행 거리 추정치를 얻었으며, 이는 새로운 iX5를 앞서게 했습니다.",
     "companies": [
@@ -187,7 +191,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "BMW iX5는 456마일의 EPA 주행 거리를 예측하며 Lucid Gravity보다 우위를 점한다.",
+     "신형 iX5는 144kWh 배터리와 800V 아키텍처를 적용해 빠른 충전과 효율성 향상"
+    ]
    },
    {
     "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
