@@ -196,13 +196,17 @@
     "published": "2026-12-31T01:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "2026년을 정의한 상위 5개 EV 배터리 동향",
+    "title_ko": "2026년 EV 배터리 주요 동향 발표",
     "translated": true,
     "summary_ko": "미국에서 생산을 시작한 LFP 셀부터 대량 시장 자동차에 출시되는 실리콘 양극에 이르기까지, 올해는 우리 삶에 활력을 불어넣는 중요한 해였습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국에서 LFP 셀 생산을 시작했다.",
+     "실리콘 양극이 대량 시장 자동차에 출시했다."
+    ]
    },
    {
     "title": "Ford names new China president to accelerate transformation",
