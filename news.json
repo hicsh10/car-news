@@ -1,36 +1,133 @@
 {
- "updated": "2026-12-31T12:16:02.539855+09:00",
+ "updated": "2026-12-31T20:46:17.655228+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "'웨이모 본거지에 도전장' 테슬라, 캘리포니아 무인 자율주행 시험 허가 신청",
-    "link": "https://auto.danawa.com/news/6093926",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04S184RnplblA5dkgzd1FzRlQ3cWNNU3Zuc09mMXpyc2YtWHY0YUlOYldDWjA1NWlMRlZxN0FxV3M1WUhFR2pENmJ1dGE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-31T12:05:38+09:00",
+    "title": "中, 美 중국 자동차 시장 진입 금지법에 \"강력 반대\"",
+    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231163920vRF",
+    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jWUdleUk2Mzc3QjJHdW1zR0RiZ1djckVSakMyQjY5TU5xZHZ5dnRCWVJzYksxRmNFMUVOR1ZhUEdPX0Y3NVdobV84NjFBTjI0SThBSkh0bmt4MHpzSk4tN25JaTRsT2c?oc=5",
+    "source": "연합뉴스TV",
+    "published": "2026-12-31T16:39:00+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [
-     "웨이모",
-     "테슬라"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "auto.danawa.com",
+    "companies": [],
+    "topic": null,
+    "domain": "yonhapnewstv.co.kr",
     "coverage": 1
    },
    {
-    "title": "[연말결산 / 10대 그룹③] 정의선의 현대차, 파업에 판매 목표 낮추고 AI에 10조 건다",
-    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10827",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DOVF4dENmbFRmaWZBTDdKcFJ3RlczTXI5aHhxbzdfMGdxeFp2aF9kYmZiYlBPeHNrcWhISDctZFRsd19FVXNCWUluamhfWFBuUTJvQ1ZqaWdIbGRmdXpqU3RlT0JicUY3?oc=5",
-    "source": "자본시장뉴스",
-    "published": "2026-12-31T11:10:00+09:00",
+    "title": "[영상] 배터리 교체 없이 지구 13바퀴…프랑스서 입증한 기아 EV6 내구성",
+    "link": "https://theguru.co.kr/news/article.html?no=111649",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEaXFoVHRTQXNsN21IRDVPcmRDMU94UGUxTEx4aXhyX3BTcDdTRWJvdWNsdkxyRkU2eW1QNEh2N0ExUXZXOC1ZWWQ0czZPMGVXVmNGaTd1MkFYUWhFYVE?oc=5",
+    "source": "더구루",
+    "published": "2026-12-31T16:00:50+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "기아"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 印 점유율 탈환 승부수, 7.6조원 쏟아 신차 26종 푼다",
+    "link": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12352",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNWkxpMG9TUEFldkllQ1p4UWdCWHExQUdVX2hFZEw3TTJPcDBRem9XODhJTWlyWVdKS1lBbzhQWkt3T2cyeWFOTE1OYjFReGxUcG1YSmJaV29WZE9zaTdScEVGTzh6TnhFVG5Na3ZHYzg?oc=5",
+    "source": "리드경제",
+    "published": "2026-12-31T14:51:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
      "현대차"
     ],
     "topic": "실적·판매",
-    "domain": "jabon.co.kr",
+    "domain": "leadeconomy.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "트럼프, 中 자동차 美 시장서 최소 15년 퇴출 … 현지 생산까지 원천 봉쇄",
+    "link": "https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150175.html",
+    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11Q013NkFrT0FQajhzcFZjbThDVExnMFJ6MUNjV3EtRHVjZ2F2cnJvMWpjaWNPbk5QbG1qNVFvbF93Rm1ZbnV3S3dKM2ZZS0h2VTdscHd1SV9RdGdZTzQ1RVFxbkk0MnR0eXlBakpPNGQxY0tIcnBSZ1pDRQ?oc=5",
+    "source": "뉴데일리",
+    "published": "2026-12-31T14:02:37+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "생산·공장",
+    "domain": "newdaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[모빌리티 인사이트] '보조금 없앤 美, 지원 늘리는 中' 달라지는 전기차 투자 지도",
+    "link": "https://auto.danawa.com/news/6093978",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FcG0zU0xHN2hCbjlqcjJYbnd3dW9YWWdCYV9LN3B5aXlGVERsaTNNdWhJb3NCUWpLNjRVZ29aRUUwLU1XS2w0Zm9mbi0?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T13:32:04+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02735526645684096&mediaCodeNo=257",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlBULVU0N2Y0b21majY5VmZFUTgtUW5mc2E5bVJ4Rzk5ZWtqVWxKUnRYbkNJM0lvTHhGOUo5aGdEekZlYWJhRVJMQjFrU1k2V0VCdHN2UGFKRHlnVlUwci13TGI5RFhVamdXQVlock1vSk1sS1R4cWZMcUFDN0QwbA?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-31T13:12:23+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "edaily.co.kr",
+    "coverage": 2
+   },
+   {
+    "title": "현대차그룹, 추석 연휴 전 협력사 자금부담 완화 납품대금 조기 지급",
+    "link": "https://auto.danawa.com/news/all/5890998?page=1120",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXRkY0eXVPT2ZwdTZ0YTBldjByZWh2R2lwSXM4a0ZoNGhEbmstLWZqdFdIU1BYT0FqX3ZfUHBkMnhNSFBNQWxkVnpOc1poX0VyX194aXR4c2VqV3dXcmw0?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T12:43:33+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": null,
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "유럽 자동차업계, CO₂ 감축 목표 달성 전망… 메르세데스-벤츠만 예외",
+    "link": "https://auto.danawa.com/news/all/5882577?page=1166",
+    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWlpEbGhBZGdwTHFPWHhhRHFDS1hYNWFWdzVINEN4U0cxN0FUZVU3N0tkV0hIdDRFTmdxM2hXeWxYcFM2Q25CRHd3ZkxqZGI1Y0lVNndTTXQzWU5XenEw?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T12:27:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "벤츠"
+    ],
+    "topic": "인사·경영",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "수입차 온라인에 주력했는데...전시장 방문, 시승하고 최종 선택 '1위'",
+    "link": "https://auto.danawa.com/news/all/6074852?page=112",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Md1lWWEVhREsxTUI0TUpJUERocVNHaENhQTBReWRRajZYUGF1UEtZV0ZscnBQR1kwNVhjdjByMHpoVHlJbXdmWm5MX29oSjRVTUY1S2dyS2ZNQ2V2cWc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T12:08:25+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
@@ -47,153 +144,64 @@
     "topic": null,
     "domain": "hyundaimotorgroup.com",
     "coverage": 1
-   },
-   {
-    "title": "中 전기차 경쟁력은 '412만원 싼 재료비'...현대차, '30%' 절감 나서",
-    "link": "https://www.newspim.com/news/view/20261230001110",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEZJaHNySDBzdnNKYnJ0a2h0bWVUOUNhUTRJaGlRd0lWYVJkdG9UQ2FVZGppWHAtUTJEZzk3NFhDdmlPQk1vYUxYdW40SzhzMThDNl81VmdidS1U?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-31T10:13:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "newspim.com",
-    "coverage": 1
-   },
-   {
-    "title": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
-    "link": "https://www.gpkorea.com/news/articleView.html?idxno=150120",
-    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53alM0cjhpdlp5aFMtTDdNczlWV2ljSHF4UFRGYmpsOG54LWd6UGtCTHlNWXN2My1zcTIxTWtpd2wzR0NVUkp2QXllN01oeXRfTUdxc0wzU2QyOFJ4eTZLOUxnX0p5cUJBUFHSAW5BVV95cUxONlpaOGwzZDZhbHpWZnZEUE5ncllWWElpUFM2N21GcGplY2UyZFZ2cjVfY053UmVrbnM2MDNZQVQ2QUtLYXE0YXRyZkFWX2hDTE9SaHZqTDFLOC1yemVsakhoYUk5QjU3Qm9pcHFuZw?oc=5",
-    "source": "지피코리아",
-    "published": "2026-12-31T10:01:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "gpkorea.com",
-    "coverage": 1
-   },
-   {
-    "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
-    "link": "https://zdnet.co.kr/view/?no=20261230104059",
-    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92c29GeFRHbTdwSHFNU0xwLW5zTm53YmFvRTM0WmlyVlh1RXBPaFNOQTNIRnZ6Q1R2RDJ2bTJWWlZ5Mm9xcjlWWTh1QWh3SEdFMzg3RmtR?oc=5",
-    "source": "지디넷코리아",
-    "published": "2026-12-31T08:30:01+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "샤오펑",
-     "니오"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "zdnet.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "엑티몬 PD 20W 고속 도킹형 보조배터리, 단일색상, 10000mAh",
-    "link": "https://toss.im/_m/hfzwis8b",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94aXdteVc4V1FyLTZtTEpQdC1lY25QVERwYzI0YWNNb1J4bmxzMU1HSmRhdHd4bW5XUlhSb3NEbTM?oc=5",
-    "source": "toss.im",
-    "published": "2026-12-31T07:33:59+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "toss.im",
-    "coverage": 1
-   },
-   {
-    "title": "전 세계 자동차 업계 물리 버튼 귀환 열풍",
-    "link": "https://auto.danawa.com/news/all/5992500?page=613",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IUXE4S0syaWNjMVQ2SDlLczl6eE5EZ2RCWk1KTUpUVTU0aGR1X1Jkb2FvNlRoeHVKNWRQSXlKSW12VU5KZHcteTJMckxlYk1nVWZqQ2NDYzh6QzNOUVE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-31T00:13:18+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
-    "link": "https://www.yna.co.kr/view/AKR20261230176100017",
-    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBidWxTZDZFSzVlM214SERZQVd0ckVhMGdhWTZUREE5VXBRcUhZSDhtaHQ0Y1hTSDRFZXdMNTlOR2huTDlPRVlDSTV5a1RRS3lZUkxiME1feHFFMnfSAWBBVV95cUxPc20tNmJ0U1NkbFBVWlp1YUxwX2xfSjUyLXNfR3FCaVd2SVM3WVVHRFhCZ3ZudFBQODAzbzZoMlFVTnFTNlp6VEVoVWgtR3BzMjFaeGtTdlVUR05SV3J4UTE?oc=5",
-    "source": "연합뉴스",
-    "published": "2026-12-30T20:36:14+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "기아"
-    ],
-    "topic": null,
-    "domain": "yna.co.kr",
-    "coverage": 4
-   },
-   {
-    "title": "생산 과잉 中 자동차 업계, 내년도 파산은 일상",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011850",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QS3VlSDk1WmZ1X1ZCeHZSQ3kycmFnRVBkZVJodzJsdjZvNWdDcmR4ajNXcjFTcHFUWnlTSGZCTFRubE0xX2Nyd3VCQmIza3E0X0RxSGRLQ3N5amNMdGtPSTBMTWY0eWVnUnpVZGd3?oc=5",
-    "source": "아시아투데이",
-    "published": "2026-12-30T12:10:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "생산·공장",
-    "domain": "asiatoday.co.kr",
-    "coverage": 1
    }
   ],
   "global": [
    {
-    "title": "Michigan to join in $80M settlement from Hyundai/Kia over engine fires",
-    "link": "https://www.detroitnews.com/story/business/autos/2026/12/30/hyundai-kia-to-pay-80m-to-settle-engine-fire-lawsuit/93427439007/",
-    "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObjl3TXZlZDYxU1lvYXBtQzNOUnVlOUtsdlQtRkF1aE5BYjIzV1hkUE1CUHlrREdacGdRbTdvSmVEZmdnX2txdFBPMWdPNGowbGJ2dUdOV3YyTXF4NXpFX0Z4MENCRU5WOF9HUTJ6ZHVyak10SmdfNWYwMV9wbTY2dzhWX255VWY2Qm1NMU9QUmFWbWRPQlVMR1pTZnMwRTl2WlVNaUdjN1BjVjRyVGdHZUVsbmpEdXRkNUVic1pqcTE2M00?oc=5",
-    "source": "The Detroit News",
-    "published": "2026-12-31T06:56:00+09:00",
+    "title": "Chinese Automaker BYD Partners with ELTE to Foster Future Professionals",
+    "link": "https://hungarytoday.hu/chinese-automaker-byd-partners-with-elte-to-foster-future-professionals/",
+    "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHhfTEFWa0N3a0xpMVdfblF1TDh2eF9HTFZRQVI5NndrUk13bFdCVERYOE5YYzBXeE5zdFU1ZFlWeGFjQTljWUYzWnFIZmJwR1V5aTN2TEp2cHEtNE1yRXRGTHkzLVNuNlV2dGFOM1RxOWtCcDZwMnkyT2lmQTByTGJfYXNzVGNyX2Q2UllCOFh1dmFObDB3Y2ZMN2k?oc=5",
+    "source": "Hungary Today",
+    "published": "2026-12-31T19:20:36+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "미시간주, 현대·기아차 엔진 화재 합의금 8천만 달러 지급",
+    "title_ko": "중국 자동차 제조사 BYD, ELTE와 협력해 미래 인재 양성",
     "translated": true,
-    "summary_ko": "문제는 2015년부터 2019년까지 약 250만 대의 차량에 대해 9건의 리콜을 촉발한 자연발생적인 엔진 화재와 엔진 정지입니다.",
-    "points": [
-     "미시간주는 현대·기아차 엔진 화재로 인한 8천만 달러 합의금을 지급한다.",
-     "2015년부터 2019년까지 약 250만 대 차량에 대해 9건의 리콜이 발생했다."
-    ],
+    "summary_ko": "자동차 회사 BYD와 Eötvös Loránd University(ELTE)가 협력 계약을 체결했다고 중국 EV 대기업이 수요일 성명을 통해 발표했습니다. 12월 9일 체결된 협약…",
     "companies": [
-     "현대차",
-     "기아"
+     "BYD"
     ],
     "topic": null,
-    "domain": "detroitnews.com",
+    "domain": "hungarytoday.hu",
     "coverage": 1
    },
    {
-    "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-    "link": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
-    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-31T05:45:30+09:00",
+    "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+    "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-31T18:31:39+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "삼성SDI, 스텔란티스 미국 배터리 JV 지분 인수",
+    "title_ko": "중국 자동차 제조사, 스페인에서 EV 생산 확대",
     "translated": true,
-    "summary_ko": "삼성SDI는 스텔란티스가 보유하고 있는 스타플러스에너지 지분 49%를 8억1200만달러에 인수해 미국 배터리 합작법인을 종료하겠다고 밝혔다.",
+    "summary_ko": "중국의 탄탄한 자동차 산업, 상대적으로 낮은 생산 비용, 수용적인 정치인 등은 중국 자동차 브랜드를 끌어들이는 자석이 되었습니다.",
     "points": [
-     "삼성SDI가 스텔란티스의 미국 배터리 JV 지분 49%를 8억1200만달러에 인수한다.",
-     "이로 인해 미국 배터리 합작법인 운영권이 삼성SDI로 이전된다."
+     "중국 자동차 제조사가 유럽 관세를 피하기 위해 스페인에서 EV 생산을 확대하고 있다.",
+     "저비용 생산과 정치적 지원이 중국 자동차 브랜드의 유럽 진출을 촉진하고 있다."
     ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "wsj.com",
+    "coverage": 1
+   },
+   {
+    "title": "BMW Stock And European Carmakers Facing A New Edge From The US China Car Ban",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bmw-stock-european-carmakers-facing-090850057.html",
+    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3dCVHJ6dlZNX1NVVXhNSkxJVUFaU0lnbHZKYTExSnNJaHQ5aUFwbVAyUEZScEZBbnpKdEt6bDlQNkZBM1FfWTJNVFhHYUdIRFBacWZpRHBOMVhEb1J4cklmaFpSMXFlSEpIcW5nSXdqbk5qY3hYemhvaTdBNExTSmcycGNIODN0NnBJWi1lN1BxSE5WdnVYOFNYSU03MHgya2c?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-31T18:08:50+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "BMW 주식과 유럽 자동차 제조업체는 미국 중국 자동차 금지로 인해 새로운 우위에 직면",
+    "translated": true,
+    "summary_ko": "중국의 커넥티드 카에 대한 미국의 금지령은 갑자기 글로벌 자동차 이야기에 강경한 선을 그었고, 그 선은 자본이 다음 번에 흐르는 방향을 바꿀 수 있습니다. 정책리스크는 이제 부문별로 충돌하고 있다…",
     "companies": [
-     "스텔란티스",
-     "삼성SDI"
+     "BMW"
     ],
-    "topic": "인사·경영",
-    "domain": "reuters.com",
-    "coverage": 7
+    "topic": "정책·규제",
+    "domain": "finance.yahoo.com",
+    "coverage": 2
    },
    {
     "title": "The Top Five EV Battery Trends That Defined 2026",
@@ -258,67 +266,49 @@
     "coverage": 1
    },
    {
-    "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist",
-    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEdfSlNldFVlV19jVHc3VFRqZ3lJUTNGb2N0ZEJxQzBTT3hGLTlWSlBiTllMLVRYZFNYTGRZT0cxQ2l5X2IwOFcwdmxNWm1TV1cxR2pPUjJqSm5kVVgwLTJ3dUxaS3ducmdwTVF4MGV0dEVnY3JfejhVVEdRamZDdXduU0NDU3JvM2ZNWWlGTVNadl94TnpnTk1SWEhmaDdDdnZTR29iSy1jbWNJVU5wYQ?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-30T17:05:42+09:00",
+    "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+    "link": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
+    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-30T16:58:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산, 20년 만에 최악의 연간 손실 기록",
+    "title_ko": "삼성SDI, 스텔란티스 미국 배터리 JV 지분 인수",
     "translated": true,
-    "summary_ko": "Nissan Motor Co.의 주식은 손실이 증가하고 CEO Ivan Espinosa가 자동차 제조업체를 다시 축소하려는 계획에 대한 우려가 커지면서 거의 20년 만에 최악의 해를 향하고 있습니다.",
+    "summary_ko": "삼성SDI는 스텔란티스가 보유하고 있는 스타플러스에너지 지분 49%를 8억1200만달러에 인수해 미국 배터리 합작법인을 종료하겠다고 밝혔다.",
     "points": [
-     "닛산 주식은 20년 만에 최악의 연간 손실을 기록 중이다.",
-     "CEO 이반 에스핀소사는 자동차 제조업체 축소 계획을 발표했다."
+     "삼성SDI가 스텔란티스의 미국 배터리 JV 지분 49%를 8억1200만달러에 인수한다.",
+     "이로 인해 미국 배터리 합작법인 운영권이 삼성SDI로 이전된다."
     ],
     "companies": [
-     "닛산"
+     "스텔란티스",
+     "삼성SDI"
     ],
     "topic": "인사·경영",
-    "domain": "bloomberg.com",
-    "coverage": 1
+    "domain": "reuters.com",
+    "coverage": 5
    },
    {
-    "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-30T11:49:00+09:00",
+    "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+    "link": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
+    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjZxd3Y0SUtGcERFSzFvVzlDdjBCRi1rTW1iUk1NcTlJb0dlcXB1TmprTGwydm55NG9UWHE5aUhKUHZ5Tm5pS0RWTEU1ZkNVbF9NbXJBU1ZqMkhCbkVZVzlhZVlUeDNQVWtZYWJoQ0c3UWFCWDc1LWFQdWlwV01iUWVnNFN1VUJYNmU1X0h1aHptbVRkZ2tLWnY4RTdWTElTZGxzYQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-30T06:16:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국, 전기차 및 픽업트럭 구매에 보조금 지급",
+    "title_ko": "BMW, iX5 주행 거리 456마일로 Lucid보다 앞서",
     "translated": true,
-    "summary_ko": "중국은 악화되는 자동차 시장의 대패를 되돌리기 위해 2027년에 새로운 전기 자동차와 하이브리드 구입에 보조금을 지급할 예정입니다. …",
+    "summary_ko": "BMW의 곧 출시될 전기 SUV는 훨씬 더 인상적인 주행 거리 추정치를 얻었으며, 이는 새로운 iX5를 앞서게 했습니다.",
     "points": [
-     "중국이 2027년부터 신규 전기차와 하이브리드 구매에 보조금을 지급한다.",
-     "판매 촉진을 위해 자동차 시장 악화 대응 차원에서 발표했다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "Ford’s Carbon Monoxide Recall Intensifies as the Automaker Warns the Leak Can Happen While Driving",
-    "link": "https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSU5UT3I3YlBFM0EzZ3I1dW1fRmNFaWV1eThDWS1aUmdxVHVxUlJWZmRmbl9MUU1VQWNoemdHeEVlWFg4V0tpOUpIbDA3S3VnTWNXZnJIZnNJa29paHpYaENnNEk1VVVMV080RXJHS1ZNcG85Wk9NM1U1eFFxSk8zQkptc0kzWlRnaVg0eEk0cw?oc=5",
-    "source": "Car and Driver",
-    "published": "2026-12-30T02:26:25+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "포드, 일산화탄소 누출 리콜 강화 및 소유자 경고",
-    "translated": true,
-    "summary_ko": "자동차 제조업체는 현재 수년간 일산화탄소 누출에 대한 정보를 공개하지 않았다는 이유로 여러 차례의 집단 소송에 직면해 있습니다.",
-    "points": [
-     "포드, 운전 중 일산화탄소 누출 위험 경고하며 리콜 대상 차량 70만 대 확대했다.",
-     "리콜 대상 차량은 2020~2024년형 브롱코 스포츠 및 이스케이프 모델 704,152대이다."
+     "BMW iX5는 456마일의 EPA 주행 거리를 예측하며 Lucid Gravity보다 우위를 점한다.",
+     "신형 iX5는 144kWh 배터리와 800V 아키텍처를 적용해 빠른 충전과 효율성 향상"
     ],
     "companies": [
-     "포드"
+     "BMW",
+     "루시드"
     ],
-    "topic": null,
-    "domain": "caranddriver.com",
+    "topic": "전기차·배터리",
+    "domain": "electrek.co",
     "coverage": 1
    },
    {
@@ -362,12 +352,13 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 4
+    "coverage": 2
    }
   ]
  },
  "errors": [
-  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests"
+  "automaker OR carmaker OR autos site:cnbc.com OR site:bloomberg.com OR site:apnews.com: HTTP Error 429: Too Many Requests",
+  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
