@@ -101,7 +101,15 @@
 "summary_en": "In a document seen by, Nissan chairman Akiyoshi Koji said he saw an equity financing package as the preferable option after accessing debt markets and bank loans has become more difficult.",
 "title_ko": "닛산, 부채의 벽이 다가오고 대출기관이 보류함에 따라 지분 인상에 무게를 두고 있음",
 "summary_ko": "아키요시 닛산 회장은 문서에서 부채 시장에 접근하고 은행 대출이 더욱 어려워진 후 주식 자금 조달 패키지를 선호하는 옵션으로 보았다고 말했습니다.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk"
+"url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+"ai": {
+"title": "닛산, 부채 증가에 주식 발행 검토",
+"points": [
+"닛산 회장은 부채 증가로 인해 주식 발행을 고려하고 있다.",
+"은행 대출이 어려워지며 자금 조달 방안으로 주식 발행을 선택했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5": {
 "t": "2027-01-01T04:16:00.870401+09:00",
@@ -109,7 +117,15 @@
 "summary_en": "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years.",
 "title_ko": "트럼프, 최소 15년간 중국산 자동차 미국산 금지법안에 서명해 미국 자동차 제조사에 승리",
 "summary_ko": "도널드 트럼프 미국 대통령이 중국산 차량의 미국 반출을 최소 15년 동안 금지하는 법안에 서명했다.",
-"url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+"url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+"ai": {
+"title": "트럼프, 중국산 자동차 미국 반출 금지법안 서명",
+"points": [
+"트럼프 대통령이 중국산 자동차 미국 반출 금지법안에 서명했다.",
+"법안은 최소 15년간 중국산 자동차 수입을 제한한다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVF9TeC1Sa3JmWHgtalZxN2pPZ0UwWHFoeC1wajZNY1VSc01IcXFJVGQ3MkU5cU1vc2NiODREaERiWk45a21FUGpLYjE2RzRMSjhRWi1pVUJQUmRna2psU0xJZEdEeHJSVlowVg?oc=5": {
 "t": "2027-01-01T04:15:57.518885+09:00",
@@ -332,7 +348,15 @@
 "summary_en": "The Mercedes-AMG GT SUV has a higher charging-power rating than any other non-Chinese EV. It's rated for 710 kW.",
 "title_ko": "메르세데스의 새로운 전기 SUV가 공식 충전 속도 등급을 넘어섰습니다.",
 "summary_ko": "Mercedes-AMG GT SUV는 중국산이 아닌 다른 어떤 EV보다 충전 전력 등급이 더 높습니다. 정격은 710kW입니다.",
-"url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/"
+"url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
+"ai": {
+"title": "메르세데스 전기 SUV, 충전 속도 기준 초과",
+"points": [
+"메르세데스-AMG GT SUV는 다른 EV보다 높은 충전 전력 등급을 자랑한다.",
+"공식 충전 속도 기준인 710kW를 넘어서는 성능을 보인다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OOEgzX0QxQ3ROU3c0dzhXYS0yWW5KOXVvN0xyalFDLVdrcWNLck4xZHoyeU1GaUFUT3Jha1Rvdm9ObUpheU1vbkJVblR4M0xzeE5GWHhQSmJiOFdO?oc=5": {
 "t": "2026-12-31T12:07:40.343821+09:00",

@@ -157,13 +157,17 @@
     "published": "2027-01-01T02:28:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프, 최소 15년간 중국산 자동차 미국산 금지법안에 서명해 미국 자동차 제조사에 승리",
+    "title_ko": "트럼프, 중국산 자동차 미국 반출 금지법안 서명",
     "translated": true,
     "summary_ko": "도널드 트럼프 미국 대통령이 중국산 차량의 미국 반출을 최소 15년 동안 금지하는 법안에 서명했다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "apnews.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "트럼프 대통령이 중국산 자동차 미국 반출 금지법안에 서명했다.",
+     "법안은 최소 15년간 중국산 자동차 수입을 제한한다."
+    ]
    },
    {
     "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
@@ -173,7 +177,7 @@
     "published": "2026-12-31T22:07:54+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산, 부채의 벽이 다가오고 대출기관이 보류함에 따라 지분 인상에 무게를 두고 있음",
+    "title_ko": "닛산, 부채 증가에 주식 발행 검토",
     "translated": true,
     "summary_ko": "아키요시 닛산 회장은 문서에서 부채 시장에 접근하고 은행 대출이 더욱 어려워진 후 주식 자금 조달 패키지를 선호하는 옵션으로 보았다고 말했습니다.",
     "companies": [
@@ -181,7 +185,11 @@
     ],
     "topic": null,
     "domain": "bloomberg.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "닛산 회장은 부채 증가로 인해 주식 발행을 고려하고 있다.",
+     "은행 대출이 어려워지며 자금 조달 방안으로 주식 발행을 선택했다."
+    ]
    },
    {
     "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
@@ -234,7 +242,7 @@
     "published": "2026-12-31T01:26:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스의 새로운 전기 SUV가 공식 충전 속도 등급을 넘어섰습니다.",
+    "title_ko": "메르세데스 전기 SUV, 충전 속도 기준 초과",
     "translated": true,
     "summary_ko": "Mercedes-AMG GT SUV는 중국산이 아닌 다른 어떤 EV보다 충전 전력 등급이 더 높습니다. 정격은 710kW입니다.",
     "companies": [
@@ -242,7 +250,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "메르세데스-AMG GT SUV는 다른 EV보다 높은 충전 전력 등급을 자랑한다.",
+     "공식 충전 속도 기준인 710kW를 넘어서는 성능을 보인다."
+    ]
    },
    {
     "title": "Ford names new China president to accelerate transformation",
