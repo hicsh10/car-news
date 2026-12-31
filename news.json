@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-31T12:07:28.263494+09:00",
+ "updated": "2026-12-31T12:16:02.539855+09:00",
  "categories": {
   "domestic": [
+   {
+    "title": "'웨이모 본거지에 도전장' 테슬라, 캘리포니아 무인 자율주행 시험 허가 신청",
+    "link": "https://auto.danawa.com/news/6093926",
+    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04S184RnplblA5dkgzd1FzRlQ3cWNNU3Zuc09mMXpyc2YtWHY0YUlOYldDWjA1NWlMRlZxN0FxV3M1WUhFR2pENmJ1dGE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2026-12-31T12:05:38+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "웨이모",
+     "테슬라"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "[연말결산 / 10대 그룹③] 정의선의 현대차, 파업에 판매 목표 낮추고 AI에 10조 건다",
+    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10827",
+    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DOVF4dENmbFRmaWZBTDdKcFJ3RlczTXI5aHhxbzdfMGdxeFp2aF9kYmZiYlBPeHNrcWhISDctZFRsd19FVXNCWUluamhfWFBuUTJvQ1ZqaWdIbGRmdXpqU3RlT0JicUY3?oc=5",
+    "source": "자본시장뉴스",
+    "published": "2026-12-31T11:10:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "실적·판매",
+    "domain": "jabon.co.kr",
+    "coverage": 1
+   },
    {
     "title": "고객에게 필요한 차량 운영 서비스를 기획하다, 기아 PBV솔루션 직무",
     "link": "https://www.hyundaimotorgroup.com/ko/tv/kia-pbv-solution-vehicle-operation-service-planning",
@@ -15,19 +46,6 @@
     ],
     "topic": null,
     "domain": "hyundaimotorgroup.com",
-    "coverage": 1
-   },
-   {
-    "title": "내년 내수 증가 2만대...국산차, 수입차에 내준 시장 되찾을까",
-    "link": "https://www.newspim.com/news/view/20261231000233",
-    "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OOEgzX0QxQ3ROU3c0dzhXYS0yWW5KOXVvN0xyalFDLVdrcWNLck4xZHoyeU1GaUFUT3Jha1Rvdm9ObUpheU1vbkJVblR4M0xzeE5GWHhQSmJiOFdO?oc=5",
-    "source": "뉴스핌",
-    "published": "2026-12-31T10:53:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": null,
-    "domain": "newspim.com",
     "coverage": 1
    },
    {
@@ -59,18 +77,20 @@
     "coverage": 1
    },
    {
-    "title": "'배터리 표시 오류에 냉각수 누수까지' BYD, 국내 7개 차종 무상수리",
-    "link": "https://auto.danawa.com/news/6093825",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vc1RCZGJoY1M3b094Vm00Q180Mmx6eE1pNHdROVlENVBHNERfRzF3VGk5MkxtOE5fbWRVcEd2Y1ZsTTM5cXJLczNEN1E?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-31T09:37:12+09:00",
+    "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
+    "link": "https://zdnet.co.kr/view/?no=20261230104059",
+    "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92c29GeFRHbTdwSHFNU0xwLW5zTm53YmFvRTM0WmlyVlh1RXBPaFNOQTNIRnZ6Q1R2RDJ2bTJWWlZ5Mm9xcjlWWTh1QWh3SEdFMzg3RmtR?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-31T08:30:01+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "BYD"
+     "테슬라",
+     "샤오펑",
+     "니오"
     ],
-    "topic": "전기차·배터리",
-    "domain": "auto.danawa.com",
+    "topic": "자율주행·SW",
+    "domain": "zdnet.co.kr",
     "coverage": 1
    },
    {
@@ -96,19 +116,6 @@
     "lang": "ko",
     "companies": [],
     "topic": null,
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "지난달 수입차 판매 전년 동월 대비 11.5% 증가 '베스트셀링 E 클래스'",
-    "link": "https://auto.danawa.com/news/4702104?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzODRHaGQ3bzVNSW9rZ0RwX2tXcXJVbVJQY3hzYmZWSTNqelM3eU04UGxaMV9zOXBCYTNpOEhQeEl5ZlZJM0hDZy1PLWVNLVk3RDFxUGJTaEN2OFh1Z2c?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-30T22:28:07+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "실적·판매",
     "domain": "auto.danawa.com",
     "coverage": 1
    },
@@ -186,7 +193,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 6
+    "coverage": 7
    },
    {
     "title": "The Top Five EV Battery Trends That Defined 2026",
@@ -199,14 +206,14 @@
     "title_ko": "2026년 EV 배터리 주요 동향 발표",
     "translated": true,
     "summary_ko": "미국에서 생산을 시작한 LFP 셀부터 대량 시장 자동차에 출시되는 실리콘 양극에 이르기까지, 올해는 우리 삶에 활력을 불어넣는 중요한 해였습니다.",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
     "points": [
      "미국에서 LFP 셀 생산을 시작했다.",
      "실리콘 양극이 대량 시장 자동차에 출시했다."
-    ]
+    ],
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "insideevs.com",
+    "coverage": 1
    },
    {
     "title": "Ford names new China president to accelerate transformation",
@@ -359,7 +366,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "수입차 OR 신차 OR 완성차: HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
