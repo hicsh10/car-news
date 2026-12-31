@@ -155,7 +155,7 @@
     "published": "2026-12-31T19:20:36+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국 자동차 제조사 BYD, ELTE와 협력해 미래 인재 양성",
+    "title_ko": "BYD, ELTE와 협력해 미래 인재 양성",
     "translated": true,
     "summary_ko": "자동차 회사 BYD와 Eötvös Loránd University(ELTE)가 협력 계약을 체결했다고 중국 EV 대기업이 수요일 성명을 통해 발표했습니다. 12월 9일 체결된 협약…",
     "companies": [
@@ -163,7 +163,11 @@
     ],
     "topic": null,
     "domain": "hungarytoday.hu",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD와 ELTE가 학생 전문성 개발과 인재 양성을 위한 협력 계약을 체결했다.",
+     "협약은 공동 연구, 교육 활동, 이벤트 조직 등 다양한 협력 프레임워크를 제공한다."
+    ]
    },
    {
     "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
@@ -193,7 +197,7 @@
     "published": "2026-12-31T18:08:50+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BMW 주식과 유럽 자동차 제조업체는 미국 중국 자동차 금지로 인해 새로운 우위에 직면",
+    "title_ko": "BMW, 중국 자동차 금지로 유럽 시장 우위 강화",
     "translated": true,
     "summary_ko": "중국의 커넥티드 카에 대한 미국의 금지령은 갑자기 글로벌 자동차 이야기에 강경한 선을 그었고, 그 선은 자본이 다음 번에 흐르는 방향을 바꿀 수 있습니다. 정책리스크는 이제 부문별로 충돌하고 있다…",
     "companies": [
@@ -201,7 +205,11 @@
     ],
     "topic": "정책·규제",
     "domain": "finance.yahoo.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "BMW는 중국 브랜드 배제로 유럽 시장에서 수익성 안정화를 기대한다.",
+     "BMW의 전기·내연기관 모델 혼합이 2026년 2분기 유럽 판매 7.6% 증가로 반영된다."
+    ]
    },
    {
     "title": "The Top Five EV Battery Trends That Defined 2026",
