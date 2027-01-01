@@ -154,13 +154,17 @@
     "published": "2027-01-01T11:26:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프, 보호무역주의 움직임에 캐나다산 자동차 관세 25%에서 35%로 인상",
+    "title_ko": "트럼프, 캐나다산 자동차 관세 25%에서 35%로 인상",
     "translated": true,
     "summary_ko": "도널드 트럼프 미국 대통령이 캐나다에서 수입되는 자동차에 대한 관세를 인상했습니다. 이는 백악관이 가까운 이웃 국가이자 대규모 수출 시장을 상대로 시작한 무역 전쟁의 최신 라운드입니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "apnews.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "트럼프 대통령이 캐나다산 자동차 관세를 25%에서 35%로 인상했다.",
+     "이번 조치는 미국과 캐나다 간 무역 전쟁의 일환으로 진행된 조치이다."
+    ]
    },
    {
     "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
@@ -170,13 +174,17 @@
     "published": "2027-01-01T04:24:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "EV 충전은 2027년에 크게 개선될 예정입니다. 방법은 다음과 같습니다.",
+    "title_ko": "2027년 전기차 충전 환경 크게 개선 예정",
     "translated": true,
     "summary_ko": "2027년에는 전기 자동차 충전 경험이 더 좋아질 것입니다. 충전 네트워크는 더 큰 충전소, 더 많은 소매점, 더 높은 전력의 디스펜서에 계속 투자하고 있습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "2027년 전기차 충전 인프라에 대규모 투자 예정이다.",
+     "충전소 규모 확대와 고전력 충전기 확충을 추진한다."
+    ]
    },
    {
     "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
@@ -186,13 +194,17 @@
     "published": "2027-01-01T02:46:35+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프, 최소 15년간 중국산 자동차 미국산 금지법안에 서명해 미국 자동차업체에 승리",
+    "title_ko": "트럼프, 중국산 자동차 미국 수입 금지법 서명",
     "translated": true,
     "summary_ko": "도널드 트럼프 미국 대통령이 중국산 차량의 미국 반출을 최소 15년 동안 금지하는 법안에 서명했다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "pbs.org",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "트럼프 대통령이 중국산 자동차 미국 수입 금지법에 서명해 미국 자동차 업체에 유리한 조치를 취했다.",
+     "법안은 중국, 러시아, 이란, 북한과 연계된 자동차 및 기술의 수입·제조·판매를 금지하는 내용을 포함한다."
+    ]
    },
    {
     "title": "10 interesting non-car products automakers introduced in 2026",
