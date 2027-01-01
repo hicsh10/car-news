@@ -93,7 +93,15 @@
 "summary_en": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two …",
 "title_ko": "트럼프의 자동차 관세 인상으로 Carney에 새로운 무역 딜레마 발생",
 "summary_ko": "마크 카니 캐나다 총리는 백악관이 양국 간의 무역 전쟁에서 새로운 전선을 열자 미국 관세에 대해 보복해야 할지 여부에 대한 또 다른 결정에 직면해 있습니다.",
-"url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+"url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+"ai": {
+"title": "트럼프 관세로 캐나다 무역 딜레마 심화",
+"points": [
+"마크 카니 총리는 미국 관세 인상에 대한 보복 여부를 결정해야 한다.",
+"트럼프의 자동차 관세 인상이 캐나다와의 무역 갈등을 심화시켰다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IS0p4M1c5UDktMGxkZFpuUVJZeUtaRnBkcVhFRWNPMV96SHZBbTU5ci1lTEVlUWNCcHN2bWVyNGFENTNRb2tyTmxFMHVWMjV5MFlHZkZLYWZvRTZzOVNuZGhNOXljdU9wLVJsUlhnbFBGTGZI?oc=5": {
 "t": "2027-01-02T08:01:37.449425+09:00",
@@ -101,7 +109,15 @@
 "summary_en": "Chinese electric carmaker BYD on Friday said that it ended 2026 as Brazil's fourth-largest automaker by sales, nearly doubling its market share to 8.4 …",
 "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 마감, 시장 점유율 거의 2배 증가",
 "summary_ko": "중국 전기 자동차 제조업체 BYD는 금요일에 2026년을 마감하면서 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체가 되었으며 시장 점유율을 거의 두 배인 8.4로 늘렸다고 밝혔습니다.",
-"url": "https://www.msn.com/en-ca/news/other/byd-ends-2026-as-brazils-fourth-largest-automaker-nearly-doubling-market-share/ar-AA2kKwBg"
+"url": "https://www.msn.com/en-ca/news/other/byd-ends-2026-as-brazils-fourth-largest-automaker-nearly-doubling-market-share/ar-AA2kKwBg",
+"ai": {
+"title": "BYD, 2026년 브라질 4위 자동차 제조사로 선정",
+"points": [
+"BYD는 2026년 브라질 자동차 시장에서 판매량 기준 4위를 기록했다.",
+"BYD의 브라질 시장 점유율은 8.4로 거의 두 배 증가했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnk1MEJEbjd6R2k2QUp5VkRSS0IxTjNWLVFpcGFGbmZiSGN3X2ZiREJVdlZOazUzZGU5SDVaRWtOSVZUeWF4cDRyOGttZm93ZEhUOUlTNHhHRlJ2Nko4dlBmRHBpQS1zbUR2Zkx0X2pnWUlIWEtiZWZZc3o3VlVxQ0t3?oc=5": {
 "t": "2027-01-02T08:01:34.196391+09:00",
@@ -280,7 +296,15 @@
 "summary_en": "Ford Motor Company (F) filed fewer safety recalls in 2026 than the year before, yet it remained the clear leader among automakers with 101 recall reports filed with the National Highway Traffic Safety …",
 "title_ko": "포드는 2026년 리콜을 줄였지만 여전히 다른 어떤 자동차 제조업체보다 많은 리콜을 기록했습니다.",
 "summary_ko": "Ford Motor Company(F)는 2026년에 전년도에 비해 더 적은 수의 안전 리콜을 제기했지만 미국 고속도로 교통 안전국(National Highway Traffic Safety)에 제출된 101건의 리콜 보고서를 통해 자동차 제조업체 중 확실한 선두 자리를 유지했습니다.",
-"url": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj"
+"url": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
+"ai": {
+"title": "포드, 2026년 리콜 감소但仍 리콜 수 최다",
+"points": [
+"포드는 2026년 리콜 수를 줄였으나 여전히 자동차 제조사 중 가장 많은 리콜을 기록했다.",
+"포드는 2025년 153건의 리콜을 실시해 대부분 전기 시스템 문제로 인한 것으로 나타났다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnQ4MU9nSmRuMHRYZHhjbGxEN3BFSTBRZHRYVUlCa2xQZk9fY28zVzhVQnhVQzZRWDZFSWFfUTVvN0NzTDhwUUtJV0ZSRDVwNDRTdEhsbFBYcHN4T3l2R1lrNVJtZUR2Tk53dDVPTDFYTXN6QU8tamVobDNUN0E1NktCYmtmMl80RWpQZlJzb3hRLTBYZExPTm930gGfAUFVX3lxTE1hbE1BZFZUcFQ1Vk9JOExLM3JBY1lLZFNMOTRVR1hJZEVjT0Myenc2dnZOcDBYTU9XNm5uVXUxemtHY0JURnlrbjU0NWZlVVJ2aXZ2VFk1SURhRHBZaDVFaGVjV3dKWFp5Vlowc3BZeHN5QldqNG1jWTNmOE52enB1V2gta1lJcV9ZSmhYVmdVcWhvWGFVUklJNldMRVFtRQ?oc=5": {
 "t": "2027-01-01T18:03:23.334825+09:00",
@@ -658,7 +682,15 @@
 "summary_en": "If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was …",
 "title_ko": "Stellantis는 EV를 비난하고 싶어하지만 진실은 누구도 그들이 만드는 것을 원하지 않는다는 것입니다.",
 "summary_ko": "기존 자동차 경영진과 그들의 버프 북 전문가의 말을 들어보면 Stellantis의 최근 판매 부진이 다음과 같다고 생각할 것입니다.",
-"url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/"
+"url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+"ai": {
+"title": "Stellantis, EV 비난보다 판매 부진의 본질은 수요 부족",
+"points": [
+"Stellantis는 EV 수요 부족을 이유로 판매 부진을 변명하고 있지만, 모든 파워트레인의 판매에 문제가 있다.",
+"Jeep, Ram, Dodge의 재고 수는 목표보다 2배 이상 많아 판매 부진이 심각하다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5": {
 "t": "2027-01-01T04:16:35.456438+09:00",

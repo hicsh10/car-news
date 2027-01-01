@@ -154,7 +154,7 @@
     "published": "2027-01-02T01:59:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 마감, 시장 점유율 거의 2배 증가",
+    "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 선정",
     "translated": true,
     "summary_ko": "중국 전기 자동차 제조업체 BYD는 금요일에 2026년을 마감하면서 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체가 되었으며 시장 점유율을 거의 두 배인 8.4로 늘렸다고 밝혔습니다.",
     "companies": [
@@ -162,7 +162,11 @@
     ],
     "topic": "실적·판매",
     "domain": "msn.com",
-    "coverage": 6
+    "coverage": 6,
+    "points": [
+     "BYD는 2026년 브라질 자동차 시장에서 판매량 기준 4위를 기록했다.",
+     "BYD의 브라질 시장 점유율은 8.4로 거의 두 배 증가했다."
+    ]
    },
    {
     "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
@@ -172,7 +176,7 @@
     "published": "2027-01-02T01:34:14+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드는 2026년 리콜을 줄였지만 여전히 다른 어떤 자동차 제조업체보다 많은 리콜을 기록했습니다.",
+    "title_ko": "포드, 2026년 리콜 감소但仍 리콜 수 최다",
     "translated": true,
     "summary_ko": "Ford Motor Company(F)는 2026년에 전년도에 비해 더 적은 수의 안전 리콜을 제기했지만 미국 고속도로 교통 안전국(National Highway Traffic Safety)에 제출된 101건의 리콜 보고서를 통해 자동차 제조업체 중 확실한 선두 자리를 유지했습니다.",
     "companies": [
@@ -180,7 +184,11 @@
     ],
     "topic": null,
     "domain": "stocktwits.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드는 2026년 리콜 수를 줄였으나 여전히 자동차 제조사 중 가장 많은 리콜을 기록했다.",
+     "포드는 2025년 153건의 리콜을 실시해 대부분 전기 시스템 문제로 인한 것으로 나타났다."
+    ]
    },
    {
     "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
@@ -190,13 +198,17 @@
     "published": "2027-01-02T01:30:07+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "트럼프의 자동차 관세 인상으로 Carney에 새로운 무역 딜레마 발생",
+    "title_ko": "트럼프 관세로 캐나다 무역 딜레마 심화",
     "translated": true,
     "summary_ko": "마크 카니 캐나다 총리는 백악관이 양국 간의 무역 전쟁에서 새로운 전선을 열자 미국 관세에 대해 보복해야 할지 여부에 대한 또 다른 결정에 직면해 있습니다.",
     "companies": [],
     "topic": "정책·규제",
     "domain": "bloomberg.com",
-    "coverage": 2
+    "coverage": 2,
+    "points": [
+     "마크 카니 총리는 미국 관세 인상에 대한 보복 여부를 결정해야 한다.",
+     "트럼프의 자동차 관세 인상이 캐나다와의 무역 갈등을 심화시켰다."
+    ]
    },
    {
     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
@@ -328,7 +340,7 @@
     "published": "2026-12-31T21:47:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "Stellantis는 EV를 비난하고 싶어하지만 진실은 누구도 그들이 만드는 것을 원하지 않는다는 것입니다.",
+    "title_ko": "Stellantis, EV 비난보다 판매 부진의 본질은 수요 부족",
     "translated": true,
     "summary_ko": "기존 자동차 경영진과 그들의 버프 북 전문가의 말을 들어보면 Stellantis의 최근 판매 부진이 다음과 같다고 생각할 것입니다.",
     "companies": [
@@ -336,7 +348,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Stellantis는 EV 수요 부족을 이유로 판매 부진을 변명하고 있지만, 모든 파워트레인의 판매에 문제가 있다.",
+     "Jeep, Ram, Dodge의 재고 수는 목표보다 2배 이상 많아 판매 부진이 심각하다."
+    ]
    }
   ]
  },
