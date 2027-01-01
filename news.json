@@ -152,7 +152,7 @@
     "published": "2027-01-02T01:38:55+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 마감, 시장 점유율 거의 2배 증가",
+    "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 선정",
     "translated": true,
     "summary_ko": "중국 전기 자동차 제조업체 BYD는 금요일에 2026년을 마감하면서 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체가 되었으며 시장 점유율이 8.4로 거의 두 배 증가했다고 밝혔습니다.",
     "companies": [
@@ -160,7 +160,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "BYD는 2026년 브라질 자동차 시장에서 판매량 기준 4위를 기록했다.",
+     "시장 점유율이 8.4%로 거의 두 배 증가했다."
+    ]
    },
    {
     "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
@@ -170,13 +174,17 @@
     "published": "2027-01-01T22:54:27+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매량 증가",
+    "title_ko": "노르웨이 중국산 자동차 판매 20.1% 기록",
     "translated": true,
     "summary_ko": "중국 자동차 제조업체는 지난해 노르웨이 신차 판매의 20.1%를 차지했는데, 이는 2025년 13.8%에서 2019년에는 0%로 증가한 수치입니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "2026년 노르웨이 신차 판매량 중 중국산 차량이 20.1%를 차지했다.",
+     "중국산 자동차 판매 비중은 2025년 13.8%에서 2019년 0%로 급증했다."
+    ]
    },
    {
     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
@@ -226,13 +234,17 @@
     "published": "2027-01-01T17:11:59+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "전기차 판매가 급감하고 있다. 그들은 곧 너무 틈새시장이 될 것인가?",
+    "title_ko": "미국 전기차 판매 급감, 2026년 판매 정체 예상",
     "translated": true,
     "summary_ko": "한 연구에 따르면, 전기 자동차 소유자 중 거의 96%가 향후 다른 자동차 구입이나 리스를 고려할 것이라고 말했습니다.",
     "companies": [],
     "topic": "실적·판매",
     "domain": "abcnews.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "미국 전기차 판매량 1월에 지난해 12월 대비 20% 감소했다.",
+     "2026년 전기차 판매량이 정체될 것으로 분석가들이 예측했다."
+    ]
    },
    {
     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -282,13 +294,17 @@
     "published": "2026-12-31T22:52:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "돈 이야기: 이 전기 트럭은 100마일 주행할 때마다 35달러를 절약합니다.",
+    "title_ko": "전기 트럭으로 100km당 20유로 절약",
     "translated": true,
     "summary_ko": "스페인 물류 운영업체인 Transbernal은 이미 7대의 Mercedes eActros 600 전기 트럭으로 850,000km(~530,000마일)를 주행했습니다.",
     "companies": [],
     "topic": "전기차·배터리",
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "Transbernal, 전기 트럭으로 100km당 약 20유로 절약 중이다.",
+     "7대의 전기 트럭이 85만km 주행하며 경제성 확보 중이다."
+    ]
    },
    {
     "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
@@ -320,7 +336,7 @@
     "published": "2026-12-31T04:48:36+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "머스크는 '오염된 데이터' 논쟁으로 SpaceX와 Tesla에서 Anthropic을 중단했다고 말했습니다.",
+    "title_ko": "머스크, 오염된 데이터 논란으로 Anthropic 액세스 차단",
     "translated": true,
     "summary_ko": "Elon Musk는 자신의 우주 및 AI 회사가 \"오염된 데이터\"와 관련된 분쟁으로 SpaceX와 Tesla에서 Anthropic의 AI 모델에 대한 액세스를 잠시 차단했다고 말했습니다.",
     "companies": [
@@ -328,7 +344,11 @@
     ],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "머스크는 SpaceX와 Tesla에서 Anthropic의 AI 모델 접근을 일시 중단했다.",
+     "데이터 오염 문제로 인해 액세스 차단이 발생했다."
+    ]
    }
   ]
  },

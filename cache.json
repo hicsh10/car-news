@@ -53,7 +53,15 @@
 "summary_en": "Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute involving \"tainted data\", following a report that his space and AI company …",
 "title_ko": "머스크는 '오염된 데이터' 논쟁으로 SpaceX와 Tesla에서 Anthropic을 중단했다고 말했습니다.",
 "summary_ko": "Elon Musk는 자신의 우주 및 AI 회사가 \"오염된 데이터\"와 관련된 분쟁으로 SpaceX와 Tesla에서 Anthropic의 AI 모델에 대한 액세스를 잠시 차단했다고 말했습니다.",
-"url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+"url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+"ai": {
+"title": "머스크, 오염된 데이터 논란으로 Anthropic 액세스 차단",
+"points": [
+"머스크는 SpaceX와 Tesla에서 Anthropic의 AI 모델 접근을 일시 중단했다.",
+"데이터 오염 문제로 인해 액세스 차단이 발생했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5": {
 "t": "2027-01-02T02:50:22.789569+09:00",
@@ -61,7 +69,15 @@
 "summary_en": "Chinese automakers accounted for 20.1% of new car sales in Norway last year, up from 13.8% in 2025 and zero in 2019, data from the …",
 "title_ko": "일부 보안 우려에도 불구하고 2026년 노르웨이에서 중국산 자동차 판매량 증가",
 "summary_ko": "중국 자동차 제조업체는 지난해 노르웨이 신차 판매의 20.1%를 차지했는데, 이는 2025년 13.8%에서 2019년에는 0%로 증가한 수치입니다.",
-"url": "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/"
+"url": "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/",
+"ai": {
+"title": "노르웨이 중국산 자동차 판매 20.1% 기록",
+"points": [
+"2026년 노르웨이 신차 판매량 중 중국산 차량이 20.1%를 차지했다.",
+"중국산 자동차 판매 비중은 2025년 13.8%에서 2019년 0%로 급증했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5": {
 "t": "2027-01-02T02:50:19.636527+09:00",
@@ -69,7 +85,15 @@
 "summary_en": "Chinese electric carmaker BYD on Friday said that it ended 2026 as Brazil's fourth-largest automaker by sales, nearly doubling its market share to 8.4 …",
 "title_ko": "BYD, 2026년 브라질 4위 자동차 제조사로 마감, 시장 점유율 거의 2배 증가",
 "summary_ko": "중국 전기 자동차 제조업체 BYD는 금요일에 2026년을 마감하면서 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체가 되었으며 시장 점유율이 8.4로 거의 두 배 증가했다고 밝혔습니다.",
-"url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/"
+"url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
+"ai": {
+"title": "BYD, 2026년 브라질 4위 자동차 제조사로 선정",
+"points": [
+"BYD는 2026년 브라질 자동차 시장에서 판매량 기준 4위를 기록했다.",
+"시장 점유율이 8.4%로 거의 두 배 증가했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jQk82WkprM3NjLUpkOENncnJBdkN2MVpIdFpYb3ljQTM1RV9CM0VVOHFad1dsZ2UtV3lFWHNUVXpsdW1wZS1MZUYxeDNwbGJwdWtONVRXYXRfTlZMTldUblZGUQ?oc=5": {
 "t": "2027-01-02T02:50:16.311854+09:00",
@@ -125,7 +149,15 @@
 "summary_en": "Nearly 96% of electric vehicle owners say they would consider purchasing or leasing another one in the future, according to one study.",
 "title_ko": "전기차 판매가 급감하고 있다. 그들은 곧 너무 틈새시장이 될 것인가?",
 "summary_ko": "한 연구에 따르면, 전기 자동차 소유자 중 거의 96%가 향후 다른 자동차 구입이나 리스를 고려할 것이라고 말했습니다.",
-"url": "https://abcnews.com/Business/electric-vehicle-sales-plummeting-become-niche/story?id=130752429"
+"url": "https://abcnews.com/Business/electric-vehicle-sales-plummeting-become-niche/story?id=130752429",
+"ai": {
+"title": "미국 전기차 판매 급감, 2026년 판매 정체 예상",
+"points": [
+"미국 전기차 판매량 1월에 지난해 12월 대비 20% 감소했다.",
+"2026년 전기차 판매량이 정체될 것으로 분석가들이 예측했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5": {
 "t": "2027-01-01T18:03:19.167250+09:00",
@@ -567,7 +599,15 @@
 "summary_en": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and …",
 "title_ko": "돈 이야기: 이 전기 트럭은 100마일 주행할 때마다 35달러를 절약합니다.",
 "summary_ko": "스페인 물류 운영업체인 Transbernal은 이미 7대의 Mercedes eActros 600 전기 트럭으로 850,000km(~530,000마일)를 주행했습니다.",
-"url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
+"url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+"ai": {
+"title": "전기 트럭으로 100km당 20유로 절약",
+"points": [
+"Transbernal, 전기 트럭으로 100km당 약 20유로 절약 중이다.",
+"7대의 전기 트럭이 85만km 주행하며 경제성 확보 중이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3pDYUJocUFDODV3U2N5YlVZRk92bDJjZ2E5bHdiMlA4Y0pkdFFpWUJaRDc2R0ZuSVp6UXJiY3JWVkxDYUN0aGhmVUwwQ20zT0hzaTg3RzRURUM5OUNUOWF0MjBtTllSVnd1aGQ0bjd1WDlSUE5aWmlwRi1WNTFUcFV3S0loaXByRFZRbFNpeTlLZjl1SWJBbk9GRWZhSTY0dTJvM0prR25mWFF6NWlN?oc=5": {
 "t": "2027-01-01T04:16:05.920237+09:00",
