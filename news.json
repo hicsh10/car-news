@@ -153,13 +153,17 @@
     "published": "2027-01-01T14:07:29+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "중국, 미국의 중국산 자동차 금지법에 대한 대응책 다짐",
+    "title_ko": "중국, 미국 자동차 금지법에 보복 다짐",
     "translated": true,
     "summary_ko": "중국은 금요일 적어도 2042년까지 미국 시장에서 중국산 자동차를 금지하는 미국의 새로운 법률에 대해 보복하겠다고 다짐했고, 이를 뒷받침하는 법안에 대한 분쟁이 확대되었습니다.",
     "companies": [],
     "topic": null,
     "domain": "reuters.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "중국은 미국의 중국산 자동차 금지법에 대해 보복을 약속했다.",
+     "중국은 2042년까지 미국 시장에서 중국산 자동차 판매를 금지하는 법률에 반발했다."
+    ]
    },
    {
     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
