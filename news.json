@@ -156,7 +156,11 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "cnbc.com",
-    "coverage": 4
+    "coverage": 4,
+    "points": [
+     "트럼프 대통령이 캐나다 자동차 관세를 25%에서 35%로 인상했다.",
+     "새로운 관세는 50%보다 낮지만, 미국-캐나다 무역 긴장 심화로 이어질 수 있다."
+    ]
    },
    {
     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -186,7 +190,7 @@
     "published": "2027-01-01T02:04:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "폭스바겐 ID. 위: Rivian 소프트웨어를 탑재한 VW의 22,000달러짜리 EV에는 이름이 있습니다.",
+    "title_ko": "폭스바겐, ID. Up 전기차 이름 공개",
     "translated": true,
     "summary_ko": "폭스바겐이 자사의 최신 전기차 이름을 공개했다. 폭스바겐의 새로운 ID. Up은 Rivian이 개발한 소프트웨어에서 실행됩니다. 최소 156마일의 주행 거리를 갖춘 전륜 구동 EV는 다음과 같은 기능을 제공합니다.",
     "companies": [
@@ -195,7 +199,11 @@
     ],
     "topic": "자율주행·SW",
     "domain": "insideevs.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "폭스바겐이 최신 전기차 ID. Up의 이름을 공개했다.",
+     "ID. Up은 Rivian 소프트웨어를 탑재한 전륜 구동 EV로 최소 156마일 주행 가능하다."
+    ]
    },
    {
     "title": "10 interesting non-car products automakers introduced in 2026",
@@ -205,13 +213,17 @@
     "published": "2027-01-01T01:29:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "2026년에 출시될 자동차 제조사가 선보이는 흥미로운 비자동차 제품 10개",
+    "title_ko": "2026년 자동차 회사가 선보인 독특한 비차 제품",
     "translated": true,
     "summary_ko": "자동차 제조업체는 차량보다 더 많은 것을 판매합니다. 혼다 잔디깎이 기계부터 부가티 슈퍼 TV까지. 2026년에 출시된 자동차 회사 10가지 이상한 제품을 소개합니다.",
     "companies": [],
     "topic": "신차·제품",
     "domain": "freep.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "자동차 제조사들이 차량 외에도 다양한 제품을 판매하고 있다.",
+     "혼다, 부가티 등이 비자동차 제품을 출시했다."
+    ]
    },
    {
     "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
@@ -264,7 +276,7 @@
     "published": "2026-12-30T22:54:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "포드는 조용히 머스탱 GT를 테스트하며 5.0리터 V8 업데이트를 암시하고 있습니다.",
+    "title_ko": "포드, 머스탱 GT 테스트 진행 중",
     "translated": true,
     "summary_ko": "새로운 S650 Mustang GT 프로토타입이 Dearborn에서 염탐되었습니다. 5.0리터 V8에 대한 최신 테스트 조준 및 배기 장치가 제안하는 내용은 다음과 같습니다.",
     "companies": [
@@ -272,7 +284,11 @@
     ],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드가 새 S650 머스탱 GT 프로토타입을 테스트 중이다.",
+     "5.0리터 V8 엔진 업데이트를 위한 테스트가 진행 중이다."
+    ]
    },
    {
     "title": "Ford names new China president to accelerate transformation",

@@ -77,7 +77,15 @@
 "summary_en": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
 "title_ko": "트럼프, 캐나다 자동차 관세 35%로 인상",
 "summary_ko": "백악관은 트럼프 대통령의 최근 캐나다에 대한 관세 조치는 미국 국가 안보를 훼손하는 캐나다의 조치에 대한 대응으로 취해진 것이라고 밝혔다.",
-"url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+"url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+"ai": {
+"title": "트럼프, 캐나다 자동차 관세 35%로 인상",
+"points": [
+"트럼프 대통령이 캐나다 자동차 관세를 25%에서 35%로 인상했다.",
+"새로운 관세는 50%보다 낮지만, 미국-캐나다 무역 긴장 심화로 이어질 수 있다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUczOUZlbThTX0tGYUF2b2tmU2NZNFRpbE8tQV9kWl9Sb0FmYUtTcVJ1Mk1ZNDRJVXI0UXZWRHR6THEyN0ZxaGFZU2s3TG1pX0x3Nlh6N0NPbnFqUXJzcW4yYkFCVnhwZ2lfVm01VzRzYkNySFI4Wnp3YlNDSmo4eHl5cURNMFpkNWFSNmhBaUdIZGZKYmdpbENn?oc=5": {
 "t": "2027-01-01T10:02:13.727395+09:00",
@@ -85,7 +93,15 @@
 "summary_en": "Automakers sell more than vehicles. From Honda lawnmowers to Bugatti Super TVs. Here are 10 odd products car companies released in 2026.",
 "title_ko": "2026년에 출시될 자동차 제조사가 선보이는 흥미로운 비자동차 제품 10개",
 "summary_ko": "자동차 제조업체는 차량보다 더 많은 것을 판매합니다. 혼다 잔디깎이 기계부터 부가티 슈퍼 TV까지. 2026년에 출시된 자동차 회사 10가지 이상한 제품을 소개합니다.",
-"url": "https://www.freep.com/story/money/cars/2026/12/31/automaker-non-car-products-2026/93336983007/"
+"url": "https://www.freep.com/story/money/cars/2026/12/31/automaker-non-car-products-2026/93336983007/",
+"ai": {
+"title": "2026년 자동차 회사가 선보인 독특한 비차 제품",
+"points": [
+"자동차 제조사들이 차량 외에도 다양한 제품을 판매하고 있다.",
+"혼다, 부가티 등이 비자동차 제품을 출시했다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSW5XUDZ6UTV2OUtJZTJMb2hEc19wdEMweWFQZHRXVjZSTnhzbjU2X19hVDJsVVFuejlZcVVLTzUyNXZnQ05oSkJMMndrZ1lyS3M2eER0RHhPbWFELUE?oc=5": {
 "t": "2027-01-01T10:02:10.481843+09:00",
@@ -637,7 +653,15 @@
 "summary_en": "A new S650 Mustang GT prototype has been spied in Dearborn. Here's what the latest test sighting and exhaust rigs suggest for the 5.0-liter V8.",
 "title_ko": "포드는 조용히 머스탱 GT를 테스트하며 5.0리터 V8 업데이트를 암시하고 있습니다.",
 "summary_ko": "새로운 S650 Mustang GT 프로토타입이 Dearborn에서 염탐되었습니다. 5.0리터 V8에 대한 최신 테스트 조준 및 배기 장치가 제안하는 내용은 다음과 같습니다.",
-"url": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/"
+"url": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
+"ai": {
+"title": "포드, 머스탱 GT 테스트 진행 중",
+"points": [
+"포드가 새 S650 머스탱 GT 프로토타입을 테스트 중이다.",
+"5.0리터 V8 엔진 업데이트를 위한 테스트가 진행 중이다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10QUU0cVMwUXVwcTEwNkhRT1I1aDFjcFVRTkIxYVlFWll4UTlpcFFjMVgxT1AzVlFYYURjaU01dzV5TkF3WTEzb2VLdEFKc3ltVEh5eDJFTHdTSUhxYWF0OGFEaHc?oc=5": {
 "t": "2026-12-31T01:42:54.633261+09:00",
@@ -944,7 +968,15 @@
 "summary_en": "Volkswagen has revealed the name of its newest electric car. The new Volkswagen ID. Up will run on software developed by Rivian. With at least 156 miles of range, the front-wheel-drive EV will feature …",
 "title_ko": "폭스바겐 ID. 위: Rivian 소프트웨어를 탑재한 VW의 22,000달러짜리 EV에는 이름이 있습니다.",
 "summary_ko": "폭스바겐이 자사의 최신 전기차 이름을 공개했다. 폭스바겐의 새로운 ID. Up은 Rivian이 개발한 소프트웨어에서 실행됩니다. 최소 156마일의 주행 거리를 갖춘 전륜 구동 EV는 다음과 같은 기능을 제공합니다.",
-"url": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/"
+"url": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/",
+"ai": {
+"title": "폭스바겐, ID. Up 전기차 이름 공개",
+"points": [
+"폭스바겐이 최신 전기차 ID. Up의 이름을 공개했다.",
+"ID. Up은 Rivian 소프트웨어를 탑재한 전륜 구동 EV로 최소 156마일 주행 가능하다."
+],
+"v": 2
+}
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1duWTlYQ0NpenBBTDNZXzVkMUpmSjJyTTFlZjUzVUZOY2hDcUFicVVzWDNGVHBlYnQwRE9fVmsxbkhLby1SclA5ajUtVGFYNkxGVTJEb01IRE5PN3REZ2xPRmtGbkFiOGtYcnpxb3R3TFFoTEZtelVYVUpiMHRubmRJRVI3emFKaEJ6ZENMak94TExGUUJrd0YzV3pfZjAtWmNpYkVJZU9qZnVZSnRMUXozQ1lJNFk?oc=5": {
 "t": "2026-12-30T10:02:02.417870+09:00",
