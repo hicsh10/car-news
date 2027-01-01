@@ -1,106 +1,127 @@
 {
- "updated": "2027-01-01T04:15:44.393568+09:00",
+ "updated": "2027-01-01T10:01:57.085327+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "[전망 2027·자동차 진단③] 폭스바겐·토요타의 중국 기술 탑재, 한국차 경쟁 구도 변화",
-    "link": "https://www.g-enews.com/article/World/2026/12/202612312004495732bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVdvMVlhOEZ0VjRuOEJITmxwNEFNU2l4TzZld050ODBWOExpakZlRDRnQXRQb2JrVU5YMHM4Tklka0c1cUVMLUJqdnAtOEFYQlNGYlZ3ODd6S3V2NUpySkpiTDhFQzdkRlBDTlI2VmYxSDBTc2c4alh5ekF6V1FfUw?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2027-01-01T03:30:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "폭스바겐",
-     "도요타"
-    ],
-    "topic": null,
-    "domain": "g-enews.com",
-    "coverage": 1
-   },
-   {
-    "title": "자율주행 믿고 술 마셨다간 낭패 …어바인 경찰 경고",
-    "link": "https://www.radiokorea.com/news/article.php?uid=514349",
-    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwUXRHMW9ycURpQUdGMjRiSjJUbHhTTnJ4V182dU56M1ZHOWZGbTk5TVRPQVBoRWVyR1gtdVY5YnVjNmE5MTJvdnVpS0xMNnJJZnpoeUJpTTB4VjdBOGdHcUhzVTI?oc=5",
-    "source": "라디오코리아",
-    "published": "2027-01-01T02:03:36+09:00",
+    "title": "수입차 업계 AS망 확충 약속…얼마나 지켰나",
+    "link": "https://www.news2day.co.kr/article/20261231500253",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uT3c1TGlBY2FXdC1ETzJtbUtqNC1CUktTVGpXU0h1RktGVjJCZFRWQ2lFbkJkd0hwSDVFYzVCSkhtN0FFU2F6aUJRc1Z3WENJem5aMVg4bjRBanBsY1E?oc=5",
+    "source": "뉴스투데이",
+    "published": "2027-01-01T09:54:29+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": "자율주행·SW",
-    "domain": "radiokorea.com",
+    "topic": null,
+    "domain": "news2day.co.kr",
     "coverage": 1
    },
    {
-    "title": "[초점] 현대차 ‘中 부품 국산 둔갑’ 의혹, 1·4차 협력사 경영진 피고발…공급망 관리 비상",
-    "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206333",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mS2dYQlRmMG9KOTFrSHoyM0poNWZ5aUVkeld1UkdYSkhzV1g5M2xQRVc0RzZ0VjRDLWxrU3BrVkJya29lR3h0eGFFbmN2RThqOXF4d0tXNzQtUGpZbFNFYWVOdURJSzgxbWh4aHB3?oc=5",
-    "source": "알파경제",
-    "published": "2026-12-31T23:40:06+09:00",
+    "title": "테슬라 ‘옵티머스 3세대’ 공개…완성차업계 휴머노이드 시장 각축전",
+    "link": "https://www.etoday.co.kr/news/view/2667548",
+    "gnews": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMThEa3I0b0g1UHRXU1VLbFJSSEtpTGp3SkMydndzNlBwV3hMaGZWOHctdnBKZlNvVmNjaWJlX0ZSdU9FZllYNU9KSHFJZ2JhRzROSQ?oc=5",
+    "source": "이투데이",
+    "published": "2027-01-01T08:25:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차"
+     "테슬라"
     ],
-    "topic": null,
-    "domain": "alphabiz.co.kr",
+    "topic": "신차·제품",
+    "domain": "etoday.co.kr",
     "coverage": 1
    },
    {
-    "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
-    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
-    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVF9TeC1Sa3JmWHgtalZxN2pPZ0UwWHFoeC1wajZNY1VSc01IcXFJVGQ3MkU5cU1vc2NiODREaERiWk45a21FUGpLYjE2RzRMSjhRWi1pVUJQUmRna2psU0xJZEdEeHJSVlowVg?oc=5",
-    "source": "데일리시큐",
-    "published": "2026-12-31T20:35:38+09:00",
+    "title": "오늘의 신차 - BMW M3 투어링, 고성능 웨건이 통할까? (2023.03.09)",
+    "link": "https://auto.danawa.com/news/5296205?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nUU9hMFFUOVlla0xLS0cxWEZ6UEhRYUptdENEejNSc1JBN0VRMWlxT1pDMlp5ZGFPQW5UZlpqNEhVSWIxVWRla3F6a3RPVmtvMWVYcFBPV1lKbkpjOFE?oc=5",
+    "source": "다나와 자동차",
+    "published": "2027-01-01T08:15:12+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "BMW"
     ],
-    "topic": null,
-    "domain": "dailysecu.com",
+    "topic": "신차·제품",
+    "domain": "auto.danawa.com",
     "coverage": 1
    },
    {
-    "title": "‘ESS 바람’ 탄 K배터리…‘본업’ 전기차에선 중국에 밀려 ‘후진’",
-    "link": "https://www.khan.co.kr/article/202612311918005",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5TnREWjlJY3RkRjNEZnVTQUZxaDBadjZtam9kcU5HdmsxYzI4aklueHR2bkw0WGRIZE1UWnV5LVNVLWVXQUNIeWVNT2RiWUpmNU5xa1lQb3V0d9IBX0FVX3lxTE4yMFpkMnpUQ3Y4NjZLclNTbUFwdUZ2WS1YeDhsZThTRHFUWlpMeE83MXFWYkZDRGdYXzhvNFdYNVpsNHhTUWg4YzNsNTNEeFp2eGpDMWtMQXFTeS1xeW9V?oc=5",
-    "source": "경향신문",
-    "published": "2026-12-31T19:18:00+09:00",
+    "title": "신차·세액공제 ‘두 장의 카드’…국산차 내수 반격 통할까",
+    "link": "https://m.ddaily.co.kr/page/view/2026123009073277200",
+    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ea3FKM1NMODV5aVB6aHB5NnFreVZMY25KRzZxaExlSkt0eW9oUzFIeFVmYmhUUDN6Skw0M0pGQXJxWTI3dzdDbzFMUk92YU4yRmJnNjgtTlVUeFFVR1N1dmJR?oc=5",
+    "source": "디지털데일리",
+    "published": "2027-01-01T08:00:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "m.ddaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "EREV부터 세대교체까지... 2027년 정미년 달굴 국산 신차 총망라",
+    "link": "https://www.mobilitypost.co.kr/news/articleView.html?idxno=4995",
+    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mX2hqMktkYklYSklfM0JPTF9EM3JYT1VPS21QZlMydVZZNW5sZ1JiTE1Pa3JfcFBhTlNFbjBSbS0xajUwRWc5YzBlSllwcnNBclduR3BCY2NQM1pwTEJqMHdaXzNucmRnTWlsZWlnUFQ?oc=5",
+    "source": "M포스트",
+    "published": "2027-01-01T07:40:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "mobilitypost.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "[신년사] 김성환 \"재생에너지·원전 조화…신차 30% 전기차 전환\"",
+    "link": "https://www.yna.co.kr/view/AKR20261231123900530",
+    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Mm53Tk42eUxjMjdZMWExOXpfR00zSlV5eVRzdndMU291WWNBVnJsZ2RFTFZqNEVlM3BMMWt6enVsN21hZDNrUG1KR0RXY2lhRzRQLXdCUk1CRUXSAWBBVV95cUxPZnVlWk5GLUlJYk13aUpYcE16SXV3anNDQmtWSjMtM3pKeUd4TWd6Tm02QzQwQWxVdy1EMHV0T1FtcDlpdHk2bUtGZ2FFNWZlMU1VM2d3aG84V0hvLUQ2alU?oc=5",
+    "source": "연합뉴스",
+    "published": "2027-01-01T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "전기차·배터리",
-    "domain": "khan.co.kr",
-    "coverage": 1
+    "domain": "yna.co.kr",
+    "coverage": 2
    },
    {
-    "title": "中, 美 중국 자동차 시장 진입 금지법에 \"강력 반대\"",
-    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231163920vRF",
-    "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jWUdleUk2Mzc3QjJHdW1zR0RiZ1djckVSakMyQjY5TU5xZHZ5dnRCWVJzYksxRmNFMUVOR1ZhUEdPX0Y3NVdobV84NjFBTjI0SThBSkh0bmt4MHpzSk4tN25JaTRsT2c?oc=5",
-    "source": "연합뉴스TV",
-    "published": "2026-12-31T16:39:00+09:00",
+    "title": "2026 자동차 시장, '캐즘' 넘은 전기차가 신차 4대 중 1대...경유차는 반토막",
+    "link": "https://www.livebiz.today/news/articleView.html?idxno=208293",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBa0Y4UUVORDZHT3NFNVo1amhucE1la1N0VWhhSHlMcHduWHcxb0htaGVkSGFHQnplYXNiQW1Zay1vaGgtNnFxMng2V0syakk0ampSSUlUcWROUUpNd2FIM0E5WEstVlJxbWNBbg?oc=5",
+    "source": "생생비즈플러스",
+    "published": "2027-01-01T06:00:00+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
-    "topic": null,
-    "domain": "yonhapnewstv.co.kr",
+    "topic": "전기차·배터리",
+    "domain": "livebiz.today",
     "coverage": 1
    },
    {
-    "title": "현대차·기아, 車산업 공급망 탄소중립 전환 위한 '민관 상생협력' 협약",
-    "link": "https://auto.danawa.com/news/all/5923265?page=957",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeW5scWVYRXRVcGpEelJDYUJjVFUtclJMTEZPWVEzOFdNRVFUcmx6LTVkLTR3blY4N3FpVW1BN1o1Y0JXNEdoREdVVFVhTVJSSVYzUXdIV2FySTVJVFE?oc=5",
+    "title": "[단독] ‘신차 의무’ 페달 오조작 방지 장치…사실상 무용지물?",
+    "link": "https://news.jtbc.co.kr/video/ND10787349",
+    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IbXJEQmp2SGxGaHI5TWZ3dGpBcFkxeDA3SFBoZl84dFV2c1lXaFZfa3d5dG1PM0RENzFBb1h3SVZucGVsMWhBNUk5ak52eWVLbEE?oc=5",
+    "source": "JTBC",
+    "published": "2027-01-01T02:31:14+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "news.jtbc.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "벤츠, 신차 안 팔려 아우성인데 주력 'E 클래스' 중고차값까지 뚝뚝 떨어져",
+    "link": "https://auto.danawa.com/news/all/6045792?page=292",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSW5XUDZ6UTV2OUtJZTJMb2hEc19wdEMweWFQZHRXVjZSTnhzbjU2X19hVDJsVVFuejlZcVVLTzUyNXZnQ05oSkJMMndrZ1lyS3M2eER0RHhPbWFELUE?oc=5",
     "source": "다나와 자동차",
-    "published": "2026-12-31T15:51:37+09:00",
+    "published": "2026-12-31T18:30:40+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [
-     "현대차",
-     "기아"
+     "벤츠"
     ],
-    "topic": null,
+    "topic": "신차·제품",
     "domain": "auto.danawa.com",
     "coverage": 1
    },
@@ -118,78 +139,79 @@
     "topic": "실적·판매",
     "domain": "leadeconomy.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "유럽 자동차업계, CO₂ 감축 목표 달성 전망… 메르세데스-벤츠만 예외",
-    "link": "https://auto.danawa.com/news/all/5882577?page=1166",
-    "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWlpEbGhBZGdwTHFPWHhhRHFDS1hYNWFWdzVINEN4U0cxN0FUZVU3N0tkV0hIdDRFTmdxM2hXeWxYcFM2Q25CRHd3ZkxqZGI1Y0lVNndTTXQzWU5XenEw?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-31T12:27:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "벤츠"
-    ],
-    "topic": "인사·경영",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "GMC, 신차 3종 출시 앞두고 브랜드 경험 '그랜드 런치 팝업스토어' 운영",
-    "link": "https://auto.danawa.com/news/all/5957962?page=778",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FT21kVzNtbjhQS2NKaXdvNmgtY0t0Q25xRVo0Z2oyeG9MM1RDTE56d1N5R1ZaQThLQzh4V2xGVW4ySU9YSDBWNjJLRGdiaTBQazlkM1M0X0kxUWlLZFE?oc=5",
-    "source": "다나와 자동차",
-    "published": "2026-12-31T08:41:10+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
    }
   ],
   "global": [
+   {
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+    "source": "CNBC",
+    "published": "2027-01-01T07:06:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "트럼프, 캐나다 자동차 관세 35%로 인상",
+    "translated": true,
+    "summary_ko": "백악관은 트럼프 대통령의 최근 캐나다에 대한 관세 조치는 미국 국가 안보를 훼손하는 캐나다의 조치에 대한 대응으로 취해진 것이라고 밝혔다.",
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 4
+   },
    {
     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
     "link": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
     "source": "AP News",
-    "published": "2027-01-01T02:28:00+09:00",
+    "published": "2027-01-01T05:06:00+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "트럼프, 중국산 자동차 미국 반출 금지법안 서명",
     "translated": true,
     "summary_ko": "도널드 트럼프 미국 대통령이 중국산 차량의 미국 반출을 최소 15년 동안 금지하는 법안에 서명했다.",
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "apnews.com",
-    "coverage": 4,
     "points": [
      "트럼프 대통령이 중국산 자동차 미국 반출 금지법안에 서명했다.",
      "법안은 최소 15년간 중국산 자동차 수입을 제한한다."
-    ]
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "apnews.com",
+    "coverage": 6
    },
    {
-    "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
-    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHlaTE5LTzd0YUxGazcyQk5mVnN2cUdsWGFHSEpScXdYS3VwZTB6YUh2ZldsRkxLX0pmSHlfb3U0V2VaUW1KQ0swYXdRRkhTdnNFUl94aU5WQ0NQZktMem9scFZCLXFoN00ySWFSSlY5YnJDN1NyUG9vZUNxdkxBMUFmbkNiT0N2ZG8zUHJzOWY4UVhZQWdRYUIxQ0x6M2x5aWRROFRhclJjaFFmSEtNcnBR?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-31T22:07:54+09:00",
+    "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
+    "link": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/",
+    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUx6bFNiTk91bU80ckotTzJIRHVuY01DaGptb0d1bjNIaVJrZTdXcW4xVDNVeTlTWGRCeThXX0daV3RpdXZJSEVMODJMODUwMy1xeTJLWFdjRWRFVFVCV2I0anlXYWRxdE1nTUMxSnNVTlpEbF8wTEk0VW9PT192VQ?oc=5",
+    "source": "InsideEVs",
+    "published": "2027-01-01T02:04:31+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "닛산, 부채 증가에 주식 발행 검토",
+    "title_ko": "폭스바겐 ID. 위: Rivian 소프트웨어를 탑재한 VW의 22,000달러짜리 EV에는 이름이 있습니다.",
     "translated": true,
-    "summary_ko": "아키요시 닛산 회장은 문서에서 부채 시장에 접근하고 은행 대출이 더욱 어려워진 후 주식 자금 조달 패키지를 선호하는 옵션으로 보았다고 말했습니다.",
+    "summary_ko": "폭스바겐이 자사의 최신 전기차 이름을 공개했다. 폭스바겐의 새로운 ID. Up은 Rivian이 개발한 소프트웨어에서 실행됩니다. 최소 156마일의 주행 거리를 갖춘 전륜 구동 EV는 다음과 같은 기능을 제공합니다.",
     "companies": [
-     "닛산"
+     "폭스바겐",
+     "리비안"
     ],
-    "topic": null,
-    "domain": "bloomberg.com",
-    "coverage": 1,
-    "points": [
-     "닛산 회장은 부채 증가로 인해 주식 발행을 고려하고 있다.",
-     "은행 대출이 어려워지며 자금 조달 방안으로 주식 발행을 선택했다."
-    ]
+    "topic": "자율주행·SW",
+    "domain": "insideevs.com",
+    "coverage": 1
+   },
+   {
+    "title": "10 interesting non-car products automakers introduced in 2026",
+    "link": "https://www.freep.com/story/money/cars/2026/12/31/automaker-non-car-products-2026/93336983007/",
+    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUczOUZlbThTX0tGYUF2b2tmU2NZNFRpbE8tQV9kWl9Sb0FmYUtTcVJ1Mk1ZNDRJVXI0UXZWRHR6THEyN0ZxaGFZU2s3TG1pX0x3Nlh6N0NPbnFqUXJzcW4yYkFCVnhwZ2lfVm01VzRzYkNySFI4Wnp3YlNDSmo4eHl5cURNMFpkNWFSNmhBaUdIZGZKYmdpbENn?oc=5",
+    "source": "Detroit Free Press",
+    "published": "2027-01-01T01:29:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "2026년에 출시될 자동차 제조사가 선보이는 흥미로운 비자동차 제품 10개",
+    "translated": true,
+    "summary_ko": "자동차 제조업체는 차량보다 더 많은 것을 판매합니다. 혼다 잔디깎이 기계부터 부가티 슈퍼 TV까지. 2026년에 출시된 자동차 회사 10가지 이상한 제품을 소개합니다.",
+    "companies": [],
+    "topic": "신차·제품",
+    "domain": "freep.com",
+    "coverage": 1
    },
    {
     "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
@@ -212,7 +234,7 @@
     ],
     "topic": "인사·경영",
     "domain": "reuters.com",
-    "coverage": 3
+    "coverage": 9
    },
    {
     "title": "The Top Five EV Battery Trends That Defined 2026",
@@ -235,26 +257,22 @@
     "coverage": 1
    },
    {
-    "title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
-    "link": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
-    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUm9Rem1fWnRRZ3VBcHJPS1FsbFVFY2poVlVtbHVqeHFJSXlTaDNfcW9SdmptVHhmMzhDVWFabkFMM2VOcDFWb0VITGZqTmhBYzE1X1BpMGRzeWVmaG1kRXFqblBTSVA2NTU4TFotVjk?oc=5",
-    "source": "InsideEVs",
-    "published": "2026-12-31T01:26:00+09:00",
+    "title": "Ford Is Quietly Testing The Mustang GT, Hinting At A 5.0-Liter V8 Update",
+    "link": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
+    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxelB6YXRfMkU2LTJvaHdad2JMVUw0QjdNRnVacnVubGc3NmZlTmtiNV9iVWxfQjB5UnFsc09ITXVzekp1cDRYTlBxRnBHc0pLTmZOTHYwM1pFMXoxakVvX0JnSzIwUGZLVTM1eEdGQmhfcGhiQ0VsUQ?oc=5",
+    "source": "Motor1.com",
+    "published": "2026-12-30T22:54:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "메르세데스 전기 SUV, 충전 속도 기준 초과",
+    "title_ko": "포드는 조용히 머스탱 GT를 테스트하며 5.0리터 V8 업데이트를 암시하고 있습니다.",
     "translated": true,
-    "summary_ko": "Mercedes-AMG GT SUV는 중국산이 아닌 다른 어떤 EV보다 충전 전력 등급이 더 높습니다. 정격은 710kW입니다.",
+    "summary_ko": "새로운 S650 Mustang GT 프로토타입이 Dearborn에서 염탐되었습니다. 5.0리터 V8에 대한 최신 테스트 조준 및 배기 장치가 제안하는 내용은 다음과 같습니다.",
     "companies": [
-     "벤츠"
+     "포드"
     ],
-    "topic": "전기차·배터리",
-    "domain": "insideevs.com",
-    "coverage": 1,
-    "points": [
-     "메르세데스-AMG GT SUV는 다른 EV보다 높은 충전 전력 등급을 자랑한다.",
-     "공식 충전 속도 기준인 710kW를 넘어서는 성능을 보인다."
-    ]
+    "topic": null,
+    "domain": "motor1.com",
+    "coverage": 1
    },
    {
     "title": "Ford names new China president to accelerate transformation",
@@ -302,7 +320,7 @@
     "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/nissan-shares-head-for-worst-year-since-2008-as-woes-persist",
     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEdfSlNldFVlV19jVHc3VFRqZ3lJUTNGb2N0ZEJxQzBTT3hGLTlWSlBiTllMLVRYZFNYTGRZT0cxQ2l5X2IwOFcwdmxNWm1TV1cxR2pPUjJqSm5kVVgwLTJ3dUxaS3ducmdwTVF4MGV0dEVnY3JfejhVVEdRamZDdXduU0NDU3JvM2ZNWWlGTVNadl94TnpnTk1SWEhmaDdDdnZTR29iSy1jbWNJVU5wYQ?oc=5",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "published": "2026-12-30T17:05:42+09:00",
     "category": "global",
     "lang": "en",
@@ -318,56 +336,14 @@
     ],
     "topic": "인사·경영",
     "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales",
-    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2026-12-30T11:49:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "중국, 전기차 및 픽업트럭 구매에 보조금 지급",
-    "translated": true,
-    "summary_ko": "중국은 악화되는 자동차 시장의 대패를 되돌리기 위해 2027년에 새로운 전기 자동차와 하이브리드 구입에 보조금을 지급할 예정입니다. …",
-    "points": [
-     "중국이 2027년부터 신규 전기차와 하이브리드 구매에 보조금을 지급한다.",
-     "판매 촉진을 위해 자동차 시장 악화 대응 차원에서 발표했다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 1
-   },
-   {
-    "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
-    "link": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
-    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjZxd3Y0SUtGcERFSzFvVzlDdjBCRi1rTW1iUk1NcTlJb0dlcXB1TmprTGwydm55NG9UWHE5aUhKUHZ5Tm5pS0RWTEU1ZkNVbF9NbXJBU1ZqMkhCbkVZVzlhZVlUeDNQVWtZYWJoQ0c3UWFCWDc1LWFQdWlwV01iUWVnNFN1VUJYNmU1X0h1aHptbVRkZ2tLWnY4RTdWTElTZGxzYQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-30T06:16:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BMW, iX5 주행 거리 456마일로 Lucid보다 앞서",
-    "translated": true,
-    "summary_ko": "BMW의 곧 출시될 전기 SUV는 훨씬 더 인상적인 주행 거리 추정치를 얻었으며, 이는 새로운 iX5를 앞서게 했습니다.",
-    "points": [
-     "BMW iX5는 456마일의 EPA 주행 거리를 예측하며 Lucid Gravity보다 우위를 점한다.",
-     "신형 iX5는 144kWh 배터리와 800V 아키텍처를 적용해 빠른 충전과 효율성 향상"
-    ],
-    "companies": [
-     "BMW",
-     "루시드"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 2
    }
   ]
  },
  "errors": [
-  "automaker OR carmaker site:autonews.com OR site:caranddriver.com OR site:motor1.com: HTTP Error 429: Too Many Requests",
-  "automaker OR carmaker: HTTP Error 429: Too Many Requests"
+  "현대차 OR 기아 OR 제네시스: HTTP Error 429: Too Many Requests",
+  "자동차 업계: HTTP Error 429: Too Many Requests",
+  "전기차 OR 자율주행 OR 배터리: HTTP Error 429: Too Many Requests"
  ],
  "holidays": [
   "2026-12-25",
