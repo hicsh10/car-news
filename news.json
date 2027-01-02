@@ -155,13 +155,17 @@
     "published": "2027-01-02T08:11:53+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "새로운 관세 압력에 직면한 국내 공장을 포함한 3개의 미국 자동차 제조업체 주식",
+    "title_ko": "관세 압력에 노출된 미국 자동차 제조업체 3곳",
     "translated": true,
     "summary_ko": "관세는 갑자기 북미 자동차 무역을 더 비싼 게임으로 만들었고, 미국 상장 자동차 제조업체가 바로 그 중심에 있습니다. 비용과 국경을 넘는 규칙이 이를 급격하게 변화시키면 돈은 종종 공장보다 빠르게 움직입니다. 이는 미국 제조업을 면밀히 관찰하는 모든 사람에게 위험과 잠재적인 기회를 제공합니다. 이 기사에서는 이러한 무역 충격에 노출된 세 가지 자동차 제조업체 주식을 살펴보고…",
     "companies": [],
     "topic": "정책·규제",
     "domain": "simplywall.st",
-    "coverage": 3
+    "coverage": 3,
+    "points": [
+     "Rivian Automotive는 미국 국내 공장에서 전기 차량과 소프트웨어를 개발·판매하며 약 186억 달러 시장 가치를 기록했다.",
+     "Winnebago Industries는 미국 내 제조 기반을 중심으로 약 6억 4900만 달러 시가총액을 보유하고 있다."
+    ]
    },
    {
     "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
@@ -171,7 +175,7 @@
     "published": "2027-01-02T08:03:45+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "현대자동차, 서스펜션 부품 파손으로 약 15,000대 차량 리콜",
+    "title_ko": "현대, 서스펜션 부품 결함으로 1만5천대 리콜",
     "translated": true,
     "summary_ko": "리콜 대상은 후면 하부 컨트롤 암이 재료 불규칙으로 주조된 현대 팰리세이드, 아이오닉 6 N, 제네시스 GV60 모델입니다.",
     "companies": [
@@ -179,7 +183,11 @@
     ],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "현대자동차가 서스펜션 부품 결함으로 1만5천대 차량을 리콜한다.",
+     "리콜 대상은 팰리세이드, 아이오닉 6 N, 제네시스 GV60 모델이다."
+    ]
    },
    {
     "title": "BYD’s China-Built EVs Lift Automaker to Brazil’s No. 4 Spot in 2026 - The China-Global South Project",
@@ -189,7 +197,7 @@
     "published": "2027-01-02T05:54:22+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD의 중국산 EV, 2026년 자동차 제조업체를 브라질 4위로 끌어올려 - 중국-글로벌 남부 프로젝트",
+    "title_ko": "BYD 중국산 전기차, 브라질 자동차 제조사 4위로 올라",
     "translated": true,
     "summary_ko": "BYD 002594.SZ, 1211.HK는 금요일에 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체로 2026년을 마감했으며 시장 점유율을 거의 두 배인 8.4%로 늘렸다고 밝혔습니다. 바이아 북동부 주 카마차리에 자동차 공장을 운영하고 있는 이 회사는 브라질에서 243,972대의 차량 등록을 기록했습니다.",
     "companies": [
@@ -197,7 +205,11 @@
     ],
     "topic": "전기차·배터리",
     "domain": "chinaglobalsouth.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD 중국산 전기차가 2026년 브라질 자동차 제조사 4위로 진입했다.",
+     "중국-글로벌 남부 프로젝트가 BYD의 성장 경로를 보도했다."
+    ]
    },
    {
     "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
@@ -237,7 +249,11 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "BYD가 6년 만에 가장 낮은 매출 성장률을 기록했다.",
+     "국제 시장 경쟁 심화와 무역 장벽으로 성장 위협이 가중되고 있다."
+    ]
    },
    {
     "title": "China vows countermeasures over US law banning Chinese cars",
