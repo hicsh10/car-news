@@ -174,7 +174,7 @@
     "published": "2027-01-02T21:30:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "지금은 '예수님에게로 오는 순간'입니다: 포드 CEO는 미국 자동차 제조업체들이 완벽한 폭풍과 싸우고 있다고 말합니다.",
+    "title_ko": "포드 CEO, 자동차 산업의 3중 위협 경고",
     "translated": true,
     "summary_ko": "포드가 \"적절한 숫자에 칩을 넣지 않으면\" 살아남지 못할 수도 있다고 Farley는 말했습니다.",
     "companies": [
@@ -182,7 +182,11 @@
     ],
     "topic": "인사·경영",
     "domain": "fortune.com",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "포드 CEO는 중국 자동차 제조사가 서구 기업을 넘어서고 있다고 분석했다.",
+     "중국 자동차 산업은 정부 보조금과 우수한 엔지니어링으로 성장하고 있다."
+    ]
    },
    {
     "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
@@ -277,7 +281,7 @@
     "published": "2027-01-01T09:08:00+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "2026 캐딜락 리릭-V 리뷰: 내가 리뷰한 캐딜락 중 최고",
+    "title_ko": "2026 캐딜락 리릭-V, 성능과 효율성의 균형",
     "translated": true,
     "summary_ko": "Cadillac Lyriq-V 2026 리뷰: 615마력 전기 SUV는 빠르고 편안하며 소리도 훌륭하지만 효율성과 가시성이 방해가 됩니다.",
     "companies": [
@@ -285,7 +289,11 @@
     ],
     "topic": null,
     "domain": "electrek.co",
-    "coverage": 1
+    "coverage": 1,
+    "points": [
+     "2026 캐딜락 리릭-V는 102kWh 배터리와 615hp 듀얼 모터로 3.3초 만에 0~60mph에 도달한다.",
+     "400V 아키텍처로 인해 충전 속도 제한과 열 관리 복잡성이 발생하며 최대 200kW 충전 전력이다."
+    ]
    },
    {
     "title": "Trump hikes Canada auto tariffs to 35%",
