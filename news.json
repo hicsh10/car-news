@@ -1,18 +1,72 @@
 {
- "updated": "2027-01-02T20:51:53.701820+09:00",
+ "updated": "2027-01-03T02:42:18.327550+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "중국 전기차 30곳 중 흑자 3곳뿐…내수 22.4% 급감·수출 제동 맞은 시장 현실",
-    "link": "https://www.g-enews.com/article/World/2027/01/2027010219212292012bd56fbc3c_1",
-    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlRLZEs5cWJac2VqdFhaR0xhTDJnWWtQdnN6Ym1rdXBwRTNfWUlzeERpWXl1Wk1ndDFJTlhYcGdxbk9DYXVwaFlTbEp3c1BDamJSdEZpX0g3NlFwTzBmTmtiRUpOWFV5U284TWg3RzJBc0EydEc4dGFRTFoyb1duWTdR?oc=5",
-    "source": "글로벌이코노믹",
-    "published": "2027-01-02T19:29:20+09:00",
+    "title": "수소차는 왜 전기차보다 많은 에너지를 소비하는가",
+    "link": "https://www.newspenguin.com/news/articleView.html?idxno=22662",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02NzdyNTloaFF5UlZ6dzdNcjdMS09nRFc3UkJMWWpTYnR0WUVrNjNMZHBjMndWSnBkRWtxUzl3VUlmNl8zV2tLXzM3cjBRWHlyVC1NdjRrNG1GWlJvaFhvaE9jY2d1d0R5WVBycXNn0gFyQVVfeXFMTXJpYk5lbHdTRkNwckpncDdwWkRvb2FocE5QVERza1JLWk9xZjJxR1RDTnVKa3dIaUU4M0FCaWR1TmxtYlg1cHhObnVUd0pnTkJfcF9RRG53a0NmR3QyazBsN0FCMGx4X1Zva3prOUtWR1pR?oc=5",
+    "source": "뉴스펭귄",
+    "published": "2027-01-03T01:03:36+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "newspenguin.com",
+    "coverage": 1
+   },
+   {
+    "title": "2027년 자동차 시장 '대격변'…완성차 성공 공식 깨진다",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111789",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PQ2xTZ3FpdGRpYWRiemFpUFg5aWExeVBVZGZJbjFTSURxSEFmOEhiYjBVazRmRWJHTnJlejRpa2JMSVJPZmJQa0VYUGU2WTg2dkM3QmdNcEUzQ1JCb2R5eHRnTQ?oc=5",
+    "source": "더구루",
+    "published": "2027-01-03T00:00:08+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": null,
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "인니 니켈 배터리 생태계, 中 LFP 배터리 공세에 수요 확보 비상",
+    "link": "https://www.theguru.co.kr/news/article.html?no=111708",
+    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5welRZc242UnhPaHFzX0RIZzNQSlRKaDFHdlp5dzBKb3E3dTlBNDlKclpxZVlYMUFidjFjV0F4ZnJxRnJMYjhrZllYRzlIM1d6ZGxaNVBScUUwY0RYODRSYWg0aw?oc=5",
+    "source": "더구루",
+    "published": "2027-01-03T00:00:02+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "theguru.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 노조, 20일부터 나흘간 추가 부분파업",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8613496&ref=A",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMUpRd2hIRXpFZDFObU5vTFZLek5Scy0zUVd0amtuZ0tOOUxiUl9YbkcySjRtRnRoZDhyVjExeDdEcEdMVUwxM0lVTU5IWkJGRjl1MVVOcXZZYUdnWFVkaEI1OUcyc29tRGRpQXRR?oc=5",
+    "source": "KBS 뉴스",
+    "published": "2027-01-02T22:58:48+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": "인사·경영",
+    "domain": "news.kbs.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "중국 자동차 내수 22% 급감…수출 호황에도 이익 28.5% 추락",
+    "link": "https://www.theonetv.kr/news/articleView.html?idxno=258925",
+    "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NaU10YkNoTFNZSUsxOU05emV6MGlCYmtUNUJIQnl1LVpoNXJ5WmswUXdFdDRFLUdIeld2bEEyM0dBdGdTanZRazRaRnhtWl9wVTdxaFktelJmcS1hVDV1bWluclJzMkFyOUE?oc=5",
+    "source": "OBC 뉴스",
+    "published": "2027-01-02T20:42:33+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
-    "domain": "g-enews.com",
+    "domain": "theonetv.kr",
     "coverage": 1
    },
    {
@@ -46,75 +100,19 @@
     "coverage": 1
    },
    {
-    "title": "아이노비아 맥세이프 보조배터리, MSB52, 5000mAh, 블랙, 1개",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05Y2lqYi0yMVVfSFdGWm14NlpUT0IyQVN2Wmh4VEtRako1d3RadUpiMlMzY2UxNDNvTENka01NMUk?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05Y2lqYi0yMVVfSFdGWm14NlpUT0IyQVN2Wmh4VEtRako1d3RadUpiMlMzY2UxNDNvTENka01NMUk?oc=5",
-    "source": "toss.im",
-    "published": "2027-01-02T17:20:41+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "news.google.com",
-    "coverage": 1
-   },
-   {
-    "title": "30년 전 이미 한 번 충전으로 500㎞ 달리는 전기차가 있었다?…GM은 왜 EV1을 폐기했을까",
-    "link": "https://weekly.khan.co.kr/article/202701021632001",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MRC14bmxqXzhUbS1aX0pDa3NHT2w3LWRwX2V3Rm53UlVaZGZFYklHRnFiazk2QTFQeFV0X2YyYUp0U081M2w3SERlUVp3Q0FQdHcxcEtvS2poeWcteHc?oc=5",
-    "source": "주간경향",
-    "published": "2027-01-02T16:32:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "GM"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "weekly.khan.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "미쉐린 하드웨어 센서 없는 범용 타이어 디지털 트윈 소프트웨어 공개",
-    "link": "https://auto.danawa.com/news/?Tab=N1&sa=X&ved=2ahUKEwiT-_2xnMjxAhVUKn0KHQVLCFsQ9QF6BAgKEAI&Work=detail&no=6015930&pcUse=y",
-    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHZsS1h2dUdzM3JaY3MydzRnMnNYbFA1LVlob3gxbDYzNDBfN2l5U1dQcEYtODkxTmhCOTZjQ2RPV1MzUW5XVFZHSXIzWnZqM0tUZUxZMnhBcFIzaElYUUtYZFVRVmE4TVVGLTgzWHBzSEFDN2Q0M0pENTNkTzhMLWc1ZXo4LXFLZ3FKR2hwQkpwT3hvY3h3YlhEWjZpTFFxbEQ3RlJaM3l3dXNzQ01KTVVaRFpHcTNMS2lWQ0tn?oc=5",
+    "title": "EU 내연기관 퇴출 기한 앞두고 맞붙은 기아와 벤츠... 전기차는 어디로?",
+    "link": "https://auto.danawa.com/news/?search_key=subj&search_word=ces&Tab=N1&x=9&y=13&Work=detail&no=5876237&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlNfRk04eGlRMlRxOVZqMk96SmE3T284dXR6SVhKdkFQTlUyaU1tSTJWRU84MHFCaG9lQ0dOYWJ2UnNTUDRtZVBHZ3U5YWEwMjhPWTNQQ2dnM2l5Vi1zQ0Zpb0ZPdTctZVlISk4xM2RfV05UVnFWTzIwVEZDWFBzcFhMSEJldE44N2NnRWVKcWNRUENiNjJ6U1I4c2I4aG5wb3VGcUtGTkFYLVRz?oc=5",
     "source": "다나와 자동차",
-    "published": "2027-01-02T15:31:45+09:00",
+    "published": "2027-01-02T14:03:47+09:00",
     "category": "domestic",
     "lang": "ko",
-    "companies": [],
-    "topic": "자율주행·SW",
+    "companies": [
+     "기아",
+     "벤츠"
+    ],
+    "topic": "정책·규제",
     "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
-    "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02735526645684096",
-    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yLTg5SVVsajRfWmtGZ3N0WEpENzdBaDR6czJOVFVEdU5xeEFHNmFiTXZFeFdGOTkxanVVSGF4YmsyQlJ6VFdheURrRDdXMlh3VkdZejRLWjc5UmxlVHd2bVk2THktNlFVTWVlTldDVjBQN00?oc=5",
-    "source": "마켓인",
-    "published": "2027-01-02T13:56:51+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차",
-     "기아"
-    ],
-    "topic": null,
-    "domain": "marketin.edaily.co.kr",
-    "coverage": 1
-   },
-   {
-    "title": "현대차그룹, ‘플레오스 27’서 SDV·자율주행·로보틱스 기술 공개",
-    "link": "https://elec4.co.kr/contents/article_detail?article_idx=39171",
-    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCUUZ1WWpvYXJtOUVIMG5RUnFwUzNia2JUa24wd2s1MkNfRHpXbUFrajJaaFp2X3lFcV9VdVB4UXFqVDlWRmhfc05ONDdvQkM1TjBPVFJXdHJRYnZzNVdJOXhwZVNPNjluaG5TNHhn?oc=5",
-    "source": "elec4",
-    "published": "2027-01-02T13:29:49+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차그룹"
-    ],
-    "topic": "자율주행·SW",
-    "domain": "elec4.co.kr",
     "coverage": 1
    },
    {
@@ -149,11 +147,49 @@
   ],
   "global": [
    {
+    "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+    "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
+    "source": "WSJ",
+    "published": "2027-01-03T00:31:40+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "중국 자동차 제조사, 스페인에서 EV 생산 확대",
+    "translated": true,
+    "summary_ko": "중국의 탄탄한 자동차 산업, 상대적으로 낮은 생산 비용, 수용적인 정치인 등은 중국 자동차 브랜드를 끌어들이는 자석이 되었습니다.",
+    "points": [
+     "중국 자동차 제조사가 유럽 관세를 피하기 위해 스페인에서 EV 생산을 확대하고 있다.",
+     "저비용 생산과 정치적 지원이 중국 자동차 브랜드의 유럽 진출을 촉진하고 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "wsj.com",
+    "coverage": 2
+   },
+   {
+    "title": "This is a ‘come to Jesus moment’: Ford CEO says American carmakers are battling a perfect storm",
+    "link": "https://fortune.com/article/come-to-jesus-moment-ford-jim-farley-ceo-chinese-evs-fseries-trucks-american-automakers/",
+    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEp0V2hhNE10MkU5R2hQc0JaRHJTUWtUNHl0eDJ6Z0dReUdoUzB0YXlidURSVk5GQjhmWk82REVfM3RkZERHd0o5NDZuUGdZZllRTU5zU0RWNWFWOG1vek5nb3hieHM5aWdtck5PenBvRWJCTWZERVZ0bDktT0RfUkpuNVhBYllCQTZBRWtxelZvc2UtNWpsdlZuOExoMllJSGE5ZVJfeV9uWEhaRXFXdGRJZFJfenc?oc=5",
+    "source": "Fortune",
+    "published": "2027-01-02T21:30:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "지금은 '예수님에게로 오는 순간'입니다: 포드 CEO는 미국 자동차 제조업체들이 완벽한 폭풍과 싸우고 있다고 말합니다.",
+    "translated": true,
+    "summary_ko": "포드가 \"적절한 숫자에 칩을 넣지 않으면\" 살아남지 못할 수도 있다고 Farley는 말했습니다.",
+    "companies": [
+     "포드"
+    ],
+    "topic": "인사·경영",
+    "domain": "fortune.com",
+    "coverage": 1
+   },
+   {
     "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
     "link": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tQnViXzQ0aXZPYzZ4SGpzUXJQb3lMZEFZQXJwYjJNNEM4MngzWk5SZk1VMGR6R2FMOGpubjJfMHVjTXdEVGJJQjBFMEFpbmZ0cUpfaFg0d3dxUV9pazZvS3RzTk56UklCdmFQSVNIdFA1UQ?oc=5",
     "source": "Motor1.com",
-    "published": "2027-01-02T12:03:45+09:00",
+    "published": "2027-01-02T20:15:25+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "현대, 서스펜션 부품 결함으로 1만5천대 리콜",
@@ -191,66 +227,24 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 8
+    "coverage": 13
    },
    {
-    "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
-    "link": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
-    "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
-    "source": "Bloomberg.com",
-    "published": "2027-01-02T01:30:07+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "트럼프 관세로 캐나다 무역 딜레마 심화",
-    "translated": true,
-    "summary_ko": "마크 카니 캐나다 총리는 백악관이 양국 간의 무역 전쟁에서 새로운 전선을 열자 미국 관세에 대해 보복해야 할지 여부에 대한 또 다른 결정에 직면해 있습니다.",
-    "points": [
-     "마크 카니 총리는 미국 관세 인상에 대한 보복 여부를 결정해야 한다.",
-     "트럼프의 자동차 관세 인상이 캐나다와의 무역 갈등을 심화시켰다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "bloomberg.com",
-    "coverage": 2
-   },
-   {
-    "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-    "link": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
-    "source": "AP News",
-    "published": "2027-01-01T21:18:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "트럼프, 캐나다산 자동차 관세 25%에서 35%로 인상",
-    "translated": true,
-    "summary_ko": "도널드 트럼프 미국 대통령이 캐나다에서 수입되는 자동차에 대한 관세를 인상했습니다. 이는 백악관이 가까운 이웃 국가이자 대규모 수출 시장을 상대로 시작한 무역 전쟁의 최신 라운드입니다.",
-    "points": [
-     "트럼프 대통령이 캐나다산 자동차 관세를 25%에서 35%로 인상했다.",
-     "이번 조치는 미국과 캐나다 간 무역 전쟁의 일환으로 진행된 조치이다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "apnews.com",
-    "coverage": 4
-   },
-   {
-    "title": "BYD posts weakest sales growth in six years as competition intensifies",
-    "link": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
-    "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+    "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
+    "link": "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/",
+    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
     "source": "Reuters",
-    "published": "2027-01-01T20:30:56+09:00",
+    "published": "2027-01-01T22:54:27+09:00",
     "category": "global",
     "lang": "en",
-    "title_ko": "BYD, 경쟁 심화로 6년 만에 가장 낮은 매출 성장 기록",
+    "title_ko": "노르웨이 중국산 자동차 판매 20.1% 기록",
     "translated": true,
-    "summary_ko": "중국 자동차 제조업체의 해외 진출 확대로 인해 국제 시장에서 경쟁이 심화되고 있으며, 무역 장벽이 높아지면서 성장의 핵심 원천이 위협받고 있습니다.",
+    "summary_ko": "중국 자동차 제조업체는 지난해 노르웨이 신차 판매의 20.1%를 차지했는데, 이는 2025년 13.8%에서 2019년에는 0%로 증가한 수치입니다.",
     "points": [
-     "BYD가 6년 만에 가장 낮은 매출 성장률을 기록했다.",
-     "국제 시장 경쟁 심화와 무역 장벽으로 성장 위협이 가중되고 있다."
+     "2026년 노르웨이 신차 판매량 중 중국산 차량이 20.1%를 차지했다.",
+     "중국산 자동차 판매 비중은 2025년 13.8%에서 2019년 0%로 급증했다."
     ],
-    "companies": [
-     "BYD"
-    ],
+    "companies": [],
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 1
@@ -260,7 +254,7 @@
     "link": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
     "source": "Reuters",
-    "published": "2027-01-01T14:11:56+09:00",
+    "published": "2027-01-01T17:40:18+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국, 미국 자동차 금지법에 보복 다짐",
@@ -274,6 +268,44 @@
     "topic": "실적·판매",
     "domain": "reuters.com",
     "coverage": 2
+   },
+   {
+    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+    "link": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HR2ktVTZtdDNxWGhKRFI3R0RQM0J3MkRVWEVhbElHQ0lmT3dtQlA2RWxQLW1jcDZ2THFVWnlIbFVXTUhRdjJkcE1TQ25pb0Fja1FvY1ZhTHZUZG1iRkNSYjk3Q3lNY3gwaHFvUg?oc=5",
+    "source": "Electrek",
+    "published": "2027-01-01T09:08:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "2026 캐딜락 리릭-V 리뷰: 내가 리뷰한 캐딜락 중 최고",
+    "translated": true,
+    "summary_ko": "Cadillac Lyriq-V 2026 리뷰: 615마력 전기 SUV는 빠르고 편안하며 소리도 훌륭하지만 효율성과 가시성이 방해가 됩니다.",
+    "companies": [
+     "GM"
+    ],
+    "topic": null,
+    "domain": "electrek.co",
+    "coverage": 1
+   },
+   {
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "gnews": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+    "source": "CNBC",
+    "published": "2027-01-01T07:06:02+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "트럼프, 캐나다 자동차 관세 35%로 인상",
+    "translated": true,
+    "summary_ko": "백악관은 트럼프 대통령의 최근 캐나다에 대한 관세 조치는 미국 국가 안보를 훼손하는 캐나다의 조치에 대한 대응으로 취해진 것이라고 밝혔다.",
+    "points": [
+     "트럼프 대통령이 캐나다 자동차 관세를 25%에서 35%로 인상했다.",
+     "새로운 관세는 50%보다 낮지만, 미국-캐나다 무역 긴장 심화로 이어질 수 있다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "cnbc.com",
+    "coverage": 4
    },
    {
     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -293,7 +325,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "apnews.com",
-    "coverage": 3
+    "coverage": 4
    },
    {
     "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
@@ -314,61 +346,10 @@
     "topic": "전기차·배터리",
     "domain": "insideevs.com",
     "coverage": 1
-   },
-   {
-    "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
-    "link": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
-    "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX29qbzd3Tkl6cEV2ekFzZ2NKaWlUaDJCVmlFWGxma1lRWC1xRjlqTUEyZFROczR5elBTcnVUcXdaTDZLam01cFpFbFdsdUc0YkZvNzB4Y2lsc2V2ek9vMXZrVWVURElpdHZqV0FFSG90aHVQd3VFQzh3WkRnNVZZaWZGQXFpQmpEenJ2Vi1SdTYtNXAwWVR6ZVNTdTlYNWJwVEVKdzY0ZjhCdi1WMGc?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-31T22:52:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "전기 트럭으로 100km당 20유로 절약",
-    "translated": true,
-    "summary_ko": "스페인 물류 운영업체인 Transbernal은 이미 7대의 Mercedes eActros 600 전기 트럭으로 850,000km(~530,000마일)를 주행했습니다.",
-    "points": [
-     "Transbernal, 전기 트럭으로 100km당 약 20유로 절약 중이다.",
-     "7대의 전기 트럭이 85만km 주행하며 경제성 확보 중이다."
-    ],
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "electrek.co",
-    "coverage": 1
-   },
-   {
-    "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
-    "link": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
-    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpjZzlJSFE5SlI5TmNxbUZubWZCYWxXaGYwTkg4V1Rpc2RuTEhLd2xTYmliWkR5UFVNNXVhbU5RTnRoOHVnX2xadGNmTnZhS2pfZWQ4ZWdqUi13b0szUTFvSWVRQUQzcGtNdmMxWlRldlZoQWwzRUlNdEV3RW1HYktDWnZ1WElLUHBLdVpVYjNoNEl5V2pKSWxramlTN3RSSnRYTl9NTk1JUQ?oc=5",
-    "source": "Electrek",
-    "published": "2026-12-31T21:47:00+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "Stellantis, EV 비난보다 판매 부진의 본질은 수요 부족",
-    "translated": true,
-    "summary_ko": "기존 자동차 경영진과 그들의 버프 북 전문가의 말을 들어보면 Stellantis의 최근 판매 부진이 다음과 같다고 생각할 것입니다.",
-    "points": [
-     "Stellantis는 EV 수요 부족을 이유로 판매 부진을 변명하고 있지만, 모든 파워트레인의 판매에 문제가 있다.",
-     "Jeep, Ram, Dodge의 재고 수는 목표보다 2배 이상 많아 판매 부진이 심각하다."
-    ],
-    "companies": [
-     "스텔란티스"
-    ],
-    "topic": "실적·판매",
-    "domain": "electrek.co",
-    "coverage": 1
    }
   ]
  },
- "errors": [
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
-  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
