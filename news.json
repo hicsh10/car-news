@@ -1,19 +1,121 @@
 {
- "updated": "2027-01-02T13:09:36.187414+09:00",
+ "updated": "2027-01-02T20:51:53.701820+09:00",
  "categories": {
   "domestic": [
    {
-    "title": "중국차 수출 1000만대 첫 돌파…이익은 28.5% 줄었다",
-    "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10936",
-    "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13VlZfemJHOHRoRUxFLWg1MFh2X3NSV3lDWEQ1Wk9hQlFkbHp3WVg1OGtMR00wRjFvR3NEYk9Ja1JfV0Y3SUhNRHg0T195VFBfRlphTUE5QTBiSXZ2MWZiSHJGV24yRzdB?oc=5",
-    "source": "자본시장뉴스",
-    "published": "2027-01-02T11:00:00+09:00",
+    "title": "중국 전기차 30곳 중 흑자 3곳뿐…내수 22.4% 급감·수출 제동 맞은 시장 현실",
+    "link": "https://www.g-enews.com/article/World/2027/01/2027010219212292012bd56fbc3c_1",
+    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlRLZEs5cWJac2VqdFhaR0xhTDJnWWtQdnN6Ym1rdXBwRTNfWUlzeERpWXl1Wk1ndDFJTlhYcGdxbk9DYXVwaFlTbEp3c1BDamJSdEZpX0g3NlFwTzBmTmtiRUpOWFV5U284TWg3RzJBc0EydEc4dGFRTFoyb1duWTdR?oc=5",
+    "source": "글로벌이코노믹",
+    "published": "2027-01-02T19:29:20+09:00",
     "category": "domestic",
     "lang": "ko",
     "companies": [],
     "topic": "실적·판매",
-    "domain": "jabon.co.kr",
-    "coverage": 2
+    "domain": "g-enews.com",
+    "coverage": 1
+   },
+   {
+    "title": "현대차 정의선 회장, 협력사 ‘中부품 원산지’ 의혹으로 또 피고발",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQSUZvTHIzUlJyWE5CdU1jZW1Zb2ZvTmtLMFNwcy1BWUVyazI2cno0dVJxaWtsNW1QeURzOTZNSEhPSTA0YkcyQlFhT0RCc1RDeHdURHBfRkR3bnNrTmJwTzhoUFREUjhpSmFUemxlc1pjY3VZNEhWTDN1Nms0WW5HRmFGcGlKbXJXVVdBMjZYWDlyZnlraTBfdVFBNUFnNldpZThhQVM3M1NndmdZMVhfNklsVVgyQlNUSUpBZ1dzMnJOaENKaFZXQzVmSHM0MEJseUNQRHB4MWdzV0JpY3NPS1AzbW9zLUJZSEZkTm5McENENktaTmx1LXdReXU3X3VYWmJKYmxrTHQwVVlBM0pUSy1CTE1lQVFMa3hVOE1ON2QyMkJibkhpRml0RkEwaUxQNjJXdw?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQSUZvTHIzUlJyWE5CdU1jZW1Zb2ZvTmtLMFNwcy1BWUVyazI2cno0dVJxaWtsNW1QeURzOTZNSEhPSTA0YkcyQlFhT0RCc1RDeHdURHBfRkR3bnNrTmJwTzhoUFREUjhpSmFUemxlc1pjY3VZNEhWTDN1Nms0WW5HRmFGcGlKbXJXVVdBMjZYWDlyZnlraTBfdVFBNUFnNldpZThhQVM3M1NndmdZMVhfNklsVVgyQlNUSUpBZ1dzMnJOaENKaFZXQzVmSHM0MEJseUNQRHB4MWdzV0JpY3NPS1AzbW9zLUJZSEZkTm5McENENktaTmx1LXdReXU3X3VYWmJKYmxrTHQwVVlBM0pUSy1CTE1lQVFMa3hVOE1ON2QyMkJibkhpRml0RkEwaUxQNjJXdw?oc=5",
+    "source": "뉴스필드",
+    "published": "2027-01-02T18:57:47+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차"
+    ],
+    "topic": null,
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "오늘의 신차 - 쉐보레 트랙스 크로스오버, 셀토스 떨고 있니? (2023.03.22)",
+    "link": "https://auto.danawa.com/news/5305856?useOldData=y",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrNHItWk9rUUlPV1VxWmhBOHRodHlBLXRqUkhZYVQwU2hSOE1NdC12S0x4eUUycy1JR1N4QkVSRE96RWZyelZyOXU3MlV6N19qMk1jT2ZUSzhjR2dVTGc?oc=5",
+    "source": "다나와 자동차",
+    "published": "2027-01-02T17:36:30+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "GM"
+    ],
+    "topic": "신차·제품",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "아이노비아 맥세이프 보조배터리, MSB52, 5000mAh, 블랙, 1개",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05Y2lqYi0yMVVfSFdGWm14NlpUT0IyQVN2Wmh4VEtRako1d3RadUpiMlMzY2UxNDNvTENka01NMUk?oc=5",
+    "gnews": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05Y2lqYi0yMVVfSFdGWm14NlpUT0IyQVN2Wmh4VEtRako1d3RadUpiMlMzY2UxNDNvTENka01NMUk?oc=5",
+    "source": "toss.im",
+    "published": "2027-01-02T17:20:41+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "전기차·배터리",
+    "domain": "news.google.com",
+    "coverage": 1
+   },
+   {
+    "title": "30년 전 이미 한 번 충전으로 500㎞ 달리는 전기차가 있었다?…GM은 왜 EV1을 폐기했을까",
+    "link": "https://weekly.khan.co.kr/article/202701021632001",
+    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MRC14bmxqXzhUbS1aX0pDa3NHT2w3LWRwX2V3Rm53UlVaZGZFYklHRnFiazk2QTFQeFV0X2YyYUp0U081M2w3SERlUVp3Q0FQdHcxcEtvS2poeWcteHc?oc=5",
+    "source": "주간경향",
+    "published": "2027-01-02T16:32:00+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "GM"
+    ],
+    "topic": "전기차·배터리",
+    "domain": "weekly.khan.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "미쉐린 하드웨어 센서 없는 범용 타이어 디지털 트윈 소프트웨어 공개",
+    "link": "https://auto.danawa.com/news/?Tab=N1&sa=X&ved=2ahUKEwiT-_2xnMjxAhVUKn0KHQVLCFsQ9QF6BAgKEAI&Work=detail&no=6015930&pcUse=y",
+    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHZsS1h2dUdzM3JaY3MydzRnMnNYbFA1LVlob3gxbDYzNDBfN2l5U1dQcEYtODkxTmhCOTZjQ2RPV1MzUW5XVFZHSXIzWnZqM0tUZUxZMnhBcFIzaElYUUtYZFVRVmE4TVVGLTgzWHBzSEFDN2Q0M0pENTNkTzhMLWc1ZXo4LXFLZ3FKR2hwQkpwT3hvY3h3YlhEWjZpTFFxbEQ3RlJaM3l3dXNzQ01KTVVaRFpHcTNMS2lWQ0tn?oc=5",
+    "source": "다나와 자동차",
+    "published": "2027-01-02T15:31:45+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [],
+    "topic": "자율주행·SW",
+    "domain": "auto.danawa.com",
+    "coverage": 1
+   },
+   {
+    "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
+    "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02735526645684096",
+    "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yLTg5SVVsajRfWmtGZ3N0WEpENzdBaDR6czJOVFVEdU5xeEFHNmFiTXZFeFdGOTkxanVVSGF4YmsyQlJ6VFdheURrRDdXMlh3VkdZejRLWjc5UmxlVHd2bVk2THktNlFVTWVlTldDVjBQN00?oc=5",
+    "source": "마켓인",
+    "published": "2027-01-02T13:56:51+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차",
+     "기아"
+    ],
+    "topic": null,
+    "domain": "marketin.edaily.co.kr",
+    "coverage": 1
+   },
+   {
+    "title": "현대차그룹, ‘플레오스 27’서 SDV·자율주행·로보틱스 기술 공개",
+    "link": "https://elec4.co.kr/contents/article_detail?article_idx=39171",
+    "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCUUZ1WWpvYXJtOUVIMG5RUnFwUzNia2JUa24wd2s1MkNfRHpXbUFrajJaaFp2X3lFcV9VdVB4UXFqVDlWRmhfc05ONDdvQkM1TjBPVFJXdHJRYnZzNVdJOXhwZVNPNjluaG5TNHhn?oc=5",
+    "source": "elec4",
+    "published": "2027-01-02T13:29:49+09:00",
+    "category": "domestic",
+    "lang": "ko",
+    "companies": [
+     "현대차그룹"
+    ],
+    "topic": "자율주행·SW",
+    "domain": "elec4.co.kr",
+    "coverage": 1
    },
    {
     "title": "캐나다 | 트럼프 '50% 관세' 부메랑… 美 자동차업계도 초비상",
@@ -27,79 +129,6 @@
     "topic": "정책·규제",
     "domain": "joinsmediacanada.com",
     "coverage": 3
-   },
-   {
-    "title": "[모빌리티 인사이트] '전기차 다음은 휴머노이드' 테슬라·현대차·샤오펑의 새로운 경쟁",
-    "link": "https://auto.danawa.com/news/6094442",
-    "gnews": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVNnUydHhQc3dsQUpjT183SDUzcFZYWUdDdEppR3k2b29MZ3hpREF1UTRIYXFoOVhkUjFNUlhNQXpTUk9xOXpZWFdLQmk?oc=5",
-    "source": "다나와 자동차",
-    "published": "2027-01-02T10:27:05+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "테슬라",
-     "현대차",
-     "샤오펑"
-    ],
-    "topic": "인사·경영",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니",
-    "link": "https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/",
-    "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzR09Zc25CVHdUV1psbFhqMTgxN0NWNkREZW05WWJPb3ZZVVVoQ0FpRVVaZ2xnUk5zbTZnal9NWnBHMDA1b3ppVzl2MkRIcVRHZjUtU3lnYlJkTVYzR25OMFBXTGJDR0pCc1dPLXVkX0xtMWJwM3hGcjZPLU54ZDA?oc=5",
-    "source": "조선일보",
-    "published": "2027-01-02T10:02:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "chosun.com",
-    "coverage": 1
-   },
-   {
-    "title": "3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱",
-    "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426118",
-    "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE16eWd6N1JrdDRXcU84WkJDT3ZWODRFbHNuLW41eUFvNEJIWjNtZjVNSFNMd0pPRXMtSU9nLVhiajU0bjJhZWJBSWlpdWpXYkhBV0RfSDNpZk93V1J1c1Q3anBtaTNEcjY5dld5bGhRaGJ2d9IBdkFVX3lxTFBMQURoZnVKMnhKXzBDVnFvVzJGVUlMcmtqVmk0ZV9LZk85Nnk0eFBzZFpUejl1RjBwNUFoVTUxV3hySjFmaFotazRxSUdEdE9uMXZyZFl1aTEtQmg5VVJQQ0Y2bkxrQllIRU5sa25PWHNSTzA1WXc?oc=5",
-    "source": "시사저널e",
-    "published": "2027-01-02T09:57:00+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "전기차·배터리",
-    "domain": "sisajournal-e.com",
-    "coverage": 1
-   },
-   {
-    "title": "현대차 인도법인, 연간 판매 첫 80만대 돌파…사상 최대 실적",
-    "link": "https://m.kpinews.kr/amp/1065569005720433",
-    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xTEZCQ1BHb3VqUF95dEJIekZYRHpsWlZMRk8xbHdBanJxQ3YzREtRUmVCZk5MSG55dFZhNjZQbGxGdDMwWWdhU1lqZ3VIZWh4VndR0gFTQVVfeXFMTXFMRkJDUEdvdWpQX3l0Qkh6RlhEemxaVkxGTzFsd0FqcnFDdjNES1FSZUJmTkxIbnl0VmE2NlBsbEZ0MzBZZ2FTWWpndUhlaHhWd1E?oc=5",
-    "source": "KPI뉴스",
-    "published": "2027-01-02T08:25:38+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "실적·판매",
-    "domain": "m.kpinews.kr",
-    "coverage": 1
-   },
-   {
-    "title": "영하 40도에도 용량 90% 유지…中 CATL 나트륨 배터리의 비밀",
-    "link": "https://www.theguru.co.kr/news/article.html?no=111770",
-    "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZWFlZnY1OUszb3ZsejdQMnEtT0NWa2lkeUFUR2VISnJ5S1dVMkk2N0Q5OVB6d1l1cFgwWm02aFoxNHZWWTZ2ZGNfT2YwVUpnY0FvcVE1UDBtWFJNTzhnUGlQWQ?oc=5",
-    "source": "더구루",
-    "published": "2027-01-02T07:40:48+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "CATL"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "theguru.co.kr",
-    "coverage": 1
    },
    {
     "title": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 中 자동차’에 신차로 맞불",
@@ -116,34 +145,6 @@
     "topic": "신차·제품",
     "domain": "mk.co.kr",
     "coverage": 1
-   },
-   {
-    "title": "오늘의 신차 - GMC 시에라 국내 출시, 1억원짜리 픽업트럭 (2023.02.08)",
-    "link": "https://auto.danawa.com/news/5268364?useOldData=y",
-    "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1McnVZa1VRVlBGSFZHM3BoZENVYjNyTnBjaWdJc0ZWeXhxUEQ0MVRuYU9UMkxzT1dPa3JWcjJxOGU0ak5HRDNPRzh4Wl9xZUl6ODJsVl9oV3dwenpoX2c?oc=5",
-    "source": "다나와 자동차",
-    "published": "2027-01-02T05:45:47+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [],
-    "topic": "신차·제품",
-    "domain": "auto.danawa.com",
-    "coverage": 1
-   },
-   {
-    "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYXhZSlhENnpqQkNlTXZMcW5Tb056NUduUlBxbjVFaXJwcVIzVW9vMmtrS0UteFQzcHRJNUgycG1sLXJqeE84bzkzbDc2MlUyUm5YVjJEX0ZNQQ?oc=5",
-    "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFYXhZSlhENnpqQkNlTXZMcW5Tb056NUduUlBxbjVFaXJwcVIzVW9vMmtrS0UteFQzcHRJNUgycG1sLXJqeE84bzkzbDc2MlUyUm5YVjJEX0ZNQQ?oc=5",
-    "source": "한국경제",
-    "published": "2027-01-01T17:59:56+09:00",
-    "category": "domestic",
-    "lang": "ko",
-    "companies": [
-     "현대차"
-    ],
-    "topic": "로봇·모빌리티",
-    "domain": "news.google.com",
-    "coverage": 1
    }
   ],
   "global": [
@@ -152,7 +153,7 @@
     "link": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
     "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tQnViXzQ0aXZPYzZ4SGpzUXJQb3lMZEFZQXJwYjJNNEM4MngzWk5SZk1VMGR6R2FMOGpubjJfMHVjTXdEVGJJQjBFMEFpbmZ0cUpfaFg0d3dxUV9pazZvS3RzTk56UklCdmFQSVNIdFA1UQ?oc=5",
     "source": "Motor1.com",
-    "published": "2027-01-02T08:03:45+09:00",
+    "published": "2027-01-02T12:03:45+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "현대, 서스펜션 부품 결함으로 1만5천대 리콜",
@@ -168,28 +169,6 @@
     ],
     "topic": null,
     "domain": "motor1.com",
-    "coverage": 1
-   },
-   {
-    "title": "BYD’s China-Built EVs Lift Automaker to Brazil’s No. 4 Spot in 2026 - The China-Global South Project",
-    "link": "https://chinaglobalsouth.com/2027/01/01/byd-china-built-evs-brazil-fourth-largest-automaker-2026/",
-    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVVtS1JmQXJFYlR2SThzSHAtdDIzT08yWU1tZWlMS2xUZkNBMlZmcVJwZmpJWklpNXE0ZDc3ay1haDh5MHhqb09iSUhBM1lRQnVSS2laNTEyMmFLRUdpd09qdVVIZ3oxM09LQmhWRWthMEJPRTdIZG15UmZHeW1fRlczdDE0dHNKbnZiUlRIN2Vjb2lJTFZYTFJLQ0xaZw?oc=5",
-    "source": "The China-Global South Project",
-    "published": "2027-01-02T05:54:22+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "BYD 중국산 전기차, 브라질 자동차 제조사 4위로 올라",
-    "translated": true,
-    "summary_ko": "BYD 002594.SZ, 1211.HK는 금요일에 브라질에서 판매량 기준으로 4번째로 큰 자동차 제조업체로 2026년을 마감했으며 시장 점유율을 거의 두 배인 8.4%로 늘렸다고 밝혔습니다. 바이아 북동부 주 카마차리에 자동차 공장을 운영하고 있는 이 회사는 브라질에서 243,972대의 차량 등록을 기록했습니다.",
-    "points": [
-     "BYD 중국산 전기차가 2026년 브라질 자동차 제조사 4위로 진입했다.",
-     "중국-글로벌 남부 프로젝트가 BYD의 성장 경로를 보도했다."
-    ],
-    "companies": [
-     "BYD"
-    ],
-    "topic": "전기차·배터리",
-    "domain": "chinaglobalsouth.com",
     "coverage": 1
    },
    {
@@ -212,7 +191,7 @@
     ],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 7
+    "coverage": 8
    },
    {
     "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
@@ -233,6 +212,26 @@
     "topic": "정책·규제",
     "domain": "bloomberg.com",
     "coverage": 2
+   },
+   {
+    "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+    "link": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
+    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+    "source": "AP News",
+    "published": "2027-01-01T21:18:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "트럼프, 캐나다산 자동차 관세 25%에서 35%로 인상",
+    "translated": true,
+    "summary_ko": "도널드 트럼프 미국 대통령이 캐나다에서 수입되는 자동차에 대한 관세를 인상했습니다. 이는 백악관이 가까운 이웃 국가이자 대규모 수출 시장을 상대로 시작한 무역 전쟁의 최신 라운드입니다.",
+    "points": [
+     "트럼프 대통령이 캐나다산 자동차 관세를 25%에서 35%로 인상했다.",
+     "이번 조치는 미국과 캐나다 간 무역 전쟁의 일환으로 진행된 조치이다."
+    ],
+    "companies": [],
+    "topic": "정책·규제",
+    "domain": "apnews.com",
+    "coverage": 4
    },
    {
     "title": "BYD posts weakest sales growth in six years as competition intensifies",
@@ -261,7 +260,7 @@
     "link": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
     "source": "Reuters",
-    "published": "2027-01-01T17:40:18+09:00",
+    "published": "2027-01-01T14:11:56+09:00",
     "category": "global",
     "lang": "en",
     "title_ko": "중국, 미국 자동차 금지법에 보복 다짐",
@@ -274,27 +273,7 @@
     "companies": [],
     "topic": "실적·판매",
     "domain": "reuters.com",
-    "coverage": 3
-   },
-   {
-    "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-    "link": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
-    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
-    "source": "AP News",
-    "published": "2027-01-01T08:02:55+09:00",
-    "category": "global",
-    "lang": "en",
-    "title_ko": "트럼프, 캐나다산 자동차 관세 25%에서 35%로 인상",
-    "translated": true,
-    "summary_ko": "도널드 트럼프 미국 대통령이 캐나다에서 수입되는 자동차에 대한 관세를 인상했습니다. 이는 백악관이 가까운 이웃 국가이자 대규모 수출 시장을 상대로 시작한 무역 전쟁의 최신 라운드입니다.",
-    "points": [
-     "트럼프 대통령이 캐나다산 자동차 관세를 25%에서 35%로 인상했다.",
-     "이번 조치는 미국과 캐나다 간 무역 전쟁의 일환으로 진행된 조치이다."
-    ],
-    "companies": [],
-    "topic": "정책·규제",
-    "domain": "apnews.com",
-    "coverage": 4
+    "coverage": 2
    },
    {
     "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -314,7 +293,7 @@
     "companies": [],
     "topic": "정책·규제",
     "domain": "apnews.com",
-    "coverage": 4
+    "coverage": 3
    },
    {
     "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
@@ -355,10 +334,41 @@
     "topic": "전기차·배터리",
     "domain": "electrek.co",
     "coverage": 1
+   },
+   {
+    "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+    "link": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWpjZzlJSFE5SlI5TmNxbUZubWZCYWxXaGYwTkg4V1Rpc2RuTEhLd2xTYmliWkR5UFVNNXVhbU5RTnRoOHVnX2xadGNmTnZhS2pfZWQ4ZWdqUi13b0szUTFvSWVRQUQzcGtNdmMxWlRldlZoQWwzRUlNdEV3RW1HYktDWnZ1WElLUHBLdVpVYjNoNEl5V2pKSWxramlTN3RSSnRYTl9NTk1JUQ?oc=5",
+    "source": "Electrek",
+    "published": "2026-12-31T21:47:00+09:00",
+    "category": "global",
+    "lang": "en",
+    "title_ko": "Stellantis, EV 비난보다 판매 부진의 본질은 수요 부족",
+    "translated": true,
+    "summary_ko": "기존 자동차 경영진과 그들의 버프 북 전문가의 말을 들어보면 Stellantis의 최근 판매 부진이 다음과 같다고 생각할 것입니다.",
+    "points": [
+     "Stellantis는 EV 수요 부족을 이유로 판매 부진을 변명하고 있지만, 모든 파워트레인의 판매에 문제가 있다.",
+     "Jeep, Ram, Dodge의 재고 수는 목표보다 2배 이상 많아 판매 부진이 심각하다."
+    ],
+    "companies": [
+     "스텔란티스"
+    ],
+    "topic": "실적·판매",
+    "domain": "electrek.co",
+    "coverage": 1
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google-gtx): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(google): HTTPError HTTP Error 429: Too Many Requests",
+  "번역(mymemory): HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "holidays": [
   "2026-12-25",
   "2027-01-01",
